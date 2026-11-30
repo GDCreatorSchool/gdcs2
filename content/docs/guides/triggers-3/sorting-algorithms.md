@@ -3,30 +3,34 @@ draft: true
 authors:
   - v1ewsh0t
 title: Sorting Algorithms
-seo:
-    title: Sorting Algorithms for Geometry Dash
-    description: Learn how sorting algorithms work and how they can organize data in advanced Geometry Dash trigger systems.
-    canonical: ""
-    noindex: false
 weight: 9110
 date: 2026-07-21T00:00:00.000Z
-contributors:
-  - v1ewsh0t
-  - chuckolate
-description: Sorting numbers is one of the most common operations in computing, and are the basis for a wide range of applications and complex algorithms. This guide will cover various sorting systems and their implementations.
+description: Sorting numbers is one of the most common operations in computing,
+  and is the basis for a wide range of applications and complex algorithms. This
+  guide will cover various sorting systems and their implementations.
 tags:
   - Grade 3
   - Applied Math & Algorithms
+seo:
+  title: Sorting Algorithms for Geometry Dash
+  description: Learn how sorting algorithms work and how they can organize data in
+    advanced Geometry Dash trigger systems.
+  canonical: ""
+  noindex: false
 math: true
+contributors:
+  - v1ewsh0t
+  - chuckolate
 ---
-
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 
 - Uses and implementations of various sorting algorthms such as **Bubble Sort, Selection Sort, Merge Sort, Counting Sort, and Radix Sort.**
 
+
 {{< /callout >}}
 
----
+- - -
 
 # 1: Introduction
 
@@ -42,17 +46,19 @@ Sorting algorithms are also used in many applications that deal with parsing thr
 
 {{< callout context="caution" title="Caution:" icon="outline/info-circle" >}}
 
+
   This guide uses **Python** for its code. I highly suggest learning the [syntax](https://docs.python.org/3/library/index.html) before continuing this guide if you don't already know.
+
 
 {{< /callout >}}
 
 ## Algorithm 1: Bubble Sort
 
-Out of the 5 algorithms listed in this guide, this is the **easiest one conceptually and to implement**. It is commonly used for educational purposes due to its high learnability. It is also used for small datasets (1-20), as the performance increase from faster algorithms are negligible at these scales.
+Out of the 5 algorithms listed in this guide, this is the **easiest one conceptually and to implement**. It is commonly used for educational purposes due to its high learnability. Bubble sort can also be used for small datasets (1-20), as the performance increase from faster algorithms is negligible at these scales.
 
-Bubble Sort works by repeatedly looking from left to right a disorded array, and **swapping adjacent elements if they are in the wrong order**. The algorithm makes multiple passes through the array while ignoring sorted values, that way at each pass the array gets increasingly ordered.
+Bubble Sort works by repeatedly looking from left to right in a non-ordered array and **swapping adjacent elements if they are in the wrong order**. The algorithm makes multiple passes through the array while ignoring sorted values so that at each pass the array gets closer to order.
 
-In fact, if the sort works in ascended order, the first full pass will place the largest number of the array to the furthest right, so we don't have to move it again. That way, for each pass the algorithm can work on disorded subarrays that decrease in size up until the whole array is fully ordered.
+If the sort works in ascended order, the first full pass will place the largest number of the array to the furthest right so it does not have to be moved again. For each pass, the algorithm works on disorded subarrays that decrease in size until the entire array is fully ordered.
 
 {{< gif src="https://miro.medium.com/v2/resize:fit:4800/format:webp/1*GUkhhrPDfgdvvwVFo-il1g.gif" >}}
 
@@ -88,9 +94,9 @@ def Bubble_Sort(Array):
 
 ## Algorithm 2: Selection Sort
 
-Selection Sort is a **comparison based algorithm**, the second easiest in this guide. Commonly used for **small data sets** and in situations where memory is limited due to the fact that it’s an **in-place sorting algorithm**.
+Selection Sort is a **comparison based algorithm**, the second easiest in this guide. It is commonly used for **small data sets** and in situations where memory is limited due to the fact that it’s an **in-place sorting algorithm**.
 
-Selection Sort works by starting with a pointer at the first element of the array, finding the **smallest element in the array, swapping it with the pointer, and then moving the pointer to the next element in the array.** This repeats until the full array has been sorted.
+Selection Sort works by starting with a pointer at the first element of the array, finding the smallest element in the array, swapping it with the pointer, and then moving the pointer to the next element in the array. This repeats until the full array has been sorted.
 
 {{< gif src="https://www.sahinarslan.tech/b8b466d2eb284a87c82fd49a2b033dfe/javascript-selection-sort-visualization.gif" >}}
 
@@ -126,9 +132,9 @@ def Selection_Sort(Array):
 
 ## Algorithm 3: Merge Sort
 
-Merge Sort is a very popular sorting algorithm due to its efficiency and stability. Used for large datasets and when memory is not an issue.
+Merge Sort is a very popular sorting algorithm due to its efficiency and stability. It is useful for large datasets and when memory is not an issue.
 
-Merge Sort works by **splitting** the array into **smaller arrays**, dividing the arrays in half until it can no longer be divided. It then **sorts each subarray** in pairs using the Merge Sort algorithm and **merges** the subarrays, repeating the process until the array is fully sorted. There are two implementations of the Merge Sort algorithm, the **Top Down** approach and the **Bottom Up** approach, the Bottom Up approach being the one we are implementing here.
+Merge Sort works by splitting the array into **smaller arrays**, dividing the arrays in half until they can no longer be divided. It then **sorts each subarray** in pairs using the Merge Sort algorithm and **merges** the subarrays, repeating the process until the full array is sorted. There are two implementations of the Merge Sort algorithm, the **Top Down** approach and the **Bottom Up** approach, the Bottom Up approach being the one we are implementing here.
 
 #### Bottom-Up Approach
 
@@ -146,7 +152,9 @@ Now we **repeat** the process 1 more time, **merging** `[0,4,6,8]` and `[2,3,4,9
 
 {{< callout context="note" title="Remember:" icon="outline/info-circle" >}}
 
+
 Merge sort **never rearranges elements** inside a subarray, it only **merges already-sorted subarrays.**
+
 
 {{< /callout >}}
 
@@ -205,7 +213,7 @@ def Merge_Sort(Array):
 
 **Counting Sort** is a non-comparison based sorting algorithm, great for arrays with small integer values. It works by taking count of every **distinct** number in the array, computing their **starting positions** via **cumulative sums**, and mapping the original array to the new array using said new positions.
 
-Because of its **simplicity, efficiency, and stability**, it is commonly used in conjunction with other sorting algorithms such as **Radix Sort**, which will be discused in the next section.
+Because of its **simplicity, efficiency, and stability**, it is commonly used in conjunction with other sorting algorithms such as **Radix Sort**, which will be discussed in the next section.
 
 The time complexity is listed below:
 
@@ -242,7 +250,7 @@ def Counting_Sort(Array):
 
 ## Algorithm 5: Radix Sort
 
-**Radix Sort** is a non-comparative, stable sorting algorithm that sorts values by their **Significant Digits**, going from the *Most Significant Digit* to the *Least Significant Digit*. To sort the individual digits, Radix Sort relies on a secondary, *Stable sorting algorthim*, commonly using **Counting Sort** as said algorithm.
+**Radix Sort** is a non-comparative and stable sorting algorithm that sorts values by their **significant digits**, going from the *Most Significant Digit* to the *Least Significant Digit*. To sort the individual digits, Radix Sort relies on a secondary, *Stable sorting algorthim*, commonly using **Counting Sort** as said algorithm.
 
 **Radix Sort** is most commonly used for sorting **large integer-based datasets** including string based sets.
 
@@ -288,4 +296,4 @@ def Radix_Sort(Array):
 
 # Sources
 
-- [Sorting GIFs](<https://visualgo.net/en/sorting>)
+* [Sorting GIFs](https://visualgo.net/en/sorting)
