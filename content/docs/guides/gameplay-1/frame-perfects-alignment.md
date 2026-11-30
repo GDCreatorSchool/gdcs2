@@ -22,12 +22,9 @@ seo:
   noindex: false
 ---
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
-
-- We described the different types of frame-perfects and how to construct them.
-- Discovered the internal mechanics of how frame-perfects work.
-- Understood the purpose and fundamentals of frame alignment.
-
-
+* Describe the different types of frame-perfects and how to construct them.
+* Discover the internal mechanics of how frame-perfects work.
+* Understand the purpose and fundamentals of frame alignment.
 {{< /callout >}}
 
 - - -
@@ -36,13 +33,15 @@ seo:
 
 **Frame-perfects** are **timings that have a window of one frame to click.** These are usually difficult due to the little to no error needed to pass, but there are variations of a frame-perfect.
 
+**As of 2.2, physics is locked to 240hz**, though some lists such as the ILL allow bypassing this limit. **Subframes no longer exist,** though CBF and CBS will be covered. 
+
 * **Hard timings**
 
 Hard timings are almost frame perfect, having a frame window of 2-5 frames at N FPS.
 
 * **Common Frame-perfect**
 
-A common frame perfect is a timing with a window of 1 frame at N fps. Due to changes in the game’s physics, most of these are broken without the use of a physics bypass, as 240fps makes the room for error larger than normal.
+A common frame perfect is a timing with a window of 1 frame at N fps. Due to changes in the game’s physics, some of these are broken without the use of a physics bypass, as 240fps makes the room for error larger than normal.
 
 * **Frame Gate**
 
@@ -50,7 +49,7 @@ A step up from the common frame perfect, being possible on only N FPS. These usu
 
 * **Swift Click Timing**
 
-Usually isn’t a frame perfect, but rather a clicking type, requiring the player to click and release within 1 frame. This becomes exponentially harder the higher the FPS. These are commonly used in most modern impossible levels due to the effects caused by the players’ gravity when using a pink dash orb.
+Usually isn’t a frame perfect, but rather a clicking type, requiring the player to click and release within 1 frame. Swift clicks become exponentially harder the higher the FPS. These are commonly used in most modern impossible levels due to the effects caused to the players’ gravity when using a pink dash orb.
 
 * **Alignment Frame-perfect**
 
@@ -101,7 +100,7 @@ Sometimes you’ll notice your frame-perfect you copied is physically impossible
 
 **Alignment** is the **value in the player’s position, rotation or location of subframes that is smaller than the distance in units the player takes in one step, causing it to persist until another event happens that causes it to change.**
 
-Let’s imagine the player is running the game at 60 frames per second, and the X position is changed by 1 unit every frame.
+Let’s imagine the player is running the game at 60 ticks per second, and the X position is changed by 1 unit every frame.
 
 The player’s location will change like this:
 1.0 → 2.0 → 3.0 → 4.0 → 5.0 → 6.0 → 7.0 → 8.0 → 9.0 …
@@ -120,17 +119,16 @@ This slight discrepancy can create an **Alignment frame-perfect**, since with a 
 * **X Pos Alignment**: Happens with rotated speed portals, mirror portals and Snaps.
 * **Y Pos Alignment**: Happens depending on how the player enters a wave portal, size portal, the ufo click pattern, as well as velocity of the ship. Hitting the ground or a platform will reset this alignment to where the platform was placed vertically.
 * **Rotation Alignment**: Depends on the orb patterns, ball gameplay and ship velocity.
-* **Subframe Alignment**: A difficult alignment that is usually not used in many cases. X and Y positions of the player can affect how subframes can change, due to how the game processes them.
 
 ## Alignment on Different FPS
 
 Alignment is also a term that describes the difference in positions of FPS.
 
-Each colored line represents a frame within the game, and the position represents the player at each frame. 120 FPS has twice the frames as 60 FPS, so the distance the player travels in a frame is half.
+Each colored line represents a tick within the game, and the position represents the player at each tick. 120 FPS has twice the ticks as 60 FPS, so the distance the player travels in a tick is halved.
 
 {{< img src="https://lh3.googleusercontent.com/d/1tv1vN6B1wg5qbfYUfGyrp0BRiQ0G9NzL" >}}
 
-Since 120 is a multiple of 60 the positions at certain frames match, you can mathematically assume every frame-perfect on 60 FPS is possible on 60*N or 360+ FPS.
+Since 120 is a multiple of 60 the positions at certain frames match, you can mathematically assume every frame-perfect on 60 FPS is possible on 60*N or 360+ FPS (assuming no scroll speed bug).
 
 {{< img src="https://lh3.googleusercontent.com/d/16nKf7XL1EtmdWicG2MwgkHtMcyQ3-3AJ" >}}
 
