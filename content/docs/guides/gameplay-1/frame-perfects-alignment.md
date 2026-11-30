@@ -33,7 +33,7 @@ seo:
 
 **Frame-perfects** are **timings that have a window of one frame to click.** These are usually difficult due to the little to no error needed to pass, but there are variations of a frame-perfect.
 
-**As of 2.2, physics is locked to 240hz**, though some lists such as the ILL allow bypassing this limit. **Subframes no longer exist,** though CBF and CBS will be covered. 
+Since 2.2, **physics is locked to 240hz**, though some lists such as the ILL allow bypassing this limit. Take mentions of FPS on this article with a grain of salt. Also, **subframes no longer exist,** though CBF and CBS will be covered. 
 
 * **Hard timings**
 
@@ -96,16 +96,16 @@ This is a more complex method which can be used with macro recording software to
 
 # 4: Alignment
 
-Sometimes you’ll notice your frame-perfect you copied is physically impossible in your level, even though it's possible in the level you copied it from. This is usually **Alignment** to blame.
+Sometimes you’ll notice your frame-perfect you copied is physically impossible in your level, even though it's possible in the level you copied it from. There is usually **Alignment** to blame.
 
 **Alignment** is the **value in the player’s position, rotation or location of subframes that is smaller than the distance in units the player takes in one step, causing it to persist until another event happens that causes it to change.**
 
-Let’s imagine the player is running the game at 60 ticks per second, and the X position is changed by 1 unit every frame.
+Let’s imagine the player is running the game at 60 ticks per second, and the X position is changed by 1 unit every time.
 
 The player’s location will change like this:
 1.0 → 2.0 → 3.0 → 4.0 → 5.0 → 6.0 → 7.0 → 8.0 → 9.0 …
 
-Now imagine that a mirror portal offset the player by 0.1 units. 0.1 is smaller than the player’s speed, so it will persist.
+Now imagine that a snap offset the player by 0.1 units. 0.1 is smaller than the player’s speed, so it will persist.
 
 Now our X position will look like this:
 1.0 → 2.0 → 3.0 → 4.1 *(entered mirror portal)* → 5.1 → 6.1 → 7.1 → 8.1 → 9.1 …
@@ -116,7 +116,7 @@ This slight discrepancy can create an **Alignment frame-perfect**, since with a 
 
 ## How to Avoid/Force Alignment?
 
-* **X Pos Alignment**: Happens with rotated speed portals, mirror portals and Snaps.
+* **X Pos Alignment**: Happens with rotated speed portals and Snaps.
 * **Y Pos Alignment**: Happens depending on how the player enters a wave portal, size portal, the ufo click pattern, as well as velocity of the ship. Hitting the ground or a platform will reset this alignment to where the platform was placed vertically.
 * **Rotation Alignment**: Depends on the orb patterns, ball gameplay and ship velocity.
 
