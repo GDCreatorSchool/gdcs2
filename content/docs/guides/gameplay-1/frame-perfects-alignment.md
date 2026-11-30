@@ -1,57 +1,62 @@
 ---
 draft: false
-title: Frame Perfects & Alignment
-seo:
-  title: Frame Perfects in Geometry Dash
-  description: Learn how to create, align, and playtest frame-perfect jumps in Geometry Dash.
-  canonical: ""
-  noindex: false
-weight: 4220
-date: 2024-01-01T00:00:00.000Z
-description: Frame perfects are one of the most notorious forms of difficulty to arise in the past few years, and they can also be easy to mess up due to their nature. This guide explains how you can create and properly playtest frame perfects in your levels.
 authors:
   - mateussdev
+title: Frame Perfects & Alignment
+weight: 4220
+date: 2024-01-01T00:00:00.000Z
 contributors:
   - mateussdev
   - notamoderatr
+description: Frame perfects are one of the most notorious forms of difficulty to
+  arise in the past few years, and they can also be easy to mess up due to their
+  nature. This guide explains how you can create and properly playtest frame
+  perfects in your levels.
 tags:
-  - Grade 1
   - Gameplay Features
+seo:
+  title: Frame Perfects in Geometry Dash
+  description: Learn how to create, align, and playtest frame-perfect jumps in
+    Geometry Dash.
+  canonical: ""
+  noindex: false
 ---
-
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - We described the different types of frame-perfects and how to construct them.
 - Discovered the internal mechanics of how frame-perfects work.
 - Understood the purpose and fundamentals of frame alignment.
 
+
 {{< /callout >}}
 
-** **
+- - -
+
 # 1: What are Frame-perfects?
 
-**Frame-perfects** are __timings that have a window of one frame to click.__ These are usually difficult due to the little to no error needed to pass, but there are variations of a frame-perfect.
+**Frame-perfects** are **timings that have a window of one frame to click.** These are usually difficult due to the little to no error needed to pass, but there are variations of a frame-perfect.
 
-- **Hard Timing**
+* **Hard timings**
 
-Hard timings are almost frame perfect, having a window of 2-5 frames at N FPS.
+Hard timings are almost frame perfect, having a frame window of 2-5 frames at N FPS.
 
-- **Common Frame-perfect**
+* **Common Frame-perfect**
 
 A common frame perfect is a timing with a window of 1 frame at N fps. Due to changes in the game’s physics, most of these are broken without the use of a physics bypass, as 240fps makes the room for error larger than normal.
 
-- **Frame Gate**
+* **Frame Gate**
 
 A step up from the common frame perfect, being possible on only N FPS. These usually include jump height differing with FPS, subframes, or the Rotation hitbox. They’re much harder to build and force the player to play the level at any FPS the creator desires.
 
-- **Swift Click Timing**
+* **Swift Click Timing**
 
 Usually isn’t a frame perfect, but rather a clicking type, requiring the player to click and release within 1 frame. This becomes exponentially harder the higher the FPS. These are commonly used in most modern impossible levels due to the effects caused by the players’ gravity when using a pink dash orb.
 
-- **Alignment Frame-perfect**
+* **Alignment Frame-perfect**
 
-One of the hardest timings, relying on the change of the position of the player and how many units the player moves in a frame. Most of the time these are made accidentally, and technically any frame-perfect is an alignment frame perfect.
+One of the hardest timings, relying on the change of the position of the player and how many units the player moves in a frame. Most of the time these are made accidentally. 
 
-Frame-perfects can be made on any FPS or gamemode. Usually ones involving a snapping gravity like the spider or wave tend to be easier than the rest, while modes based on a curve in gravity like the ship are harder due to the floatiness and unpredictability.
+Frame-perfects can be made on any FPS or gamemode. Usually, ones involving a snapping gravity like the spider or wave are easier to than the rest, while modes based on a curve in gravity like the ship are harder due to the floatiness and unpredictability.
 
 # 2: How to Create Frame-perfects
 
@@ -69,7 +74,7 @@ This is a more complex method which can be used with macro recording software to
 
 {{< img src="https://lh3.googleusercontent.com/d/1go5minGusmaU0iLlWUWk5jAr9IDWnmTI" >}}
 
-2. Record a macro of that frame-perfect. To save time you can place a start position, but if you don’t want to risk accidentally making an alignment frame perfect then bot from 0% and make sure to hit anything that misaligns you *(Speed portals, mirror portals, platforms [only for y align], etc.)*. If you don’t have a macro bot, then you can play in the editor with hitbox trail on and continue from there.
+2. Record a macro of it. To save time you can place a start position, but if you don’t want to risk accidentally making an alignment frame perfect then bot from 0% and make sure to hit anything that misaligns you *(Speed portals, mirror portals, platforms \[only for y align], etc.)*. If you don’t have a macro bot, then you can play in the editor with hitbox trail on and continue from there.
 
 {{< img src="https://lh3.googleusercontent.com/d/1k1aB_V6LQQdR2SUv9cVZEWxMFLusI663" >}}
 
@@ -77,7 +82,7 @@ This is a more complex method which can be used with macro recording software to
 
 {{< img src="https://lh3.googleusercontent.com/d/1qUV6qOsxtcMJ6gTBoI4Wq7LK96CGL4Le" >}}
 
-4. Test the frame-perfect. Make sure it’s physically possible by playing the macro you recorded. If it is, place a start position and test the frame-perfect yourself. *(For MHv7, the trajectory tool does not accurately show whether a timing is physically possible, especially at higher[>360] and lower[<144] FPS values)*. Use the frame stepper to accurately test it.
+4. Test the frame-perfect. Make sure it’s physically possible by playing the macro you recorded. If it is, place a start position and test the frame-perfect yourself. *(For MHv7, the trajectory tool does not accurately show whether a timing is physically possible, especially at higher\[>360] and lower\[<144] FPS values)*. Use the frame stepper to accurately test it.
 
 {{< img src="https://lh3.googleusercontent.com/d/1X8ex5udEEG6X4aGStp8eVrzQp0GEnzC2" >}}
 
@@ -85,19 +90,16 @@ This is a more complex method which can be used with macro recording software to
 
 *Everything described here is nerdy stuff about how frame perfects work and some ways to troubleshoot them.*
 
-- Despite its many references and its wide use in the GD community, pixel-perfects don’t exist in GD due to how the game calculates positions using units instead of pixels, as well as the size of 1 pixel in units being inconsistent with different monitors and resolutions in windowed mode. The closest thing to a Pixel perfect is a Hitbox perfect, where the hitboxes of the player are mathematically as close as possible to the player.
-
-- While you can make a frame perfect with any gamemode, each mode has a different difficulty of frame perfects. The easiest are usually wave frame-perfects, since it’s easy to predict trajectory. After that comes spider frame-perfects, which are slightly harder to predict due to how tight the hitboxes are. Ball frame-perfects are next, which are slightly easier than the Cube and UFO. The hardest ones are with the robot and ship modes due to them requiring a release at a frame-perfect interval.
-
-- Any frame perfect timing on N FPS will be physically possible on double N fps and above, however these timings can be possible on higher or lower FPS with the help of alignment.
-
-- Decimal-based frame-perfects can exist as well, which can be used to force the player to play at a very specific FPS to complete the jump. For example, you can set it up to make it possible on only 59.69 FPS.
+* Despite wide use in the GD community, pixel-perfects don’t exist in GD due to how the game calculates positions using units instead of pixels, as well as the size of 1 pixel in units being inconsistent with different monitors and resolutions in windowed mode. The closest thing to a Pixel perfect is a Hitbox perfect, where the hitboxes of the player are mathematically as close as possible to the player.
+* While you can make a frame perfect with any gamemode, each mode has a different difficulty of frame perfects. The easiest are usually wave frame-perfects, since it’s easy to predict trajectory. After that comes spider frame-perfects, which are slightly harder to predict due to how tight the hitboxes are. Ball frame-perfects are next, which are slightly easier than the Cube and UFO. The hardest ones are with the robot and ship modes due to them requiring a release at a frame-perfect interval.
+* Any frame perfect timing on N FPS will be physically possible on double N fps and above, however these timings can be possible on higher or lower FPS with the help of alignment.
+* Decimal-based frame-perfects can exist as well, which can be used to force the player to play at a very specific FPS to complete the jump. For example, you can set it up to make it possible on only 59.69 FPS.
 
 # 4: Alignment
 
 Sometimes you’ll notice your frame-perfect you copied is physically impossible in your level, even though it's possible in the level you copied it from. This is usually **Alignment** to blame.
 
-**Alignment** is the __value in the player’s position, rotation or location of subframes that is smaller than the distance in units the player takes in one step, causing it to persist until another event happens that causes it to change.__
+**Alignment** is the **value in the player’s position, rotation or location of subframes that is smaller than the distance in units the player takes in one step, causing it to persist until another event happens that causes it to change.**
 
 Let’s imagine the player is running the game at 60 frames per second, and the X position is changed by 1 unit every frame.
 
@@ -115,13 +117,10 @@ This slight discrepancy can create an **Alignment frame-perfect**, since with a 
 
 ## How to Avoid/Force Alignment?
 
-- **X Pos Alignment**: Happens with rotated speed portals, mirror portals and Snaps.
-
-- **Y Pos Alignment**: Happens depending on how the player enters a wave portal, size portal, the ufo click pattern, as well as velocity of the ship. Hitting the ground or a platform will reset this alignment to where the platform was placed vertically.
-
-- **Rotation Alignment**: Depends on the orb patterns, ball gameplay and ship velocity.
-
-- **Subframe Alignment**: A difficult alignment that is usually not used in many cases. X and Y positions of the player can affect how subframes can change, due to how the game processes them.
+* **X Pos Alignment**: Happens with rotated speed portals, mirror portals and Snaps.
+* **Y Pos Alignment**: Happens depending on how the player enters a wave portal, size portal, the ufo click pattern, as well as velocity of the ship. Hitting the ground or a platform will reset this alignment to where the platform was placed vertically.
+* **Rotation Alignment**: Depends on the orb patterns, ball gameplay and ship velocity.
+* **Subframe Alignment**: A difficult alignment that is usually not used in many cases. X and Y positions of the player can affect how subframes can change, due to how the game processes them.
 
 ## Alignment on Different FPS
 
