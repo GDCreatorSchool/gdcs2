@@ -1,19 +1,22 @@
 ---
 draft: false
+authors:
+  - komatic5
 title: Writing Style
 weight: 600
 date: 2024-07-06T00:00:00.000Z
-description: This guide explains what makes a good guide and how to write one. It covers the full writing process, from planning and structuring content to refining it with feedback and examples.
-authors:
-  - komatic5
 contributors:
   - komatic5
   - chuckolate
+description: This guide explains what makes a good guide and how to write one.
+  It covers the full writing process, from planning and structuring content to
+  refining it with feedback and examples.
 tags:
   - Contributing
 seo:
   title: How to Write Better Geometry Dash Guides
-  description: Learn what makes a good guide and how to plan, structure, refine, and support Geometry Dash Creator School content.
+  description: Learn what makes a good guide and how to plan, structure, refine,
+    and support Geometry Dash Creator School content.
   canonical: ""
   noindex: false
 ---
@@ -44,7 +47,7 @@ At each milestone, **you can get feedback from other contributors**. You can als
 
 Here’s a brief explanation of each milestone we look for.
 
-## Basic guide summary
+## Basic Guide Summary
 
 When starting a guide, you may use the following document with a [pre-filled template](https://docs.google.com/document/d/1BzUtVuLmERhh1jwAmpY3fKim-tUwGuLIx8HVZYQcjas/edit?usp=sharing). This template will contain a basic structure of the guide’s content.
 
@@ -62,7 +65,7 @@ Here’s an example summary for a guide on [Low Detail Mode](/docs/guides/deco-1
 
 {{< /callout >}}
 
-## Full topic list
+## Full Topic List
 
 Your guide template also has space for the guide’s topic list. Here, you’ll **list the topics your guide will cover**. For instance, a guide on the Move trigger could have three topics: one on its basic XY mode, a section on Target & Direction mode, and a third which covers Easings. The topic list also informs the sections and subsections in the guide.
 
@@ -74,7 +77,7 @@ Here’s an example topic list for a guide on basic sound design.
 {{< img src="https://lh3.googleusercontent.com/d/1TAQeGJEX8xbyPCNbxRESyOl4l7YyVLMc" >}}
 {{< /img-grid >}}
 
-## Topics written out
+## Topics Written Out
 
 In this step, you’ll actually write your guide. Your guide template has space for each topic, which you can use to write your guide.
 
@@ -92,7 +95,7 @@ Here’s an example paragraph from a guide on perspective techniques.
 {{< img src="https://lh3.googleusercontent.com/d/1HuF1ZL4uz0094zDdzbiizvtU-i05oENf" >}}
 {{< /img-grid >}}
 
-## Examples created
+## Examples Created
 
 Finally, you’ll **supplement your writing with visual examples**. You aren’t required to make your own examples (we have people dedicated to this) but it’s helpful to think through what examples you want either way.
 
@@ -114,19 +117,51 @@ If a source is a paid textbook or other paid content, state the name and author,
 
 If the source says “The Game”, simply remove this section. Announce to everyone that you have lost, too.
 
-# 3: What help can I get?
+# 3: How Do I Review a Guide?
+
+The final step in writing is to review the guide accordingly. There are a lot of ways of proofreading and refining a guide, but overall *this last step should focus on patching issues and improving the guide's reading flow*. 
+
+In particular, a well-proofread guide will satisfy the following criteria. Use these to evaluate your proofread guide before marking it as complete.
+
+- **No grammar, spelling, or punctuation mistakes** - this one is pretty straightforward.
+
+- **Proper formatting** - make sure the guide follows the site's [formatting rules](</contributing/guidelines/formatting/>) correctly.
+
+- **Information should be communicated in a simple, clear, and concise way** - when making changes, prioritize those that fix mistakes or improve the guide's readability, like correcting factually incorrect information, simplifying clunky/verbose wording, or improving sentence flow. If you remove information it should be clear why you are removing it. Avoid unnecessary rewording and most importantly, <span style="color: red;">***preserve the original text's intended meaning and writing style as much as possible***.</span>
+
+- **Sections and subsections should separate concepts**
+  - Main sections (#) are the numbered sections of each guide, which hold the core ideas of the guide. 
+  - Subsections (##) are smaller topics inside each main section. They’re also clearly marked inside guides (although not by number), and should be used for different subideas or concepts *that are related to the core idea of the main section*.
+  - You may also use subsubsections (###) for further subdivision, but use them sparingly.
+  - All sections, subsections and subsubsections should be capitalized accordingly, using [Title Case](<https://apastyle.apa.org/style-grammar-guidelines/capitalization/title-case>).
+
+- **Key concepts and takeaways should be highlighted** - important concepts, phrases, conclusions and new terms should be formatted in a way so that the reader can quickly identify them when skimming through the guide's contents. You may use **bold**, *italic*, `verbatim` or even <span style="color: red;">colored</span> text! Just keep in mind to not overdo it because using too much highlighting can make key information harder to see, defeating its purpose entirely.
+
+**Lists** are another useful formatting tool for organizing information and improving readability you may use from time to time. They come in two forms:
+
+- Bulleted List
+
+1. Numbered List
+
+You should use bulleted lists for most purposes; only use numbered lists for explanations that require step by step guidance.
+
+# 4: What Help Can I Get?
 
 Writing is *not* easy. There are many involved steps to the writing process, and you must understand the topic before you can begin. However, that doesn’t mean it must be done alone. As a contributor, you have many resources available for use to make guide writing easier, more collaborative, and more fun.
 
-## Guide Collabs
-This is the most straightforward option: **you can work with others on your guide**. For instance, one person could write the first section of a guide, while the other person works on a second part. Alternatively, one person could do the writing while another works on examples.
+## Community Support
 
-There are many ways to approach guide collabs, so don’t feel restricted or deterred from it. We suggest working with people you already know, or with other contributors. If you can’t find anyone to work with, notify a *Head Contributor* on the discord server and **we can get someone to help you**.
+If you’re struggling with your guide’s content, you can go to our [discord server](<https://discord.com/invite/gdlevels>) and **ask people with the <span style="color: green;">@Wiki Writer</span> or <span style="color: hsl(80, 90%, 50%);">@Head Writer</span> role for help**. There, you can let us know where you need help and get advice in turn. We can also help with brainstorming, phrasing content, and any concerns that arise during the guide process.
+
+## Guide Collabs
+
+Instead of working alone, **you can work with others on your guide**. For instance, one person could write the first section of a guide, while the other person works on a second part. Alternatively, one person could do the writing while another works on examples.
+
+There are many ways to approach guide collabs, so don’t feel restricted or deterred from it. We suggest working with people you already know, or with other contributors. If you can’t find anyone to work with, notify <span style="color: hsl(80, 90%, 50%);">**@Head Writer**</span> on the discord server and **we can get someone to help you**.
 
 ## Example Support
-If you’d like high-quality examples but don’t have the time to make them, you can ask anyone on the discord server with the *Guide Examples* role for help. Just say the example format you want, what the example should depict, and when you need it completed by.
+
+If you’d like high-quality examples but don’t have the time to make them, you can ask anyone on the discord server with the <span style="color: green;">**@Guide Examples**</span> role for help. Just say the example format you want, what the example should depict, and when you need it completed by.
 
 It helps to keep example discussion in the same thread as your guide document. This way, others can understand the context around the example and what to include when making it.
 
-## Feedback Sessions
-If you’re struggling with your guide’s content, you can **set up a feedback session with a *Head Contributor***. This will be a conversation (through text or voice chat) where you let us know where you need help and get advice in turn. We can also help with brainstorming, phrasing content, and any concerns that arise during the guide process.
