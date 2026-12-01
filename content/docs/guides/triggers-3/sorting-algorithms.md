@@ -72,7 +72,7 @@ The time complexity is listed below:
 
 ### Implementation
 
-The following implementation uses a `swapped` boolean flag to control a `while` loop, making so the algorithm continues iterating only as long as elements remain out of order. At the start of each pass, swapped is reset to `False` on the assumption that the array might be sorted.
+The following implementation uses a `swapped` boolean flag to control a `while` loop, making it so the algorithm continues iterating only as long as elements remain out of order. At the start of each pass, swapped is reset to `False` on the assumption that the array might be sorted.
 
 ```py
 def Bubble_Sort(Array):
