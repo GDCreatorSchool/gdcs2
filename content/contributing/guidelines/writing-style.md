@@ -24,8 +24,8 @@ seo:
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
 
 - What guides are.
-- How you can make a guide.
-- The types of support you get as a guide maker.
+- How you can make and review a guide.
+- The types of support you get as a contributor.
 
 {{< /callout >}}
 
