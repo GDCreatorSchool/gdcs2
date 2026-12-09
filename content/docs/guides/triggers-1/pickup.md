@@ -50,7 +50,7 @@ Enabling the “override” checkbox will allow you to set that value to the “
 
 # 2: Counter Object
 
-This object appears as a "0" in the trigger section. When placed, clicking {{< img src="images/GDEmotes/Buttons/EditSpecial.png" class="emote" >}} Edit Special will open a page with several buttons. All of them besides "Time Counter" and "Seconds" will be covered here.
+This object appears as a "0" in the trigger section. When placed, clicking {{< img src="images/gd-emotes/buttons/edit-special.png" class="emote" >}} Edit Special will open a page with several buttons. All of them besides "Time Counter" and "Seconds" will be covered here.
 
 ## Maintime
 

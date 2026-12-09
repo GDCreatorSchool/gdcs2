@@ -44,7 +44,7 @@ Generally, shaders can be divided into 2 categories: Screen effects and Color fi
 
 ## Shader
 
-**{{< img src="images/GDEmotes/Triggers/Shader.png" class="emote">}} Sets a range of Z layers that other shader triggers will affect.**
+**{{< img src="images/gd-emotes/triggers/shader.png" class="emote">}} Sets a range of Z layers that other shader triggers will affect.**
 
 * The cyan buttons are the minimum and maximum layers.
 * The green buttons are layers affected by the other shader triggers.
@@ -56,7 +56,7 @@ Generally, shaders can be divided into 2 categories: Screen effects and Color fi
 
 ## Shock Wave
 
-**{{< img src="images/GDEmotes/Triggers/ShockWave.png" class="emote">}} Creates a shock wave that moves to or from a center point.**
+**{{< img src="images/gd-emotes/triggers/shock-wave.png" class="emote">}} Creates a shock wave that moves to or from a center point.**
 
 * **Speed**: **How fast the wave will move**. Higher values mean higher speed.
 * **Strength**: **The amount of distortion of the wave**. The higher the value, the more distorted objects will be in the wave.
@@ -80,7 +80,7 @@ Generally, shaders can be divided into 2 categories: Screen effects and Color fi
 
 ## Shock Line
 
-**{{< img src="images/GDEmotes/Triggers/ShockLine.png" class="emote">}} Creates a shock wave effect that moves across the screen.**
+**{{< img src="images/gd-emotes/triggers/shock-line.png" class="emote">}} Creates a shock wave effect that moves across the screen.**
 
 * **Speed**: How fast the wave will move. Higher values mean higher speed.
 * **Strength**: The amount of distortion of the effect. The higher the value, the more distorted the effect will make objects.
@@ -103,7 +103,7 @@ Generally, shaders can be divided into 2 categories: Screen effects and Color fi
 
 ## Glitch
 
-**{{< img src="images/GDEmotes/Triggers/Glitch.png" class="emote">}} Creates a glitch effect.**
+**{{< img src="images/gd-emotes/triggers/glitch.png" class="emote">}} Creates a glitch effect.**
 
 * **FadeTime**: **How long, in seconds, it takes to transition into the effect**.
 * **Strength**: **How strong the distortion is**. It is a multiplier for the other adjustable settings.
@@ -117,7 +117,7 @@ Generally, shaders can be divided into 2 categories: Screen effects and Color fi
 
 ## Chromatic
 
-**{{< img src="images/GDEmotes/Triggers/Chromatic.png" class="emote">}} Splits up RGB values and offsets them from each other.**
+**{{< img src="images/gd-emotes/triggers/chromatic.png" class="emote">}} Splits up RGB values and offsets them from each other.**
 
 * **TargetX**: **How far the colors move on the x-axis**. Must have “Use X” enabled for this to apply.
 * **TargetY**: **How far the colors move on the y-axis**. Must have “Use Y” enabled for this to apply.
@@ -127,7 +127,7 @@ Generally, shaders can be divided into 2 categories: Screen effects and Color fi
 
 ## Chromatic Glitch
 
-**{{< img src="images/GDEmotes/Triggers/ChromaticGlitch.png" class="emote">}} Creates a different glitch effect, with slightly more emphasis on chromatic effects.**
+**{{< img src="images/gd-emotes/triggers/chromatic-glitch.png" class="emote">}} Creates a different glitch effect, with slightly more emphasis on chromatic effects.**
 
 * **Speed**: **How fast the distortion effect moves**.
 * **RGBOff**: **How far from the x-axis the color split is offset**. Negative values can be entered to offset it to the right.
@@ -143,7 +143,7 @@ Generally, shaders can be divided into 2 categories: Screen effects and Color fi
 
 ## Pixelate
 
-**{{< img src="images/GDEmotes/Triggers/Pixelate.png" class="emote">}} Pixelates the screen**.
+**{{< img src="images/gd-emotes/triggers/pixelate.png" class="emote">}} Pixelates the screen**.
 
 * **TargetX**: **How much the screen is pixelated on the x-axis**. “Use X” must be enabled for this to work.
 * **TargetY**: **How much the screen is pixelated on the y-axis**. “Use Y” must be enabled for this to work.
@@ -155,7 +155,7 @@ Generally, shaders can be divided into 2 categories: Screen effects and Color fi
 
 ## Lens Circle
 
-**{{< img src="images/GDEmotes/Triggers/LensCircle.png" class="emote">}} Creates a lens circle around a center point**.
+**{{< img src="images/gd-emotes/triggers/lens-circle.png" class="emote">}} Creates a lens circle around a center point**.
 
 * **Size**: **The radius of the effect**. Higher values means a larger circle.
 * **Fade**: **The size of the gradient of the circle**. The fade is dependent on the size. Any values higher than the current size of the circle will be ignored as the max size is the max fade of the circle.
@@ -170,7 +170,7 @@ Generally, shaders can be divided into 2 categories: Screen effects and Color fi
 
 ## Radial Blur
 
-**{{< img src="images/GDEmotes/Triggers/RadialBlur.png" class="emote">}} Blurs the screen from a center point**.
+**{{< img src="images/gd-emotes/triggers/radial-blur.png" class="emote">}} Blurs the screen from a center point**.
 
 * **Size**: **How far each layer of “blur” is from the origin**.
 * **FadeTime**: How long, in seconds, it takes to transition into the effect. Easing gives options on what easing the transition will use.
@@ -186,7 +186,7 @@ Generally, shaders can be divided into 2 categories: Screen effects and Color fi
 
 ## Motion Blur
 
-**{{< img src="images/GDEmotes/Triggers/MotionBlur.png" class="emote">}} Blurs the screen based on the movement of the camera, player, or selected object**.
+**{{< img src="images/gd-emotes/triggers/motion-blur.png" class="emote">}} Blurs the screen based on the movement of the camera, player, or selected object**.
 
 * **TargetX**: How much the screen is blurred on the x-axis. Positive numbers offset it to the left, negative numbers to the right. “Use X” must be enabled for this to work.
 * **TargetY**: How much the screen is blurred on the y-axis. Positive numbers offset it down, negative numbers up. “Use Y” must be enabled for this to work.
@@ -203,7 +203,7 @@ Generally, shaders can be divided into 2 categories: Screen effects and Color fi
 
 ## Bulge
 
-**{{< img src="images/GDEmotes/Triggers/Bulge.png" class="emote">}} Bulges the screen**.
+**{{< img src="images/gd-emotes/triggers/bulge.png" class="emote">}} Bulges the screen**.
 
 * **Bulge**: **How intense the bulge effect is**.
 * **Radius**: **The size of the radius of where the bulge is contained**.
@@ -216,7 +216,7 @@ Generally, shaders can be divided into 2 categories: Screen effects and Color fi
 
 ## Pinch
 
-**{{< img src="images/GDEmotes/Triggers/Pinch.png" class="emote">}} Distorts the screen by “pinching” it**. The opposite of the bulge effect.
+**{{< img src="images/gd-emotes/triggers/pinch.png" class="emote">}} Distorts the screen by “pinching” it**. The opposite of the bulge effect.
 
 * **TargetX**: How much the x-axis gets distorted. Higher values mean higher distortion. “Use X” must be enabled for this to work.
 * **TargetY**: How much the y-axis gets distorted. Higher values mean higher distortion. “Use Y” must be enabled for this to work.
@@ -233,7 +233,7 @@ Generally, shaders can be divided into 2 categories: Screen effects and Color fi
 
 ## Grayscale
 
-**{{< img src="images/GDEmotes/Triggers/GrayScale.png" class="emote">}} Filters the screen to a grayscale color**.
+**{{< img src="images/gd-emotes/triggers/gray-scale.png" class="emote">}} Filters the screen to a grayscale color**.
 
 * **Target**: **How much the filter is applied**. Lower values mean less grayscale.
 * **FadeTime**: How long, in seconds, it takes to transition into the effect. Easing gives options on what easing the transition will use.
@@ -244,7 +244,7 @@ Generally, shaders can be divided into 2 categories: Screen effects and Color fi
 
 ## Sepia
 
-**{{< img src="images/GDEmotes/Triggers/Sepia.png" class="emote">}} Filters the screen with a sepia effect**.
+**{{< img src="images/gd-emotes/triggers/sepia.png" class="emote">}} Filters the screen with a sepia effect**.
 
 * **Target**: How much the filter is applied. Lower values mean less sepia coloring.
 * **FadeTime**: How long, in seconds, it takes to transition into the effect. Easing gives options on what easing the transition will use.
@@ -253,7 +253,7 @@ Generally, shaders can be divided into 2 categories: Screen effects and Color fi
 
 ## Invert Color
 
-**{{< img src="images/GDEmotes/Triggers/InvertColor.png" class="emote">}} Inverts the color of the screen**.
+**{{< img src="images/gd-emotes/triggers/invert-color.png" class="emote">}} Inverts the color of the screen**.
 
 * **Target**: How much the filter is applied. Lower values mean less inversion.
 * **FadeTime**: How long, in seconds, it takes to transition into the effect. Easing gives options on what easing the transition will use.
@@ -266,7 +266,7 @@ Generally, shaders can be divided into 2 categories: Screen effects and Color fi
 
 ## Hue Shift
 
-**{{< img src="images/GDEmotes/Triggers/Hue.png" class="emote">}} Shifts the hue of the colors on screen**.
+**{{< img src="images/gd-emotes/triggers/hue.png" class="emote">}} Shifts the hue of the colors on screen**.
 
 * **Degree**: **How many degrees the colors shift by**.
 * **FadeTime**: How long, in seconds, it takes to transition into the effect. Easing gives options on what easing the transition will use.
@@ -275,7 +275,7 @@ Generally, shaders can be divided into 2 categories: Screen effects and Color fi
 
 ## Edit Color
 
-**{{< img src="images/GDEmotes/Triggers/EditColor.png" class="emote">}} Edits the RGB values of the colors on screen**.
+**{{< img src="images/gd-emotes/triggers/edit-color.png" class="emote">}} Edits the RGB values of the colors on screen**.
 
 * **FadeTime**: How long, in seconds, it takes to transition into the effect. Easing gives options on what easing the transition will use.
 * **CR CG CB sliders**: C stands for color. **These sliders edit how much red, green, and blue colors are displayed**. Higher values mean more color and smaller values mean less color.
@@ -285,7 +285,7 @@ Generally, shaders can be divided into 2 categories: Screen effects and Color fi
 
 ## Split Screen
 
-**{{< img src="images/GDEmotes/Triggers/SplitScreen.png" class="emote">}} Splits the screen into multiple screens**.
+**{{< img src="images/gd-emotes/triggers/split-screen.png" class="emote">}} Splits the screen into multiple screens**.
 
 * **TargetX**: **How many screens the trigger adds to the x-axis**. Higher values mean more screens. Negative values invert the x-axis. “Use X” must be enabled for this to work.
 * **TargetY**: **How many screens the trigger adds to the y-axis**. Higher values mean more screens. Negative values invert the y-axis. “Use Y” must be enabled for this to work.

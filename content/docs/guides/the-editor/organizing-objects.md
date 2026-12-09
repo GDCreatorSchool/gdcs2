@@ -35,27 +35,27 @@ seo:
 
 **Editor layers** are separate "layers" of a level that you can sort objects into so that you only affect the objects in those layers. Editor layers help you organize parts of your level, as they allow you to separate details that you can organize and edit individually.
 
-You can go to layers by pressing the {{< img src="images/GDEmotes/Buttons/PinkArrowLeft.png" class="emote">}} {{< img src="images/GDEmotes/Buttons/PinkArrowRight.png" class="emote">}} pink arrows next to the "All" text in the bottom right corner of the screen. Once you are on a different layer, an opaque {{< img src="images/GDEmotes/Buttons/BlueArrow.png" class="emote">}} blue arrow will appear; clicking it will bring you back to the "All" section.
+You can go to layers by pressing the {{< img src="images/gd-emotes/buttons/pink-arrow-left.png" class="emote">}} {{< img src="images/gd-emotes/buttons/pink-arrow-right.png" class="emote">}} pink arrows next to the "All" text in the bottom right corner of the screen. Once you are on a different layer, an opaque {{< img src="images/gd-emotes/buttons/blue-arrow.png" class="emote">}} blue arrow will appear; clicking it will bring you back to the "All" section.
 
 The **"All"** layer shows you every single layer. Every layer after that is numbered and only focuses on that layer. All other objects in other layers will become see-through, and you will be unable to build, edit, or delete objects on those layers.
 
 {{< youtube rwxonhVcQ3Y >}}
 
 * If you place objects down on the "All" section, those objects go to layer 0 by default.
-* If you have an object selected and press the {{< img src="images/GDEmotes/Buttons/GoToLayer.png" class="emote">}} **Go To Layer** button above the layer interface, you are brought to the layer that the object is in.
+* If you have an object selected and press the {{< img src="images/gd-emotes/buttons/go-to-layer.png" class="emote">}} **Go To Layer** button above the layer interface, you are brought to the layer that the object is in.
 * If you have the "[Show Object Info](/docs/guides/the-editor/editor-settings/#left-screen-options)" setting enabled, you can see which layers an object is on by selecting it and looking at the "EL:" category. This does not work with multiple objects with different editor layers attached.
 
 ## Changing Editor Layers
 
-At the top of {{< img src="images/GDEmotes/Buttons/EditGroup.png" class="emote">}} Edit Group, there are two options for "Editor L" and "Editor L2". Here, you can assign two different editor layers for an object to be in.
+At the top of {{< img src="images/gd-emotes/buttons/edit-group.png" class="emote">}} Edit Group, there are two options for "Editor L" and "Editor L2". Here, you can assign two different editor layers for an object to be in.
 
 {{< youtube SRA5rgCDeHM >}}
 
 0 is the default layer for Editor L2 and will be ignored as a value, meaning if Editor L is set to 5 and Editor L2 is at 0, the object will only appear on Editor Layer 5. If you want the object to be on Editor Layer 0, you must keep Editor L at 0.
 
-If an object has more than two layers on it and you press {{< img src="images/GDEmotes/Buttons/GoToLayer.png" class="emote">}} "Go To Layer," the layers will cycle between the two, starting with the value in Editor L2.
+If an object has more than two layers on it and you press {{< img src="images/gd-emotes/buttons/go-to-layer.png" class="emote">}} "Go To Layer," the layers will cycle between the two, starting with the value in Editor L2.
 
-Pressing the {{< img src="images/GDEmotes/Buttons/+2.png" class="emote">}} blue plus next to the labels will assign the object to the next unused layer.
+Pressing the {{< img src="images/gd-emotes/buttons/plus-2.png" class="emote">}} blue plus next to the labels will assign the object to the next unused layer.
 
 ## Locking Editor Layers
 

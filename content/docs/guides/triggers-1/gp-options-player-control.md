@@ -37,7 +37,7 @@ The Options trigger lets you control the player's actions and controls, but the 
 * **Streak Additive:** Toggles blending of player trail and particles.
 * **Hide Ground:** Hides the ground.
 * **Hide MG:** Hides the midground.
-* **Hide P1 or P2:** Hides the corresponding player *similar to the Hide Player trigger* {{< img src="images/GDEmotes/Triggers/HidePlayer.png" class="emote">}}.
+* **Hide P1 or P2:** Hides the corresponding player *similar to the Hide Player trigger* {{< img src="images/gd-emotes/triggers/hide-player.png" class="emote">}}.
 * **Disable P1 or P2 Controls:** Toggles a corresponding player's controls. *Useful during cutscenes or dialogues*.
 
 {{< img src="https://lh3.googleusercontent.com/d/1heqpeciu1Rf7bO_RA1raePDNNOfzBN8x" >}}
@@ -65,7 +65,7 @@ SpeedTek by G4lvatron
 
 This is another useful trigger that controls the player behavior. With it you can control whenever a player should stop performing a certain action until they hit a certain key again.
 
-Do not confuse this with {{< img src="images/GDEmotes/Triggers/GPOptions.png" class="emote">}}, as they are separate triggers.
+Do not confuse this with {{< img src="images/gd-emotes/triggers/gp-options.png" class="emote">}}, as they are separate triggers.
 
 * **P1 or P2:** Determines whenever a certain setting should apply to player 1, 2 or both.
 * **Stop Jump:** Prevents the player from jumping again unless they hit the jump button again. *This option works similarly to the J block.*

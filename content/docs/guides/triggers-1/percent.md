@@ -8,8 +8,7 @@ date: 2026-10-26T00:00:00.000Z
 contributors:
   - theibra
   - sethlai
-description: The Percent trigger allows you to modify how the percent bar is
-  displayed on platformer levels. This guide will explain how to use it.
+description: The Percent trigger allows you to modify how the percent bar is displayed on platformer levels. This guide will explain how to use it.
 tags:
   - Grade 1
   - Gameplay Triggers
@@ -27,7 +26,7 @@ seo:
 
 # 1: Overview
 
-The {{< img src="images/GDEmotes/Triggers/Percent.png" class="emote" >}} __Percent__ trigger brings Classic mode’s progress bar to Platformer mode. You can use this trigger to show the player how far they have gotten into your level. As such, the Percent Trigger can *only* be used in __Platformer__ mode.
+The {{< img src="images/gd-emotes/triggers/percent.png" class="emote" >}} __Percent__ trigger brings Classic mode’s progress bar to Platformer mode. You can use this trigger to show the player how far they have gotten into your level. As such, the Percent Trigger can *only* be used in __Platformer__ mode.
 
 Similarly to Classic mode, the player’s progress will be __updated__ when they die if they’ve __touched__ or __spawned__ this trigger, and they will recieve orb rewards accordingly if the level is rated.
 

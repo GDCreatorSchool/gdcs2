@@ -34,7 +34,7 @@ seo:
 
 # 1: Properties
 
-Collectable objects can be set to give the player points, [toggle](/docs/guides/triggers-1/toggle/) or [spawn](/docs/guides/triggers-1/spawn/) groups, or change the value of an [item ID](/docs/guides/triggers-1/pickup/#1-item-ids--pickup-trigger/). To edit the properties of a collectable, you need to click on the edit special button {{< img src="images/GDEmotes/Buttons/EditSpecial.png" class="emote">}}. This will bring up a menu with the following options:
+Collectable objects can be set to give the player points, [toggle](/docs/guides/triggers-1/toggle/) or [spawn](/docs/guides/triggers-1/spawn/) groups, or change the value of an [item ID](/docs/guides/triggers-1/pickup/#1-item-ids--pickup-trigger/). To edit the properties of a collectable, you need to click on the edit special button {{< img src="images/gd-emotes/buttons/edit-special.png" class="emote">}}. This will bring up a menu with the following options:
 
 **Pickup Item:** Lets you set an [Item ID](/docs/guides/triggers-1/pickup/#1-item-ids--pickup-trigger/) that the collectable affects. You specify the Item ID by typing one into the "Item ID" field. By default on collection the item id will increase by 1, but if you enable the “Sub Count” (Subtract Count) it will decrease by 1.
 

@@ -214,7 +214,7 @@ While it's important to have dynamic deco, having "too much" can become way too 
 
 For instance, if you have thirty different types of spikes in your level, it becomes much harder to process since many different pieces of deco serve the same function. It's more effective to use only two or three spike designs in a part, so there isn't as much to process.
 
-The image below does just this. The spikes and saws are reused through the part. Additionally, the design in the top left features some clear repetition. Not only does this save time (since I can just use {{< img src="images/GDEmotes/Buttons/Copy+Paste.png" class="emote">}}), but it also prevents the deco from getting too chaotic.
+The image below does just this. The spikes and saws are reused through the part. Additionally, the design in the top left features some clear repetition. Not only does this save time (since I can just use {{< img src="images/gd-emotes/buttons/copy-plus-paste.png" class="emote">}}), but it also prevents the deco from getting too chaotic.
 
 {{< img src="https://lh3.googleusercontent.com/d/1W1Ee3u4pvLvGVRkB9EcSna_moi2Zqw_p">}}
 

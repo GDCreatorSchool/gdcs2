@@ -27,7 +27,7 @@ seo:
 
 # 1: Level Settings
 
-How would you like your level to start? The **level settings** can help you set it up. You can access this from the {{< img class="emote" src="images/GDEmotes/Buttons/Settings.png" >}} button in the top right corner of the main editor screen. Clicking on it will bring you to this page.
+How would you like your level to start? The **level settings** can help you set it up. You can access this from the {{< img class="emote" src="images/gd-emotes/buttons/settings.png" >}} button in the top right corner of the main editor screen. Clicking on it will bring you to this page.
 
 {{< img src="https://lh3.googleusercontent.com/d/1YBMfoE_jAqBhOEjB5rhqUif89PEWvR3r" >}}
 
@@ -76,7 +76,7 @@ Gives extra options for the level, which includes the following:
 
 # 2. Legacy Options
 
-Within the options menu is another {{< img class="emote" src="images/GDEmotes/Buttons/Settings.png" >}} icon which leads to the legacy options menu. These options make it so that levels before recent updates can work like they did before the update. For 2.2 levels, it’s recommended to leave these options alone.
+Within the options menu is another {{< img class="emote" src="images/gd-emotes/buttons/settings.png" >}} icon which leads to the legacy options menu. These options make it so that levels before recent updates can work like they did before the update. For 2.2 levels, it’s recommended to leave these options alone.
 - **Allow Multi-Rotation**: Objects that are being rotated by 2 or more different rotate triggers will rotate properly.
 
 {{< youtube WXTGlvQTBRg >}}

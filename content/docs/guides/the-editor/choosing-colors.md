@@ -74,13 +74,13 @@ However, black blending can still be a very useful color channel because pulse t
 
 # 3. Assigning Colors
 
-To assign an object to a color channel, select the object and click {{< img src="images/GDEmotes/Buttons/EditObject.png" class="emote" >}} Edit Object. The following menu will open.
+To assign an object to a color channel, select the object and click {{< img src="images/gd-emotes/buttons/edit-object.png" class="emote" >}} Edit Object. The following menu will open.
 
 {{< img src="https://lh3.googleusercontent.com/d/1v7JcZCHilUD95ktQTT8l6Zk7O354d8vj" >}}
 
 Once again, here is a list of all the features.
 
-* **Base & Detail**: These options only appear within objects where you can change 2 colors; not all objects have a Base or Detail. If an object has both, swap between these tabs to change the color channels of different parts of the object. You can use the {{< img src="images/GDEmotes/Buttons/Settings.png" class="emote" >}} Settings button to choose if your object is treated as a Base or Detail color when using {{< img src="images/GDEmotes/Buttons/PasteState.png" class="emote" >}} or {{< img src="images/GDEmotes/Buttons/RGB.png" class="emote" >}}.
+* **Base & Detail**: These options only appear within objects where you can change 2 colors; not all objects have a Base or Detail. If an object has both, swap between these tabs to change the color channels of different parts of the object. You can use the {{< img src="images/gd-emotes/buttons/settings.png" class="emote" >}} Settings button to choose if your object is treated as a Base or Detail color when using {{< img src="images/gd-emotes/buttons/paste-state.png" class="emote" >}} or {{< img src="images/gd-emotes/buttons/rgb.png" class="emote" >}}.
 * **Copy & Paste**: These buttons copy the color channel(s) and the HSV settings of the object, allowing you to paste it onto other objects.
 * **Color Channels**: Represented by the table of numbers, these let you select any color channel to give the object. If you click on channel 10, a counter appears on the right where you can select any channel above 10.
 * **P-Col 1 & P-Col 2**: Player color 1 and player color 2 respectively; however, they both have blending enabled by default so it would be more accurate to make your own color channel with those options.

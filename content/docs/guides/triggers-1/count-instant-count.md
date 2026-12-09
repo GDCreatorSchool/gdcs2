@@ -28,7 +28,7 @@ tags:
 ** **
 # 1: Count Trigger
 
-The Count trigger {{< img src="images/GDEmotes/Triggers/Count.png" class="emote">}} will take an Item ID, *wait UNTIL that ID passes a specific Target Count*, and then activate or deactivate a Target Group ID. It can work as both a Toggle and a Spawn Trigger.
+The Count trigger {{< img src="images/gd-emotes/triggers/count.png" class="emote">}} will take an Item ID, *wait UNTIL that ID passes a specific Target Count*, and then activate or deactivate a Target Group ID. It can work as both a Toggle and a Spawn Trigger.
 
 {{< youtube qs7Z4jPsFag >}}
 
@@ -42,7 +42,7 @@ If the target count is passed before the Count trigger’s activates, then it wo
 
 # 2: Instant Count Trigger
 
-The Instant Count trigger {{< img src="images/GDEmotes/Triggers/InstantCount.png" class="emote">}} will take an Item ID, *check IF the target count’s been reached*, and then activate a Target Group ID. It can work as both a Toggle and Spawn trigger.
+The Instant Count trigger {{< img src="images/gd-emotes/triggers/instant-count.png" class="emote">}} will take an Item ID, *check IF the target count’s been reached*, and then activate a Target Group ID. It can work as both a Toggle and Spawn trigger.
 
 - With the Equals option, it’ll activate if the Item ID’s value is equal to the target count.
 - With the Larger option it’ll activate if the value is larger.

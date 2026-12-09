@@ -125,7 +125,7 @@ Here your mirror plane is tilted at an angle, but your rectangle is also rotated
 
 # 3: Mirroring Curves
 
-The final discussion for this guide is how to mirror curves. This is the final major thing you’d need to understand, and is incredibly useful for making the most complex shapes. You may be able to get away with copy-pasting a curve and using the {{< img src="images/GDEmotes/Buttons/Flip.png" class="emote" >}} Flip and {{< img src="images/GDEmotes/Buttons/Warp.png" class="emote" >}} Warp options to make it in perspective (although you’d have to freehand the lines again so they keep the same thickness), but it’s important to understand WHAT makes a construction like this work as it’s the basis for more advanced perspective in the next guide.
+The final discussion for this guide is how to mirror curves. This is the final major thing you’d need to understand, and is incredibly useful for making the most complex shapes. You may be able to get away with copy-pasting a curve and using the {{< img src="images/gd-emotes/buttons/flip.png" class="emote" >}} Flip and {{< img src="images/gd-emotes/buttons/warp.png" class="emote" >}} Warp options to make it in perspective (although you’d have to freehand the lines again so they keep the same thickness), but it’s important to understand WHAT makes a construction like this work as it’s the basis for more advanced perspective in the next guide.
 
 ## Basics of Mirroring Curves (Main Techniques)
 

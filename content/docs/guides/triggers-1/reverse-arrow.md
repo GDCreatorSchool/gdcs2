@@ -35,7 +35,7 @@ seo:
 
 {{< img src="https://lh3.googleusercontent.com/d/1ckqDhwTumt2IHfk_9efgvfXlxElffrf7" >}}
 
-The Reverse trigger {{< img src="images/GDEmotes/Triggers/Reverse.png" class="emote" >}} is probably one of the simplest triggers in the game. Just place it down and the player goes backwards. However, it might be too simple that it also borders on useless. For example, placing two reverse triggers like below won’t work properly if you want the rightmost trigger to activate first:
+The Reverse trigger {{< img src="images/gd-emotes/triggers/reverse.png" class="emote" >}} is probably one of the simplest triggers in the game. Just place it down and the player goes backwards. However, it might be too simple that it also borders on useless. For example, placing two reverse triggers like below won’t work properly if you want the rightmost trigger to activate first:
 
 {{< img src="https://lh3.googleusercontent.com/d/1LZSQMhF_gTwSB8JmeVJg3vc2noc-tC9R" >}}
 
@@ -45,7 +45,7 @@ This is because the reverse trigger placed on the left activates first. While yo
 
 # 2: Reverse Option
 
-Another way to change directions is enabling the **Reverse** option in the {{< img src="images/GDEmotes/Buttons/EditGroup.png" class="emote" >}} Edit Group tab’s extras menu. It makes jump pads & orbs switch the direction you're going in, with the only exceptions being Dash and Toggle orbs.
+Another way to change directions is enabling the **Reverse** option in the {{< img src="images/gd-emotes/buttons/edit-group.png" class="emote" >}} Edit Group tab’s extras menu. It makes jump pads & orbs switch the direction you're going in, with the only exceptions being Dash and Toggle orbs.
 
 {{< img src="https://lh3.googleusercontent.com/d/1408NOQrNn0eCfnkc01mnL4J_IDOuqn69" >}}
 
@@ -57,7 +57,7 @@ Here's an example of this option being used in a level.
 
 # 3: Arrow Trigger
 
-The Arrow trigger {{< img src="images/GDEmotes/Triggers/Arrow.png" class="emote" >}} allows you to go in any direction, not just in reverse. By changing its rotation you'll change the player’s direction.
+The Arrow trigger {{< img src="images/gd-emotes/triggers/arrow.png" class="emote" >}} allows you to go in any direction, not just in reverse. By changing its rotation you'll change the player’s direction.
 
 *If there are multiple arrow triggers without target channels set, the ones with the smaller X or Y value get activated first. This changes based on the rotation of the arrow trigger.*
 
@@ -68,7 +68,7 @@ The features include the following:
 * **Edit Velocity:** Lets you edit the velocity when switching rotation.
 * **VelModX / VelModY:** Multiplies the amount of force applied in X and Y axis after changing directions.
 * **Override Velocity:** Sets the velocity instead of multiplying it.
-* **Change Channel:** Changes the Channel to the number entered in the **Target Channel** box below. Only triggers set to this channel will activate after this trigger, unless you change the channel again. (This does not apply to triggers activated by {{< img src="images/GDEmotes/Triggers/Spawn.png" class="emote">}} a Spawn / condition trigger.)
+* **Change Channel:** Changes the Channel to the number entered in the **Target Channel** box below. Only triggers set to this channel will activate after this trigger, unless you change the channel again. (This does not apply to triggers activated by {{< img src="images/gd-emotes/triggers/spawn.png" class="emote">}} a Spawn / condition trigger.)
 * To **revert the channel change**, place another Arrow trigger, go to Edit Group, and set the channel in the bottom right corner to the one you entered in the first trigger. Once you do that, click the Edit Object button and set the Target Channel back to zero.
 
 {{< youtube 8Z7hGnH-OwI >}}

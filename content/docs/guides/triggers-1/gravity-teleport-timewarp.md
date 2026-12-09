@@ -33,7 +33,7 @@ tags:
 
 # 1: Gravity Trigger
 
-{{< img src="images/GDEmotes/Triggers/Gravity.png" class="emote">}} The Gravity Trigger changes the amount of gravity inflicted onto the player. Lower values mean a lower gravity and higher ones have higher gravity. This value can be set to a maximum of 2.00.
+{{< img src="images/gd-emotes/triggers/gravity.png" class="emote">}} The Gravity Trigger changes the amount of gravity inflicted onto the player. Lower values mean a lower gravity and higher ones have higher gravity. This value can be set to a maximum of 2.00.
 
 {{< youtube VDpWQOh8_hg >}}
 
@@ -43,7 +43,7 @@ This trigger has 3 options: P1, P2, and PT. P1 targets Player 1, P2 targets Play
 
 # 2: Teleport Trigger 
 
-{{< img src="images/GDEmotes/Triggers/Teleport.png" class="emote">}} The Teleport Trigger teleports the player to the position of an object with a target Group ID. If multiple objects have the Group ID, a random one will be chosen to be teleported to. The blue unlinked teleport portal in the orb tab has the same options as this trigger.
+{{< img src="images/gd-emotes/triggers/teleport.png" class="emote">}} The Teleport Trigger teleports the player to the position of an object with a target Group ID. If multiple objects have the Group ID, a random one will be chosen to be teleported to. The blue unlinked teleport portal in the orb tab has the same options as this trigger.
 
 **Teleport Triggers only work on Player 1, as of the time of writing.** If you wish to teleport the second player (e.g. for a dual), you need to use the normal teleport portal.
 
@@ -70,7 +70,7 @@ This trigger has 3 options: P1, P2, and PT. P1 targets Player 1, P2 targets Play
 
 # 3: Timewarp Trigger
 
-{{< img src="images/GDEmotes/Triggers/TimeWarp.png" class="emote">}} This trigger speeds up or slows down game speed to a specified value in the 0.10 to 2.00 range. This can affect many things in a level, such as triggers (namely time-related triggers), game physics, etc. This trigger is incomplete as of 2.208, suggested by the triggers UI help button.
+{{< img src="images/gd-emotes/triggers/time-warp.png" class="emote">}} This trigger speeds up or slows down game speed to a specified value in the 0.10 to 2.00 range. This can affect many things in a level, such as triggers (namely time-related triggers), game physics, etc. This trigger is incomplete as of 2.208, suggested by the triggers UI help button.
 
 **Easings are not possible by default with the trigger;** if you want anything of the sort, you need to place multiple triggers down with different values inside them.
 

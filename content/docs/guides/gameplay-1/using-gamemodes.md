@@ -45,7 +45,7 @@ The first thing to understand with gamemodes is **their properties and how to us
 
 ## Cube
 
-{{< img src="images/GDEmotes/Objects/CubeButton.png" class="emote">}} Cube is the simplest gamemode. Since it always moves on a preset path, it’s incredibly simple to make gameplay with it in any environment, making it a good jack of all trades. Its path is responsive enough for players to intuitively use it, but not so snappy that it’s incredibly limiting to make gameplay with. Due to its simplicity, *the Cube may need to rely on orbs or portals to function interestingly, a tradeoff you may have to balance*.
+{{< img src="images/gd-emotes/objects/cube-button.png" class="emote">}} Cube is the simplest gamemode. Since it always moves on a preset path, it’s incredibly simple to make gameplay with it in any environment, making it a good jack of all trades. Its path is responsive enough for players to intuitively use it, but not so snappy that it’s incredibly limiting to make gameplay with. Due to its simplicity, *the Cube may need to rely on orbs or portals to function interestingly, a tradeoff you may have to balance*.
 
 * Click to jump, Hold to keep jumping.
 * No air control, can only be controlled on the ground.
@@ -64,7 +64,7 @@ The first thing to understand with gamemodes is **their properties and how to us
 
 ## Ship
 
-{{< img src="images/GDEmotes/Objects/ShipButton.png" class="emote">}} The Ship is probably the most complicated gamemode for the player to use, requiring a deep understanding of the game’s physics to master. As you can see from the image below, the Ship takes a long time to go back up after clicking whenever the player is falling down, but goes up almost immediately when the player is moving up. It’s not always snappy and responsive, and requires a lot of player control. Because the Ship gets floatier the higher the speed, slow Ship parts will require much more control than fast Ships.
+{{< img src="images/gd-emotes/objects/ship-button.png" class="emote">}} The Ship is probably the most complicated gamemode for the player to use, requiring a deep understanding of the game’s physics to master. As you can see from the image below, the Ship takes a long time to go back up after clicking whenever the player is falling down, but goes up almost immediately when the player is moving up. It’s not always snappy and responsive, and requires a lot of player control. Because the Ship gets floatier the higher the speed, slow Ship parts will require much more control than fast Ships.
 
 * Hold to fly up, release to stop flying.
 * Has air control.
@@ -89,7 +89,7 @@ In 2.2, RobTop updated the ship gamemode's physics while upside down and in a du
 
 ## Ball
 
-{{< img src="images/GDEmotes/Objects/BallButton.png" class="emote">}} The Ball isn’t as snappy as the Cube, but it’s still relatively fast. It’s extremely simple and acts like a blue orb, yet that alone is enough to be really interesting. Since its movement is the same each time, it’s predictable and repetitive. Unlike the Cube though, you can click on platforms much faster. You don’t need to wait for the Ball to fall down or stabilize or anything as the movement is basically a straight line, giving more freedom when designing gameplay.
+{{< img src="images/gd-emotes/objects/ball-button.png" class="emote">}} The Ball isn’t as snappy as the Cube, but it’s still relatively fast. It’s extremely simple and acts like a blue orb, yet that alone is enough to be really interesting. Since its movement is the same each time, it’s predictable and repetitive. Unlike the Cube though, you can click on platforms much faster. You don’t need to wait for the Ball to fall down or stabilize or anything as the movement is basically a straight line, giving more freedom when designing gameplay.
 
 * Click to swap gravity.
 * No air control.
@@ -108,7 +108,7 @@ In 2.2, RobTop updated the ship gamemode's physics while upside down and in a du
 
 ## UFO
 
-{{< img src="images/GDEmotes/Objects/UFOButton.png" class="emote">}} This is the most snappy air gamemode, apart from Wave which is a whole other story. That alone makes it unique from the rest. Though it may seem like a floating Cube, the decreased gravity and air control allows it to be used in many different situations. For instance, you may see UFO parts where you must rapidly click to ascend, which isn’t easy to achieve with the Cube. Just like Cube however, the UFO doesn’t have too much control due to its snappiness and low gravity, so most UFO parts you see will usually have a set path for the UFO to follow.
+{{< img src="images/gd-emotes/objects/ufo-button.png" class="emote">}} This is the most snappy air gamemode, apart from Wave which is a whole other story. That alone makes it unique from the rest. Though it may seem like a floating Cube, the decreased gravity and air control allows it to be used in many different situations. For instance, you may see UFO parts where you must rapidly click to ascend, which isn’t easy to achieve with the Cube. Just like Cube however, the UFO doesn’t have too much control due to its snappiness and low gravity, so most UFO parts you see will usually have a set path for the UFO to follow.
 
 * Click to jump midair.
 * Has air control.
@@ -127,7 +127,7 @@ In 2.2, RobTop updated the ship gamemode's physics while upside down and in a du
 
 ## Wave
 
-{{< img src="images/GDEmotes/Objects/WaveButton.png" class="emote">}} This is one the snappiest gamemode with air control, instantly changing direction when the player holds or releases. Due to the insanely fast response and the air control, this is also known to be one of the most precise and difficult gamemodes to play. The trail behind the Wave is a consistent line, which helps create repetition like the Ball gamemode. It can be used in parts that have high speeds or in parts that require control in a sharper way than the Ship. Be careful of combining it in high speeds with other gamemodes though; because it has no physics and travels in straight lines, it can very easily disrupt the flow of a part and feel extremely jarring. Because nothing changes as the speed increases, inputs have to be much more precise at high speeds; you don’t get any additional leeway like other gamemodes.
+{{< img src="images/gd-emotes/objects/wave-button.png" class="emote">}} This is one the snappiest gamemode with air control, instantly changing direction when the player holds or releases. Due to the insanely fast response and the air control, this is also known to be one of the most precise and difficult gamemodes to play. The trail behind the Wave is a consistent line, which helps create repetition like the Ball gamemode. It can be used in parts that have high speeds or in parts that require control in a sharper way than the Ship. Be careful of combining it in high speeds with other gamemodes though; because it has no physics and travels in straight lines, it can very easily disrupt the flow of a part and feel extremely jarring. Because nothing changes as the speed increases, inputs have to be much more precise at high speeds; you don’t get any additional leeway like other gamemodes.
 
 * Hold to fly diagonally up, release to fly diagonally down.
 * Has air control.
@@ -146,7 +146,7 @@ In 2.2, RobTop updated the ship gamemode's physics while upside down and in a du
 
 ## Robot
 
-{{< img src="images/GDEmotes/Objects/RobotButton.png" class="emote">}} The Robot functions similarly to the Cube, but uses holds instead. Due to this it requires more control, but the fact that it isn’t an air gamemode makes it a lot simpler to use. The Robot is good for a lot of long holds and emphasizing specific clicks, but because the jump height depends on the hold length, it’s harder to do high-click-per-second gameplay with a lot of movement. The gamemode may be similar to the Cube, but the changes make it useful in many different situations.
+{{< img src="images/gd-emotes/objects/robot-button.png" class="emote">}} The Robot functions similarly to the Cube, but uses holds instead. Due to this it requires more control, but the fact that it isn’t an air gamemode makes it a lot simpler to use. The Robot is good for a lot of long holds and emphasizing specific clicks, but because the jump height depends on the hold length, it’s harder to do high-click-per-second gameplay with a lot of movement. The gamemode may be similar to the Cube, but the changes make it useful in many different situations.
 
 * Hold to jump higher until the maximum height, release to stop jumping.
 * Limited air control - can choose when to release when in midair.
@@ -165,7 +165,7 @@ In 2.2, RobTop updated the ship gamemode's physics while upside down and in a du
 
 ## Spider
 
-{{< img src="images/GDEmotes/Objects/SpiderButton.png" class="emote">}} This IS the snappiest gamemode in the game, hands down. The instant teleportation of the Spider allows for an extreme amount of movement in the shortest amount of time. Unfortunately, due to the instant teleportation, the player may die instantly without knowing why, as slightly mistiming a click can lead to you completely missing a platform. The Spider doesn’t need to wait to reach the ground or anything after clicking, meaning you can perform high-cps parts more easily with the Spider while still emphasizing the clicks a lot. Repetition will work for this gamemode too, due to the movements being straight vertical lines.
+{{< img src="images/gd-emotes/objects/spider-button.png" class="emote">}} This IS the snappiest gamemode in the game, hands down. The instant teleportation of the Spider allows for an extreme amount of movement in the shortest amount of time. Unfortunately, due to the instant teleportation, the player may die instantly without knowing why, as slightly mistiming a click can lead to you completely missing a platform. The Spider doesn’t need to wait to reach the ground or anything after clicking, meaning you can perform high-cps parts more easily with the Spider while still emphasizing the clicks a lot. Repetition will work for this gamemode too, due to the movements being straight vertical lines.
 
 * Click to teleport up and reverse your gravity.
 * No air control.
@@ -184,7 +184,7 @@ In 2.2, RobTop updated the ship gamemode's physics while upside down and in a du
 
 ## Swing
 
-{{< img src="images/GDEmotes/Objects/SwingButton.png" class="emote">}} The Swing is the least responsive of all the gamemodes; it will take a while for you to actually see that you changed gravity and are going the other direction. Some argue that this makes Swing the worst gamemode, while others believe it’s unique because of it. The Swing requires an understanding of the physics as well as control over your gravity, and the movement of the gamemode allows for very curvy gameplay. As most recent gamemode, it’s unfamiliar to a majority of the playerbase. Due to the obviously different mechanics from the Ship, controlled gameplay shaped around the movement of the Swing will work a lot better than trying to substitute it into Ship parts.
+{{< img src="images/gd-emotes/objects/swing-button.png" class="emote">}} The Swing is the least responsive of all the gamemodes; it will take a while for you to actually see that you changed gravity and are going the other direction. Some argue that this makes Swing the worst gamemode, while others believe it’s unique because of it. The Swing requires an understanding of the physics as well as control over your gravity, and the movement of the gamemode allows for very curvy gameplay. As most recent gamemode, it’s unfamiliar to a majority of the playerbase. Due to the obviously different mechanics from the Ship, controlled gameplay shaped around the movement of the Swing will work a lot better than trying to substitute it into Ship parts.
 
 * Click to change gravity midair.
 * Has air control.
@@ -213,7 +213,7 @@ Ultimately, the how is a lot more nuanced as there are a nearly limitless amount
 
 ## Cube
 
-{{< img src="images/GDEmotes/Objects/CubeButton.png" class="emote">}} As mentioned earlier, Cube is reliant on orbs due to its simplicity. We don’t want to spam orbs though, because orb chains are inconsistent and it’ll diminish the value of the gamemode. Thus, try not to use orbs unless you need to; they can emphasize or mix things up, but try to make use of pads, falling, gravity changes, and even things like head hitters to make things interesting.
+{{< img src="images/gd-emotes/objects/cube-button.png" class="emote">}} As mentioned earlier, Cube is reliant on orbs due to its simplicity. We don’t want to spam orbs though, because orb chains are inconsistent and it’ll diminish the value of the gamemode. Thus, try not to use orbs unless you need to; they can emphasize or mix things up, but try to make use of pads, falling, gravity changes, and even things like head hitters to make things interesting.
 
 The Cube takes good advantage of holding after orbs, as holding after a black orb or a blue orb straight onto a platform will make the player automatically jump. This can make the Cube more unique, but can also be buggy at times so use it well. When holding before an orb, you’ll automatically click it when making contact. Keep in mind that the yellow orb functions exactly like a normal jump, allowing mixups, but it can also make the yellow orb feel less unique.
 
@@ -223,7 +223,7 @@ Here’s an example Cube part I made that uses orbs and the Cube’s natural pro
 
 ## Ship
 
-{{< img src="images/GDEmotes/Objects/ShipButton.png" class="emote">}} Ship parts can have a free-flowing nature, but you can still make this really interesting. Don’t always have the player idly float, and give them something to do. For example, have the player go up when the song’s melody or volume rises, or vice versa. As a gamemode with air control, structuring is really important for players to understand your gameplay, so try to keep things at least somewhat understandable.
+{{< img src="images/gd-emotes/objects/ship-button.png" class="emote">}} Ship parts can have a free-flowing nature, but you can still make this really interesting. Don’t always have the player idly float, and give them something to do. For example, have the player go up when the song’s melody or volume rises, or vice versa. As a gamemode with air control, structuring is really important for players to understand your gameplay, so try to keep things at least somewhat understandable.
 
 The Ship can also feel snappier using orbs as well. There are a lot of unique interactions with orbs because the Ship takes into account hold inputs at all times.
 
@@ -242,7 +242,7 @@ This is a small Ship part from the level earlier. I chose the gamemode here beca
 
 ## Ball
 
-{{< img src="images/GDEmotes/Objects/BallButton.png" class="emote">}} Ball, as mentioned before, is good as an in-between of snappiness and smoothness, and it can function in both environments. Because you swap gravity on clicks, you can make a lot of interesting interactions with a lot of control over what you want the player to do.
+{{< img src="images/gd-emotes/objects/ball-button.png" class="emote">}} Ball, as mentioned before, is good as an in-between of snappiness and smoothness, and it can function in both environments. Because you swap gravity on clicks, you can make a lot of interesting interactions with a lot of control over what you want the player to do.
 
 You should generally try to keep an even blend of normal clicks and orbs. Try to focus on creating interesting and fun patterns to play; the repetition of its patterns can be both impactful and boring depending on how you use it. The blue orb functions exactly the same as a Ball click, which you can use for the same function but in midair.
 
@@ -252,7 +252,7 @@ This is a Ball part in the same level; the slower repetitive melody that slowly 
 
 ## UFO
 
-{{< img src="images/GDEmotes/Objects/UFOButton.png" class="emote">}} UFO has most of the pros and cons of the Cube with some noticeable differences. First off, because it’s an air gamemode, you have much more freedom with what you do. Focus on having a set path that’s fun to pull off and constantly interesting, only using orbs to emphasize important clicks as always.
+{{< img src="images/gd-emotes/objects/ufo-button.png" class="emote">}} UFO has most of the pros and cons of the Cube with some noticeable differences. First off, because it’s an air gamemode, you have much more freedom with what you do. Focus on having a set path that’s fun to pull off and constantly interesting, only using orbs to emphasize important clicks as always.
 
 The UFO does have a consistent jump arc every time, allowing for easy repetition, especially paired up with things like gravity portals. It’s why you tend to see patterns like this very often in levels.
 
@@ -266,7 +266,7 @@ This part is repetitive, slow, and floaty, hence why I chose the UFO. I made use
 
 ## Wave
 
-{{< img src="images/GDEmotes/Objects/WaveButton.png" class="emote">}} Wave is incredibly unique because it has no physics whatsoever and has little to no interactions with anything gameplay-related. Having no diversity in your gameplay can get incredibly boring, which is why you should take advantage of everything you have. As another reminder: **Wave is incredibly fast, precise, and the lack of physics makes it extremely jarring to use on a whim**. Make sure you’re conscious of this whenever swapping to the Wave gamemode, as lots of perfectly good levels have developed chokepoints from this. If you’re not careful when transitioning to or from the gamemode, you’ll get inconsistency in your level.
+{{< img src="images/gd-emotes/objects/wave-button.png" class="emote">}} Wave is incredibly unique because it has no physics whatsoever and has little to no interactions with anything gameplay-related. Having no diversity in your gameplay can get incredibly boring, which is why you should take advantage of everything you have. As another reminder: **Wave is incredibly fast, precise, and the lack of physics makes it extremely jarring to use on a whim**. Make sure you’re conscious of this whenever swapping to the Wave gamemode, as lots of perfectly good levels have developed chokepoints from this. If you’re not careful when transitioning to or from the gamemode, you’ll get inconsistency in your level.
 
 That aside, let’s look at what the Wave can actually do. The only orbs that actually work with the Wave are the blue, green, dash, spider, and purple dash orbs. The blue and green are functionally the same, flipping your gravity, but you won’t see any actual difference in your trail until you release. The dash orbs are fun to use on the other hand, as the freedom of direction combined with the sharp and straight trail of the Wave work very well together. The spider orb can also be used to snap the wave to a surface and change its gravity. In addition, the Wave dies on contact with any surface unless you’ve placed the D block; make sure to take advantage of this as well.
 
@@ -276,7 +276,7 @@ This is still a relatively fast part yet different enough from the previous part
 
 ## Robot
 
-{{< img src="images/GDEmotes/Objects/RobotButton.png" class="emote">}} The Robot is simple and precise. Its greatest weapon is in holds and micro clicks, and it uses orbs as seasoning rather than the sauce. One of the strengths of the Robot compared to other grounded gamemodes is that it can bring diversity to a part with just its default jump, something you should definitely take advantage of.
+{{< img src="images/gd-emotes/objects/robot-button.png" class="emote">}} The Robot is simple and precise. Its greatest weapon is in holds and micro clicks, and it uses orbs as seasoning rather than the sauce. One of the strengths of the Robot compared to other grounded gamemodes is that it can bring diversity to a part with just its default jump, something you should definitely take advantage of.
 
 Now will be a good time to talk about micro clicks and holds. Micro clicks, similar to head hitters with the UFO, work for subtler notes and variation. Holds are for long drawn-out notes, used for the emphasis and power behind those notes. However, you should also make use of everything in between; having controlled jumps where you’re not instantly letting go nor holding out for the full duration will make the player judge the length of their click based on your structuring, and it makes the player have something to constantly watch out for.
 
@@ -286,7 +286,7 @@ This Robot part is the very first part in my level. The song is slow and low ene
 
 ## Spider
 
-{{< img src="images/GDEmotes/Objects/SpiderButton.png" class="emote">}} The Spider is the most powerful gamemode for emphasizing notes, and is successful at repetition too. Though it may look stale and uninteresting, only going up and down, the instantaneous teleportation combined with some interactions with orbs makes it an extremely bouncy and fun gamemode.
+{{< img src="images/gd-emotes/objects/spider-button.png" class="emote">}} The Spider is the most powerful gamemode for emphasizing notes, and is successful at repetition too. Though it may look stale and uninteresting, only going up and down, the instantaneous teleportation combined with some interactions with orbs makes it an extremely bouncy and fun gamemode.
 
 Like the Cube, holding after of a black orb will perform a click as soon as you land (though not with a blue orb). This allows you to make clicks much more consistent as well as control the flow of the part much easier. In addition, clicking into a pad will instantly activate it, letting you bounce, change gravity, or do whatever you want after a click. This constant up and down combined with bounces and orbs is extremely satisfying; you can see an example of it in this part of TROLLMACHINE.
 
@@ -298,7 +298,7 @@ This is the spider part in my level, rounding out this part of the drop. This sp
 
 ## Swing
 
-{{< img src="images/GDEmotes/Objects/SwingButton.png" class="emote">}} Swing is widely considered as the "worst gamemode" to many players and creators alike primarily due to how inexperienced creators can be at using it. They tend to slap it on top of Ship gameplay without considering **what the Swing does best: big arcs and curves**. Swing uses big curves best, so it is best to take advantage of that. Another important part of Swing is how long it takes for you to actually see your input. You can either you can use the gamemode’s unresponsiveness to your advantage (like BUTTON MASHER by Viprin & More), or you can somewhat remedy it using the gravity trigger to increase the player’s gravity to make it more similar to the old dual ball physics.
+{{< img src="images/gd-emotes/objects/swing-button.png" class="emote">}} Swing is widely considered as the "worst gamemode" to many players and creators alike primarily due to how inexperienced creators can be at using it. They tend to slap it on top of Ship gameplay without considering **what the Swing does best: big arcs and curves**. Swing uses big curves best, so it is best to take advantage of that. Another important part of Swing is how long it takes for you to actually see your input. You can either you can use the gamemode’s unresponsiveness to your advantage (like BUTTON MASHER by Viprin & More), or you can somewhat remedy it using the gravity trigger to increase the player’s gravity to make it more similar to the old dual ball physics.
 
 {{< youtube 7b6NTNIa2Lg >}}
 

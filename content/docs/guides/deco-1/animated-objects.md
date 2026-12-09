@@ -27,7 +27,7 @@ tags:
 
 ** **
 
-Animated objects can be found in the tab next to Gameplay objects. You can change their setting in the {{< img src="images/GDEmotes/Buttons/EditSpecial.png" class="emote" >}} Edit Special menu for these objects.
+Animated objects can be found in the tab next to Gameplay objects. You can change their setting in the {{< img src="images/gd-emotes/buttons/edit-special.png" class="emote" >}} Edit Special menu for these objects.
 
 # 1: Animation Options
 

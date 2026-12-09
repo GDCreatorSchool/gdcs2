@@ -161,7 +161,7 @@ Some of the spikes have slightly unconventional hitboxes.
 
 {{< img src="https://lh3.googleusercontent.com/d/1RYtcqJ_0fEQrRDG7vVIyAiPpkD3pIywL" >}}
 
-Saws can also be rotated, just like spikes, although it isn't as noticeable since they spin anyway. However, you can customize the rotation using {{< img src="images/GDEmotes/Buttons/EditSpecial.png" class="emote">}} Edit Special.
+Saws can also be rotated, just like spikes, although it isn't as noticeable since they spin anyway. However, you can customize the rotation using {{< img src="images/gd-emotes/buttons/edit-special.png" class="emote">}} Edit Special.
 
 {{< img src="https://lh3.googleusercontent.com/d/1CYhJOv5Y2IOellQmptCprT_ouQUMw2rO" >}}
 
@@ -201,10 +201,10 @@ These saws have incredibly unconventional hitboxes, so use them wisely.
 
 ## Rotation
 
-You can select a saw and click on {{< img src="images/GDEmotes/Buttons/EditSpecial.png" class="emote" >}} Edit Special to give them a custom rotation. There are three options: the default rotation, which randomly fluctuates between a set of rotation speeds; the custom rotation which lets you input a specific rotation speed measured in degrees per second; and the disable rotation, which ceases all rotation on the block.
+You can select a saw and click on {{< img src="images/gd-emotes/buttons/edit-special.png" class="emote" >}} Edit Special to give them a custom rotation. There are three options: the default rotation, which randomly fluctuates between a set of rotation speeds; the custom rotation which lets you input a specific rotation speed measured in degrees per second; and the disable rotation, which ceases all rotation on the block.
 
 {{< img src="https://lh3.googleusercontent.com/d/1qYYVLJlhcQVqDTTYzUatCLoAg94QIIxp" >}}
 
 # 5: Object Options
 
-In addition to these objects, you can modify their properties to your liking. To do this, select an object, click on {{< img src="images/GDEmotes/Buttons/EditGroup.png" class="emote">}} Edit Group, and click on the Extra button to the right. These properties will be covered on the [Extra Properties](/docs/guides/the-editor/extra-properties/) guide.
+In addition to these objects, you can modify their properties to your liking. To do this, select an object, click on {{< img src="images/gd-emotes/buttons/edit-group.png" class="emote">}} Edit Group, and click on the Extra button to the right. These properties will be covered on the [Extra Properties](/docs/guides/the-editor/extra-properties/) guide.

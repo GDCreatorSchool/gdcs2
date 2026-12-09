@@ -35,7 +35,7 @@ With update 2.209, a lot of changes were made to the editor. This guide on its c
 
 # 1: Editor Settings
 
-Meanwhile, the **editor settings** can be accessed on the main editor screen by pressing the “Esc” button or by clicking the {{< img class="emote" src="images/GDEmotes/Buttons/Pause.png" >}} pause button in the top right corner. They contain a slew of features that change how the editor looks, followed by some quality of life features.
+Meanwhile, the **editor settings** can be accessed on the main editor screen by pressing the “Esc” button or by clicking the {{< img class="emote" src="images/gd-emotes/buttons/pause.png" >}} pause button in the top right corner. They contain a slew of features that change how the editor looks, followed by some quality of life features.
 
 {{< img src="https://lh3.googleusercontent.com/d/13VOHpks5xqZxgyVU-6uJnt8KSz9ardki" >}}
 
@@ -88,7 +88,7 @@ These settings are on the right side of the editor, to the right of buttons like
 
 ## Extra Settings
 
-These settings can be found by clicking the {{< img class="emote" src="images/GDEmotes/Buttons/Settings.png" >}} in the top right of the pause menu of the editor.
+These settings can be found by clicking the {{< img class="emote" src="images/gd-emotes/buttons/settings.png" >}} in the top right of the pause menu of the editor.
 - **Draw Trigger Boxes**: Shows the hitboxes for triggers with the “Touch Triggered” setting enabled.
 - **Playtest No UI**: Hides most of the editor UI while playtesting.
 - **Playtest Music**: Plays the level music while playtesting.

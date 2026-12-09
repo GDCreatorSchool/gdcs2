@@ -38,11 +38,11 @@ Colors are commonly represented by three concepts: **Hue, Saturation, and Value*
 * **Saturation** measures **how pure the color is. The lower the saturation, the “grayer” the color becomes**. When the saturation reaches zero, the color’s hue completely disappears and only gray remains.
 * Value / Brightness is **how light a color is. The darker the value, the closer to black the color gets**.
 
-Each of these aspects is demonstrated by the first three sliders in the {{< img src="images/GDEmotes/Buttons/RGB.png" class="emote" >}} color picker.
+Each of these aspects is demonstrated by the first three sliders in the {{< img src="images/gd-emotes/buttons/rgb.png" class="emote" >}} color picker.
 
 {{< img src="https://lh3.googleusercontent.com/d/1YG742b1oRKnLXQm4XN-G0xLccbdYGQ07" >}}
 
-It is common for artists to refer only to hue and saturation when talking about color, while value is considered separately. In similar fashion, this guide will only cover the aspects of color theory related to hue and saturation. If you need to learn about value, visit {{< img src="images/GDEmotes/CustomGuideIcons/IntermediateDeco/light-3-value.png" class="emote" >}} [Light 3](/docs/guides/deco-2/light-3-value/) instead.
+It is common for artists to refer only to hue and saturation when talking about color, while value is considered separately. In similar fashion, this guide will only cover the aspects of color theory related to hue and saturation. If you need to learn about value, visit {{< img src="images/gd-emotes/custom-guide-icons/intermediate-deco/light-3-value.png" class="emote" >}} [Light 3](/docs/guides/deco-2/light-3-value/) instead.
 
 # 2: The Color Wheel
 

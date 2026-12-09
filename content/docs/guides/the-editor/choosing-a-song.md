@@ -13,17 +13,13 @@ contributors:
   - halfcookedramen
   - komatic5
   - poryii
-description: As a GD creator, you actually have a lot more options for songs
-  than just the main level soundtracks. You can grab songs from Newgrounds, the
-  music library, or even use a NONG (Not On NewGrounds). Here are a couple of
-  ways to do that.
+description: As a GD creator, you actually have a lot more options for songs than just the main level soundtracks. You can grab songs from Newgrounds, the music library, or even use a NONG (Not On NewGrounds). Here are a couple of ways to do that.
 tags:
   - Grade 0
   - Basic Editor
 seo:
   title: How to Choose a Song in Geometry Dash
-  description: A short guide to choosing a song for your Geometry Dash level,
-    using Newgrounds, the Music Library, and NONG file replacement.
+  description: A short guide to choosing a song for your Geometry Dash level, using Newgrounds, the Music Library, and NONG file replacement.
   canonical: ""
   noindex: false
 ---
@@ -43,7 +39,7 @@ seo:
 
 Newgrounds is the official website RobTop endorses for songs that aren’t in the main levels. Only certain artists and their songs whitelisted by RobTop can be used, which explains why not every newgrounds song ID can be used in GD. Here’s how you use a song from Newgrounds.
 
-1. Open a level in the editor and locate the {{< img class="emote" src="images/GDEmotes/Buttons/Settings.png" >}} [level settings](/docs/guides/the-editor/editor-settings/#1-level-settings) button.
+1. Open a level in the editor and locate the {{< img class="emote" src="images/gd-emotes/buttons/settings.png" >}} [level settings](/docs/guides/the-editor/editor-settings/#1-level-settings) button.
 
 {{< img src="https://lh3.googleusercontent.com/d/1IlP67nmieM95CK8lKnmu04CL6pszKjYi" >}}
 
@@ -165,7 +161,7 @@ A song’s **offset** is **where it starts playing in game**. For instance, Bloo
 3. There should be a box labeled "Start Offset" In this box, the song will skip forward `X` seconds ahead in the song - `X` being any number with one decimal point.
 
 * e.g. 142.2 will skip 2 minutes and 22.2 seconds ahead in the song.
-* To test if it is the exact offset you want, click the {{< img src="images/GDEmotes/Buttons/MusicPlaytest.png" class="emote">}} music play button (the start button with a music note next to it). If the song starts too far in, decrease `X`. If it doesn't start far enough in, increase `X`.
+* To test if it is the exact offset you want, click the {{< img src="images/gd-emotes/buttons/music-playtest.png" class="emote">}} music play button (the start button with a music note next to it). If the song starts too far in, decrease `X`. If it doesn't start far enough in, increase `X`.
 
 {{< img src="https://lh3.googleusercontent.com/d/1CCh5BfSI4XKhS2Ee4stjzXFe3DLpr6mS" >}}
 

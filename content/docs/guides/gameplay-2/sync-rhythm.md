@@ -176,9 +176,9 @@ Notice how on the strong, low beats at around 6 and 10 seconds, the player goes 
 
 **Rhythm** is the __pattern of beats or points in the song__. The melodies can be syncopated or unsyncopated.
 
-{{< audio src=/audio/sync-rhythm/1-Unsyncopated.mp3 title="Unsyncopated" >}}
+{{< audio src=/audio/sync-rhythm/1-unsyncopated.mp3 title="Unsyncopated" >}}
 
-{{< audio src=/audio/sync-rhythm/2-SlightlySyncopated.mp3 title="Slightly Syncopated" >}}
+{{< audio src=/audio/sync-rhythm/2-slightly-syncopated.mp3 title="Slightly Syncopated" >}}
 
 If your level aims for song representation, it will also consider rhythm, which is where your click pattern derives from.
 
@@ -349,9 +349,9 @@ It subverts expectations and makes rhythms groovier as the strong beat is still 
 
 Let's reexamine the rhythm example from earlier but heavily syncopated:
 
-{{< audio src=/audio/sync-rhythm/2-SlightlySyncopated.mp3 title="Slightly Syncopated" >}}
+{{< audio src=/audio/sync-rhythm/2-slightly-syncopated.mp3 title="Slightly Syncopated" >}}
 
-{{< audio src=/audio/sync-rhythm/3-VerySyncopated.mp3 title="Very Syncopated" >}}
+{{< audio src=/audio/sync-rhythm/3-very-syncopated.mp3 title="Very Syncopated" >}}
 
 Purposefully not clicking on strong notes in a song is hard to implement because the rhythm helps the player understand the level and changing that familiarity makes things off.
 

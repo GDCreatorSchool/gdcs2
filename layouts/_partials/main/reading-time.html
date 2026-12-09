@@ -1,6 +1,6 @@
 <span class="icon icon-tabler icon-tabler-user-edit" title="{{ i18n "reading_time" }}">{{/* trim subsequent whitespace */ -}}
 
-  {{ $readingIcon := resources.Get "images/GDEmotes/Badges/readingtime.png" }}
+  {{ $readingIcon := resources.Get "images/gd-emotes/badges/reading-time.png" }}
   <img src="{{ $readingIcon.RelPermalink }}" class="smallemote hover-scale" title="Reading Time">
 
   {{ $speed1 := 200 }} {{ $min1 := div .WordCount $speed1 }}

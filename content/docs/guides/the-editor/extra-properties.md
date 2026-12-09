@@ -10,10 +10,8 @@ contributors:
   - xplode09
   - illusion2
   - chuckolate
-  - silvow.
-description: Once you have a basic understanding of the editor, we can move on
-  onto more advanced or niche features. This guide will cover how to use the
-  Extra tabs & Anim tab available at the Edit Group menu.
+  - silvow
+description: Once you have a basic understanding of the editor, we can move on onto more advanced or niche features. This guide will cover how to use the Extra tabs & Anim tab available at the Edit Group menu.
 tags:
   - Grade 0
   - Advanced Editor
@@ -149,7 +147,7 @@ In addition to these properties, some objects can have more options, which inclu
 
 {{< youtube uB05eYNHmWc >}}
 
-* **Single P Touch**: If one player touches an arrow trigger {{< img src="images/GDEmotes/Triggers/Arrow.png" class="emote" >}} in Dual Mode, the trigger will only activate for the player that touches it. *However, this feature is currently bugged as of Update 2.205.*
+* **Single P Touch**: If one player touches an arrow trigger {{< img src="images/gd-emotes/triggers/arrow.png" class="emote" >}} in Dual Mode, the trigger will only activate for the player that touches it. *However, this feature is currently bugged as of Update 2.205.*
 
 * **Center Effect**: [Touch Triggered](/docs/guides/triggers-1/spawn/) triggers will only activate once the player touches the center of the trigger.
 
@@ -169,7 +167,7 @@ Keep in mind that not all objects are able to have certain IDs, meaning that som
 
 The **Anim** button right under the Extra2 button serves as a shortcut to creating [keyframes](/docs/guides/triggers-1/keyframes/#3-the-keyframe-object).
 
-If you give some objects a group, and have only one object as the "parent group", you can click the Snim button and it will spawn a {{< img src="images/GDEmotes/Triggers/KeyframeObject.png" class="emote">}} keyframe object on top of the parent group. You can then use the keyframe object as normal.
+If you give some objects a group, and have only one object as the "parent group", you can click the Snim button and it will spawn a {{< img src="images/gd-emotes/triggers/keyframe-object.png" class="emote">}} keyframe object on top of the parent group. You can then use the keyframe object as normal.
 
 {{< youtube d0TATu-MdOI >}}
 

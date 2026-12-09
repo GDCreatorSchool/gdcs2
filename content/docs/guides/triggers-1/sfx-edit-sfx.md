@@ -30,9 +30,9 @@ contributors:
 
 # 1: SFX Trigger
 
-Sometimes, a GD level with a Newgrounds song just isn't enough to make your levels complete. You want to add in SFX to add details to your level. Imagine playing a Super Mario game, but without the iconic jump sound. It just doesn't hit the same. The new {{< img src="images/GDEmotes/Triggers/SFX.png" class="emote">}} SFX trigger completely changes that now, and here's how to utilize it to your advantage.
+Sometimes, a GD level with a Newgrounds song just isn't enough to make your levels complete. You want to add in SFX to add details to your level. Imagine playing a Super Mario game, but without the iconic jump sound. It just doesn't hit the same. The new {{< img src="images/gd-emotes/triggers/sfx.png" class="emote">}} SFX trigger completely changes that now, and here's how to utilize it to your advantage.
 
-First place down the SFX trigger. When selected, click on the {{< img src="images/GDEmotes/Buttons/EditObject.png" class="emote">}} Edit Object button. The first page of the SFX Trigger is shown below:
+First place down the SFX trigger. When selected, click on the {{< img src="images/gd-emotes/buttons/edit-object.png" class="emote">}} Edit Object button. The first page of the SFX Trigger is shown below:
 
 {{< img src="https://lh3.googleusercontent.com/d/1NuHdJN5htewog6oaTLTLXvpaSzweX6JL" >}}
 
@@ -154,7 +154,7 @@ Place down the Edit SFX Trigger. It is shown below.
 
 {{< img src="https://lh3.googleusercontent.com/d/1IcipJhlyHR33sO-H7OecFHT_upEtpkzO" >}}
 
-When selected, click on the {{< img src="images/GDEmotes/Buttons/EditObject.png" class="emote">}} Edit Object button. Below is the first page of the Edit SFX trigger.
+When selected, click on the {{< img src="images/gd-emotes/buttons/edit-object.png" class="emote">}} Edit Object button. Below is the first page of the Edit SFX trigger.
 
 {{< img src="https://lh3.googleusercontent.com/d/10nOjkprPboqYbDX4w9NCumLdKryyY7UJ" >}}
 

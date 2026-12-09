@@ -8,10 +8,7 @@ date: 2026-10-21T00:00:00.000Z
 contributors:
   - poryii
   - azgamezyt
-description: With the new 2.209 update, RobTop added several new tools that you
-  can use in the editor. These include the Visibility tab, the Grid tab, the
-  View tab, and the Helper tab. This guide will explain their usage, purposes,
-  and how to best utilize them to their full potential.
+description: With the new 2.209 update, RobTop added several new tools that you can use in the editor. These include the Visibility tab, the Grid tab, the View tab, and the Helper tab. This guide will explain their usage, purposes, and how to best utilize them to their full potential.
 tags:
   - Grade 0
   - Advanced Editor

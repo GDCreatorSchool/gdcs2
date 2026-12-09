@@ -566,15 +566,15 @@ To make 0-tick functions you need to know **which triggers support 0-tick behavi
 
 **0-tick triggers**<br>
 These are the triggers that activate immediately after being spawned. They are usually triggers that are under these categories:
-- {{< img src="images/GDEmotes/Triggers/Spawn.png" class="emote">}} Condition triggers (Spawn, Stop, Advanced Random, Instant Collision, etc...).
-- {{< img src="images/GDEmotes/Triggers/ItemEdit.png" class="emote">}} Item triggers (Pickup, Item Edit, Item Comp).
-- {{< img src="images/GDEmotes/Triggers/Toggle.png" class="emote">}} Toggle trigger.
+- {{< img src="images/gd-emotes/triggers/spawn.png" class="emote">}} Condition triggers (Spawn, Stop, Advanced Random, Instant Collision, etc...).
+- {{< img src="images/gd-emotes/triggers/item-edit.png" class="emote">}} Item triggers (Pickup, Item Edit, Item Comp).
+- {{< img src="images/gd-emotes/triggers/toggle.png" class="emote">}} Toggle trigger.
 
 **1-tick triggers**<br>
 These triggers will wait for a tick before activating. They are mostly triggers that perform a transformation or that wait for an event to happen in order to trigger:
-- {{< img src="images/GDEmotes/Triggers/Move.png" class="emote">}} Transformative triggers (Move, Rotate, Scale, Pulse).
-- {{< img src="images/GDEmotes/Triggers/AreaMove.png" class="emote">}} All Area triggers.
-- {{< img src="images/GDEmotes/Triggers/Collision.png" class="emote">}} Event triggers (Collision, Event, Time Event).
+- {{< img src="images/gd-emotes/triggers/move.png" class="emote">}} Transformative triggers (Move, Rotate, Scale, Pulse).
+- {{< img src="images/gd-emotes/triggers/area-move.png" class="emote">}} All Area triggers.
+- {{< img src="images/gd-emotes/triggers/collision.png" class="emote">}} Event triggers (Collision, Event, Time Event).
 
 There are a few interesting exceptions to the categories above.
 - **Move trigger**: Normally, it behaves like a 1-tick function, but if you enable silent mode *it behaves like a 0-tick function*. That can be very useful, as it's the only transformative trigger with this behaviour. For example, it can be used to move an object to a position instantly and then transforming it as you wish on the next frame, without needing to use special delay setups.

@@ -76,12 +76,12 @@ If you successfully upload your level, you will receive the official level ID th
 
 # 4: Copied Level and Red Plus stickers
 
-You might have noticed that some levels have the {{< img src="images/GDEmotes/Icons/CopiedLevel.png" class="emote">}} Copied Level and {{< img src="images/GDEmotes/Icons/RedPlus.png" class="emote">}} Red Plus sticker placed on the right of the level name.
-You might have noticed that some levels have the {{< img src="images/GDEmotes/Icons/CopiedLevel.png" class="emote">}} and {{< img src="images/GDEmotes/Icons/RedPlus.png" class="emote">}} sticker placed on the right of the level name.
+You might have noticed that some levels have the {{< img src="images/gd-emotes/icons/copied-level.png" class="emote">}} Copied Level and {{< img src="images/gd-emotes/icons/red-plus.png" class="emote">}} Red Plus sticker placed on the right of the level name.
+You might have noticed that some levels have the {{< img src="images/gd-emotes/icons/copied-level.png" class="emote">}} and {{< img src="images/gd-emotes/icons/red-plus.png" class="emote">}} sticker placed on the right of the level name.
 
-If a level has a {{< img src="images/GDEmotes/Icons/CopiedLevel.png" class="emote">}} sticker, it means it was originally copied from an existing level in the server. The original ID will also be displayed alongside the new copied ID. Many would assume that a level with {{< img src="images/GDEmotes/Icons/CopiedLevel.png" class="emote">}} means it is stolen. And you’d be correct sometimes, but other times it's used for collabs. In order to merge collab parts together, creators will need to share the level as unlisted and copying these parts will give you that {{< img src="images/GDEmotes/Icons/CopiedLevel.png" class="emote">}} sticker too.
+If a level has a {{< img src="images/gd-emotes/icons/copied-level.png" class="emote">}} sticker, it means it was originally copied from an existing level in the server. The original ID will also be displayed alongside the new copied ID. Many would assume that a level with {{< img src="images/gd-emotes/icons/copied-level.png" class="emote">}} means it is stolen. And you’d be correct sometimes, but other times it's used for collabs. In order to merge collab parts together, creators will need to share the level as unlisted and copying these parts will give you that {{< img src="images/gd-emotes/icons/copied-level.png" class="emote">}} sticker too.
 
-The {{< img src="images/GDEmotes/Icons/RedPlus.png" class="emote">}} sticker deals with Object count. If your level has more than 40,000 objects, this sticker will show up. Many levels have very high object counts for a variety of reasons. They range from poor optimization to visual details to effects.
+The {{< img src="images/gd-emotes/icons/red-plus.png" class="emote">}} sticker deals with Object count. If your level has more than 40,000 objects, this sticker will show up. Many levels have very high object counts for a variety of reasons. They range from poor optimization to visual details to effects.
 
 # 5: Exporting
 
@@ -106,13 +106,13 @@ Once the recipient downloads the .gdlvl file, they can simply upload the file on
 
 # 6: Misc. Features
 
-The {{< img src="images/GDEmotes/Icons/x.png" class="emote">}} red X deletes your level from existence. This cannot be undone.
+The {{< img src="images/gd-emotes/icons/x.png" class="emote">}} red X deletes your level from existence. This cannot be undone.
 
-The {{< img src="images/GDEmotes/Buttons/HelpButton.png" class="emote">}} button directs you to the outdated GD Guide that inspired GDCS to exist and surpass it.
+The {{< img src="images/gd-emotes/buttons/help-button.png" class="emote">}} button directs you to the outdated GD Guide that inspired GDCS to exist and surpass it.
 
-The {{< img src="images/GDEmotes/Buttons/Files.png" class="emote" >}} File button lets you duplicate your level. This is perfect for backups.
+The {{< img src="images/gd-emotes/buttons/files.png" class="emote" >}} File button lets you duplicate your level. This is perfect for backups.
 
-The {{< img src="images/GDEmotes/Buttons/MoveToTop.png" class="emote">}} white up arrow places the level you're making to the top of your created levels list.
+The {{< img src="images/gd-emotes/buttons/move-to-top.png" class="emote">}} white up arrow places the level you're making to the top of your created levels list.
 
 On the left, you'll see a lone folder staying away from the crowd on the right. If you want to categorize your levels and organize them into previews, collab parts, fully uploaded levels, experiments, or whatever category you wish, this folder will be your best friend.
 

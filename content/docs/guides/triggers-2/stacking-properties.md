@@ -44,10 +44,10 @@ It’s important to make the distinction between stacking and dependencies. A tr
 
 Triggers that apply their effects instantly cannot be stacked. If multiple triggers of this type are activated simultaneously, their actions will be performed separately, regardless of their target properties. Some examples are:
 
-* {{< img src="images/GDEmotes/Triggers/ItemEdit.png" class="emote">}} {{< img src="images/GDEmotes/Triggers/GChange.png" class="emote">}} Instant Effect Triggers
-* {{< img src="images/GDEmotes/Triggers/Spawn.png" class="emote">}} {{< img src="images/GDEmotes/Triggers/ItemComp.png" class="emote">}} Instant Condition Triggers (Spawn, Instant Count, Item Comp, etc).
-* {{< img src="images/GDEmotes/Triggers/Count.png" class="emote">}} {{< img src="images/GDEmotes/Triggers/Collision.png" class="emote">}} Continuous Condition Triggers (Count, Collision, etc).
-* {{< img src="images/GDEmotes/Triggers/UI.png" class="emote">}} {{< img src="images/GDEmotes/Triggers/LinkVisible.png" class="emote">}} UI, Link Visible
+* {{< img src="images/gd-emotes/triggers/item-edit.png" class="emote">}} {{< img src="images/gd-emotes/triggers/g-change.png" class="emote">}} Instant Effect Triggers
+* {{< img src="images/gd-emotes/triggers/spawn.png" class="emote">}} {{< img src="images/gd-emotes/triggers/item-comp.png" class="emote">}} Instant Condition Triggers (Spawn, Instant Count, Item Comp, etc).
+* {{< img src="images/gd-emotes/triggers/count.png" class="emote">}} {{< img src="images/gd-emotes/triggers/collision.png" class="emote">}} Continuous Condition Triggers (Count, Collision, etc).
+* {{< img src="images/gd-emotes/triggers/ui.png" class="emote">}} {{< img src="images/gd-emotes/triggers/link-visible.png" class="emote">}} UI, Link Visible
 
 ## Override Stacking
 
@@ -55,7 +55,7 @@ Some triggers can **override** the effects of another trigger of the same type. 
 
 ### Instant Override
 
-If a trigger of this category is activated while another is active, the trigger activated last will instantly override the previous one. {{< img src="images/GDEmotes/Triggers/Shake.png" class="emote">}} Shake Triggers and {{< img src="images/GDEmotes/Triggers/ShockWave.png" class="emote">}} {{< img src="images/GDEmotes/Triggers/ShockLine.png" class="emote">}} Shockwave/line Shaders are examples of such.
+If a trigger of this category is activated while another is active, the trigger activated last will instantly override the previous one. {{< img src="images/gd-emotes/triggers/shake.png" class="emote">}} Shake Triggers and {{< img src="images/gd-emotes/triggers/shock-wave.png" class="emote">}} {{< img src="images/gd-emotes/triggers/shock-line.png" class="emote">}} Shockwave/line Shaders are examples of such.
 
 {{< youtube euEAwh64zWo >}}
 
@@ -63,9 +63,9 @@ If a trigger of this category is activated while another is active, the trigger 
 
 If a trigger of this category is activated while other ones are active, the trigger activated last will override the previous ones over time, which can also be altered by easing, if the option is available. This trigger's action will start from where the previous left off, and then transition smoothly toward its final state. Some examples are:
 
-* {{< img src="images/GDEmotes/Triggers/Color.png" class="emote">}} Color, Alpha.
-* {{< img src="images/GDEmotes/Triggers/CameraZoom.png" class="emote">}} Zoom, Static, Offset.
-* {{< img src="images/GDEmotes/Triggers/EditColor.png" class="emote">}} Shaders with fade times.
+* {{< img src="images/gd-emotes/triggers/color.png" class="emote">}} Color, Alpha.
+* {{< img src="images/gd-emotes/triggers/camera-zoom.png" class="emote">}} Zoom, Static, Offset.
+* {{< img src="images/gd-emotes/triggers/edit-color.png" class="emote">}} Shaders with fade times.
 
 Do note that when triggers are overridden by another trigger, the previous trigger’s action will stop completely.
 
@@ -79,15 +79,15 @@ Certain triggers can *combine* their effects if triggered within the duration ti
 
 When multiple triggers are active simultaneously, their effects are added. If an object is being affected, its state will be the net result of applying all transformations over time. Triggers of this type include:
 
-* {{< img src="images/GDEmotes/Triggers/Move.png" class="emote">}} {{< img src="images/GDEmotes/Triggers/AreaMove.png" class="emote">}}Move, Area Move, Rotate, Area Rotate.
-* {{< img src="images/GDEmotes/Triggers/Keyframe.png" class="emote">}} Keyframe, when keyframes move or rotate objects.
-* {{< img src="images/GDEmotes/Triggers/FollowPlayerY.png" class="emote">}} Follow Player Y.
+* {{< img src="images/gd-emotes/triggers/move.png" class="emote">}} {{< img src="images/gd-emotes/triggers/area-move.png" class="emote">}}Move, Area Move, Rotate, Area Rotate.
+* {{< img src="images/gd-emotes/triggers/keyframe.png" class="emote">}} Keyframe, when keyframes move or rotate objects.
+* {{< img src="images/gd-emotes/triggers/follow-player-y.png" class="emote">}} Follow Player Y.
 
 {{< youtube ZsK8spsg3zw >}}
 
 ### Multiplicative Stacking
 
-If several triggers of this type are active, their effects combine multiplicatively. If an object is being affected, its state will be amplified by each active trigger over time. {{< img src="images/GDEmotes/Triggers/Scale.png" class="emote">}} Scale/Area Scale and {{< img src="images/GDEmotes/Triggers/Keyframe.png" class="emote">}} Keyframe scaling can produce this effect.
+If several triggers of this type are active, their effects combine multiplicatively. If an object is being affected, its state will be amplified by each active trigger over time. {{< img src="images/gd-emotes/triggers/scale.png" class="emote">}} Scale/Area Scale and {{< img src="images/gd-emotes/triggers/keyframe.png" class="emote">}} Keyframe scaling can produce this effect.
 
 {{< youtube KPxXhf3_ZZc >}}
 
@@ -97,8 +97,8 @@ Activating many multiplicative triggers at different times will still output a t
 
 **If you give an object multiple groups, all effects applied to each group will mix together**. This works for triggers that support additive and multiplicative stacking, where the result would be the same as applying them all to a single group. Some triggers that support override stacking can stack across groups too, which are:
 
-* {{< img src="images/GDEmotes/Triggers/Toggle.png" class="emote">}} Toggle Triggers: If an object has multiple groups, it will be toggled off if any one of the groups are toggled off. This is common for AND gates, which are covered in the [logic gates guide](/docs/guides/triggers-2/making-logic-gates/).
-* {{< img src="images/GDEmotes/Triggers/Alpha.png" class="emote">}} Alpha Triggers: If an object has multiple groups, its opacity will be the product of each group's opacity.
+* {{< img src="images/gd-emotes/triggers/toggle.png" class="emote">}} Toggle Triggers: If an object has multiple groups, it will be toggled off if any one of the groups are toggled off. This is common for AND gates, which are covered in the [logic gates guide](/docs/guides/triggers-2/making-logic-gates/).
+* {{< img src="images/gd-emotes/triggers/alpha.png" class="emote">}} Alpha Triggers: If an object has multiple groups, its opacity will be the product of each group's opacity.
 
 {{< youtube hAYcHdrSgzg >}}
 
@@ -108,7 +108,7 @@ Some triggers support multiple stacking types, allowing you to modify when and w
 
 ### Follow
 
-The result of stacking {{< img src="images/GDEmotes/Triggers/Follow.png" class="emote">}} Follow triggers depends on how they are stacked:
+The result of stacking {{< img src="images/gd-emotes/triggers/follow.png" class="emote">}} Follow triggers depends on how they are stacked:
 
 * Many groups can follow one group, and vice-versa. In this case, Follow triggers will stack *additively*.
 * If two or more triggers with the same target and center groups are activated, the latter will *override* the first. If you want to additively stack multiple follow triggers that target the same groups, you can use group stacking.
@@ -118,7 +118,7 @@ The result of stacking {{< img src="images/GDEmotes/Triggers/Follow.png" class="
 
 ### Pulse
 
-{{< img src="images/GDEmotes/Triggers/Pulse.png" class="emote">}} Pulse trigger modes can affect the way these triggers stack:
+{{< img src="images/gd-emotes/triggers/pulse.png" class="emote">}} Pulse trigger modes can affect the way these triggers stack:
 
 * Pulse triggers in Color mode will use *Progressive Override stacking*, regardless of target type.
 * Pulse triggers in HSV mode will use *Mixed stacking*; Hue attributes always stack additively, while Saturation and Brightness attributes stack multiplicatively by default. They can stack additively if you enable their respective checkboxes.
@@ -136,8 +136,8 @@ Additionally, if you enable **exclusive** on a pulse trigger, it will override a
 
 Area & Enter triggers have different types of stacking depending on which transformations are applied:
 
-* {{< img src="images/GDEmotes/Triggers/AreaRotate.png" class="emote">}} Area/Enter Move and Area/Enter Rotate stack additively.
-* {{< img src="images/GDEmotes/Triggers/AreaTint.png" class="emote">}} Area/Enter Scale, Area/Enter Fade and Area/Enter Tint multiply their output.
+* {{< img src="images/gd-emotes/triggers/area-rotate.png" class="emote">}} Area/Enter Move and Area/Enter Rotate stack additively.
+* {{< img src="images/gd-emotes/triggers/area-tint.png" class="emote">}} Area/Enter Scale, Area/Enter Fade and Area/Enter Tint multiply their output.
 * Each Area/Enter effect keeps its own effect areas, **conditioning stacking to only occur if an object intersects multiple effect areas**.
 
 {{< youtube S2IjRh7IqDU >}}
@@ -148,7 +148,7 @@ Area triggers have the option to change their priority; Area priority goes from 
 
 ## Advanced Follow Stacking
 
-When stacking multiple {{< img src="images/GDEmotes/Triggers/AdvancedFollow.png" class="emote">}} Advanced Follow triggers, their effects mix together to produce complex movements which fall into override and additive stacking. When an object is under the influence of Advanced Follow, the game not only has to keep track of its position in 2D space, but also *its destination and how far it has to travel*. This is done with **velocity**, which is **a vector that points in the direction the object should move to**. On the example below, the velocity is the red arrow, where the object moves according to the velocity's direction, and how fast it moves is determined by the *length* of the vector and their components. For the purposes of this guide, we will refer to length as **speed**.
+When stacking multiple {{< img src="images/gd-emotes/triggers/advanced-follow.png" class="emote">}} Advanced Follow triggers, their effects mix together to produce complex movements which fall into override and additive stacking. When an object is under the influence of Advanced Follow, the game not only has to keep track of its position in 2D space, but also *its destination and how far it has to travel*. This is done with **velocity**, which is **a vector that points in the direction the object should move to**. On the example below, the velocity is the red arrow, where the object moves according to the velocity's direction, and how fast it moves is determined by the *length* of the vector and their components. For the purposes of this guide, we will refer to length as **speed**.
 
 <div style="width: 100%; height: 450px; overflow: hidden; position: relative; display: flex; justify-content: center;">
   {{< gif src="https://lh3.googleusercontent.com/d/12ugKELzYiN81bvjR87apkV_yNrSDMSZq" style="position: center;" >}}

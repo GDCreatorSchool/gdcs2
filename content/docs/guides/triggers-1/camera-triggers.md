@@ -31,9 +31,9 @@ seo:
 ** **
 # 1: Zoom
 
-Use the {{< img src="images/GDEmotes/Triggers/CameraZoom.png" class="emote">}} **Zoom** trigger to __simply zoom the camera in and out__:
-- Numbers exceeding 1 zooms the camera in {{< img src="images/GDEmotes/Buttons/ZoomIn.png" class="emote">}}.
-- Numbers less than 1 zooms the camera out {{< img src="images/GDEmotes/Buttons/ZoomOut.png" class="emote">}}.
+Use the {{< img src="images/gd-emotes/triggers/camera-zoom.png" class="emote">}} **Zoom** trigger to __simply zoom the camera in and out__:
+- Numbers exceeding 1 zooms the camera in {{< img src="images/gd-emotes/buttons/zoom-in.png" class="emote">}}.
+- Numbers less than 1 zooms the camera out {{< img src="images/gd-emotes/buttons/zoom-out.png" class="emote">}}.
 
 {{< img src="https://lh3.googleusercontent.com/d/1cAkUSTzbr1DJMPNVCvkHm3QKybF6CfhA" >}}
 
@@ -54,7 +54,7 @@ Here's a video demonstrating the Zoom trigger:
 
 # 2: Static Trigger
 
-The {{< img src="images/GDEmotes/Triggers/CameraStatic.png" class="emote">}} **Static** trigger __fixes the camera to a selected point on the screen.__
+The {{< img src="images/gd-emotes/triggers/camera-static.png" class="emote">}} **Static** trigger __fixes the camera to a selected point on the screen.__
 
 {{< img src="https://lh3.googleusercontent.com/d/1KjXTRnDWlPruiL37WUeyvTkdEyNef0rL" >}}
 
@@ -84,7 +84,7 @@ Here's a video demonstrating the Static trigger:
 
 # 3: Offset Trigger
 
-The {{< img src="images/GDEmotes/Triggers/CameraOffset.png" class="emote">}} **Offset** trigger __shifts the camera by a certain distance in the X and Y axes.__ You're essentially using a Move Trigger for the camera.
+The {{< img src="images/gd-emotes/triggers/camera-offset.png" class="emote">}} **Offset** trigger __shifts the camera by a certain distance in the X and Y axes.__ You're essentially using a Move Trigger for the camera.
 
 {{< img src="https://lh3.googleusercontent.com/d/1DWc0rHciyOREEzoBp1fW2Wtp1yeTbpX0" >}}
 
@@ -109,7 +109,7 @@ Here's a video demonstrating the Offset trigger:
 
 # 4: GP Offset Trigger
 
-Meanwhile, the {{< img src="images/GDEmotes/Triggers/GPOffset.png" class="emote">}} **GP Offset** trigger __shifts the player’s position relative to the camera.__
+Meanwhile, the {{< img src="images/gd-emotes/triggers/gp-offset.png" class="emote">}} **GP Offset** trigger __shifts the player’s position relative to the camera.__
 {{< img src="https://lh3.googleusercontent.com/d/1EfMgGaxgxJxu2wXGFpHsbMszc7JQNTBF" >}}
 
 **X Only** and **Y Only** works exactly like the Offset trigger, where they ignore each other’s axes. Ticking **Don’t Zoom** treats the offset as though no camera zoom was applied.
@@ -118,7 +118,7 @@ Pressing the **Default** button restores the original position between the playe
 
 # 5: Rotate Camera Trigger
 
-Not to be confused with the Rotate trigger, the {{< img src="images/GDEmotes/Triggers/CameraRotate.png" class="emote">}} **Rotate Camera** trigger __rotates the camera up to a 360° angle.__
+Not to be confused with the Rotate trigger, the {{< img src="images/gd-emotes/triggers/camera-rotate.png" class="emote">}} **Rotate Camera** trigger __rotates the camera up to a 360° angle.__
 
 {{< img src="https://lh3.googleusercontent.com/d/14KHzpiK6klNZAL1NmfBqDuIqmuoANhiF" >}}
 
@@ -138,7 +138,7 @@ Here's a video demonstrating the Rotate Camera trigger:
 
 # 6: Edge Trigger
 
-The {{< img src="images/GDEmotes/Triggers/CameraEdge.png" class="emote">}} **Edge** trigger __fixes the camera's edge to a certain group.__
+The {{< img src="images/gd-emotes/triggers/camera-edge.png" class="emote">}} **Edge** trigger __fixes the camera's edge to a certain group.__
 
 {{< img src="https://lh3.googleusercontent.com/d/1eBOFis9BqkGI_bscwHKBYmCmudN8w_UG" >}}
 
@@ -152,7 +152,7 @@ Here's a video demonstrating the Edge trigger:
 
 # 7: Mode Trigger
 
-Some gamemodes by default have borders at the top and bottom such as the ball, ship, UFO, wave, spider, and swing gamemode. With the {{< img src="images/GDEmotes/Triggers/CameraMode.png" class="emote">}} **Mode trigger**, __you can remove these borders.__ It’s as simple as ticking **Free Mode**.
+Some gamemodes by default have borders at the top and bottom such as the ball, ship, UFO, wave, spider, and swing gamemode. With the {{< img src="images/gd-emotes/triggers/camera-mode.png" class="emote">}} **Mode trigger**, __you can remove these borders.__ It’s as simple as ticking **Free Mode**.
 
 {{< img src="https://lh3.googleusercontent.com/d/1-Z3zKAwOkcqn1t-gFWhZGLkUfjN2uu4X" >}}
 
@@ -163,12 +163,12 @@ Normally, the camera center will snap to the closest grid space. With the Disabl
 
 # 8: Guide Trigger
 
-The {{< img src="images/GDEmotes/Triggers/CameraGuide.png" class="emote">}} **Guide** trigger’s purpose is to __assist creators with camera layouts and aspect ratio, such as 19:6, 4:3, and 5:4.__
+The {{< img src="images/gd-emotes/triggers/camera-guide.png" class="emote">}} **Guide** trigger’s purpose is to __assist creators with camera layouts and aspect ratio, such as 19:6, 4:3, and 5:4.__
 The trigger provides a guideline for these ratios when placed.
 
 {{< img src="https://lh3.googleusercontent.com/d/1co55Ps2Ye5Zo3AbEsdlNqCeDWY0B9Nw_" >}}
 
-You can tweak the sliders in order to reflect the previous camera's state if you used the Zoom {{< img src="images/GDEmotes/Triggers/CameraZoom.png" class="emote">}} or Offset trigger {{< img src="images/GDEmotes/Triggers/CameraOffset.png" class="emote">}}.
+You can tweak the sliders in order to reflect the previous camera's state if you used the Zoom {{< img src="images/gd-emotes/triggers/camera-zoom.png" class="emote">}} or Offset trigger {{< img src="images/gd-emotes/triggers/camera-offset.png" class="emote">}}.
 
 Here's a video demonstrating how a Guide trigger can be used:
 
@@ -176,7 +176,7 @@ Here's a video demonstrating how a Guide trigger can be used:
 
 # 9: Shake Trigger
 
-The {{< img src="images/GDEmotes/Triggers/Shake.png" class="emote">}} **Shake** trigger is self-explanatory: __it shakes your screen__. These jitters in movement come with three variables: strength, interval and duration.
+The {{< img src="images/gd-emotes/triggers/shake.png" class="emote">}} **Shake** trigger is self-explanatory: __it shakes your screen__. These jitters in movement come with three variables: strength, interval and duration.
 
 {{< img src="https://lh3.googleusercontent.com/d/1JsDkK6nKzEtS-7eskNP-hVi8pn4Sqhds" >}}
 

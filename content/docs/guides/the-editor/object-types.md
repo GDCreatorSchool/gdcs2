@@ -9,15 +9,13 @@ contributors:
   - sparktwee
   - illusion2
   - poryii
-description: There are lots of object types in Geometry Dash, and this guide
-  will go over them.
+description: There are lots of object types in Geometry Dash, and this guide will go over them.
 tags:
   - Grade 0
   - Basic Editor
 seo:
   title: Every Type of Object in Geometry Dash
-  description: Do you struggle to find objects in the Geometry Dash editor? This
-    guide explains how to find them faster.
+  description: Do you struggle to find objects in the Geometry Dash editor? This guide explains how to find them faster.
   canonical: ""
   noindex: false
 ---

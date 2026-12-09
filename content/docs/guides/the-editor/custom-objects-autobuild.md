@@ -29,7 +29,7 @@ seo:
 
 # 1: Custom Objects
 
-**Custom objects** are __objects that you can create, organize, and place down__. They can be found in the last tab in the editor toolbox, marked with a "C". Unlike the other tabs, this tab is empty by default, allowing room for your own objects. From there, you can organize the object orders and save them to be placed down later. To create a custom object, select all objects you want to be as a part of the custom object, go to the custom objects tab, and press the create object {{< img src="images/GDEmotes/Buttons/+.png" class="emote" >}} button to add it as an object. Now you can select this object and place it whenever you need to.
+**Custom objects** are __objects that you can create, organize, and place down__. They can be found in the last tab in the editor toolbox, marked with a "C". Unlike the other tabs, this tab is empty by default, allowing room for your own objects. From there, you can organize the object orders and save them to be placed down later. To create a custom object, select all objects you want to be as a part of the custom object, go to the custom objects tab, and press the create object {{< img src="images/gd-emotes/buttons/plus.png" class="emote" >}} button to add it as an object. Now you can select this object and place it whenever you need to.
 
 Custom objects do have their limits, though. Currently as of 2.206, each custom object can only have a maximum of 1,000 objects. With hacks this can be increased to infinity.
 
@@ -51,7 +51,7 @@ Custom objects can be used to merge parts of a level together for collabs. Howev
 
 # 2: Autobuild
 
-**Autobuild** allows you to __automatically build block designs using a provided template.__ **As of 2.206, unintended behaviors may occur, most of which may not be described in this section.** On the last page of the blocks tab, there are 3 template blocks: a block, a slope, and a steep slope. These are blank in appearance and using Edit Special {{< img src="images/GDEmotes/Buttons/EditSpecial.png" class="emote" >}} with them selected will bring you to the autobuild menu.
+**Autobuild** allows you to __automatically build block designs using a provided template.__ **As of 2.206, unintended behaviors may occur, most of which may not be described in this section.** On the last page of the blocks tab, there are 3 template blocks: a block, a slope, and a steep slope. These are blank in appearance and using Edit Special {{< img src="images/gd-emotes/buttons/edit-special.png" class="emote" >}} with them selected will bring you to the autobuild menu.
 
 ## Smart Templates
 

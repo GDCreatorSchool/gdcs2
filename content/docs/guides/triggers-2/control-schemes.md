@@ -97,7 +97,7 @@ We will break this down into individual movements, which can be created using on
 
 ## A. Spawn loop
 
-1. Place 2 event triggers. {{< img src="images/GDEmotes/Triggers/EventLink.png" class="emote">}} Make the first detect \[key] push and activate group X.
+1. Place 2 event triggers. {{< img src="images/gd-emotes/triggers/event-link.png" class="emote">}} Make the first detect \[key] push and activate group X.
 2. Place a Spawn Trigger that activates group X and a move trigger that moves your character a certain direction.
 3. Give both triggers the same delay and groupID X.
 4. The second Event Trigger should detect \[key] release and activate a Stop Trigger that stops groupID X.
@@ -114,7 +114,7 @@ The Move Trigger in this setup can be replaced with Rotate.
 
 1. Give your character group X and make it the group parent.
 2. Place another object away from your character in the direction you want, and give it groups X and Y.
-3. Place 2 Event Triggers {{< img src="images/GDEmotes/Triggers/EventLink.png" class="emote">}}. The first should detect \[key] push and activate group Z, and the second should detect \[key] release and stop group Z.
+3. Place 2 Event Triggers {{< img src="images/gd-emotes/triggers/event-link.png" class="emote">}}. The first should detect \[key] push and activate group Z, and the second should detect \[key] release and stop group Z.
 4. Place an Advanced Follow Trigger and give it group Z. Set the following values:
 
 * **TargetGID**: Group X
@@ -168,7 +168,7 @@ This trigger already has a built-in Hold Mode, which is generally used in Classi
 
 ### Event Triggers
 
-1. Place 2 event triggers {{< img src="images/GDEmotes/Triggers/EventLink.png" class="emote">}} A and B.
+1. Place 2 event triggers {{< img src="images/gd-emotes/triggers/event-link.png" class="emote">}} A and B.
 2. Event trigger A detects \[key] push, this is what activates your action.
 3. Event trigger B detects \[key] release, meaning the player let go of the key. This should revert or stop your action using a Stop Trigger, Toggle Trigger, etc.
 
@@ -178,7 +178,7 @@ This trigger already has a built-in Hold Mode, which is generally used in Classi
 
 This can be used to create actions like sprinting, or a stronger variation of a single-tap action.
 
-1. Place an Event Trigger {{< img src="images/GDEmotes/Triggers/EventLink.png" class="emote">}} with \[key] push enabled, set to trigger Group X.
+1. Place an Event Trigger {{< img src="images/gd-emotes/triggers/event-link.png" class="emote">}} with \[key] push enabled, set to trigger Group X.
 3. Add a Pickup Trigger on Group X that adds 1 to Item ID X.
 4. Add a Spawn Trigger on Group X with a small delay that activates a Pickup Trigger, subtracting 1 from itemID X.
 5. Place a Count Trigger on Multi-Activate that detects when itemID X reaches a value of 2. This will detect a double-tap.
@@ -193,7 +193,7 @@ This setup can work for any number of taps by adjusting the value in the Count T
 
 Order doesn’t matter, but the action should occur when all required keys are pressed at once. This can trigger when all keys are simply held, or if they are pressed within a certain time frame.
 
-1. For each key in the combination, place an Event Trigger {{< img src="images/GDEmotes/Triggers/EventLink.png" class="emote">}} that detects \[key] push.
+1. For each key in the combination, place an Event Trigger {{< img src="images/gd-emotes/triggers/event-link.png" class="emote">}} that detects \[key] push.
 2. Each Event Trigger will activate a Pickup Trigger increasing Item ID X by 1, and a Spawn Trigger that subtracts 1 from X after some delay.
 3. Place a Count Trigger on Multi-Activate that detects when Item ID X reaches the desired number of keys, activating your action.
 
@@ -209,7 +209,7 @@ If you want the player to just hold all required keys instead of timing inputs, 
 
 Modifier keys can be any usable keys that are analogous to the Shift and Ctrl keys on most keyboards. Although these keys aren't usable directly, any of the total 6 inputs can work as a substitute.
 
-1. Place two Event Triggers. {{< img src="images/GDEmotes/Triggers/EventLink.png" class="emote">}} Trigger A will detect \[mod key] push (A) and trigger B will detect \[mod key] release.
+1. Place two Event Triggers. {{< img src="images/gd-emotes/triggers/event-link.png" class="emote">}} Trigger A will detect \[mod key] push (A) and trigger B will detect \[mod key] release.
 2. Event Trigger A spawns an Event Trigger C that detects \[key] push.
 3. Event trigger B spawns a Stop Trigger that stops Event Trigger C.
 
@@ -217,7 +217,7 @@ Modifier keys can be any usable keys that are analogous to the Shift and Ctrl ke
 
 Key sequences can activate an action only when the required keys are pressed in a certain order. In this example we’ll use the following sequence: key A -> key B -> key C.
 
-1. Place an Event Trigger X {{< img src="images/GDEmotes/Triggers/EventLink.png" class="emote">}} that detects \[key A] push. This will spawn an Event Trigger Y that detects \[Key B] push, and a Spawn Trigger that stops Event Trigger Y after some delay.
+1. Place an Event Trigger X {{< img src="images/gd-emotes/triggers/event-link.png" class="emote">}} that detects \[key A] push. This will spawn an Event Trigger Y that detects \[Key B] push, and a Spawn Trigger that stops Event Trigger Y after some delay.
 2. Repeat Step 1 for Event Trigger Y that activates an Event Trigger Z detecting \[key C] push.
 3. Since event trigger Z is the last key in our sequence, this will be the one to trigger our action.
 
@@ -307,7 +307,7 @@ Unlike the previous method, this is controlled by 4 directional buttons, with ad
 
 1. Place a Collision Block and toggle it off. This will be your cursor.
 2. Use the 4-directional setup discussed in the Custom Player example for the cursor.
-3. Place 2 Event Triggers {{< img src="images/GDEmotes/Triggers/EventLink.png" class="emote">}}; The first detects \[key] push and toggles the block on, and the second will toggle it off. This will be what counts as the interact key.
+3. Place 2 Event Triggers {{< img src="images/gd-emotes/triggers/event-link.png" class="emote">}}; The first detects \[key] push and toggles the block on, and the second will toggle it off. This will be what counts as the interact key.
 
 <!-- EXAMPLE HERE -->
 

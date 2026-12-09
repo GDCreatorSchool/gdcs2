@@ -29,11 +29,11 @@ tags:
 ** **
 # 1: Animate Trigger
 
-The **Animate Trigger** {{< img src="images/GDEmotes/Triggers/Animate.png" class="emote">}} is a trigger that lets you __change the current animation of monsters__ shown in levels such as Deadlocked, Geometrical Dominator, Fingerdash, and the new 2.2 levels, along with a few custom levels.
+The **Animate Trigger** {{< img src="images/gd-emotes/triggers/animate.png" class="emote">}} is a trigger that lets you __change the current animation of monsters__ shown in levels such as Deadlocked, Geometrical Dominator, Fingerdash, and the new 2.2 levels, along with a few custom levels.
 
 {{< img src="https://lh3.googleusercontent.com/d/1TLGtixE79q7pSJoBGXuXvT3Tqo17Q5d0" >}}
 
-The Group ID Box specifies the group the monster is set to, and the Animation ID specifies which animation the monster will use, based on an index table provided in the help menu {{< img src="images/GDEmotes/Buttons/Info.png" class="emote">}}.
+The Group ID Box specifies the group the monster is set to, and the Animation ID specifies which animation the monster will use, based on an index table provided in the help menu {{< img src="images/gd-emotes/buttons/info.png" class="emote">}}.
 
 ## Setup
 
@@ -87,7 +87,7 @@ This video shows each animation at work.
 
 {{< youtube sDERKoZ-OQM >}}
 
-If you ever forget what each animation ID does, look in the help menu {{< img src="images/GDEmotes/Buttons/Info.png" class="emote">}} for the trigger as the IDs with their names are listed there.
+If you ever forget what each animation ID does, look in the help menu {{< img src="images/gd-emotes/buttons/info.png" class="emote">}} for the trigger as the IDs with their names are listed there.
 
 # 3: Particle Animation
 

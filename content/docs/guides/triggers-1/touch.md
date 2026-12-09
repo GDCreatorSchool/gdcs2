@@ -28,7 +28,7 @@ tags:
 ** **
 # 1: Touch
 
-The **Touch trigger** {{< img src="images/GDEmotes/Triggers/Touch.png" class="emote">}} works as a Toggle trigger and a Spawn trigger; __it activates when the player clicks or touches the screen__.
+The **Touch trigger** {{< img src="images/gd-emotes/triggers/touch.png" class="emote">}} works as a Toggle trigger and a Spawn trigger; __it activates when the player clicks or touches the screen__.
 
 {{< img src="https://lh3.googleusercontent.com/d/1_eTmwMj75UfXvxED8iv7gpnSRn-f5KAs" >}}
 
@@ -37,7 +37,7 @@ Normally, the touch trigger toggles the group ID on and off when the player clic
 
 {{< youtube KvEsWa5Z8f0 >}}
 
-Unlike event triggers, touch triggers can still detect inputs when using the {{< img src="images/GDEmotes/Triggers/GPOptions.png" class="emote">}} options trigger’s “Disable P1/P2 Controls”.
+Unlike event triggers, touch triggers can still detect inputs when using the {{< img src="images/gd-emotes/triggers/gp-options.png" class="emote">}} options trigger’s “Disable P1/P2 Controls”.
 
 {{< youtube G8sw0qp4Kc0 >}}
 
@@ -72,8 +72,8 @@ Dual mode works similarly to P2 only from earlier, with the addition that it blo
 {{< img src="https://lh3.googleusercontent.com/d/1aI0NnLYYOt2FTrc9qMWOlsLHB2prAAJ4" >}}
 
 **Toggle orbs** and **toggle blocks** have a __similar purpose to the touch trigger__. They work identically to each other except for the following differences:
-- The toggle orb acts like a typical orb, {{< img src="images/GDEmotes/Buttons/EditObject.png" class="emote">}} is used to set its colors, while {{< img src="images/GDEmotes/Buttons/EditSpecial.png" class="emote">}} is used to set it up.
-- The toggle block is hidden like any other trigger; {{< img src="images/GDEmotes/Buttons/EditSpecial.png" class="emote">}} is used to set it up.
+- The toggle orb acts like a typical orb, {{< img src="images/gd-emotes/buttons/edit-object.png" class="emote">}} is used to set its colors, while {{< img src="images/gd-emotes/buttons/edit-special.png" class="emote">}} is used to set it up.
+- The toggle block is hidden like any other trigger; {{< img src="images/gd-emotes/buttons/edit-special.png" class="emote">}} is used to set it up.
 
 {{< img src="https://lh3.googleusercontent.com/d/1q9zP6Wm9iuSqC57Zl-ZuQ4dHAc4Bh2C_" >}}
 

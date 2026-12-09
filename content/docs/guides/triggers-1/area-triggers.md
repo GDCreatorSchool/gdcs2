@@ -31,7 +31,7 @@ tags:
 
 Area triggers affect objects depending on how far they are from a center object. This means the further from the center an object is, the less the object will be affected.
 
-There are 5 different area triggers: Move {{< img src="images/GDEmotes/Triggers/AreaMove.png" class="largeemote" >}}, Rotate {{< img src="images/GDEmotes/Triggers/AreaRotate.png" class="largeemote" >}}, Scale {{< img src="images/GDEmotes/Triggers/AreaScale.png" class="largeemote" >}}, Fade {{< img src="images/GDEmotes/Triggers/AreaFade.png" class="largeemote" >}} and Tint {{< img src="images/GDEmotes/Triggers/AreaTint.png" class="largeemote" >}}. All options in area triggers work in units, where 10 units are equal to 1 block. You can find them after the keyframe object on the first page of the triggers tab.
+There are 5 different area triggers: Move {{< img src="images/gd-emotes/triggers/area-move.png" class="largeemote" >}}, Rotate {{< img src="images/gd-emotes/triggers/area-rotate.png" class="largeemote" >}}, Scale {{< img src="images/gd-emotes/triggers/area-scale.png" class="largeemote" >}}, Fade {{< img src="images/gd-emotes/triggers/area-fade.png" class="largeemote" >}} and Tint {{< img src="images/gd-emotes/triggers/area-tint.png" class="largeemote" >}}. All options in area triggers work in units, where 10 units are equal to 1 block. You can find them after the keyframe object on the first page of the triggers tab.
 
 # 1: Overview
 
@@ -149,7 +149,7 @@ Also note that for static objects, if the MoveDist is larger than the Length and
 
 ## Area Stop
 
-The Area Stop trigger {{< img src="images/GDEmotes/Triggers/AreaStop.png" class="largeemote" >}} works exactly the same as the normal {{< img src="images/GDEmotes/Triggers/Stop.png" class="emote" >}} trigger, but it's specific to area triggers and works off of Effect IDs.
+The Area Stop trigger {{< img src="images/gd-emotes/triggers/area-stop.png" class="largeemote" >}} works exactly the same as the normal {{< img src="images/gd-emotes/triggers/stop.png" class="emote" >}} trigger, but it's specific to area triggers and works off of Effect IDs.
 
 ## Area Animate
 

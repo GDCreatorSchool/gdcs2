@@ -157,7 +157,7 @@ You'll likely use plenty of triggers when decorating. As such, it's important to
 
 The final thing you should know how to use are editor settings. Many editor settings can help you to create faster, or enable creating at all.
 
-These settings can be accessed on the main editor screen by pressing the “Esc” button or by clicking the {{< img class="emote" src="images/GDEmotes/Buttons/Pause.png" >}} pause button in the top right corner:
+These settings can be accessed on the main editor screen by pressing the “Esc” button or by clicking the {{< img class="emote" src="images/gd-emotes/buttons/pause.png" >}} pause button in the top right corner:
 
 - **Hide Invisible**: Makes all objects with the “Hide” option enabled invisible.
 - **Preview Mode**: Changes the editor to look more like how everything is displayed normally is. When disabled, all objects are shown regardless of opacity or if they are toggled and all objects are colored based on what color channel they are on instead of the color of the color channel itself.
@@ -165,7 +165,7 @@ These settings can be accessed on the main editor screen by pressing the “Esc�
 - **Preview Particles**: Animates particles from the custom particle system.
 - **Preview Shaders**: Enables shaders to be rendered in the editor.
 
-These settings can be found by clicking the {{< img class="emote" src="images/GDEmotes/Buttons/Settings.png" >}} in the top right of the pause menu of the editor:
+These settings can be found by clicking the {{< img class="emote" src="images/gd-emotes/buttons/settings.png" >}} in the top right of the pause menu of the editor:
 
 - **Enable Link Controls**: Allows you to link objects together, which means they will be selected and deleted together when one object in the link is selected/deleted. Linking objects and combining it with an “Area Parent” object can allow object movement to be linked in Area triggers.
 

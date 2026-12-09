@@ -64,7 +64,7 @@ As the official Rating System guide already covers the technical side of the pro
 
 ## Stage 1: Introduction
 
-Assuming that you’ve already uploaded your level publicly as per the [Sharing Levels](/docs/guides/the-editor/sharing-levels/) guide, your level will be unrated {{< img src="images/GDEmotes/Icons/NA.png" class="emote" >}}. Every level ever made and will be made goes through this stage. It’s the common denominator that ties every single uploaded level, whether it’s a serious project, a collab part, a gift, or a complete joke. This is similar to how businesses do a product launch.
+Assuming that you’ve already uploaded your level publicly as per the [Sharing Levels](/docs/guides/the-editor/sharing-levels/) guide, your level will be unrated {{< img src="images/gd-emotes/icons/na.png" class="emote" >}}. Every level ever made and will be made goes through this stage. It’s the common denominator that ties every single uploaded level, whether it’s a serious project, a collab part, a gift, or a complete joke. This is similar to how businesses do a product launch.
 
 {{< img src="https://lh3.googleusercontent.com/d/1fGeZpIGKaFXHbDLg1_MpVuRlzhDP-zjg" >}}
 
@@ -72,7 +72,7 @@ Assuming that you’ve already uploaded your level publicly as per the [Sharing 
 
 Assuming that you’re new to creating and this uploaded level is your first time, your level will lack exposure and attention from other players. This is a great time to experiment and learn because as an empty canvas, you have no reputation to uphold yet.
 
-Other players will play your level and have the ability to rate the difficulty of that level, converting the NA face to a different difficulty face. This ranges from Easy to Insane difficulty {{< img src="images/GDEmotes/Icons/Easy.png" class="emote" >}} {{< img src="images/GDEmotes/Icons/Insane.png" class="emote" >}}.
+Other players will play your level and have the ability to rate the difficulty of that level, converting the NA face to a different difficulty face. This ranges from Easy to Insane difficulty {{< img src="images/gd-emotes/icons/easy.png" class="emote" >}} {{< img src="images/gd-emotes/icons/insane.png" class="emote" >}}.
 
 {{< img src="https://lh3.googleusercontent.com/d/1DRBLbY8a8fvldwVgJe8o5mp9YwblY_gq" >}}
 
@@ -94,11 +94,11 @@ Not many mods do DM requests, in-game and otherwise. You can do this anytime, bu
 
 This is where your level’s popularity is at its peak. This is usually the stage where Rob would give that coveted notice and make an official rate. Factor in the influence from mods, Rob can provide 5 different ratings:
 
-1. Star Rate (1 {{< img src="images/GDEmotes/Icons/CreatorPoints.png" class="smallemote" >}})
-2. Featured (2 {{< img src="images/GDEmotes/Icons/CreatorPoints.png" class="smallemote" >}})
-3. Epic (3 {{< img src="images/GDEmotes/Icons/CreatorPoints.png" class="smallemote" >}})
-4. Legendary (4 {{< img src="images/GDEmotes/Icons/CreatorPoints.png" class="smallemote" >}})
-5. Mythic (5 {{< img src="images/GDEmotes/Icons/CreatorPoints.png" class="smallemote" >}})
+1. Star Rate (1 {{< img src="images/gd-emotes/icons/creator-points.png" class="smallemote" >}})
+2. Featured (2 {{< img src="images/gd-emotes/icons/creator-points.png" class="smallemote" >}})
+3. Epic (3 {{< img src="images/gd-emotes/icons/creator-points.png" class="smallemote" >}})
+4. Legendary (4 {{< img src="images/gd-emotes/icons/creator-points.png" class="smallemote" >}})
+5. Mythic (5 {{< img src="images/gd-emotes/icons/creator-points.png" class="smallemote" >}})
 
 ## Popularity =/= Rate
 

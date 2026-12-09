@@ -43,7 +43,7 @@ seo:
 # 1: Item Edit
 
 
-The **Item Edit** {{< img src="images/GDEmotes/Triggers/ItemEdit.png" class="largeemote" >}} trigger lets you make simple equations using the values stored in Item IDs.
+The **Item Edit** {{< img src="images/gd-emotes/triggers/item-edit.png" class="largeemote" >}} trigger lets you make simple equations using the values stored in Item IDs.
 
 
 To start, you need at least one existing Item ID. Ideally, these IDs should already be modified by a Pickup trigger so its value is not zero.
@@ -120,7 +120,7 @@ Be careful when taking the floor or ceiling of negative numbers, as they may not
 {{< youtube SG0LNJ_Omvw >}}
 
 
-**Item Edit** {{< img src="images/GDEmotes/Triggers/ItemEdit.png" class="largeemote" >}}  also allows you to do complex algorithms like the Fibonacci Sequence and Recursion.
+**Item Edit** {{< img src="images/gd-emotes/triggers/item-edit.png" class="largeemote" >}}  also allows you to do complex algorithms like the Fibonacci Sequence and Recursion.
 
 
 {{< youtube rupPPGXXYos >}}
@@ -132,7 +132,7 @@ Be careful when taking the floor or ceiling of negative numbers, as they may not
 # 2: Item Compare (Item Comp)
 
 
-The **Item Comp** {{< img src="images/GDEmotes/Triggers/ItemComp.png" class="largeemote" >}} trigger compares the values of two Item IDs and activates group IDs depending on the outcome.
+The **Item Comp** {{< img src="images/gd-emotes/triggers/item-comp.png" class="largeemote" >}} trigger compares the values of two Item IDs and activates group IDs depending on the outcome.
 
 
 {{< callout context="caution" title="Note:" icon="outline/alert-triangle">}}
@@ -144,7 +144,7 @@ The **Item Comp** {{< img src="images/GDEmotes/Triggers/ItemComp.png" class="lar
 {{< /callout >}}
 
 
-The options in this trigger are very similar to {{< img src="images/GDEmotes/Triggers/ItemEdit.png" class="largeemote" >}} **Item Edit;** the values from two Item IDs are used in an equation and the outcome is saved in another Item ID.
+The options in this trigger are very similar to {{< img src="images/gd-emotes/triggers/item-edit.png" class="largeemote" >}} **Item Edit;** the values from two Item IDs are used in an equation and the outcome is saved in another Item ID.
 
 
 * **TrueID** - the ID that activates if the comparison is true.
@@ -172,7 +172,7 @@ The modification options and ID types are the same as well, but the differences 
 # 3: Persistent Item (Item Pers)
 
 
-The **Item Pers** {{< img src="images/GDEmotes/Triggers/ItemPers.png" class="largeemote" >}} trigger lets Item ID values remain the same after the player dies. This basically acts as a replacement for the Attempt-Based Data guides from 2.1.
+The **Item Pers** {{< img src="images/gd-emotes/triggers/item-pers.png" class="largeemote" >}} trigger lets Item ID values remain the same after the player dies. This basically acts as a replacement for the Attempt-Based Data guides from 2.1.
 
 
 {{< img src="https://lh3.googleusercontent.com/d/1gL9eh-cBKJwAK6FRibY0EWYj0holzW6K" >}}

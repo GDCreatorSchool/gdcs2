@@ -36,6 +36,6 @@ Blending adds colors together, while P1 and P2 colors are the player colors.
 
 {{< youtube RwjVf8HNGw0 >}}
 
-The {{< img src="images/GDEmotes/Buttons/+2.png" class="emote">}} lets you target special color channels, like the background.
+The {{< img src="images/gd-emotes/buttons/plus-2.png" class="emote">}} lets you target special color channels, like the background.
 
 {{< youtube WjK-kQcy0N0 >}}

@@ -8,15 +8,12 @@ date: 2024-07-06T00:00:00.000Z
 contributors:
   - komatic5
   - chuckolate
-description: This guide explains what makes a good guide and how to write one.
-  It covers the full writing process, from planning and structuring content to
-  refining it with feedback and examples.
+description: This guide explains what makes a good guide and how to write one. It covers the full writing process, from planning and structuring content to refining it with feedback and examples.
 tags:
   - Contributing
 seo:
   title: How to Write Better Geometry Dash Guides
-  description: Learn what makes a good guide and how to plan, structure, refine,
-    and support Geometry Dash Creator School content.
+  description: Learn what makes a good guide and how to plan, structure, refine, and support Geometry Dash Creator School content.
   canonical: ""
   noindex: false
 ---

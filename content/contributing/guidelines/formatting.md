@@ -63,7 +63,7 @@ It's the title that shows on the website.
 {{< img src="https://lh3.googleusercontent.com/d/1Pu9IgFnAXArdpWmMhPWlzNgdUP1L7InU" >}}
 {{< /img-grid >}}
 
-If you want to display a guide emote alongside the title, you should go to the location `assets/images/GDEmotes/CustomGuideIcons` of the repository, and save the emote in a corresponding folder. The name of the file should be the `title` set on the frontmatter, written in [kebab-case](https://www.theserverside.com/definition/Kebab-case). For instance, the emote of the Using Gamemodes guide is stored in `assets/images/GDEmotes/CustomGuideIcons/BasicGameplay/using-gamemodes.png`
+If you want to display a guide emote alongside the title, you should go to the location `assets/images/gd-emotes/custom-guide-icons` of the repository, and save the emote in a corresponding folder. The name of the file should be the `title` set on the frontmatter, written in [kebab-case](https://www.theserverside.com/definition/Kebab-case). For instance, the emote of the Using Gamemodes guide is stored in `assets/images/gd-emotes/custom-guide-icons/basic-gameplay/using-gamemodes.png`
 
 ## Weight
 The `weight` of the page determines its order: lower weight means a page shows up first. For example, Data Storage has a weight of 6140, Making Optimized Setups has a weight of 6150, and Control Schemes has a weight of 6160.
@@ -317,11 +317,11 @@ The images will render as follows.
 
 ## Emojis
 
-Some guides make use of certain emojis, such as {{< img src="images/GDEmotes/Triggers/Move.png" class="emote" >}} triggers and {{< img src="images/GDEmotes/Buttons/EditSpecial.png" class="emote" >}} editor buttons.
+Some guides make use of certain emojis, such as {{< img src="images/gd-emotes/triggers/move.png" class="emote" >}} triggers and {{< img src="images/gd-emotes/buttons/edit-special.png" class="emote" >}} editor buttons.
 
-You can find a list of all emojis [here](https://github.com/GDCreatorSchool/gdcs2/tree/main/assets/images/GDEmotes). If you need to add more emojis, this is also where you add them.
+You can find a list of all emojis [here](https://github.com/GDCreatorSchool/gdcs2/tree/main/assets/images/gd-emotes). If you need to add more emojis, this is also where you add them.
 
-When inserting an emoji, use the `{{</* img */>}}` shortcode. For instance, `{{</* img src="images/GDEmotes/Icons/Clock.png" class="emote" */>}}` displays as the {{< img src="images/GDEmotes/Icons/Clock.png" class="emote" >}} emoji. Use the `class="emote"` part to ensure emotes show as the right size.
+When inserting an emoji, use the `{{</* img */>}}` shortcode. For instance, `{{</* img src="images/gd-emotes/icons/clock.png" class="emote" */>}}` displays as the {{< img src="images/gd-emotes/icons/clock.png" class="emote" >}} emoji. Use the `class="emote"` part to ensure emotes show as the right size.
 
 You can find multiple examples of emojis in the [github page](https://github.com/GDCreatorSchool/gdcs2/blob/main/content/docs/guides/the-editor/placing-objects.md) for this example.
 
@@ -343,9 +343,9 @@ To display audio files on the website, you can use the `{{</* audio */>}}` short
 - `src`, which corresponds to the audio file's path, located in the `assets` folder of the repository.
 - `title`, which will display the title of the audio on top of the audio player.
 
-For instance, the shortcode `{{</* audio src=/audio/sync-rhythm/1-Unsyncopated.mp3 title="Unsyncopated" */>}}` will display the following output:
+For instance, the shortcode `{{</* audio src=/audio/sync-rhythm/1-unsyncopated.mp3 title="Unsyncopated" */>}}` will display the following output:
 
-{{< audio src=/audio/sync-rhythm/1-Unsyncopated.mp3 title="Unsyncopated" >}}
+{{< audio src=/audio/sync-rhythm/1-unsyncopated.mp3 title="Unsyncopated" >}}
 
 You can check audio shortcodes being used in the [Note Representation](/docs/guides/gameplay-2/note-representation) guide.
 

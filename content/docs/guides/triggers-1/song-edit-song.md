@@ -30,9 +30,9 @@ math: true
 
 # 1: Song Trigger
 
-Go to the Triggers tab and place down the {{< img src="images/GDEmotes/Triggers/Song.png" class="emote">}} Song trigger. It lets you add new songs to your level.
+Go to the Triggers tab and place down the {{< img src="images/gd-emotes/triggers/song.png" class="emote">}} Song trigger. It lets you add new songs to your level.
 
-When selected, click on {{< img src="images/GDEmotes/Buttons/EditObject.png" class="emote">}} Edit Object to edit its properties.
+When selected, click on {{< img src="images/gd-emotes/buttons/edit-object.png" class="emote">}} Edit Object to edit its properties.
 
 {{< img src="https://lh3.googleusercontent.com/d/1V25V4i6rwdvcLNy1VHRv_bLXSMDye5qw" >}}
 
@@ -70,7 +70,7 @@ The Edit Song trigger lets you change the properties of an existing song in your
 
 {{< img src="https://lh3.googleusercontent.com/d/18M2hA-9xp364GHca2HjePeR_g5z-HfWt" >}}
 
-When selected, click on the {{< img src="images/GDEmotes/Buttons/EditObject.png" class="emote">}} Edit Object button.
+When selected, click on the {{< img src="images/gd-emotes/buttons/edit-object.png" class="emote">}} Edit Object button.
 
 {{< img src="https://lh3.googleusercontent.com/d/16p-ousfm1QQTL21n0VVf_hCbxv8otDrl" >}}
 

@@ -42,11 +42,11 @@ With update 2.209, a lot of changes were made to the editor. This guide on its c
 
 ** **
 
-The **Edit Tab** is only one way to modify objects. You can also change their other properties, like their layering and color. These are found in the {{< img src="images/GDEmotes/Buttons/EditObject.png" class="emote" >}} Edit Object, {{< img src="images/GDEmotes/Buttons/EditGroup.png" class="emote" >}} Edit Group, and {{< img src="images/GDEmotes/Buttons/EditSpecial.png" class="emote" >}} Edit Special tabs.
+The **Edit Tab** is only one way to modify objects. You can also change their other properties, like their layering and color. These are found in the {{< img src="images/gd-emotes/buttons/edit-object.png" class="emote" >}} Edit Object, {{< img src="images/gd-emotes/buttons/edit-group.png" class="emote" >}} Edit Group, and {{< img src="images/gd-emotes/buttons/edit-special.png" class="emote" >}} Edit Special tabs.
 
 # 1: Edit Object
 
-{{< img src="images/GDEmotes/Buttons/EditObject.png" class="emote" >}} The **Edit Object** button lets you change an object's color.
+{{< img src="images/gd-emotes/buttons/edit-object.png" class="emote" >}} The **Edit Object** button lets you change an object's color.
 
 To change an object's color, click on one of the buttons. Each button corresponds to a **color channel**, which is a preset color you can use in your level. If you change the color of a channel, *all objects with that channel will change color*.
 {{< youtube H1qWm5d2xCc >}}
@@ -56,7 +56,7 @@ To change an object's color, click on one of the buttons. Each button correspond
 - Use the **Next Free** button to select the next unused (custom) color channel.
 - Use the **HSV** button to adjust an object's colors relative to its color channel. This is explained in detail in [this guide](/docs/guides/the-editor/choosing-colors/#1-color-channels).
 
-Use the {{< img src="images/GDEmotes/Buttons/RGB.png" class="emote">}} RGB button to adjust a color channel in real-time. Clicking the {{< img src="images/GDEmotes/Buttons/RGB.png" class="emote">}} button a second time adjusts an object's HSV as well in real-time.
+Use the {{< img src="images/gd-emotes/buttons/rgb.png" class="emote">}} RGB button to adjust a color channel in real-time. Clicking the {{< img src="images/gd-emotes/buttons/rgb.png" class="emote">}} button a second time adjusts an object's HSV as well in real-time.
 
 [This guide](/docs/guides/the-editor/choosing-colors/#1-color-channels) explains how color channels work in more detail.
 
@@ -74,28 +74,28 @@ Use the {{< img src="images/GDEmotes/Buttons/RGB.png" class="emote">}} RGB butto
 
 # 2: Edit Group
 
-{{< img src="images/GDEmotes/Buttons/EditGroup.png" class="emote" >}} Despite the name of this button, it's used for far more than just [adding groups to objects](/docs/guides/triggers-1/groups/). You also use it to change the **Z Layer and Z Order** of objects, customize parts of their behavior through the **Extra Tabs**, change their [editor layer](/docs/guides/the-editor/organizing-objects/#changing-editor-layers), and change how they interact with gameplay, decoration, and the music.
+{{< img src="images/gd-emotes/buttons/edit-group.png" class="emote" >}} Despite the name of this button, it's used for far more than just [adding groups to objects](/docs/guides/triggers-1/groups/). You also use it to change the **Z Layer and Z Order** of objects, customize parts of their behavior through the **Extra Tabs**, change their [editor layer](/docs/guides/the-editor/organizing-objects/#changing-editor-layers), and change how they interact with gameplay, decoration, and the music.
 
 ## Editor Layers
 
 **Editor layers** are separate "layers" of a level that you can sort objects into so that you only affect the objects in those layers. Editor layers help you organize parts of your level, as they allow you to separate details that you can organize and edit individually.
 
-At the top of {{< img src="images/GDEmotes/Buttons/EditGroup.png" class="emote">}} Edit Group, there are two options for "Editor L" and "Editor L2". Here, you can assign two different editor layers for an object to be in.
+At the top of {{< img src="images/gd-emotes/buttons/edit-group.png" class="emote">}} Edit Group, there are two options for "Editor L" and "Editor L2". Here, you can assign two different editor layers for an object to be in.
 
 {{< youtube 7lUnQSdz1to >}}
 
 0 is the default layer for Editor L2 and will be ignored as a value, meaning if Editor L is set to 5 and Editor L2 is at 0, the object will only appear on Editor Layer 5. If you want the object to be on Editor Layer 0, you must keep Editor L at 0.
 
-If an object has more than two layers on it and you press {{< img src="images/GDEmotes/Buttons/GoToLayer.png" class="emote">}} "Go To Layer," the layers will cycle between the two, starting with the value in Editor L2.
+If an object has more than two layers on it and you press {{< img src="images/gd-emotes/buttons/go-to-layer.png" class="emote">}} "Go To Layer," the layers will cycle between the two, starting with the value in Editor L2.
 
-Pressing the {{< img src="images/GDEmotes/Buttons/+2.png" class="emote">}} blue plus next to the labels will assign the object to the next unused layer.
+Pressing the {{< img src="images/gd-emotes/buttons/plus-2.png" class="emote">}} blue plus next to the labels will assign the object to the next unused layer.
 
 ## Groups
 
 Groups are a fundamental system that allows triggers to target certain objects. These are explained in depth in the [Using IDs](/docs/guides/the-editor/using-ids/) and [Groups](/docs/guides/triggers-1/groups/) guides. For now, we will only cover how to manage groups.
 
 Here’s how to manage groups:
-- In the middle of the {{< img src="images/GDEmotes/Buttons/EditGroup.png" class="emote" >}} menu, there is a counter labeled "Add Group ID".
+- In the middle of the {{< img src="images/gd-emotes/buttons/edit-group.png" class="emote" >}} menu, there is a counter labeled "Add Group ID".
 - You can type in or select an ID, then click **Add** to add the object to the group. Alternatively, click **P** to make the object a [Parent Group](/docs/guides/triggers-1/groups/#3-parent-ids).
 - If you want a brand new group that hasn’t been used before, click **Next Free** and then click Add.
 - To delete a group, click its number in the Group Box. To remove an object from its Parent Group, click its number once.
@@ -108,7 +108,7 @@ You can add *up to 10 groups* to one object. The Group Box will display *up to 2
 
 **Z Layer** and **Z Order** change how objects render on top of each other.
 
-If you wish to change an object’s Z layer, select an object, and go to {{< img src="images/GDEmotes/Buttons/EditGroup.png" class="emote" >}}. At the bottom you’ll see a section called "Z Layer". Click on any of the buttons to set an object’s Z layer.
+If you wish to change an object’s Z layer, select an object, and go to {{< img src="images/gd-emotes/buttons/edit-group.png" class="emote" >}}. At the bottom you’ll see a section called "Z Layer". Click on any of the buttons to set an object’s Z layer.
 
 T Layers (T1, T2, etc) render above the player’s icon. B Layers render below T Layers and the player’s icons.
 
@@ -142,18 +142,18 @@ The Edit Group menu also has extra tabs that allows you to edit different object
 
 # 3: Edit Special
 
-Some objects have special properties, which are edited in the {{< img src="images/GDEmotes/Buttons/EditSpecial.png" class="emote" >}} **Edit Special** tab. This section will give a brief overview of these object types.
-- **Gameplay Objects**: Clicking {{< img src="images/GDEmotes/Buttons/EditSpecial.png" class="emote" >}} on gameplay objects like orbs or portals allows you to *select whether the object can be multi-activated*.
-- **Teleport Objects**: Clicking {{< img src="images/GDEmotes/Buttons/EditSpecial.png" class="emote" >}} on teleport portals or teleport triggers *opens a menu with options for how the player behaves when teleporting*.
-- **Animated Objects**: Clicking {{< img src="images/GDEmotes/Buttons/EditSpecial.png" class="emote" >}} on rotating objects, such as saws, allows you to *change the rotation speed*. Clicking **Edit Special** on animated objects gives you *more options for editing these animations*, which are discussed in the [Animated Objects](/docs/guides/deco-1/animated-objects/) guide.
-- **Particle Editor**: Clicking {{< img src="images/GDEmotes/Buttons/EditSpecial.png" class="emote" >}} on the particle object *opens the [particle editor](/docs/guides/deco-1/particle-system/) menu*.
+Some objects have special properties, which are edited in the {{< img src="images/gd-emotes/buttons/edit-special.png" class="emote" >}} **Edit Special** tab. This section will give a brief overview of these object types.
+- **Gameplay Objects**: Clicking {{< img src="images/gd-emotes/buttons/edit-special.png" class="emote" >}} on gameplay objects like orbs or portals allows you to *select whether the object can be multi-activated*.
+- **Teleport Objects**: Clicking {{< img src="images/gd-emotes/buttons/edit-special.png" class="emote" >}} on teleport portals or teleport triggers *opens a menu with options for how the player behaves when teleporting*.
+- **Animated Objects**: Clicking {{< img src="images/gd-emotes/buttons/edit-special.png" class="emote" >}} on rotating objects, such as saws, allows you to *change the rotation speed*. Clicking **Edit Special** on animated objects gives you *more options for editing these animations*, which are discussed in the [Animated Objects](/docs/guides/deco-1/animated-objects/) guide.
+- **Particle Editor**: Clicking {{< img src="images/gd-emotes/buttons/edit-special.png" class="emote" >}} on the particle object *opens the [particle editor](/docs/guides/deco-1/particle-system/) menu*.
 
-Note that if you have multiple objects selected, {{< img src="images/GDEmotes/Buttons/EditSpecial.png" class="emote" >}} may still be highlighted; this is a bug, and you will not be able to edit those objects.
+Note that if you have multiple objects selected, {{< img src="images/gd-emotes/buttons/edit-special.png" class="emote" >}} may still be highlighted; this is a bug, and you will not be able to edit those objects.
 
 # 4: Copying & Pasting Values
 
-{{< img src="images/GDEmotes/Buttons/CopyValues.png" class="emote">}} To copy an object’s properties, such as Z Layer and color, press the **Copy Values** button.
-{{< img src="images/GDEmotes/Buttons/PasteState.png" class="emote" >}} To paste Z layer to another object, press the **Paste State** button. This button will also paste groups from one object to another unless "Disable Paste State Groups" is enabled in [editor settings](/docs/guides/the-editor/editor-settings/#extra-settings).
-{{< img src="images/GDEmotes/Buttons/PasteColor.png" class="emote">}} You can use **Paste Color** to paste an object’s colors to another object.
+{{< img src="images/gd-emotes/buttons/copy-values.png" class="emote">}} To copy an object’s properties, such as Z Layer and color, press the **Copy Values** button.
+{{< img src="images/gd-emotes/buttons/paste-state.png" class="emote" >}} To paste Z layer to another object, press the **Paste State** button. This button will also paste groups from one object to another unless "Disable Paste State Groups" is enabled in [editor settings](/docs/guides/the-editor/editor-settings/#extra-settings).
+{{< img src="images/gd-emotes/buttons/paste-color.png" class="emote">}} You can use **Paste Color** to paste an object’s colors to another object.
 
 {{<youtube fGDM86UWd6A >}}
