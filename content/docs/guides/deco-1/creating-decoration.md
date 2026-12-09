@@ -21,6 +21,7 @@ seo:
   noindex: false
 aliases:
   - Creating Decoration
+  - creating-decoration
 ---
 
 {{< callout context="note" title="TLDR – What this guide covers" icon="outline/info-circle" >}}

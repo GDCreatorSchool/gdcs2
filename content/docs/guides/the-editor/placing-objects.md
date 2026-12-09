@@ -19,6 +19,7 @@ seo:
   noindex: false
 aliases:
   - Placing Objects
+  - placing-objects
 ---
 
 {{< callout context="caution" title="Some emojis are outdated or missing" icon="alert-triangle" >}}
