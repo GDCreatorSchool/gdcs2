@@ -19,16 +19,16 @@ contributors:
   - komatic5
   - theibra
 ---
+
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
 
 - Spawn remapping has various properties: Abstraction, Priority, Inheritance, Recursion and Exclusivity.
 - These properties heavily affect how spawn remapping must be handled in order to best utilize it.
 - You can also use these properties to bypass certain game limitations or create helpful systems.
 
-
 {{< /callout >}}
 
-- - -
+---
 
 # 1: Spawn Remap Properties
 
@@ -60,11 +60,11 @@ You can remap the OriginalID and NewID in a spawn remap because of Remap Inherit
 
 For example, a spawn trigger that remaps ID $A$ to $B$ and ID $C$ to $D$, and activates a spawn trigger which remaps $A$ to $C$, is the equivalent of remapping $B$ to $D$.
 
-## Non-Exclusivity across triggers
+## Non-Exclusivity Across Triggers
 
 Spawn triggers create new “instances” of the triggers they activate, which work independently from the original. Think of this like copying a file before opening it; the original is left unchanged. This means that spawn remaps create new independent instances of trigger setups that don’t have control over others.
 
-However, since Stop triggers and Edit Advanced Follow cannot be remapped when stopping/editing GroupIDs, these triggers will affect *all* remapped instances regardless of if they’re part of an instance or not. In this example, when either ItemIDs 11 or 13 reach the count trigger’s condition, the stop trigger will stop both advanced follow triggers.
+However, since Stop triggers and Edit Advanced Follow cannot be remapped when stopping/editing GroupIDs, these triggers will affect _all_ remapped instances regardless of if they’re part of an instance or not. In this example, when either ItemIDs 11 or 13 reach the count trigger’s condition, the stop trigger will stop both advanced follow triggers.
 
 {{< img src="https://lh3.googleusercontent.com/d/1LJRo4PzIbnqBSo-hOgozW8b9HIC-pqdu" >}}
 
@@ -72,7 +72,7 @@ However, since Stop triggers and Edit Advanced Follow cannot be remapped when st
 
 Make sure for each new spawn trigger you also remap the ControlIDs used. Also note that ControlIDs can go up to $2^{31}$ and aren’t limited by the 9999 ID limit.
 
-## Exclusivity within Recursion
+## Exclusivity Within Recursion
 
 Remap Recursion has another property which can lead to very undesirable outcomes. When remapping ID $A$ to $B$ with a spawn trigger, and using this trigger to activate another spawn trigger that remaps $A$ to $C$, the game tries to create two different instances of the remap. Both remaps cannot be executed at the same time or the game will crash.
 
@@ -105,11 +105,11 @@ With this setup you’ll also have to remap the ItemID used (3 in this case) alo
 
 # 3: Useful Systems
 
-## Triggers with ID limits
+## Triggers With ID Limits
 
 Spawn remaps can bypass the 9999 ID limit on triggers, more specifically for triggers that use itemIDs or controlIDs. This lets you use Item Comp triggers, for example, on negative itemIDs or 10000+ itemIDs.
 
-## Storing values
+## Storing Values
 
 You can save a remap value for later use. This is thanks to Recursion, which lets you trap the remap value inside a loop, and release it when necessary.
 
@@ -161,5 +161,5 @@ Spawn remaps can also be used to make Dynamic Groups. This is a setup made by @k
 
 # Additional Information
 
-- [HDanke's GD Editor Docs - Spawn Remapping](<https://uhdanke.github.io/gd_docs/triggers/spawn/spawn_remapping>)
-- [HDanke's GD Editor Docs - Spawn Trigger bugs](<https://uhdanke.github.io/gd_docs/triggers/spawn/spawn_remapping>)
+- [HDanke's GD Editor Docs - Spawn Remapping](https://uhdanke.github.io/gd_docs/triggers/spawn/spawn_remapping)
+- [HDanke's GD Editor Docs - Spawn Trigger bugs](https://uhdanke.github.io/gd_docs/triggers/spawn/spawn_remapping)

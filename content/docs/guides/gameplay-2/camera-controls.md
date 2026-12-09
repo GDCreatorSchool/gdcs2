@@ -28,30 +28,30 @@ seo:
 - There are multiple ways to control the camera that could be considered to use, such as offsetting it or making a static camera follow a specific part of the level.
 - You can make a part feel massive by zooming out, or make the player feel confined by zooming in.
 - Other techniques like padding, easing or damping are also usable for cameras, depending on the vibe of your level.
-{{< /callout >}}
+  {{< /callout >}}
 
-** **
+---
 
-# 1: Supporting aspects
+# 1: Supporting Aspects
 
 ## Framing and Supporting
 
 The player's view is one of the most important parts of controlling the camera. It is key to ensure sight-readability, as including everything the player needs to react to at any given moment is essential for a good level experience. The camera has a big impact on creating a fair playthrough, so there are several techniques to ensure this.
 
-The first one is the **lookahead**. Lookahead is a __technique that focuses on upcoming motion or intent__, where the camera is positioned onwards to the player’s direction. This makes the players see the upcoming structures and enables them to react more easily.
+The first one is the **lookahead**. Lookahead is a **technique that focuses on upcoming motion or intent**, where the camera is positioned onwards to the player’s direction. This makes the players see the upcoming structures and enables them to react more easily.
 
-Another technique to focus on an aspect is **framing**: what kind of things you __bring and draw attention from__.
-In all creative projects, whether it is paintings, games, or Geometry Dash levels, there are different aspects that vary in visual importance. This is usually due to their size or the context around the piece. As described in the Game Maker’s Toolkit video How to Make a Good 2D Camera, it can be a good idea to draw attention to both the player and the key aspect we want to frame. For this we will use a **sphere of influence**. In this case, a sphere of influence is __a specific area, which upon entering makes the camera lock onto an object__. This can be a structure, key item, or aesthetic element.
+Another technique to focus on an aspect is **framing**: what kind of things you **bring and draw attention from**.
+In all creative projects, whether it is paintings, games, or Geometry Dash levels, there are different aspects that vary in visual importance. This is usually due to their size or the context around the piece. As described in the Game Maker’s Toolkit video How to Make a Good 2D Camera, it can be a good idea to draw attention to both the player and the key aspect we want to frame. For this we will use a **sphere of influence**. In this case, a sphere of influence is **a specific area, which upon entering makes the camera lock onto an object**. This can be a structure, key item, or aesthetic element.
 
 {{< youtube TdWFzpgnljs >}}
 
-Another method shown in the mentioned video is **temporary framing**. This consists of __showing a scene that is important to the story, context...__ For this, it is less important to show the player when framing, since it is temporary. This lets the camera go back to showing the player whenever decided upon convenience.
+Another method shown in the mentioned video is **temporary framing**. This consists of **showing a scene that is important to the story, context...** For this, it is less important to show the player when framing, since it is temporary. This lets the camera go back to showing the player whenever decided upon convenience.
 
-## Potential dangers
+## Potential Dangers
 
 Playing around with the camera settings can be a lot of fun, but it is very crucial to be careful when using them. In Geometry Dash there are multiple ways to utilize the camera triggers to influence the experience while playing, either making it better or worse. The simplest way to avoid making your levels worse is ensuring that your camera isn't distracting the player from the gameplay, but rather supporting it. Distraction can happen due to many different things, such as noticeably fast and frequent movement or rotation of your camera. Of course, this does not mean you should avoid these aspects entirely, but rather try to not overuse them. Everything has a balance; not too little or not too much, and cameras are one of them. Even more, these can help match the intensity of the scene and can be great for representation, but you should always prioritize the fairness and sight-readability of your gameplay over its visual representation. Playtesters are normally a good and reliable way to check if your camera work is too distracting. For this, simply watch how they first react to your level and where they tend to fail the most. This can tell you whether the camera work improves or worsens the level.
 
-## Compromise of gameplay and deco
+## Compromise of Gameplay and Deco
 
 As described above, camera settings contribute to the overall atmosphere and intensity of your projects, but this comes with a compromise. The camera changes need to be apparent enough to contribute to the visuals, but not too apparent to distract you from the gameplay. However this highly varies depending on each project and how important gameplay and visuals are for each work. For instance, the camera work in an animation is usually centered around the transitions and visual movements as there is not any gameplay. However, the role it takes on an effect layout will most likely be supporting gameplay and helping with song representation. Furthermore, it is impossible to reach a perfect state of balance as each experience is subject to the individual.
 
@@ -94,10 +94,10 @@ By using keyframes you can customize the velocity and easing of each item, givin
 
 A key feature a lot of creators take advantage of when using keyframes is the curve mode. As the name suggests, it creates a curve between two of these triggers based on the position of the previous ones, unlike the straight path you get without the mode. A great example to use the curve mode for is when making cutscenes, as the direction changes become way smoother without sudden rotations.
 
-## Easing, padding and damping
+## Easing, Padding and Damping
 
 The last camera control worth pointing out is the standard GD camera system. With 2.2, it received different updates such as damping and a general better control of the camera, which reduced the need to create a custom camera. **Damping** essentially creates an easing in between the camera’s center and the player’s position, which can be changed and customized to regulate the smoothness of the camera’s movement and variates how much the player can get ahead of it. This is useful because small player movements can lead to a stutter-like camera effect, which can disorient and destroy the level’s immersion.
 
-To better understand how the second factor added in 2.2 works, we need to first understand what deadzones are. As shown in the video *How to Make a Good 2D Camera*, **deadzones** are a term used for a specific area where the camera doesn’t follow the player constantly. The camera’s center is pulled toward a specific target, similar to the static trigger, shifting the focus onto a locked target, often being the center of a room, rather than the actions made by the player. Stepping out of that box makes the camera ease back into following the player directly. This is a primary tool in directing the player’s attention towards what the creator desires.
+To better understand how the second factor added in 2.2 works, we need to first understand what deadzones are. As shown in the video _How to Make a Good 2D Camera_, **deadzones** are a term used for a specific area where the camera doesn’t follow the player constantly. The camera’s center is pulled toward a specific target, similar to the static trigger, shifting the focus onto a locked target, often being the center of a room, rather than the actions made by the player. Stepping out of that box makes the camera ease back into following the player directly. This is a primary tool in directing the player’s attention towards what the creator desires.
 
 With that in mind, the last aspect worth talking about is **padding**. It is similar to the deadzone aspect, but in a more active way. It does this by preventing constant and abrupt movement only letting the camera move when the player gets into a configurable proximity within the camera borders. Using padding helps remove visual jitter and make the camera feel reactive and not entirely bound to what the player does.

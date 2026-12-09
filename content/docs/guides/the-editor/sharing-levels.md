@@ -20,16 +20,17 @@ seo:
   canonical: ""
   noindex: false
 ---
+
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
 
-* When you’re on the main level page, you can use the rightmost button to upload your level.
-* The level name and description can be set on this main page. Once you complete this, you must verify your level and all its coins.
-* You can set your level so everyone can view it, or only people with the level ID. You can also request a difficulty for the level.
-* Levels that were copied from other levels have a C tag, (Copy Tag) while high-object levels have a red Plus tag. (High Objects Tab)
+- When you’re on the main level page, you can use the rightmost button to upload your level.
+- The level name and description can be set on this main page. Once you complete this, you must verify your level and all its coins.
+- You can set your level so everyone can view it, or only people with the level ID. You can also request a difficulty for the level.
+- Levels that were copied from other levels have a C tag, (Copy Tag) while high-object levels have a red Plus tag. (High Objects Tab)
 
 {{< /callout >}}
 
-- - -
+---
 
 # 1: The Main Page
 
@@ -74,7 +75,7 @@ If you choose to upload your level as “Unlisted”, you’ll only allow your G
 
 If you successfully upload your level, you will receive the official level ID that you can use to find it in the search bar (before that, the ID would show “NA”). Public levels will also be accessible through https://gdbrowser.com, while unlisted levels are not.
 
-# 4: Copied Level and Red Plus stickers
+# 4: Copied Level and Red Plus Stickers
 
 You might have noticed that some levels have the {{< img src="images/gd-emotes/icons/copied-level.png" class="emote">}} Copied Level and {{< img src="images/gd-emotes/icons/red-plus.png" class="emote">}} Red Plus sticker placed on the right of the level name.
 You might have noticed that some levels have the {{< img src="images/gd-emotes/icons/copied-level.png" class="emote">}} and {{< img src="images/gd-emotes/icons/red-plus.png" class="emote">}} sticker placed on the right of the level name.
@@ -122,12 +123,12 @@ If you create a new level with a name that already exists in your list of levels
 
 Here’s another wacky thing about descriptions: you can add color to the text by putting them in between the symbols `<c>` and `</c>`. Depending on the color you want, the `<c>` string can be replaced with the following symbols:
 
-* `<cr>` for <span style="color: #FF0000"> Red (#FF0000) </span>
-* `<cb>` for <span style="color: #0000FF">Blue (#0000FF) </span>
-* `<cg>` for <span style="color: #00FF00">Green (#00FF00)</span>
-* `<cj>` for <span style="color: #00FFFF">Cyan (#00FFFF)</span>
-* `<co>` for <span style="color: #FF7F00">Orange (#FF7F00)</span>
-* `<cp>` for <span style="color: #CC8899">Purple (#CC8899)</span>
+- `<cr>` for <span style="color: #FF0000"> Red (#FF0000) </span>
+- `<cb>` for <span style="color: #0000FF">Blue (#0000FF) </span>
+- `<cg>` for <span style="color: #00FF00">Green (#00FF00)</span>
+- `<cj>` for <span style="color: #00FFFF">Cyan (#00FFFF)</span>
+- `<co>` for <span style="color: #FF7F00">Orange (#FF7F00)</span>
+- `<cp>` for <span style="color: #CC8899">Purple (#CC8899)</span>
 
 {{< img src="https://lh3.googleusercontent.com/d/1RsYDyh7MMiL8N_0XrafLP-8Dmoy_Y_9o" >}}
 

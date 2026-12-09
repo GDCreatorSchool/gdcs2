@@ -18,18 +18,20 @@ seo:
   canonical: ""
   noindex: false
 ---
+
 {{< callout context="caution" title="Incomplete guide" icon="outline/info-circle" >}}
 
 This guide is missing the following:
+
 - Examples
 
 {{< /callout >}}
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
 
-* While Geometry Dash only offers so many usable keys, you can add more actions to your level using various trigger setups.
-* Control schemes should be intuitive to the player, making sure they are easy to learn.
-{{< /callout >}}
+- While Geometry Dash only offers so many usable keys, you can add more actions to your level using various trigger setups.
+- Control schemes should be intuitive to the player, making sure they are easy to learn.
+  {{< /callout >}}
 
 {{< callout context="tip" title="Note" icon="outline/circle-plus" >}}
 
@@ -37,7 +39,7 @@ This guide contains interactive images; you can click or hover over elements to 
 
 {{< /callout >}}
 
-- - -
+---
 
 # 1: Inputs
 
@@ -73,7 +75,7 @@ Choosing between these triggers mostly comes down to the gamemode in use. Touch 
 
 Toggle Orbs/blocks can only detect jumps, but allow for a simpler way to toggle actions.
 
-For example, if there is a “chest opening” action, you can place a toggle block near the  chest, and the action will trigger when the player jumps within the block.
+For example, if there is a “chest opening” action, you can place a toggle block near the chest, and the action will trigger when the player jumps within the block.
 
 ## Collision
 
@@ -83,19 +85,17 @@ A common usecase for collision is making mutually exclusive actions; the player 
 
 {{< callout context="note" title="Note" icon="outline/clipboard-text" >}}
 
-
 It's also possible to detect collisions with the player and objects like portals or pads using the Event Trigger, although doing this has no visible benefits over Collision Blocks.
-
 
 {{< /callout >}}
 
 # 3: Custom Player
 
-If normal player controls don’t fit your needs (e.g. top-down gameplay), you can create  your own playable character.
+If normal player controls don’t fit your needs (e.g. top-down gameplay), you can create your own playable character.
 
 We will break this down into individual movements, which can be created using one of 2 setups:
 
-## A. Spawn loop
+## A. Spawn Loop
 
 1. Place 2 event triggers. {{< img src="images/gd-emotes/triggers/event-link.png" class="emote">}} Make the first detect \[key] push and activate group X.
 2. Place a Spawn Trigger that activates group X and a move trigger that moves your character a certain direction.
@@ -117,42 +117,39 @@ The Move Trigger in this setup can be replaced with Rotate.
 3. Place 2 Event Triggers {{< img src="images/gd-emotes/triggers/event-link.png" class="emote">}}. The first should detect \[key] push and activate group Z, and the second should detect \[key] release and stop group Z.
 4. Place an Advanced Follow Trigger and give it group Z. Set the following values:
 
-* **TargetGID**: Group X
-* **FollowGID**: Group Y
-* **MaxSpeed**: Any number greater than 0
+- **TargetGID**: Group X
+- **FollowGID**: Group Y
+- **MaxSpeed**: Any number greater than 0
 
 <!-- EXAMPLE HERE -->
 
 These setups can be used to create more controls:
 
-## 8-Directional controls
+## 8-Directional Controls
 
 Using setup A for each of the 4 cardinal directions (up, down, right, left), you can create simple 8-directional movement.
 
 <!-- EXAMPLE HERE -->
 
-
 {{< callout context="note" title="Note" icon="outline/clipboard-text" >}}
 
-
 Because Geometry Dash doesn't have native support for the S key (as of 2.2081), you can't add downwards movement with conventional means. You can bind down to any P2 key if all P1 keys are reserved.
-
 
 {{< /callout >}}
 
 You may notice with setup A that moving 2 opposite directions at the same time can create some unexpected results, which can be fixed with either of these 2 solutions:
 
-* **Overriding the Previous Input**: Event Trigger 1 activates a Stop Trigger that stops the loop of the opposite direction, and vice versa for Event Trigger 2.
-* **Changing Directions after Releasing a Key**: Event Trigger 1 activates a Pause Trigger that pauses the Event Trigger of the opposite direction, Event Trigger 2 activates a resume trigger that resumes it.
+- **Overriding the Previous Input**: Event Trigger 1 activates a Stop Trigger that stops the loop of the opposite direction, and vice versa for Event Trigger 2.
+- **Changing Directions after Releasing a Key**: Event Trigger 1 activates a Pause Trigger that pauses the Event Trigger of the opposite direction, Event Trigger 2 activates a resume trigger that resumes it.
 
 These solutions can also be used to limit your options to 4 directions!
 
-## Driving controls
+## Driving Controls
 
 If you want to create a top down racing game for example, you can use this setup:
 
-* **Move Forward**: use setup B on your character
-* **Steer left/right**: use setup A on the object your character follows, making sure to replace the move trigger with a rotate trigger that rotates around the character group.
+- **Move Forward**: use setup B on your character
+- **Steer left/right**: use setup A on the object your character follows, making sure to replace the move trigger with a rotate trigger that rotates around the character group.
 
 <!-- EXAMPLE HERE -->
 
@@ -160,7 +157,7 @@ If you want to create a top down racing game for example, you can use this setup
 
 With a limited number of available inputs, you may have to think outside the box to add more controls. This section will teach you how to create key combinations using holding or double-tapping.
 
-## Hold (and release)
+## Hold (and Release)
 
 ### Touch Trigger
 
@@ -179,9 +176,9 @@ This trigger already has a built-in Hold Mode, which is generally used in Classi
 This can be used to create actions like sprinting, or a stronger variation of a single-tap action.
 
 1. Place an Event Trigger {{< img src="images/gd-emotes/triggers/event-link.png" class="emote">}} with \[key] push enabled, set to trigger Group X.
-3. Add a Pickup Trigger on Group X that adds 1 to Item ID X.
-4. Add a Spawn Trigger on Group X with a small delay that activates a Pickup Trigger, subtracting 1 from itemID X.
-5. Place a Count Trigger on Multi-Activate that detects when itemID X reaches a value of 2. This will detect a double-tap.
+2. Add a Pickup Trigger on Group X that adds 1 to Item ID X.
+3. Add a Spawn Trigger on Group X with a small delay that activates a Pickup Trigger, subtracting 1 from itemID X.
+4. Place a Count Trigger on Multi-Activate that detects when itemID X reaches a value of 2. This will detect a double-tap.
 
 <!-- EXAMPLE HERE -->
 
@@ -237,7 +234,7 @@ For the following examples that don’t use the player as a cursor, we will use 
 
 ### Cycling Through Buttons
 
-This is the most common method to create buttons, as the player can use 1 or 2 keys to cycle through all available buttons. This is useful for  menus or inventory systems.
+This is the most common method to create buttons, as the player can use 1 or 2 keys to cycle through all available buttons. This is useful for menus or inventory systems.
 
 For a 2-key setup (cycle and select), use a Sequence Trigger with loop enabled that loops through move triggers on \[key 1] push, and each Move Trigger moves the Collision Block to the selected button. Then, with an Event Trigger on \[key 2] push, toggle the block or spawn an Instant Collision Trigger.
 
@@ -292,16 +289,16 @@ For a 2-key setup (cycle and select), use a Sequence Trigger with loop enabled t
 
 {{< /image-details >}}
 
-### Ship/Jetpack controlled Cursor
+### Ship/Jetpack Controlled Cursor
 
 This method is simplest to create a cursor, which is useful for things like point-and-click games.
 
-* The Ship/Jetpack is the cursor.
-* You can use Toggle Orbs/Blocks for buttons, which can be resized to fit the button's graphic and set to prevent multiple inputs at once, if needed. This can be achieved by toggling the orb/block once clicked, and can be toggled back on after some delay or if an action finishes.
+- The Ship/Jetpack is the cursor.
+- You can use Toggle Orbs/Blocks for buttons, which can be resized to fit the button's graphic and set to prevent multiple inputs at once, if needed. This can be achieved by toggling the orb/block once clicked, and can be toggled back on after some delay or if an action finishes.
 
 <!-- EXAMPLE HERE -->
 
-### Cursor-like Directional Controls
+### Cursor-Like Directional Controls
 
 Unlike the previous method, this is controlled by 4 directional buttons, with additional buttons for interacting with objects. In this example, we will create a cursor with only one interact key.
 
@@ -311,7 +308,7 @@ Unlike the previous method, this is controlled by 4 directional buttons, with ad
 
 <!-- EXAMPLE HERE -->
 
-# 5: Custom keybinds
+# 5: Custom Keybinds
 
 Sometimes, the default controls may be unintuitive to some players. While mobile players can change the button layout, PC players cannot change the vanilla keybinds (as of 2.2081). Because of this, you may want to give the option to remap your controls.
 
@@ -330,8 +327,8 @@ Now, you can add a room or menu at the start of your level where the player can 
 
 {{< callout context="note" title="Notes" icon="outline/clipboard-text" >}}
 
-* Make sure to add a timer and/or special key to cancel the selection. For example, the Event Triggers could detect \[key] push, and make sure the event stays pushed for 1s to cancel the action.
-* Cursors and buttons are interchangeable; you can move buttons to the cursors and vice-versa.
+- Make sure to add a timer and/or special key to cancel the selection. For example, the Event Triggers could detect \[key] push, and make sure the event stays pushed for 1s to cancel the action.
+- Cursors and buttons are interchangeable; you can move buttons to the cursors and vice-versa.
 
 {{< /callout >}}
 
@@ -339,19 +336,19 @@ Now, you can add a room or menu at the start of your level where the player can 
 
 The previous sections discussed what's possible to achieve using the tools given in the editor, though you should keep in mind that the game has limitations which define what can and cannot be achieved, so you may have to approach your level differently:
 
-* There are 6 usable keys total (as of 2.2081), so more actions require using techniques like key combinations, which get harder to remember the more complex they are.
-* Mouse controls are slow and unreliable, making them usually suitable for slow-paced sections or UI navigation.
-* Because of the lack of remapping keybinds on PC, players are stuck with WAD, arrow keys, space bar and left click. This means adding actions like moving down for example require a different approach.
-* On mobile, players will realistically only be able to use their 2 thumbs.
+- There are 6 usable keys total (as of 2.2081), so more actions require using techniques like key combinations, which get harder to remember the more complex they are.
+- Mouse controls are slow and unreliable, making them usually suitable for slow-paced sections or UI navigation.
+- Because of the lack of remapping keybinds on PC, players are stuck with WAD, arrow keys, space bar and left click. This means adding actions like moving down for example require a different approach.
+- On mobile, players will realistically only be able to use their 2 thumbs.
 
 There are some rules you can follow to help you design a more robust control scheme:
 
-* **Intuitive Controls:** The player should be able to pick them up in the first minutes of your level. If you’re introducing new mechanics, you can include a tutorial or safe area to get the player used to them.
-* **Simplicity:** Key combinations get exponentially harder to remember the more keys that are added, so they should stay at a low key count where possible. Time-critical actions can also be abrasive to the experience if they require a complex action in a short time window.
-* **Compactness:** One key can fit many actions when they are mutually exclusive (one action can be performed at a time). Some examples include:
+- **Intuitive Controls:** The player should be able to pick them up in the first minutes of your level. If you’re introducing new mechanics, you can include a tutorial or safe area to get the player used to them.
+- **Simplicity:** Key combinations get exponentially harder to remember the more keys that are added, so they should stay at a low key count where possible. Time-critical actions can also be abrasive to the experience if they require a complex action in a short time window.
+- **Compactness:** One key can fit many actions when they are mutually exclusive (one action can be performed at a time). Some examples include:
 
-  * **UI Controls**: The player usually won’t move while using a menu, so inputs like W/D/Left/Right can be repurposed for navigation.
-  * **Toggle Orbs/Blocks**: Can be used to interact with objects/groups, as they only register clicks when inside their hitbox.
-  * **Context-Specific Actions**: Actions from the player such as jumping can be used to perform multiple actions based on context. An example would be dashing while mid-air upon clicking.
+  - **UI Controls**: The player usually won’t move while using a menu, so inputs like W/D/Left/Right can be repurposed for navigation.
+  - **Toggle Orbs/Blocks**: Can be used to interact with objects/groups, as they only register clicks when inside their hitbox.
+  - **Context-Specific Actions**: Actions from the player such as jumping can be used to perform multiple actions based on context. An example would be dashing while mid-air upon clicking.
 
 These rules can be broken in some cases, such as fighting games that utilize complex combinations. Playtesting is recommended for this as it lets you gauge how easy it is to learn your controls without creator bias.

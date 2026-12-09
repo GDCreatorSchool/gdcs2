@@ -17,18 +17,18 @@ tags:
   - Grade 2
   - Light & Color
 ---
+
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
 
-* Reflections are used to understand how light bounces off different surfaces.
-* The type of reflection can vary based on the material, and how you perceive that reflection depends on your line of sight. Other factors, such as the curvature, colors, and values of a surface, can also impact how you see reflections.
-* Reflections can be attributed to Geometry Dash, especially art styles, and can be used to make some really interesting effects.
+- Reflections are used to understand how light bounces off different surfaces.
+- The type of reflection can vary based on the material, and how you perceive that reflection depends on your line of sight. Other factors, such as the curvature, colors, and values of a surface, can also impact how you see reflections.
+- Reflections can be attributed to Geometry Dash, especially art styles, and can be used to make some really interesting effects.
 
 {{< /callout >}}
 
-- - -
+---
 
-
-# 1: How do Reflections Work?
+# 1: How Do Reflections Work?
 
 ## Angle of Incidence
 
@@ -50,7 +50,7 @@ First, light comes in, hitting a surface. The angle at which the light hits the 
 
 ## Fresnel Effect
 
-The __Fresnel effect__ can be described like this: the strength of the reflection is weakest where the line of sight is perpendicular to a surface; where the line of sight passes tangent to a surface, it is strongest.
+The **Fresnel effect** can be described like this: the strength of the reflection is weakest where the line of sight is perpendicular to a surface; where the line of sight passes tangent to a surface, it is strongest.
 
 To understand why this effect occurs, let’s look at this shiny black car. This car’s surface may seem smooth, but it actually has many ripples and trenches at the microscopic level. This means that, when viewed directly (point A), light will scatter in all directions, causing the car to appear less shiny. However, when viewed from an angle (points B and C), these ripples will align, which causes more sight lines to bounce in the same direction. In turn, this makes the car seem shinier and more reflective from an angle.
 
@@ -60,15 +60,15 @@ To understand why this effect occurs, let’s look at this shiny black car. This
 
 ## Matte vs. Shiny Surfaces
 
-__Matte surfaces__, like the left image, typically do not have many sharp highlights and can be rendered with a lighter section tilted towards the light source, a transitional section, and a darker section tilted away from the light source, accompanied by a very faint line of bounce light.
+**Matte surfaces**, like the left image, typically do not have many sharp highlights and can be rendered with a lighter section tilted towards the light source, a transitional section, and a darker section tilted away from the light source, accompanied by a very faint line of bounce light.
 
-__Shiny surfaces__, on the other hand, have more concentrated highlights. We can see that, in the right image, there’s a concentrated highlight where the light is strongest (at the top left) and a slightly less faint line of bounce light on the bottom right of the ball.
+**Shiny surfaces**, on the other hand, have more concentrated highlights. We can see that, in the right image, there’s a concentrated highlight where the light is strongest (at the top left) and a slightly less faint line of bounce light on the bottom right of the ball.
 
 {{< img src="https://lh3.googleusercontent.com/d/1BteK_NuaonxcYCA6ao9_KO_6gKIOE35Y" >}}
 
 ## Reflective Surfaces
 
-If a surface is **reflective**, it no longer depends on the light source itself; it depends on the __angle of incidence__ combined with the __varying strength of reflection__ from the surrounding environment.
+If a surface is **reflective**, it no longer depends on the light source itself; it depends on the **angle of incidence** combined with the **varying strength of reflection** from the surrounding environment.
 
 Additionally, reflections are the reverse of matte surfaces; they are more reflective where the line of sight is perpendicular. When the line of sight is tangent to a reflective surface, the surface will begin to take on the color and value of its surroundings rather than reflect it into the environment.
 
@@ -82,7 +82,7 @@ In simple terms, **concave** surfaces will **stretch** a reflection, while **con
 
 As an example, we can look at the inside and outside of a spoon. The inside, or the concave, part of the spoon compresses the man’s reflection, while the outside, or the convex, part stretches it around the curvature of the spoon.
 
-Note that the reflection is upside-down in the concave reflection because of the __focal point__, which is the point that all rays of light converge to. Because the spoon is so small, you will never be able to get close enough to be between the focal point and the spoon, so the light rays cross over each other and create an image of the reflection that is flipped vertically.
+Note that the reflection is upside-down in the concave reflection because of the **focal point**, which is the point that all rays of light converge to. Because the spoon is so small, you will never be able to get close enough to be between the focal point and the spoon, so the light rays cross over each other and create an image of the reflection that is flipped vertically.
 
 {{< img src="https://lh3.googleusercontent.com/d/145JaWaeeEb1vpbAy9ABpX7hVAxamLSpy" >}}
 
@@ -102,7 +102,7 @@ Definite reflections aren’t always needed in GD levels, but they do help make 
 
 ## How Creators Use Reflections
 
-First, let’s take a look at Subpixel’s part in “Eta Carnis”. Notice how the water has a reflection; this is called __reflection flipping__. Essentially, when sight lines bounce off a shiny surface, they will reflect into the surrounding environment, so the reflections will be the same, just inverted.
+First, let’s take a look at Subpixel’s part in “Eta Carnis”. Notice how the water has a reflection; this is called **reflection flipping**. Essentially, when sight lines bounce off a shiny surface, they will reflect into the surrounding environment, so the reflections will be the same, just inverted.
 
 {{< img src="https://lh3.googleusercontent.com/d/1EXuOIdc0JXlgqxDNrERqw8qcdtv8DR5H" >}}
 
@@ -114,7 +114,7 @@ This sphere from “boogie” by connot doesn’t seem to be reflective, but it 
 
 {{< img src="https://lh3.googleusercontent.com/d/1EZWY9RzknanSW6ZjVsL2KedmeARGh73L" >}}
 
-## Possibilities with Reflections
+## Possibilities With Reflections
 
 Now, reflections in Geometry Dash are usually pretty simple, like the ones above. However, with knowledge of how reflections work, you could make some really interesting effects. For example, this image presents two mirrors facing each other, creating this strange, seemingly infinite repetition of the scene. With knowledge of parallax, this can be relatively simple to make in Geometry Dash, yet could turn out extremely unique.
 
@@ -122,5 +122,5 @@ Now, reflections in Geometry Dash are usually pretty simple, like the ones above
 
 # Sources
 
-* Scott Robertson: How to Render, Chapter 7
-* [Tips for Reflective Surfaces](https://youtu.be/el6r1S1YZFg?si=r5_cantpOChG4PVG)
+- Scott Robertson: How to Render, Chapter 7
+- [Tips for Reflective Surfaces](https://youtu.be/el6r1S1YZFg?si=r5_cantpOChG4PVG)

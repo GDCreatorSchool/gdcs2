@@ -20,20 +20,20 @@ tags:
   - Grade 2
   - Perspective
 ---
+
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
 
 - We learned how to create stencils for our 3D shapes, and the ways you can easily create ellipses.
 - From those stencils, we can make basic forms.
 - We can merge basic forms together to form more complex shapes and decorate them as needed.
 
-
 {{< /callout >}}
 
-- - -
+---
 
 # 1: Recap on Lines
 
-Remember that straight lines, C curves, and S curves are used to make shapes. This is important when making ***forms*** because **forms are just shapes put into a 3D space**.
+Remember that straight lines, C curves, and S curves are used to make shapes. This is important when making _**forms**_ because **forms are just shapes put into a 3D space**.
 
 However, you’ll need more precise ways to make planes when working in 3D. As such, here are some ways to make precise lines and curves.
 
@@ -43,7 +43,7 @@ If you want a line with a specific length regardless of the angle, you can use a
 
 1. Place two small objects to act as the start and end points for the line. Select **one** of them and enable “Group Parent” in the Edit Group interface.
 
-* I’ll refer to the point with Group Parent enabled as the **Pivot Point** (PP), and the other point as the **Non-Pivot Point** (NPP).
+- I’ll refer to the point with Group Parent enabled as the **Pivot Point** (PP), and the other point as the **Non-Pivot Point** (NPP).
 
 2. Duplicate the Non-Pivot Point, and select the Pivot Point. Rotate both around the Pivot until they’re perfectly horizontal.
 3. Use line objects to make a line between both points.
@@ -70,7 +70,7 @@ There is also a special tool catered to this very process called the ‘Circle T
 
 Once you create your ellipse guidelines using one of these methods, you can simply freehand the ellipse using objects, then remove the ellipse helper. You’ll have to use scaling and rotation extensively for this to work.
 
-Since ellipses have major and minor axes, you should also get used to constructing ellipses by defining their major and minor axes *first*.
+Since ellipses have major and minor axes, you should also get used to constructing ellipses by defining their major and minor axes _first_.
 
 {{< youtube "wu5OweMeUtU" >}}
 
@@ -86,7 +86,7 @@ If two or more planes are visible, make a line for the edge closest to the viewe
 
 {{< youtube "cN_xvbnQRfo" >}}
 
-Rectangular prisms are also commonly made using ***Orthographic Perspective***. This is **where depth exists, but parallel lines don’t converge to vanishing points**. The game’s default 3DL objects are an example of orthographic perspective.
+Rectangular prisms are also commonly made using _**Orthographic Perspective**_. This is **where depth exists, but parallel lines don’t converge to vanishing points**. The game’s default 3DL objects are an example of orthographic perspective.
 
 Simply create a prism, then make a copy and offset it a bit. Then, connect the closest corners together using lines that have the same angle.
 
@@ -121,7 +121,7 @@ These basic forms are used to make more complex forms by connecting them togethe
 
 {{< youtube "cAO7n7lF1Zk" >}}
 
-Subtracting forms from each other requires you to make the larger form, then make the smaller form *inside it* and erase the lines where they intersect. In some cases this is known as negation.
+Subtracting forms from each other requires you to make the larger form, then make the smaller form _inside it_ and erase the lines where they intersect. In some cases this is known as negation.
 
 {{< youtube "I-GC_t1GtU0" >}}
 
@@ -133,4 +133,4 @@ Here are some examples from Chunlv1 which demonstrate this process.
 
 # Sources
 
-* [Proko: Structure Basics](<https://youtu.be/3uEtdDvK6Xo>)
+- [Proko: Structure Basics](https://youtu.be/3uEtdDvK6Xo)

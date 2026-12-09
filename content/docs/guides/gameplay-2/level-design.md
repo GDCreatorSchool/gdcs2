@@ -30,28 +30,27 @@ tags:
 
 {{< /callout >}}
 
-** **
+---
 
-# 1: What is Level Design?
+# 1: What Is Level Design?
 
 Level design has a few crucial components to it, the most important of which is a **level**. These are spaces where the player can interact with their environment. For instance, a board is the level for a board game, and a Geometry Dash level is the space itself. Levels are the most important part of a game; without them there wouldn’t even be any game to play, just rules with no actual setting.
 
 A good way to visualize levels is with a football field. The field falls under the definition of a level; the whole game happens inside the field, and it’s the space where all the players can interact with each other and the ball. Football is designed with the field in mind, and the field is designed around the game.
 
-## Why is level design important?
+## Why Is Level Design Important?
 
-Level Design can influence the players’ *decisions* and *choices*, and guide them along the path set by the designer. It also greatly influences the player’s *emotions*, and can complement other seemingly unrelated concepts, such as decoration or theming.
+Level Design can influence the players’ _decisions_ and _choices_, and guide them along the path set by the designer. It also greatly influences the player’s _emotions_, and can complement other seemingly unrelated concepts, such as decoration or theming.
 
 Level design is also important because it makes up the majority of the gameplay and influences the feel of the game in general. As such, mistakes in level design are usually quite obvious and worsen the overall experience.
 
-## Types of level design
+## Types of Level Design
 
 Level design generally has two main parts, being Room and World Design.
 
-**Room Design** focuses on smaller spaces known as rooms. Designers usually design these rooms around principles like objectives and progression, to create a satisfying product. Most rooms can be likened to *puzzles*, as they follow a sequence of steps that are used to reach an end goal.
+**Room Design** focuses on smaller spaces known as rooms. Designers usually design these rooms around principles like objectives and progression, to create a satisfying product. Most rooms can be likened to _puzzles_, as they follow a sequence of steps that are used to reach an end goal.
 
-**World Design** focuses on the game’s areas at large. These are designed around other principles like flow and perception, to alter the player’s *choices*, *experience*, and *emotions*. World design also helps link rooms together, creating a more cohesive product instead of a bunch of rooms carelessly thrown together.
-
+**World Design** focuses on the game’s areas at large. These are designed around other principles like flow and perception, to alter the player’s _choices_, _experience_, and _emotions_. World design also helps link rooms together, creating a more cohesive product instead of a bunch of rooms carelessly thrown together.
 
 Together, Room and World Design work together to influence what a player feels, thinks, and does. Players will be more likely to positively recall a game when both world and room design are executed correctly.
 
@@ -60,12 +59,14 @@ Together, Room and World Design work together to influence what a player feels, 
 **Room Design**, as mentioned before, focuses on the physical aspects of the “room” you’re playing in. This is crucial to do well; poor room design can lead to unfair gameplay and a frustrating player experience.
 
 Good room design requires a few elements you learned about in the Mechanics guides; those being feedback, objectives, the Lock & Key principle, Progression, and a central mechanic.
+
 ## Feedback
+
 Feedback is key when designing rooms; it lets the player determine certain things by themselves, without being treated like a baby. There are many ways you can achieve this, such as the next three methods.
 
 **Sense of progression**: This helps the player feel like they’re making progress or going in the right direction. You might not realize this, but designers do this constantly; often with quest objectives, showing progress bars, or other visual changes.
 
-For example, in the game *Spore*, a certain stage lets you enter barren planets that are "unfit for life" and make them "fit for life" using different tools and resources. To indicate this, the planet shifts around and begins to have more vibrant colors as you traverse the planet with these tools, showing that you're actually changing things around you.
+For example, in the game _Spore_, a certain stage lets you enter barren planets that are "unfit for life" and make them "fit for life" using different tools and resources. To indicate this, the planet shifts around and begins to have more vibrant colors as you traverse the planet with these tools, showing that you're actually changing things around you.
 
 **Shape language**: This is how different shapes convey different things to the player. Round shapes usually give a feeling of safety, sharp shapes convey danger and make the player avoid them, and square shapes represent utility. This usually gives the player a general idea of what to do when first entering a room, which is great for introducing new mechanics. You’ll learn more about this in the advanced decoration guides as well.
 
@@ -73,25 +74,27 @@ For example, in the game *Spore*, a certain stage lets you enter barren planets 
 
 {{< img src="https://lh3.googleusercontent.com/d/172wJOSFiFolV8SKmkzOL4yK-ar-WGjQV" >}}
 
-You won’t usually need *all* of these methods at once in your gameplay, or you may overwhelm players. This is especially true of Sense of Progression and Limitations & Strategy; throwing every mechanic at the player just overwhelms them and will likely prevent them from actually learning. On the other hand, giving the player every pointer possible will likely make them feel babied.
+You won’t usually need _all_ of these methods at once in your gameplay, or you may overwhelm players. This is especially true of Sense of Progression and Limitations & Strategy; throwing every mechanic at the player just overwhelms them and will likely prevent them from actually learning. On the other hand, giving the player every pointer possible will likely make them feel babied.
 
-*Celeste* as a whole is a very good example of these concepts applied well. It gradually teaches the player the basic movement, and does the same for its custom mechanics. You won’t have to use more than two mechanics at a time for most rooms too, which keeps players from getting overwhelmed. There is always a sense of progression shown, and the shape language excels at its job.
+_Celeste_ as a whole is a very good example of these concepts applied well. It gradually teaches the player the basic movement, and does the same for its custom mechanics. You won’t have to use more than two mechanics at a time for most rooms too, which keeps players from getting overwhelmed. There is always a sense of progression shown, and the shape language excels at its job.
 
 ## Objective
 
 An **objective** is what the player strives to achieve in a game. This can be as simple as opening a door or jumping to a platform, or as complex as figuring out an intricate puzzle, or beating a difficult boss with multiple attack patterns. Usually, objectives have a lock (problem) and a key (solution). This makes it easy for players to dissect the objective and solve it.
 
-Good objectives usually have these two criteria: *identifiable goals*, and *identifiable solutions*. Goals should be clear to the player so they know exactly what they need to achieve. This can be done in a few ways, such as making the goal easy to view from a distance but blocked by a challenge. You can also just explicitly state the goal to the player as well, such as a quest objective.
+Good objectives usually have these two criteria: _identifiable goals_, and _identifiable solutions_. Goals should be clear to the player so they know exactly what they need to achieve. This can be done in a few ways, such as making the goal easy to view from a distance but blocked by a challenge. You can also just explicitly state the goal to the player as well, such as a quest objective.
 
 Once the player knows what they need to achieve, they must be able to deduce a general solution. This way, they can roughly know how to make progress. Solutions should also be interesting, have some sort of reward, and be satisfying to figure out. This way, the player is encouraged to keep solving puzzles.
 
 A great example of a good goal is the Rubik’s cube. The Rubik’s cube already has an identifiable goal, which is shown right when the player first finds the cube. The solution isn’t as simple though, as the cube may be very complex for a beginner. Once the player has completed the cube for their first time, they might feel rewarded, or satisfied.
 
 While there are many ways to ensure players’ solutions are valid, the most common way is to playtest your rooms. Others can provide different insights to help make your puzzles match your criteria better. They can also help you understand how the average player may feel when encountering your rooms for the first time, so always make sure that playtesting is part of your design process.
-## Lock and Key principle
+
+## Lock and Key Principle
+
 As mentioned before, the Lock and Key principle is greatly related to objectives. Most objectives will follow it by having a lock (problem) opened by a key (solution). Do note that the Lock and Key principle is covered more in depth in [Mechanics 5](/docs/guides/gameplay-2/mechanics-5-limitations-strategy/); this just explains some ways it’s used in room design.
 
-The Lock and Key principle can be used in far more complex ways. It’s very easy to make intricate puzzles by combining many small objectives together into one larger task. For instance, a player may need to obtain two keys; one to open the main lock, and a second key to open a *path to* the first key.
+The Lock and Key principle can be used in far more complex ways. It’s very easy to make intricate puzzles by combining many small objectives together into one larger task. For instance, a player may need to obtain two keys; one to open the main lock, and a second key to open a _path to_ the first key.
 
 However, chaining small objectives like this can make your puzzles more disorganized, turning them into an irritating scavenger hunt instead of meaningful progress. This can be avoided by making the small objectives more complex, and chaining these complex objectives moderately.
 An example of chaining multiple locks & keys together would be this room. Here, there are multiple locks and keys chained together in order to create a small routing puzzle.
@@ -102,13 +105,13 @@ First, the player should notice that they must cross the chasm. Then, the player
 
 The Lock and Key principle can be applied to your custom mechanics. Almost any mechanic can act as a key, since mechanics help the player do things that would not be possible otherwise. Mechanics can also contribute to locks, as some mechanics can impede the player from progressing or require some sort of setup in order to use.
 
-The previous example does a fairly good job at demonstrating this. The hook can act as both a lock *and* a key. The limitations of the mechanic prevent the player from rushing through the room, while still helping them reach the desired destination with a little thinking.
+The previous example does a fairly good job at demonstrating this. The hook can act as both a lock _and_ a key. The limitations of the mechanic prevent the player from rushing through the room, while still helping them reach the desired destination with a little thinking.
 
 ## Progression
 
 **Progression** refers to the player seeing their own progress while trying to reach an objective. Making your goals feel reachable will motivate players to keep working on them, and can also push them in the right direction. This can also be referred to as Sense of Progression, which makes solutions more identifiable as stated before.
 
-Sense of Progression can be applied in two ways; letting the player know that there *is* a reachable goal beforehand, and showing the player’s progress while they’re reaching an objective. These two approaches can (and should) be used simultaneously, and can also be applied in many different ways.
+Sense of Progression can be applied in two ways; letting the player know that there _is_ a reachable goal beforehand, and showing the player’s progress while they’re reaching an objective. These two approaches can (and should) be used simultaneously, and can also be applied in many different ways.
 
 For example, you can directly tell the player that there is a goal and a reward. Alternatively, you can imply it more subtly by showing the reward behind some obstacle the player has to overcome. You can also use quest objectives, progress bars, or visual indicators. Ultimately it’s up to you how you implement Sense of Progression in your rooms.
 
@@ -118,13 +121,13 @@ Going back to the previous Rubik’s cube example, we can see that it also satis
 
 The **Central Mechanic** in a room is the main one used within that room. This helps the player learn that mechanic, and it also helps make the room feel less tedious and more cohesive. To implement a central mechanic, choose one of the mechanics in your level, and make that the main focus of that room.
 
-If your rooms use random mechanics instead of sticking to a few central ones, they could feel inconsistent and hard to learn, like the final room in The Core C-Side in *Celeste*. This room uses almost every mechanic available at this point, at the cost of being one of the least fun rooms in the game.
+If your rooms use random mechanics instead of sticking to a few central ones, they could feel inconsistent and hard to learn, like the final room in The Core C-Side in _Celeste_. This room uses almost every mechanic available at this point, at the cost of being one of the least fun rooms in the game.
 
 {{< youtube etbgXCe8zuU >}}
 
 Once you’ve chosen a central mechanic for your room, you must also decide what the player will do with it: how they will get from point A to point B. This is what the **Critical Path** is: the intended path through a room. Having critical paths helps you predict where the player will go when designing a room, so you know what enemies and items they’ll likely encounter when playing.
 
-At the same time, these are almost never the *only* paths you can take, but just the most direct path available. You can hide secrets and collectibles on alternative paths, away from the critical path. This also means that unintended strategies you discover when playtesting can often be turned into good spots for collectibles, ones which reward the player for taking detours or traversing harder terrain. Obstacles should mostly be placed near the critical path as well, or players would just bypass them and make the room feel boring.
+At the same time, these are almost never the _only_ paths you can take, but just the most direct path available. You can hide secrets and collectibles on alternative paths, away from the critical path. This also means that unintended strategies you discover when playtesting can often be turned into good spots for collectibles, ones which reward the player for taking detours or traversing harder terrain. Obstacles should mostly be placed near the critical path as well, or players would just bypass them and make the room feel boring.
 
 Mechanics can also be used to make interesting collectibles and secrets. This is mostly applied in the same way you’d create secrets with alternate paths. You can use mechanics in unique ways or test the player’s knowledge of them to create collectibles, like in this example made by everedeck and illusion2.
 
@@ -176,7 +179,7 @@ You can mask some symmetry by slightly changing one side of the area, or by cove
 
 **Environmental**: Elements are placed depending on the terrain around them. For instance, in this example the buildings are arranged so some fit the cliffside marked in red, and others fit the bridge on the left side.
 
-This can make your area feel more realistic, and it greatly changes how players will approach the area. However, it also depends on the specific environment you’re creating *and* your understanding of that environment in the real world. You’ll likely need to use references when planning out your area.
+This can make your area feel more realistic, and it greatly changes how players will approach the area. However, it also depends on the specific environment you’re creating _and_ your understanding of that environment in the real world. You’ll likely need to use references when planning out your area.
 
 {{< img src="https://lh3.googleusercontent.com/d/144iXhc8DK57-7btPub6jCbkAyrVqpKLO" >}}
 
@@ -210,21 +213,22 @@ Paths and entry points are crucial for world design because of **Cognitive Mappi
 - They explore, finding points of interest and making connections between them.
 - They fill in the blanks on their mental map, eventually learning everything in the area.
 
-Entry points and points of interest should be self-explanatory at this point, but they still have some nuance. For instance, entry points work best when the goals/points of interest are visible from the start. A ledge with a clear view of the area is a good example, as it lets you see many relevant locations. Points of interest need incentives *and* a way to stand out from their surroundings. They should contrast enough to draw attention and signify that something important is there.
+Entry points and points of interest should be self-explanatory at this point, but they still have some nuance. For instance, entry points work best when the goals/points of interest are visible from the start. A ledge with a clear view of the area is a good example, as it lets you see many relevant locations. Points of interest need incentives _and_ a way to stand out from their surroundings. They should contrast enough to draw attention and signify that something important is there.
 
 The third thing to cover is Readability. You’ve probably heard this term before, but it has a lot of depth when applied to world design. A space is **readable** when players can easily recognize it. This makes it easier to remember that location during cognitive mapping. You can make a space recognizable by making the area itself distinct, and by using recognizable shapes and patterns - elements that can easily be broken down into their primary components by the player.
 
 The easiest way to make recognizable shapes and patterns is to use **Grayboxing**. This is where you block out the general map layout using simple shapes, before developing details. In addition to being a good practice for decoration, grayboxing improves the playtesting process; playtesters understand the map faster, and changes can be made more easily. More generally, grayboxing is an application of **Parti** - using your main design ideas to simplify a space down to its most important aspects. This helps others understand the intent of your areas more easily.
 
-Ultimately, cognitive mapping isn’t as simple as blindly following these principles. You’ll still need to gain a sense for what players will do in your areas. Think about what players will notice first when entering a new area, and then make an educated guess of their next move. For instance, in *Zelda: Breath of the Wild*, exiting the starting area brings you to a ledge, revealing the world with Hyrule Castle in the center. From there, players will either beeline for the castle out of curiosity, or avoid it as it looks like the final region of the game.
+Ultimately, cognitive mapping isn’t as simple as blindly following these principles. You’ll still need to gain a sense for what players will do in your areas. Think about what players will notice first when entering a new area, and then make an educated guess of their next move. For instance, in _Zelda: Breath of the Wild_, exiting the starting area brings you to a ledge, revealing the world with Hyrule Castle in the center. From there, players will either beeline for the castle out of curiosity, or avoid it as it looks like the final region of the game.
 
 ## Flow
 
-**Flow** is how it *feels* to progress in an area. There are many factors that influence it like gameplay speed and complexity, but it generally boils down to how it feels to move and control the player. There isn’t a “best” type of flow either; depending on what you’re trying to make, you may want fast, snappy movements for the player like *Celeste*, or calm, smooth movements like *The Planet of Lana*.
+**Flow** is how it _feels_ to progress in an area. There are many factors that influence it like gameplay speed and complexity, but it generally boils down to how it feels to move and control the player. There isn’t a “best” type of flow either; depending on what you’re trying to make, you may want fast, snappy movements for the player like _Celeste_, or calm, smooth movements like _The Planet of Lana_.
 
 Flow can also be vertical as well. **Verticality** or vertical flow is how it feels to move up or down in a level. This mostly depends on the mechanics you use - some are more suited for flat ground, others for varied terrain.
 
 When designing flow, keep these factors in mind:
+
 - **Speed**: How fast or slow should the player go through the path?
 - **Direction**: Will your path have smooth turns, or abrupt ones?
 - **Wayfinding**: How obvious should the path be? Will you use occlusion or design patterns to alter it?
@@ -259,7 +263,7 @@ Think of Node Based Mapping as creating the paths for one or many areas. When de
 - **Redirection**: Redirecting the player, either with small changes or large obstacles. These greatly alter gameplay flow, so you can use them when planning your progression.
 - **Termination**: The current path suddenly stops, either due to a dead end or a destination. You can place rewards here to make players feel accomplished, or dead ends to make them wary in the future.
 - **Divergence**: The current path either splits up or dissolves entirely, heading into a large negative space. This creates choices for the player which can impact their freedom down the line. Divergence nodes are quite useful for planning hidden areas and collectibles.
-- **Convergence**: These nodes end divergence nodes. The split paths join back together and the player goes towards one destination. Be careful not to overuse these, or players will feel like they have no control over their path. You also don’t need *every* divergence node to converge again either.
+- **Convergence**: These nodes end divergence nodes. The split paths join back together and the player goes towards one destination. Be careful not to overuse these, or players will feel like they have no control over their path. You also don’t need _every_ divergence node to converge again either.
 
 Here’s an example map which uses the nodes mentioned above, grouped into spatial clusters for better organization. This graph is a top-down view of a cave entrance, and the most important nodes are larger as mentioned before. You can plan areas much faster this way, and it’s useful even before you start grayboxing.
 
@@ -273,7 +277,7 @@ To start environmental storytelling, decide what story you’re telling and the 
 
 When actually developing your gameplay, it’s crucial to make the world feel **tangible**. Environments don’t revolve around the player unless you’re a deity in the story; as such, things should feel like they can logically continue without your presence. If a location’s been abandoned for a while, make its elements look overgrown and weathered, and include that as part of the gameplay. A warzone would have contested territory, barracks for soldiers, front & back lines, and so on.
 
-Tangibility often means researching the environment to learn what components exist in it and how they interact with each other. While doing this, you can consider logic from the real world, such as geography. For instance, prosperous cities are built around rivers more often than deserts, and deserts can occur if rain clouds are blocked by mountains. Fortresses may often be built into rough terrain which makes them easier to defend, and bodies of water like rivers always come from a source. An example of this is the City of Tears in *Hollow Knight*, which experiences constant rainfall due to being built below the Blue Lake - while this doesn’t influence gameplay at all, it shows players that you *care* about your world.
+Tangibility often means researching the environment to learn what components exist in it and how they interact with each other. While doing this, you can consider logic from the real world, such as geography. For instance, prosperous cities are built around rivers more often than deserts, and deserts can occur if rain clouds are blocked by mountains. Fortresses may often be built into rough terrain which makes them easier to defend, and bodies of water like rivers always come from a source. An example of this is the City of Tears in _Hollow Knight_, which experiences constant rainfall due to being built below the Blue Lake - while this doesn’t influence gameplay at all, it shows players that you _care_ about your world.
 
 In addition to tangibility, be aware of how you present your environment and the inferences players can draw from it. If your environment includes weathered ruins, players will conclude that a civilization used to live there. You can use [Narrative Details](/docs/guides/deco-1/creating-details/) to your advantage here by creating context clues for the player to use.
 
@@ -281,7 +285,7 @@ When decorating, we suggest learning about color theory via the [Deco 2 guides](
 
 {{< img src="https://lh3.googleusercontent.com/d/12sNCw9o67Oh_4vRW40qYXeFXGfHZtnXf" >}}
 
-Finally, it’s helpful to keep **dynamism** in mind when making environments. Just because environments should feel tangible doesn’t mean the player’s actions aren’t impactful. For instance, an area may look ruined after an intense fight with an enemy, or a building may look renovated after completing a quest. This can even occur on a small scale; in *Hollow Knight* some decoration elements can be destroyed by the player, changing the environment in small but noticeable ways.
+Finally, it’s helpful to keep **dynamism** in mind when making environments. Just because environments should feel tangible doesn’t mean the player’s actions aren’t impactful. For instance, an area may look ruined after an intense fight with an enemy, or a building may look renovated after completing a quest. This can even occur on a small scale; in _Hollow Knight_ some decoration elements can be destroyed by the player, changing the environment in small but noticeable ways.
 
 # Sources
 

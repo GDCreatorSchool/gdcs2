@@ -20,9 +20,10 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - Layering masks make use of how Z layers work to make certain visual effects easily.
 - It is certainly a wise decision to take note of these masks and attempt to use them in projects, especially beyond the uses shown here.
-{{< /callout >}}
+  {{< /callout >}}
 
 # 1: Background Mask
 
@@ -39,12 +40,16 @@ This is one of the simplest methods of masking. It relies on placing blocks over
 {{< img src="https://lh3.googleusercontent.com/d/1k_OMidJ1et2PlNQa60dPej-LQ1yh47WM" >}}
 
 ## Pros
+
 - Simple
 - Infinite design possibilities
+
 ## Cons
+
 - Background is limited to one color
 
 ## Examples
+
 - Auditory Breaker by Manix648 and Lazerblitz
 
 {{< gif src="https://lh3.googleusercontent.com/d/1egI5A4iPrYM6QomZyElv6U5oc9W2PyUY" >}}
@@ -70,9 +75,12 @@ When this concept is applied to a block design, as seen here, you get this. Beca
 {{< img src="https://lh3.googleusercontent.com/d/1rfnMcq_SbdrJDUVaiihAUSQWyDpOvGgi" >}}
 
 ## Pros
+
 - Simple
 - Can be combined with other masks
+
 ## Cons
+
 - Background is limited to one color
 
 ## Examples
@@ -117,9 +125,12 @@ You can also combine this mask with other animations and visual effects, like th
 {{< img src="https://lh3.googleusercontent.com/d/1_T6XjjOWWON7Wi5eWHqC-88Hh1VtvmV8" >}}
 
 ## Pros
+
 - Colors are easy to work with
 - Flexible in terms of patterns and designs
+
 ## Cons
+
 - Does not allow overlapping
 - Setup is a little tedious
 
@@ -146,6 +157,7 @@ Make your block structures. Ensure that they are in between the two layers of th
 {{< img src="https://lh3.googleusercontent.com/d/1K2aezRE7uke-ZMi6TFOtRBEcmo2oPJA-" >}}
 
 Additionally, there is a glow mask variant that can be created:
+
 1. For this, you'll have to create a large glow object, but put the glow pieces on a higher layer than the blocks.
 
 {{< img src="https://lh3.googleusercontent.com/d/1pqJaFwacdesFuFD8P5H9LXsJcHF8ftIg" >}}
@@ -159,9 +171,12 @@ Additionally, there is a glow mask variant that can be created:
 {{< img src="https://lh3.googleusercontent.com/d/1PRmmWZ5Smu7DvBNv8surbzxfQlAI68Fx" >}}
 
 ## Pros
+
 - Works well with other masks
 - Works well with blending colors
+
 ## Cons
+
 - Background can look faded
 - Mask patterns cannot contain overlapping
 
@@ -212,10 +227,13 @@ It’s easy to see how the pattern is only visible within the blocks. This can a
 {{< img src="https://lh3.googleusercontent.com/d/1vwabSm8myBj5hb3SzuvIlPso9YySsIbK" >}}
 
 ## Pros
+
 - Allows for many masks
 - Allows for many color combinations
- Works well with blending colors
+  Works well with blending colors
+
 ## Cons
+
 - Setup can be tedious
 - Background can appear faded if not dealt with
 - Patterns cannot overlap
@@ -238,6 +256,7 @@ This is an old mask Spu7nix used back in Update 2.0. It uses the same principles
 Although outdated, it’s an interesting method of masking.
 
 ## Setup
+
 1. Begin by making a cutout of the gameplay in similar fashion to a background mask.
 2. Within the empty areas, add some black blocks at `0.12x` opacity. Layer these blocks above the other blocks.
 
@@ -256,8 +275,11 @@ Although outdated, it’s an interesting method of masking.
 {{< img src="https://lh3.googleusercontent.com/d/1zQUucBZyzo1Jt8GXKu8K_IM-KU-gYE5J" >}}
 
 ## Pros
+
 - Allows for a large range of color combinations
+
 ## Cons
+
 - Outdated
 - Neither blocks nor patterns can contain overlapping
 - Setup is tedious in terms of perfecting

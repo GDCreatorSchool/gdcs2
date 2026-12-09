@@ -20,14 +20,16 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - Platformer mode is a new level type introduced in 2.2 that allows free horizontal movement of the player.
 - Writing down ideas and brainstorming gameplay helps tremendously in making platformer levels, along with having a clear idea of what makes good quality gameplay.
 - There are many genres of gameplay that a platformer level can take on, some notable ones being Standard, Room, and Needle gameplay.
 
 {{< /callout >}}
 
-** **
-# 1: What is platformer mode?
+---
+
+# 1: What Is Platformer Mode?
 
 Platformer mode was introduced in 2.2, which completely altered the main gameplay loop. Unlike classic mode, you have complete horizontal freedom of movement via the arrow and A and D keys or the mobile UI controls.
 
@@ -72,16 +74,19 @@ If your level includes one or more mechanics that are integral to the gameplay, 
 In platformer mode and games in general, instead of keeping a consistent difficulty in each part you can opt for harder sections the further you progress, making sure to add checkpoints along the way. While this is the case, do make sure that each section has proper balancing as to not have an unfair spike in difficulty. An example of a difficulty spike in this case would be a level whose first section is medium demon gameplay, but cuts to precise insane demon gameplay after the first checkpoint.
 
 ## Fair Gameplay
+
 Artificial difficulty is an inefficient way to make a level hard, as it makes the experience unfair to the player and solidifies their belief that their deaths are caused by creator error. Many factors contribute to the artificial difficulty category, whether it's poor camera controls like the ones seen in blind sections of gameplay in DownWell, or the difficulty depends on bad RNG in Stella Infection. Making a platformer level with fair gameplay is important, since otherwise your level may hinder from these executive flaws.
 
 ## Gameplay Tips
+
 One tip that can improve the overall experience of your gameplay is by not making gameplay that could otherwise be possible in classic mode. This is not engaging for the player and can bore them fairly quickly. Instead, opt for gameplay that involves a sizable amount of horizontal displacement.
 
 {{< img src="https://lh3.googleusercontent.com/d/1xGrUg6fOkDVPdv4lYAJukPJbivYQbmjo" >}}
 
 {{< img src="https://lh3.googleusercontent.com/d/1rTcwF_xdr8ZssAdfvE_Z8TP0P9KBVlu6" >}}
 
-## How is this achievable?
+## How Is This Achievable?
+
 When making the level you’ll likely have the bias that nothing is wrong because you believe the gameplay you made is better than anyone else and you will have flaws that are less serious, but people will think differently, leading to varying opinions. Getting playtesters will help with this greatly.
 
 # 4: Types of Platformer Gameplay
@@ -103,11 +108,13 @@ This is also a common type of gameplay in GD. This usually involves each part be
 {{< img src="https://lh3.googleusercontent.com/d/1Jox6b6ihw0D2pOpCUke-rlsP4kE5CHiJ" >}}
 
 ## Momentum Tech
+
 This type of gameplay utilizes the player's momentum in unique ways. It often uses dash orbs to boost the player, but is not limited to just that. Slopes and platform movements are also used. Some examples are SpeedTek by G4lv4tron, Zip Lash by Colon, and SpiderTek by OWOSI. SpiderTek is an exceptional example of this gameplay type.
 
 {{< img src="https://lh3.googleusercontent.com/d/1FfEwZkJswkPk-5Rltzu0sG_9b-J6IUzt" >}}
 
 ## Autoscroll Gameplay
+
 This type consists of gameplay where the camera is locked to a center point and moves to the left or right until the end. This kind of gameplay can also be seen in games such as Super Mario Bros. 3 with its airship levels, along with many levels in Mario Maker. GD levels that use this type of gameplay are Maximum Security by Buziris, Crerro Kaizo I by Crerro, and The Lightning Road by KingEggplant987.
 
 {{< img src="https://lh3.googleusercontent.com/d/1Xa3F7yG4zv3Ozhm1v3UyYb9ewgQ2Ju7u" >}}
@@ -131,6 +138,7 @@ This type of gameplay involves battling a boss, usually in the format of a Terra
 {{< img src="https://lh3.googleusercontent.com/d/1HHVk_IWl_2p-YG5ogOzl8QvzYdOh4VnH" >}}
 
 ## Other Gameplay Types
+
 Many other gameplay types exist that weren’t listed previously, which are either branches of what was listed or new types completely.
 
 - Quarion by Zejoant is a Metroidvania-style level, taking concepts from games such as Super Metroid and Celeste.

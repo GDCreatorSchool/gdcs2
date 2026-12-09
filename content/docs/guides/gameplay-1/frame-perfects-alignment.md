@@ -20,16 +20,18 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - We described the different types of frame-perfects and how to construct them.
 - Discovered the internal mechanics of how frame-perfects work.
 - Understood the purpose and fundamentals of frame alignment.
 
 {{< /callout >}}
 
-** **
-# 1: What are Frame-perfects?
+---
 
-**Frame-perfects** are __timings that have a window of one frame to click.__ These are usually difficult due to the little to no error needed to pass, but there are variations of a frame-perfect.
+# 1: What Are Frame-Perfects?
+
+**Frame-perfects** are **timings that have a window of one frame to click.** These are usually difficult due to the little to no error needed to pass, but there are variations of a frame-perfect.
 
 - **Hard Timing**
 
@@ -53,9 +55,9 @@ One of the hardest timings, relying on the change of the position of the player 
 
 Frame-perfects can be made on any FPS or gamemode. Usually ones involving a snapping gravity like the spider or wave tend to be easier than the rest, while modes based on a curve in gravity like the ship are harder due to the floatiness and unpredictability.
 
-# 2: How to Create Frame-perfects
+# 2: How to Create Frame-Perfects
 
-## Copy an existing Frame-perfect
+## Copy an Existing Frame-Perfect
 
 People have made many hard levels, meaning there are structures for the common 60, 144 and 240 FPS values. 360+ frame-perfects are rarer due to hardware limitations.
 
@@ -69,7 +71,7 @@ This is a more complex method which can be used with macro recording software to
 
 {{< img src="https://lh3.googleusercontent.com/d/1go5minGusmaU0iLlWUWk5jAr9IDWnmTI" >}}
 
-2. Record a macro of that frame-perfect. To save time you can place a start position, but if you don’t want to risk accidentally making an alignment frame perfect then bot from 0% and make sure to hit anything that misaligns you *(Speed portals, mirror portals, platforms [only for y align], etc.)*. If you don’t have a macro bot, then you can play in the editor with hitbox trail on and continue from there.
+2. Record a macro of that frame-perfect. To save time you can place a start position, but if you don’t want to risk accidentally making an alignment frame perfect then bot from 0% and make sure to hit anything that misaligns you _(Speed portals, mirror portals, platforms [only for y align], etc.)_. If you don’t have a macro bot, then you can play in the editor with hitbox trail on and continue from there.
 
 {{< img src="https://lh3.googleusercontent.com/d/1k1aB_V6LQQdR2SUv9cVZEWxMFLusI663" >}}
 
@@ -77,13 +79,13 @@ This is a more complex method which can be used with macro recording software to
 
 {{< img src="https://lh3.googleusercontent.com/d/1qUV6qOsxtcMJ6gTBoI4Wq7LK96CGL4Le" >}}
 
-4. Test the frame-perfect. Make sure it’s physically possible by playing the macro you recorded. If it is, place a start position and test the frame-perfect yourself. *(For MHv7, the trajectory tool does not accurately show whether a timing is physically possible, especially at higher[>360] and lower[<144] FPS values)*. Use the frame stepper to accurately test it.
+4. Test the frame-perfect. Make sure it’s physically possible by playing the macro you recorded. If it is, place a start position and test the frame-perfect yourself. _(For MHv7, the trajectory tool does not accurately show whether a timing is physically possible, especially at higher[>360] and lower[<144] FPS values)_. Use the frame stepper to accurately test it.
 
 {{< img src="https://lh3.googleusercontent.com/d/1X8ex5udEEG6X4aGStp8eVrzQp0GEnzC2" >}}
 
 # 3: Extra Details
 
-*Everything described here is nerdy stuff about how frame perfects work and some ways to troubleshoot them.*
+_Everything described here is nerdy stuff about how frame perfects work and some ways to troubleshoot them._
 
 - Despite its many references and its wide use in the GD community, pixel-perfects don’t exist in GD due to how the game calculates positions using units instead of pixels, as well as the size of 1 pixel in units being inconsistent with different monitors and resolutions in windowed mode. The closest thing to a Pixel perfect is a Hitbox perfect, where the hitboxes of the player are mathematically as close as possible to the player.
 
@@ -97,7 +99,7 @@ This is a more complex method which can be used with macro recording software to
 
 Sometimes you’ll notice your frame-perfect you copied is physically impossible in your level, even though it's possible in the level you copied it from. This is usually **Alignment** to blame.
 
-**Alignment** is the __value in the player’s position, rotation or location of subframes that is smaller than the distance in units the player takes in one step, causing it to persist until another event happens that causes it to change.__
+**Alignment** is the **value in the player’s position, rotation or location of subframes that is smaller than the distance in units the player takes in one step, causing it to persist until another event happens that causes it to change.**
 
 Let’s imagine the player is running the game at 60 frames per second, and the X position is changed by 1 unit every frame.
 
@@ -107,7 +109,7 @@ The player’s location will change like this:
 Now imagine that a mirror portal offset the player by 0.1 units. 0.1 is smaller than the player’s speed, so it will persist.
 
 Now our X position will look like this:
-1.0 → 2.0 → 3.0 → 4.1 *(entered mirror portal)* → 5.1 → 6.1 → 7.1 → 8.1 → 9.1 …
+1.0 → 2.0 → 3.0 → 4.1 _(entered mirror portal)_ → 5.1 → 6.1 → 7.1 → 8.1 → 9.1 …
 
 0.1 is alignment of each movement after colliding with the mirror portal.
 

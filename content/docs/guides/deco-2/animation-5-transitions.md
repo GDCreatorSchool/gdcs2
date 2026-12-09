@@ -17,6 +17,7 @@ tags:
   - Grade 2
   - Animation
 ---
+
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
 
 - A part transition within a level connects two separate parts together. How these parts connect can make or break a level's selling point depending on its execution.
@@ -42,12 +43,14 @@ Have you ever turned off your room’s lights and noticed how instant it went fr
 Most of the simplest trigger setups come from hard cut transitions; you might use an [alpha](/docs/guides/triggers-1/alpha/), a [toggle trigger](/docs/guides/triggers-1/toggle/) or a [shader trigger](/docs/guides/triggers-1/screen-filters/), and 2 groups for switching the cut.
 
 {{< callout context="note" title="Key Message: Snappiness." icon="outline/info-circle" >}}
-* Like a snap of a finger, you’re not meant to dwell on a hard cut for that long unless you’re doing glitches. Otherwise, you’re trying to communicate a loading state or a part being off.
-{{< /callout >}}
+
+- Like a snap of a finger, you’re not meant to dwell on a hard cut for that long unless you’re doing glitches. Otherwise, you’re trying to communicate a loading state or a part being off.
+  {{< /callout >}}
 
 {{< callout context="caution" title="Factors to Consider:" icon="outline/info-circle" >}}
+
 1. Frequency of hard cuts
-{{< /callout >}}
+   {{< /callout >}}
 
 ## Examples
 
@@ -75,8 +78,8 @@ Fades provide the most gentle tone in transitions which makes them an excellent 
 
 {{< callout context="note" title="Key Message: Delay." icon="outline/info-circle" >}}
 
-* Fades need time to work. They don't work well with fast, abrupt transitions, but if you need a smooth change they are often the simplest option.
-{{< /callout >}}
+- Fades need time to work. They don't work well with fast, abrupt transitions, but if you need a smooth change they are often the simplest option.
+  {{< /callout >}}
 
 {{< callout context="caution" title="Factors to Consider:" icon="outline/info-circle" >}}
 
@@ -103,12 +106,12 @@ In contrast, PXTTXRN SXXKXR by Viot uses a black overlay and a quicker fade time
 
 Screen wipe transitions are made when one part is covered by a moving overlay that reveals the next part. So alongside the time showing the speed of the overlay, the overall shape is also a factor. They fit the middle ground of being simple enough to set up but also versatile enough to make interesting transitions.
 
-* Depending on your trigger setup, screen wipes are reusable.
-* Requires some amount of planning to set it accordingly to the level's vision
+- Depending on your trigger setup, screen wipes are reusable.
+- Requires some amount of planning to set it accordingly to the level's vision
 
 {{< callout context="note" title="Key Message: Direction." icon="outline/info-circle" >}}
 
-* Unlike hard cuts and fades, screen wipes have an explicit direction to them. Think about the direction you want the player's eyes to move from (left to right; top to bottom) and use that to direct your screen wipes.
+- Unlike hard cuts and fades, screen wipes have an explicit direction to them. Think about the direction you want the player's eyes to move from (left to right; top to bottom) and use that to direct your screen wipes.
 
 {{< /callout >}}
 
@@ -153,7 +156,7 @@ Match cuts happen when there is one element in between parts that stays consiste
 
 {{< callout context="note" title="Key Message: Relationships." icon="outline/info-circle" >}}
 
-* Due to the extra factors to consider, it is tedious to set up. Make sure you have a plan for what you want to do and commit. Otherwise, the cleanup will be messy. Depending on which element you want to use as the main link, you can subdivide match cuts into three major variations:
+- Due to the extra factors to consider, it is tedious to set up. Make sure you have a plan for what you want to do and commit. Otherwise, the cleanup will be messy. Depending on which element you want to use as the main link, you can subdivide match cuts into three major variations:
 
 1. Shape
 2. Momentum
@@ -221,8 +224,8 @@ Finally, a true continuous transition integrates almost all the elements of both
 
 {{< callout context="note" title="Key Message: Seamlessness." icon="outline/info-circle" >}}
 
-* Most players when they talk about immersion usually flock to continuous transitions. However, similar to match cuts, you need a strong plan to commit to before doing this kind of transition, while also having a more complex trigger setup to make the transition seamless.
-{{< /callout >}}
+- Most players when they talk about immersion usually flock to continuous transitions. However, similar to match cuts, you need a strong plan to commit to before doing this kind of transition, while also having a more complex trigger setup to make the transition seamless.
+  {{< /callout >}}
 
 {{< callout context="caution" title="Factors to Consider:" icon="outline/info-circle" >}}
 
@@ -250,16 +253,16 @@ City Rush’s transition from lumpy’s part to Devon’s part is seamless due t
 
 2.2 has made the setup for Continuous transitions much easier thanks to the new camera triggers:
 
-* Space Invaders by Cornbread integrates the scale trigger and zooming effects to give a sense of travelling through space as per the Earth planet zooming out far into the background.
-{{< youtube id="q9fAbO15sts" start="37" >}}
+- Space Invaders by Cornbread integrates the scale trigger and zooming effects to give a sense of travelling through space as per the Earth planet zooming out far into the background.
+  {{< youtube id="q9fAbO15sts" start="37" >}}
 
-* Experiment by mbed and more has the static camera move seamlessly for each stage making them look like one gigantic whole.
-{{< youtube id="vY2bwvFyg_A" >}}
+- Experiment by mbed and more has the static camera move seamlessly for each stage making them look like one gigantic whole.
+  {{< youtube id="vY2bwvFyg_A" >}}
 
-* Duckstep by Knots
-{{< youtube id="bO2M9D9G29Y" start="41" >}}
+- Duckstep by Knots
+  {{< youtube id="bO2M9D9G29Y" start="41" >}}
 
-* Skeletal Shenanigans by YoReid & Airz has a cannonball section that while implements a continuous transition in the cannonball, the use of scale triggers also make the part lag, especially for lower-end devices.
+- Skeletal Shenanigans by YoReid & Airz has a cannonball section that while implements a continuous transition in the cannonball, the use of scale triggers also make the part lag, especially for lower-end devices.
 
 {{< youtube id="AKqLAchDj4k" start="42" >}}
 

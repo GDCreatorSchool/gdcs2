@@ -20,12 +20,13 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - Animated Objects have a variety of features you can control them with.
 - These features range from controlling their speed to using them with an Animate trigger.
 
 {{< /callout >}}
 
-** **
+---
 
 Animated objects can be found in the tab next to Gameplay objects. You can change their setting in the {{< img src="images/gd-emotes/buttons/edit-special.png" class="emote" >}} Edit Special menu for these objects.
 

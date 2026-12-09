@@ -21,12 +21,13 @@ contributors:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - The SFX trigger allows you to choose a variety of sound effects to use. You can give these sound effects unique IDs; change when they start and end; and change their speed, pitch, and proximity.
 - The Edit SFX trigger changes a sound effect’s properties and proximity, assuming that the sound effect in question has an ID.
 
 {{< /callout >}}
 
-** **
+---
 
 # 1: SFX Trigger
 
@@ -40,7 +41,7 @@ You can select the sound effect you want by clicking on the tablelist button in 
 
 {{< img src="https://lh3.googleusercontent.com/d/1CyDDv-Q4V7xVll8hFkHEAQujvx4nBjvJ" >}}
 
-From here, you are able to select a wide variety of sounds, ranging a total of *13,590 sound effects* for anyone to choose. The magnifying glass allows you to search for any track, and even has a checkbox for specific folders.
+From here, you are able to select a wide variety of sounds, ranging a total of _13,590 sound effects_ for anyone to choose. The magnifying glass allows you to search for any track, and even has a checkbox for specific folders.
 
 {{< img src="https://lh3.googleusercontent.com/d/1Ska9vbP79cL3FJP8rh72HmYqcvj0s-6b" >}}
 
@@ -54,8 +55,8 @@ Once you select an audio, you are able to replay it and use the sliders and chec
 
 Speaking of which, let's talk about the SFX options on the first page:
 
-- As mentioned in the [Song Trigger](/docs/guides/triggers-1/song-edit-song/), the **Speed slider** __changes the velocity of the song__ that is played in the channel.
-- **Pitch**: __Transposes the sound per semitone__. In music theory, there are 12 semitones in one octave, ranging from keys C to B.
+- As mentioned in the [Song Trigger](/docs/guides/triggers-1/song-edit-song/), the **Speed slider** **changes the velocity of the song** that is played in the channel.
+- **Pitch**: **Transposes the sound per semitone**. In music theory, there are 12 semitones in one octave, ranging from keys C to B.
 
 {{< img src="https://lh3.googleusercontent.com/d/1HTo4Tp6QfbySbXbYOFBVOdbqfj-dED8p" >}}
 
@@ -63,6 +64,7 @@ Speaking of which, let's talk about the SFX options on the first page:
 - This is a sine wave being played at C2
 
 {{< img src="https://lh3.googleusercontent.com/d/1twXUNTqqiGxaYFwrQfjJmqiv3_qRNAGZ" >}}
+
 - and this is a sine wave played at C3.
 
 {{< img src="https://lh3.googleusercontent.com/d/1DIqIZqLkc97H_Geg-vT0ezal6lILPwiK" >}}
@@ -72,26 +74,27 @@ Speaking of which, let's talk about the SFX options on the first page:
 - Volume: Adjusts the gain volume of the sound being played.
 
 Over on the bottom right, you can see 4 checkboxes:
-- **Reverb**: __Causes the sound to be repeated and bounced around numerous times in an echo__. These could be used to insinuate a sense of space in an enclosed area in real life through sound. Tighter reverb details a small room (like a bathroom), while a big, open reverb details a big room (like a church).
+
+- **Reverb**: **Causes the sound to be repeated and bounced around numerous times in an echo**. These could be used to insinuate a sense of space in an enclosed area in real life through sound. Tighter reverb details a small room (like a bathroom), while a big, open reverb details a big room (like a church).
 - Clicking on the + Button on reverb presents you with a bunch of presets made for reverberation.
 
 {{< img src="https://lh3.googleusercontent.com/d/1MPS3UqPMbbw3Z_LYPw_JkDvLD-OsSRyj" >}}
 
 - Note that there is a limitation to using reverbs. As of right now, there is only ONE global reverb channel. This means that you cannot use multiple sounds in different reverb settings played simultaneously.
-- **FFT**: Stands for “Fast Fourier Transformation”. It calculates the DFT (Discrete Fourier Transform), or its inverse at a much faster rate. In music production, signal processing, and audio engineering, __FFT is used to signal speeds and pitches in the form of frequencies in a given domain and also gives information about its signal__.
+- **FFT**: Stands for “Fast Fourier Transformation”. It calculates the DFT (Discrete Fourier Transform), or its inverse at a much faster rate. In music production, signal processing, and audio engineering, **FFT is used to signal speeds and pitches in the form of frequencies in a given domain and also gives information about its signal**.
 - In audio engineering and software development, this is used for many applications, such as vocoding, multi-band compression, EQing, and simply for frequency analysis.
 - Below is an example of using FFT to visually demonstrate a frequency spectrum of a song.
 
 {{< img src="https://lh3.googleusercontent.com/d/1--6u2BjlIaqpEICez-Ku9Wuj-w3_lzNs" >}}
 
-- If you would like to learn more about how FFT works, here is a link to a website that explains the general basics about [Fast-Fourier Transform](<https://www.nti-audio.com/en/support/know-how/fast-fourier-transform-fft>).
+- If you would like to learn more about how FFT works, here is a link to a website that explains the general basics about [Fast-Fourier Transform](https://www.nti-audio.com/en/support/know-how/fast-fourier-transform-fft).
 - In Geometry Dash, we do not need to worry about how to apply all of the complicated post-processing effects to our sound. In this case, FFT is used as a different stretching algorithm for sorting speeds and pitches.
 - In comparison to FL Studio, this is equivalent to using resample vs stretch mode when stretching audio.
 
 {{< img src="https://lh3.googleusercontent.com/d/106oF2E9m3glzOCXknZs6W-INMWgnutkO" >}}
 
-- **Loop**: __Repeats the audio__ back to the beginning of the song when it reaches the end of the track.
-- **PreLoad**: As covered in the Song trigger, __it reads the audio before the trigger is being spawned__. Useful for optimization if there is multiple audio being loaded at once.
+- **Loop**: **Repeats the audio** back to the beginning of the song when it reaches the end of the track.
+- **PreLoad**: As covered in the Song trigger, **it reads the audio before the trigger is being spawned**. Useful for optimization if there is multiple audio being loaded at once.
 
 Let's head to the next page of the SFX Trigger by clicking on the left arrow.
 
@@ -99,9 +102,9 @@ Let's head to the next page of the SFX Trigger by clicking on the left arrow.
 
 This is the second page of the SFX Trigger.
 
-- The **Start slider** allows you to __start from any timestamp in the song__, and vice versa for the End slider.
+- The **Start slider** allows you to **start from any timestamp in the song**, and vice versa for the End slider.
 - Note that the values are actually multiplied by 1000, so 1 second is actually 1000 in value, 2 seconds = 2000, and so on.
-- The **FadeIn slider** gives values of __how much the song goes from no volume to its actual volume gain__ (Volume Slider), and vice versa for the FadeOut slider.
+- The **FadeIn slider** gives values of **how much the song goes from no volume to its actual volume gain** (Volume Slider), and vice versa for the FadeOut slider.
 
 Click on the right arrow to go to the next page.
 
@@ -110,15 +113,17 @@ Click on the right arrow to go to the next page.
 This is the third page for the SFX Trigger.
 
 In the left, there are two counters and a slider:
-- **Unique ID**: __A new ID dedicated to SFX__. The sounds get linked into these Unique IDs instead of relying on Group IDs.
-- **SFXGroup**: __A new ID dedicated to sorting SFX IDs into groups__.
-- **MinInterval**: __The minimal interval that occurs before playing the sound effect__. Behaves like a cooldown.
- - Use UniqueID and SFXGroup to organize your sound library and to know which Unique ID and SFXGroup are correlated.
+
+- **Unique ID**: **A new ID dedicated to SFX**. The sounds get linked into these Unique IDs instead of relying on Group IDs.
+- **SFXGroup**: **A new ID dedicated to sorting SFX IDs into groups**.
+- **MinInterval**: **The minimal interval that occurs before playing the sound effect**. Behaves like a cooldown.
+- Use UniqueID and SFXGroup to organize your sound library and to know which Unique ID and SFXGroup are correlated.
 
 On the right you have 3 checkboxes:
-- **IsUnique**: A constant Unique ID in the SFXGroup __that makes it so that no other SFX are able to replace or substitute itself__.
-- **Override**: Unlike IsUnique, __this gives the ability for SFX to be able to replace or substitute any Unique IDs and SFXGroup__.
-- **Ignore Volume Test**: __Ignores volume being adjusted by proximity__ (i.e. If the proximity makes the Volume go to 0, enabling this will ignore it.).
+
+- **IsUnique**: A constant Unique ID in the SFXGroup **that makes it so that no other SFX are able to replace or substitute itself**.
+- **Override**: Unlike IsUnique, **this gives the ability for SFX to be able to replace or substitute any Unique IDs and SFXGroup**.
+- **Ignore Volume Test**: **Ignores volume being adjusted by proximity** (i.e. If the proximity makes the Volume go to 0, enabling this will ignore it.).
 
 Click on the right arrow to head to the last page in the SFX Trigger.
 
@@ -132,9 +137,10 @@ This entire page deals with proximity based on the player, camera, or object. As
 - Group ID 2 (when applying proximity with Group ID 1) is the object that will be applied to the object.
 
 In the left set of sliders, you can adjust the volume for whatever distance you set it to:
-- **VolNear**: __Volume in a near distance__. This creates a red area when selecting the SFX trigger.
-- **VolMed**: __Volume in a range of distances between Near and Far__. This creates a green area when selecting the SFX trigger.
-- **VolFar**: __Volume in a far distance__. This creates a blue area when selecting the SFX trigger.
+
+- **VolNear**: **Volume in a near distance**. This creates a red area when selecting the SFX trigger.
+- **VolMed**: **Volume in a range of distances between Near and Far**. This creates a green area when selecting the SFX trigger.
+- **VolFar**: **Volume in a far distance**. This creates a blue area when selecting the SFX trigger.
 
 In the right set of sliders, you can adjust the distance of VolNear, VolMed, and VolFar in their own respective sliders labeled MinDist, Dist2, and Dist3. Adjusting these sliders will also move the colored areas accordingly.
 

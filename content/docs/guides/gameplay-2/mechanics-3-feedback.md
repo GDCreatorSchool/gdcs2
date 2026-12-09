@@ -20,6 +20,7 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - Feedback in games or levels encompasses how information is conveyed to the player.
 - Feedback can come from visuals, sound, and responsiveness; as long as it is tangible.
 - Feedback teaches the player the rules of your game/level.
@@ -28,12 +29,13 @@ tags:
 
 {{< /callout >}}
 
-** **
-By this point, you would have a mechanic and its gameplay loop for the player to repeat. However, these elements alone are not enough for a game if they are not clearly taught to the player. This is why *feedback* is important in game design. What is feedback? How can a creator design feedback that reflects the intended feeling of a mechanic? This guide will explore these questions.
+---
 
-# 1: What is Feedback?
+By this point, you would have a mechanic and its gameplay loop for the player to repeat. However, these elements alone are not enough for a game if they are not clearly taught to the player. This is why _feedback_ is important in game design. What is feedback? How can a creator design feedback that reflects the intended feeling of a mechanic? This guide will explore these questions.
 
-Let’s start off by defining feedback. At a glance, you can say that feedback tells the player that they’ve used a mechanic, usually through visuals. However, there’s more to this as the key point here is *information*. **Feedback** shows *how the game/level conveys any information to the player*. Any tangible thing that the player can see, hear, or interact is a form of feedback, acting as a teacher for your mechanics. Take this video for example and compare these two dashes: notice how the second dash’s visuals conveyed the mechanic more clearly.
+# 1: What Is Feedback?
+
+Let’s start off by defining feedback. At a glance, you can say that feedback tells the player that they’ve used a mechanic, usually through visuals. However, there’s more to this as the key point here is _information_. **Feedback** shows _how the game/level conveys any information to the player_. Any tangible thing that the player can see, hear, or interact is a form of feedback, acting as a teacher for your mechanics. Take this video for example and compare these two dashes: notice how the second dash’s visuals conveyed the mechanic more clearly.
 
 {{< youtube ujcLJZqMn28 >}}
 
@@ -71,15 +73,15 @@ Aside from visuals, you can also influence what the player hears to convey your 
 
 Another form of feedback is how soon an action is performed after a player input - the responsiveness of an action. For a rhythm-based game such as Geometry Dash, players expect an immediate response after an input, especially for extreme demon levels; it’s why you can see many extreme demon players discuss about input delay.
 
-With that said, *the responsiveness of a mechanic shows a lot about how it should be used*. Mechanics that are highly responsive show that they are reliable and available to use often whenever they want, whereas mechanics that respond slowly show that it requires timing and is important to get right.
+With that said, _the responsiveness of a mechanic shows a lot about how it should be used_. Mechanics that are highly responsive show that they are reliable and available to use often whenever they want, whereas mechanics that respond slowly show that it requires timing and is important to get right.
 
 Obviously, not every fast or slow mechanic follows these, but it’s still a first impression that matters which can be manipulated.
 
 # 3: Advanced Applications
 
-Feedback conveys information, and you can manipulate this information to guide the player. Visual feedback tells what a mechanic does, but **you can bend how the mechanic works with other mechanics to reward and punish the player**. For example, imagine an enemy swinging a giant hammer. Getting hit by the hammer will deal heavy damage to you, telling you to *watch out and dodge* the swing next time. If the enemy misses the swing, they topple over and need to recover, giving you time to attack the enemy, which once again reinforces you to *dodge the attack and punish*. If the hammer didn’t do enough damage or didn’t give the player enough time to attack, the intended purpose of the hammer swing wouldn’t work. Having an obvious “right” or “wrong” at the very beginning of a level will help reinforce the general approach to an obstacle for the rest of the game too; in our example above, players will know what to do and how to dodge for the rest of the game.
+Feedback conveys information, and you can manipulate this information to guide the player. Visual feedback tells what a mechanic does, but **you can bend how the mechanic works with other mechanics to reward and punish the player**. For example, imagine an enemy swinging a giant hammer. Getting hit by the hammer will deal heavy damage to you, telling you to _watch out and dodge_ the swing next time. If the enemy misses the swing, they topple over and need to recover, giving you time to attack the enemy, which once again reinforces you to _dodge the attack and punish_. If the hammer didn’t do enough damage or didn’t give the player enough time to attack, the intended purpose of the hammer swing wouldn’t work. Having an obvious “right” or “wrong” at the very beginning of a level will help reinforce the general approach to an obstacle for the rest of the game too; in our example above, players will know what to do and how to dodge for the rest of the game.
 
-Of course, a lack of information may be useful at times too. Not giving a clear “right” or “wrong” outcome will leave the player to do what they want and *figure out what to do themselves*. This creates puzzles and strategy; you need to think about how you’re going to approach an obstacle on your own. Strategy will be further covered in [Mechanics 5](/docs/guides/gameplay-2/mechanics-5-limitations-strategy/). For example, Minecraft has a unique system called redstone, which you use to make various contraptions in the game such as farms, doors, computers, flying machines, etc. When a piece of redstone dust - the most basic component - activates, it lights up, which acts as basic visual feedback.
+Of course, a lack of information may be useful at times too. Not giving a clear “right” or “wrong” outcome will leave the player to do what they want and _figure out what to do themselves_. This creates puzzles and strategy; you need to think about how you’re going to approach an obstacle on your own. Strategy will be further covered in [Mechanics 5](/docs/guides/gameplay-2/mechanics-5-limitations-strategy/). For example, Minecraft has a unique system called redstone, which you use to make various contraptions in the game such as farms, doors, computers, flying machines, etc. When a piece of redstone dust - the most basic component - activates, it lights up, which acts as basic visual feedback.
 
 {{< img src="https://lh3.googleusercontent.com/d/1HCAAfjOY30R6H7OSxx8T_wiY_NEIQGkA" >}}
 
@@ -95,7 +97,7 @@ While on the subject of Minecraft, let’s cover a sneaky feedback mistake that 
 
 ## Feedback Loops
 
-The next application that we'll cover is feedback loops. **A feedback loop is when your game/level provides information to the player, which will hook the player and make them respond**, which will provide more information and the loop continues. This loop is designed to create *engagement*. You can see this everywhere:
+The next application that we'll cover is feedback loops. **A feedback loop is when your game/level provides information to the player, which will hook the player and make them respond**, which will provide more information and the loop continues. This loop is designed to create _engagement_. You can see this everywhere:
 
 You message your friend → Your friend responds with their message → You respond to your friend’s message → Repeat
 
@@ -109,7 +111,7 @@ When designing feedback loops, you need to decide on an action that the player w
 
 ## Know Your Game First
 
-Finally, keep in mind that *different games require different types of feedback*. Calmer adventure games such as Hollow Knight wouldn’t require a detailed UI that tells the player everything they need to know because it’s a streamlined single player experience. First person shooter games such as Fortnite on the other hand have much more information in their UI: health, ammunition, inventory, number of remaining players, location. Players need to know a lot more than their health to play optimally while having fun. In fighting games such as Super Smash Brothers Ultimate or Xenoblade Chronicles 2 where the players’ reflexes are tested, the exact speed of the character animations are crucial, making sure that the mechanic’s feedback is finely tuned to the gameplay.
+Finally, keep in mind that _different games require different types of feedback_. Calmer adventure games such as Hollow Knight wouldn’t require a detailed UI that tells the player everything they need to know because it’s a streamlined single player experience. First person shooter games such as Fortnite on the other hand have much more information in their UI: health, ammunition, inventory, number of remaining players, location. Players need to know a lot more than their health to play optimally while having fun. In fighting games such as Super Smash Brothers Ultimate or Xenoblade Chronicles 2 where the players’ reflexes are tested, the exact speed of the character animations are crucial, making sure that the mechanic’s feedback is finely tuned to the gameplay.
 
 Another point to mention here is cutscenes. Single player games such as Ori would use them while removing player controls since the player isn’t supposed to die in these sequences, but implementing this exact system to competitive multiplayer games such as Fortnite? Taking away player controls becomes incredibly frustrating, creating this “animation lock”.
 

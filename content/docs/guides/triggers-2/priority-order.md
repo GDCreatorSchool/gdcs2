@@ -22,13 +22,14 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - Ordering of triggers is important, as it prevents possible randomness in the way they fire.
 - Priority Order is a hidden system that determines which objects get processed first, such as collision blocks, stacked orbs, and triggers on the same X axis.
 - There are plenty of ordering algorithms that the game puts into place, but you can change this yourself with the Trigger Order option found in the Edit Group menu.
 
 {{< /callout >}}
 
-** **
+---
 
 # 1: Priority Order
 
@@ -67,9 +68,10 @@ The best way to check an object’s priority is through layering. If two objects
 # 2: Applications
 
 In this section, we’ll focus on some applications of Priority Order and how you can use it for yourself.
+
 ## Changing Priority Order
 
-Changing the Priority Order of two objects in the same section is fairly easy. Take the object with the highest Priority Order, move it at least three and a half blocks to the *right* of its original place, and then move it back where it was before.
+Changing the Priority Order of two objects in the same section is fairly easy. Take the object with the highest Priority Order, move it at least three and a half blocks to the _right_ of its original place, and then move it back where it was before.
 
 For example, the yellow orb in this image has a priority of `1` while the purple one has a priority of `2`.
 
@@ -95,7 +97,7 @@ Here is a basic example of using portals of saving data. In the video below, you
 
 {{< youtube JPyb8Dc-xVg >}}
 
-Be aware that *Priority Order does NOT save between attempts in 2.2, only in 2.1*. However, Update 2.2 also introduces the **Order** system which also impacts how triggers work.
+Be aware that _Priority Order does NOT save between attempts in 2.2, only in 2.1_. However, Update 2.2 also introduces the **Order** system which also impacts how triggers work.
 
 In most cases, triggers aren’t commutative, meaning that the result can vary drastically depending on the order they activate at. Setting up when triggers activate ensures you get the wanted results.
 

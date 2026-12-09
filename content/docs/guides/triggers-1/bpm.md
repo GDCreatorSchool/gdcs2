@@ -20,12 +20,14 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - The BPM trigger lets you accurately make guidelines for your song, which is helpful for syncing gameplay properly.
 - You can find the BPM of your song using a site like Tunebat.
 
 {{< /callout >}}
 
-** **
+---
+
 # 1: BPM Trigger
 
 Place down the {{< img src="images/gd-emotes/triggers/bpm.png" class="emote">}} BPM Trigger and go to {{< img src="images/gd-emotes/buttons/edit-object.png" class="emote">}} Edit Object. You should see this menu:
@@ -61,4 +63,3 @@ In my case the song's BPM is 146, so I configure the BPM trigger accordingly and
 {{< img src="https://lh3.googleusercontent.com/d/1p4Oxiym-f4_mUWFPzUJify84gfJH2HU8" >}}
 
 {{< img src="https://lh3.googleusercontent.com/d/1HCnGzLVr5AaS6V6PwTxpbQvbRPMkxg-s" >}}
-

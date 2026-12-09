@@ -20,6 +20,7 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - Sync happens when the game's visuals or the player's input matches with the song.
 - Stronger notes prompt more impact in its sync, and vice versa.
 - The player's movements are the most important factor to sync as visuals provide more freedom than the player's input.
@@ -28,12 +29,13 @@ tags:
 
 {{< /callout >}}
 
-** **
+---
+
 # 1: Sync
 
 ## Why & How to Sync?
 
-Fundamentally, **sync** is when you __time a sound in the song with a visual or the player's input__. Since the player can only interact with the level by clicking or holding, sync allows them to feel and connect to the level, especially for classic levels.
+Fundamentally, **sync** is when you **time a sound in the song with a visual or the player's input**. Since the player can only interact with the level by clicking or holding, sync allows them to feel and connect to the level, especially for classic levels.
 
 Even so, there’s still so much more nuance than just clicking on the beat, as it mostly stems from choosing the sounds you're syncing to.
 
@@ -49,7 +51,7 @@ How these notes interact create a song. The advanced levels of sync and rhythm r
 
 ## Visual Impact
 
-**Visual sync** is __anything you can see on screen that conveys the impact of a note__. Compared to clicks which rely on the player's input, visuals provide more freedom of expression since they aren’t tied to the player’s actions.
+**Visual sync** is **anything you can see on screen that conveys the impact of a note**. Compared to clicks which rely on the player's input, visuals provide more freedom of expression since they aren’t tied to the player’s actions.
 
 To that effect, understanding player movement is the most important part of visual sync, and of this entire guide as a whole.
 
@@ -99,9 +101,10 @@ Now that we’ve covered the fundamental theory behind sync, let’s delve into 
 
 You may further enhance the song representation by assigning different types of visual sync to distinct sounds happening in the song; it creates layers and allows you to truly bring the song into the level instead of just being background noise. Of course, focusing all movements into one sound of the song will further emphasize that sound too.
 
-I personally call this **sound division** because __you're dividing your song into different sounds which then represent different parts of the level__.
+I personally call this **sound division** because **you're dividing your song into different sounds which then represent different parts of the level**.
 
 For example, you might use:
+
 - Player movements and clicks for the beats of the song
 - Player movements but no clicks, such as pads, for the secondary drum beats
 - Long sweeping structure movements for background violins
@@ -122,6 +125,7 @@ We have the main melody, which is what all the clicks sync to, as well as the pe
 The guitars are represented by the faster robot holds and the spider orbs, both of which are much stronger than the other clicks. They're much more vertical and snappy compared to the rest of the clicks, and as mentioned holds stand out compared to normal clicks.
 
 Spider orbs also differs greatly from other clicks/orbs for two reasons:
+
 - They instantly teleport you regardless of the gamemode.
 - They disable the player's input, acting as a J-Block.
 
@@ -154,9 +158,10 @@ Having the player path be essentially a straight line in a varied and intense pa
 By extension, the player's location can have a lot of impact as well; simply moving the player a lot will convey that something has changed, as if the player is in a different area now.
 
 Additionally, vertical movement conveys a lot in intensity too:
+
 - Less player movement = Less things happening = Calmer
 - Lots of player movement = Lots of things going on = Chaotic or Intense
-<span style="color: gray;">*Note: Avoid making the player’s path convoluted.*</span>
+  <span style="color: gray;">_Note: Avoid making the player’s path convoluted._</span>
 
 Sure you've spent all that time making the player's path have lots of verticality, but now it's all just a mess of player movements where no clicks actually feel impactful since they all have unnecessary visual sync attached to them making it hard to comprehend.
 
@@ -174,7 +179,7 @@ Notice how on the strong, low beats at around 6 and 10 seconds, the player goes 
 
 ## Definition
 
-**Rhythm** is the __pattern of beats or points in the song__. The melodies can be syncopated or unsyncopated.
+**Rhythm** is the **pattern of beats or points in the song**. The melodies can be syncopated or unsyncopated.
 
 {{< audio src=/audio/sync-rhythm/1-unsyncopated.mp3 title="Unsyncopated" >}}
 
@@ -183,19 +188,21 @@ Notice how on the strong, low beats at around 6 and 10 seconds, the player goes 
 If your level aims for song representation, it will also consider rhythm, which is where your click pattern derives from.
 
 Other elements that also derive from the rhythm include:
+
 - Planning out non-click movements
 - Understanding the strength of notes to aid in visual sync.
 
-In the example above, which notes are stronger? <span style="color: gray;">*It should be the 1st, 3rd, and 5th notes.*</span>
+In the example above, which notes are stronger? <span style="color: gray;">_It should be the 1st, 3rd, and 5th notes._</span>
 
 It can be argued that a good click pattern has three properties:
+
 - Constantly engaging
 - Strongly represents the song
 - Intuitive to the level's learning curve
 
 By making the click pattern intuitive and instinctive, players will be able to understand when to click just by following previous patterns and their gut feeling. Repetition also covers a lot more than just learning the level, which will be covered in the next section.
 
-**Click sync** is when the __player’s input matches the song beat by beat__. It can be satisfying but depending on the song and situation, it doesn’t provide much depth and is limiting.
+**Click sync** is when the **player’s input matches the song beat by beat**. It can be satisfying but depending on the song and situation, it doesn’t provide much depth and is limiting.
 
 By understanding rhythm and making your own takes on click patterns, you put in your personal touch into the level and turn the level from an exact representation of a song to an extension of a song.
 
@@ -203,7 +210,7 @@ Even then, this is all theory in the end; following music theory isn’t as stro
 
 ## Repetition
 
-**Repetition** is simply __repeating an idea, whether it be a click pattern, a structure, a player movement, etc__.
+**Repetition** is simply **repeating an idea, whether it be a click pattern, a structure, a player movement, etc**.
 
 When you hear a catchy phrase or see a room all the time, earworm kicks in which gets ingrained in your head, for better or worse. The music in the Super Mario Games takes advantage of repetition as explained in-depth in this video.
 
@@ -213,7 +220,7 @@ Repetition in gameplay works the same way. By doing a click pattern or structure
 
 Just like a song, it’s constantly changing but there are repeated motifs that tie the whole thing together. Another benefit that repetition can do is in the level's learning process.
 
-Take a look at this sequence: “1, 2, 3, 4, 5, 6, __”, what number would come next? <span style="color: gray;">*Hopefully you thought of 7 because of the pattern in the numbers.*</span>
+Take a look at this sequence: “1, 2, 3, 4, 5, 6, __”, what number would come next? <span style="color: gray;">_Hopefully you thought of 7 because of the pattern in the numbers._</span>
 
 Patterns help to reinforce the rules within the level. It will help with slow, quiet songs or less visible parts where the player can’t exactly rely on their senses and need to follow previous patterns.
 
@@ -301,7 +308,7 @@ Each A and B section is split further as well into CD mini sections: in the A se
 
 This is a small detail, not one that would make or break the part, yet just further emphasizes the gameplay. If you want to test yourself, try noticing how the B sections are split into CD mini sections.
 
-Answer: <span style="color: gray;">*the 2nd half of the B sections (or the D mini-sections) are slower, leading into either an A section or the end.*</span>
+Answer: <span style="color: gray;">_the 2nd half of the B sections (or the D mini-sections) are slower, leading into either an A section or the end._</span>
 
 In more advanced music theory terms, this “leading into” idea is called an **antecedent** and a **consequent**. Antecedents are like questions, consequents are like answers; the B section asks with a slower D section, and the level responds with an A section or the end of the level.
 
@@ -309,7 +316,7 @@ In more advanced music theory terms, this “leading into” idea is called an *
 
 Creating a click pattern involves understanding rhythm in music theory which will mostly cover a 4/4 time signature; complicated time signatures will be mentioned in a later section.
 
-A **time signature** shows __the way songs break down their music__. It splits them into measures which each have beats in them.
+A **time signature** shows **the way songs break down their music**. It splits them into measures which each have beats in them.
 
 A 4/4 time signature is basically 4 beats in a measure: you can count every beat up to four, repeat, and the music would make sense.
 
@@ -343,7 +350,7 @@ It's one of the reasons why this part feels weird and misleading at first; it pr
 
 This is also why most of the time, it feels weird to change gamemodes on an offbeat. Gamemode changes are very significant and deserve a significant beat to them, rather than an offbeat.
 
-**Syncopation** is when you __put a note right before or after a strong beat__; dodging the strong beat in a sense.
+**Syncopation** is when you **put a note right before or after a strong beat**; dodging the strong beat in a sense.
 
 It subverts expectations and makes rhythms groovier as the strong beat is still emphasized by the song's background elements.
 
@@ -365,7 +372,7 @@ Polargeist by Robtop has normal clicks that lead into strong clicks on orbs at t
 
 At 0:28 in the level, notice that the strong beats are represented by the landing and not the clicks, which shows syncopation in a Robtop level.
 
-## Complicated TIme Signatures
+## Complicated Time Signatures
 
 When it comes to complicated time signatures, you can break them down into smaller groups.
 

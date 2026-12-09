@@ -1,10 +1,10 @@
 backend:
-  name: github
-  repo: GDCreatorSchool/gdcs2
-  base_url: https://gdcsauth.officialxyno.workers.dev
-  auth_endpoint: /auth
-  branch: main
-  open_authoring: true
+    name: github
+    repo: GDCreatorSchool/gdcs2
+    base_url: https://gdcsauth.officialxyno.workers.dev
+    auth_endpoint: /auth
+    branch: main
+    open_authoring: true
 
 media_folder: /assets/images
 public_folder: /images
@@ -12,115 +12,107 @@ publish_mode: editorial_workflow
 site_url: https://www.gdcreatorschool.com/
 
 tags: &tags
-  label: "Tag"
-  name: "tag"
-  widget: "select"
-  options:
-    - Grade 0
-    - Basic Editor
-    - Advanced Editor
-    - Creating Process
-    - Your Mindset
-    - Community Work
+    label: 'Tag'
+    name: 'tag'
+    widget: 'select'
+    options:
+        - Grade 0
+        - Basic Editor
+        - Advanced Editor
+        - Creating Process
+        - Your Mindset
+        - Community Work
 
-    - Grade 1
-    - Deco Basics
-    - Deco Features
-    - Deco Skills
-    - Visual Effects
-    - Gameplay Basics
-    - Gameplay Features
-    - Types of Gameplay
-    - Specific Gamemodes
-    - Basic Triggers
-    - Transformation Triggers
-    - Effect Triggers
-    - Gameplay Triggers
-    - Audio Triggers
-    - Condition Triggers
-    - Item Triggers
+        - Grade 1
+        - Deco Basics
+        - Deco Features
+        - Deco Skills
+        - Visual Effects
+        - Gameplay Basics
+        - Gameplay Features
+        - Types of Gameplay
+        - Specific Gamemodes
+        - Basic Triggers
+        - Transformation Triggers
+        - Effect Triggers
+        - Gameplay Triggers
+        - Audio Triggers
+        - Condition Triggers
+        - Item Triggers
 
-    - Grade 2
-    - Light & Color
-    - Animation
-    - Perspective
-    - Mechanics
-    - Gameplay Pacing
-    - Game Design
-    - Sound Design
-    - Trigger Concepts
-    - Trigger Setups
-    - Legacy Setups
+        - Grade 2
+        - Light & Color
+        - Animation
+        - Perspective
+        - Mechanics
+        - Gameplay Pacing
+        - Game Design
+        - Sound Design
+        - Trigger Concepts
+        - Trigger Setups
+        - Legacy Setups
 
-    - Grade 3
-    - Design Theory
-    - Design Applications
-    - Pure Math & Algorithms
-    - Applied Math & Algorithms
+        - Grade 3
+        - Design Theory
+        - Design Applications
+        - Pure Math & Algorithms
+        - Applied Math & Algorithms
 
-    - Contributing
+        - Contributing
 
 fields: &page_fields
-  - { label: Draft, name: draft, widget: boolean,
-    hint: "Enabling draft mode lets you save your changes, but doesn't make them available on the website."}
-  - { label: Title, name: title, widget: string,
-    hint: "The guide's title that will be seen on the website." }
-  - { label: Weight, name: weight, widget: number,
-    hint: "Pages with high weight will display below pages with low weight.\nLook at other guides in this folder to see where to place your own." }
-  - { label: Date, name: date, widget: datetime, time_format: false, format: "YYYY-MM-DD",
-    hint: “The date when the guide is published and becomes public.” }
-  - { label: Description, name: description, widget: markdown,
-    hint: "Short introduction about the contents of the guide." }
-  - { label: Tags, name: tags, widget: list, field: *tags,
-    hint: "The categories where the guide most aligns to." }
-  - label: SEO
-    name: seo
-    widget: object
-    collapsed: true
-    required: false
-    hint: "The SEO (title and description) people will see when viewing your guide online."
-    fields:
-    - { label: Title, name: title, widget: string, required: false }
-    - { label: Description, name: description, widget: text, required: false }
-    - { label: Canonical URL, name: canonical, widget: string, required: false }
-    - { label: No Index, name: noindex, widget: boolean, required: false }
-  - { label: Math, name: math, widget: boolean, required: false,
-    hint: "Lets you use MathJax for math formatting in your guide."}
-  - { label: Body, name: body, widget: markdown }
+    - { label: Draft, name: draft, widget: boolean, hint: "Enabling draft mode lets you save your changes, but doesn't make them available on the website." }
+    - { label: Title, name: title, widget: string, hint: "The guide's title that will be seen on the website." }
+    - { label: Weight, name: weight, widget: number, hint: "Pages with high weight will display below pages with low weight.\nLook at other guides in this folder to see where to place your own." }
+    - { label: Date, name: date, widget: datetime, time_format: false, format: 'YYYY-MM-DD', hint: “The date when the guide is published and becomes public.” }
+    - { label: Description, name: description, widget: markdown, hint: 'Short introduction about the contents of the guide.' }
+    - { label: Tags, name: tags, widget: list, field: *tags, hint: 'The categories where the guide most aligns to.' }
+    - label: SEO
+      name: seo
+      widget: object
+      collapsed: true
+      required: false
+      hint: 'The SEO (title and description) people will see when viewing your guide online.'
+      fields:
+          - { label: Title, name: title, widget: string, required: false }
+          - { label: Description, name: description, widget: text, required: false }
+          - { label: Canonical URL, name: canonical, widget: string, required: false }
+          - { label: No Index, name: noindex, widget: boolean, required: false }
+    - { label: Math, name: math, widget: boolean, required: false, hint: 'Lets you use MathJax for math formatting in your guide.' }
+    - { label: Body, name: body, widget: markdown }
 
 guide_base: &guide_base
-  label_singular: Guide
-  slug: "{{slug}}"
-  preview_path: "docs/guides/{{dirname}}/{{filename}}"
-  sortable_fields: []
-  summary: "[Draft: {{ draft }}] - {{ title }}"
-  fields: *page_fields
-  create: true
+    label_singular: Guide
+    slug: '{{slug}}'
+    preview_path: 'docs/guides/{{dirname}}/{{filename}}'
+    sortable_fields: []
+    summary: '[Draft: {{ draft }}] - {{ title }}'
+    fields: *page_fields
+    create: true
 
 collections:
-  # the editor
-  - { name: the-editor, label: The Editor, folder: "content/docs/guides/the-editor", preview_path: "docs/guides/the-editor/{{filename}}", <<: *guide_base }
+    # the editor
+    - { name: the-editor, label: The Editor, folder: 'content/docs/guides/the-editor', preview_path: 'docs/guides/the-editor/{{filename}}', <<: *guide_base }
 
-  # main skills
-  - { name: main-skills, label: Main Skills, folder: "content/docs/guides/main-skills", preview_path: "docs/guides/main-skills/{{filename}}", <<: *guide_base }
+    # main skills
+    - { name: main-skills, label: Main Skills, folder: 'content/docs/guides/main-skills', preview_path: 'docs/guides/main-skills/{{filename}}', <<: *guide_base }
 
-  # deco
-  - { name: deco-1, label: Basic Deco, folder: "content/docs/guides/deco-1", preview_path: "docs/guides/deco-1/{{filename}}", <<: *guide_base }
-  - { name: deco-2, label: Intermediate Deco, folder: "content/docs/guides/deco-2", preview_path: "docs/guides/deco-2/{{filename}}", <<: *guide_base }
-  - { name: deco-3, label: Advanced Deco, folder: "content/docs/guides/deco-3", preview_path: "docs/guides/deco-3/{{filename}}", <<: *guide_base }
+    # deco
+    - { name: deco-1, label: Basic Deco, folder: 'content/docs/guides/deco-1', preview_path: 'docs/guides/deco-1/{{filename}}', <<: *guide_base }
+    - { name: deco-2, label: Intermediate Deco, folder: 'content/docs/guides/deco-2', preview_path: 'docs/guides/deco-2/{{filename}}', <<: *guide_base }
+    - { name: deco-3, label: Advanced Deco, folder: 'content/docs/guides/deco-3', preview_path: 'docs/guides/deco-3/{{filename}}', <<: *guide_base }
 
-  # gameplay
-  - { name: gameplay-1, label: Basic Gameplay, folder: "content/docs/guides/gameplay-1", preview_path: "docs/guides/gameplay-1/{{filename}}", <<: *guide_base }
-  - { name: gameplay-2, label: Intermediate Gameplay, folder: "content/docs/guides/gameplay-2", preview_path: "docs/guides/gameplay-2/{{filename}}", <<: *guide_base }
-  - { name: gameplay-3, label: Advanced Gameplay, folder: "content/docs/guides/gameplay-3", preview_path: "docs/guides/gameplay-3/{{filename}}", <<: *guide_base }
+    # gameplay
+    - { name: gameplay-1, label: Basic Gameplay, folder: 'content/docs/guides/gameplay-1', preview_path: 'docs/guides/gameplay-1/{{filename}}', <<: *guide_base }
+    - { name: gameplay-2, label: Intermediate Gameplay, folder: 'content/docs/guides/gameplay-2', preview_path: 'docs/guides/gameplay-2/{{filename}}', <<: *guide_base }
+    - { name: gameplay-3, label: Advanced Gameplay, folder: 'content/docs/guides/gameplay-3', preview_path: 'docs/guides/gameplay-3/{{filename}}', <<: *guide_base }
 
-  # triggers
-  - { name: triggers-1, label: Basic Triggers, folder: "content/docs/guides/triggers-1", preview_path: "docs/guides/triggers-1/{{filename}}", <<: *guide_base }
-  - { name: triggers-2, label: Intermediate Triggers, folder: "content/docs/guides/triggers-2", preview_path: "docs/guides/triggers-2/{{filename}}", <<: *guide_base }
-  - { name: triggers-3, label: Advanced Triggers, folder: "content/docs/guides/triggers-3", preview_path: "docs/guides/triggers-3/{{filename}}", <<: *guide_base }
+    # triggers
+    - { name: triggers-1, label: Basic Triggers, folder: 'content/docs/guides/triggers-1', preview_path: 'docs/guides/triggers-1/{{filename}}', <<: *guide_base }
+    - { name: triggers-2, label: Intermediate Triggers, folder: 'content/docs/guides/triggers-2', preview_path: 'docs/guides/triggers-2/{{filename}}', <<: *guide_base }
+    - { name: triggers-3, label: Advanced Triggers, folder: 'content/docs/guides/triggers-3', preview_path: 'docs/guides/triggers-3/{{filename}}', <<: *guide_base }
 
-  # contributing guides
-  - { name: getting-started, label: Getting Started, folder: "content/contributing/getting-started", preview_path: "contributing/getting-started/{{filename}}", <<: *guide_base }
-  - { name: guidelines, label: Guidelines, folder: "content/contributing/guidelines", preview_path: "contributing/guidelines/{{filename}}", <<: *guide_base }
-  - { name: extra, label: Extra, folder: "content/contributing/extra", preview_path: "contributing/extra/{{filename}}", <<: *guide_base }
-
+    # contributing guides
+    - { name: getting-started, label: Getting Started, folder: 'content/contributing/getting-started', preview_path: 'contributing/getting-started/{{filename}}', <<: *guide_base }
+    - { name: guidelines, label: Guidelines, folder: 'content/contributing/guidelines', preview_path: 'contributing/guidelines/{{filename}}', <<: *guide_base }
+    - { name: extra, label: Extra, folder: 'content/contributing/extra', preview_path: 'contributing/extra/{{filename}}', <<: *guide_base }

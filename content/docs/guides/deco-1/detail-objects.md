@@ -20,13 +20,15 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - Detail Objects are those that the player cannot interact with, and are usually used to enhance decoration.
 - There are many detail objects which we can categorize based on their shape, texture and glow.
 - Any object can be used as a detail; this includes text, animated objects, or just the base or detail color of an object.
 
 {{< /callout >}}
 
-** **
+---
+
 Detail Objects are objects that usually don't have a hitbox. You can use them to enhance your deco without directly affecting gameplay, and they can be used in many ways depending on their different factors.
 
 Most detail objects can be found in these tabs.
@@ -122,12 +124,12 @@ Here is an example from Galofuf's part in Carcass, where you can see various cha
 
 {{< img src="https://lh3.googleusercontent.com/d/1b5HzlqmFZ3eVZe7CGuBp2hINLXlA9gmW" >}}
 
-Objects in the Particle and Animated Object tabs can also be used in interesting ways. However, be aware that they are always __one Z layer below other objects with the same Z layer__. As with Blending objects, you need to put them one Z layer above everything else.
+Objects in the Particle and Animated Object tabs can also be used in interesting ways. However, be aware that they are always **one Z layer below other objects with the same Z layer**. As with Blending objects, you need to put them one Z layer above everything else.
 
-*Same Z Layer and higher Z Order:*
+_Same Z Layer and higher Z Order:_
 
 {{< img src="https://lh3.googleusercontent.com/d/1mED5xlVQ7UdtesJKYC30ftYEEgFX-eeB" >}}
 
-*Higher Z Layer and same Z Order:*
+_Higher Z Layer and same Z Order:_
 
 {{< img src="https://lh3.googleusercontent.com/d/1hzEGlWg3RM4W1onu484GxoS9y-xV9nTp" >}}

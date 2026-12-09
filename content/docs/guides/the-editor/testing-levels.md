@@ -22,13 +22,14 @@ seo:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - The editor playtest allows you to play your level within the editor and music playtest enables you to hear the music.
 - The editor pause menu contains a variety of options that improves your experience when playtesting your level.
 - The Show Info Label enables you to see the level’s status (normal, audio-related, performance-related and area-related descriptions) whilst playing the level.
 
 {{< /callout >}}
 
-** **
+---
 
 # 1: Editor Features
 
@@ -38,7 +39,7 @@ These are playtesting-related features that you will encounter while in the edit
 
 The Editor Playtest button is on the left hand side of the screen, in between the Music Playtest and Zoom In/Out buttons.
 
-This button lets you quickly play your level from your latest StartPos, and marks your movements with a green line. This is a useful feature that saves time and helps you keep track of the player's movement in order to build your gameplay. *Keep in mind that the physics are slightly different in the editor and it is advised to still playtest your level in normal mode.*
+This button lets you quickly play your level from your latest StartPos, and marks your movements with a green line. This is a useful feature that saves time and helps you keep track of the player's movement in order to build your gameplay. _Keep in mind that the physics are slightly different in the editor and it is advised to still playtest your level in normal mode._
 
 When playtesting, you can pause the level by clicking the button on the left hand side, and you can stop playtesting by clicking the button.
 
@@ -63,7 +64,7 @@ These are the playtesting-related features that you’ll find by pausing the edi
 - **Ignore Damage:** Allows you to playtest the level without taking damage (There are still some bugs where you can die, however).
 - **Show Hitboxes:** Allows you to see hitboxes in the editor.
 
-*Note that Hide Invisible, Preview Mode, Preview Animations, Preview Particles, Preview Shaders, and Show Ground can also apply to {{< img src="images/gd-emotes/buttons/playtest.png" class="emote" >}} Playtest.*
+_Note that Hide Invisible, Preview Mode, Preview Animations, Preview Particles, Preview Shaders, and Show Ground can also apply to {{< img src="images/gd-emotes/buttons/playtest.png" class="emote" >}} Playtest._
 
 ## Options Menu (Page 1)
 
@@ -79,7 +80,7 @@ These are the playtesting-related features that you’ll find by pausing the edi
 
 - **Show Clicks:** Shows a small orange square wherever you click; keep in mind that this isn’t completely accurate, as using a spider orb or a spider click will put the orange square a bit after.
 - **Hide Path:** This removes the green path whenever you playtest.
-- **Hide Particle Icons:** When playtesting, this removes the ‘P’ icon from the particle editor object, but keeps the particle itself. *This feature only works with the 2.2 particles.*
+- **Hide Particle Icons:** When playtesting, this removes the ‘P’ icon from the particle editor object, but keeps the particle itself. _This feature only works with the 2.2 particles._
 - **Playtest Smooth Fix:** Allows you to playtest with Smooth Fix (an option that slows down the level whenever it lags).
 - **Auto-Pause:** When using StartPos and playtesting, the level would automatically pause before moving in order to reduce lag- related issues.
 
@@ -87,9 +88,7 @@ These are the playtesting-related features that you’ll find by pausing the edi
 
 When playing your level in practice mode, pause and click the options menu. There will be an option called “Show Hitboxes,” which enables you to see the hitboxes of the level only in practice mode.
 
-
 In addition, you can purchase the Practice Music Unlock feature in the Diamond Shop, which allows you to listen to the actual song in practice mode. This opens up practice mode as another viable form of playtesting if you want.
-
 
 {{< img src="https://lh3.googleusercontent.com/d/1YcFchUwJZndfPw_wciH5ROQ2R9Wy2TDm" >}}
 
@@ -125,13 +124,13 @@ You can enable it in the in-game pause menu in the gear icon at the top right. T
 
 - **Particles** Displays how many particles are on screen (such as portals, pads, and even custom particles).
 
-## Audio-related Descriptions
+## Audio-Related Descriptions
 
 There are only two descriptions here that will tell the player how many songs and SFX are active in the level.
 
 In `Coaster Mountain` by Serponge, despite the song download stating that there are 3 songs and 43 SFX, the info label will display mostly 1 to 4 at any given moment (that’s if you stick to one attempt). If you die and respawn on the next attempt, the SFX increases.
 
-## Performance-related Descriptions
+## Performance-Related Descriptions
 
 - **Move:** Measures how many objects are affected by the move trigger {{< img src="images/gd-emotes/triggers/move.png" class="emote" >}} (can sometimes apply for offscreen objects, though not guaranteed).
 
@@ -141,7 +140,7 @@ In `Coaster Mountain` by Serponge, despite the song download stating that there 
 
 - **Follow:** Counts how many objects are affected by the follow trigger {{< img src="images/gd-emotes/triggers/follow.png" class="largeemote" >}}.
 
-## Area-related Descriptions
+## Area-Related Descriptions
 
 The last 4 are different in the sense that they are expressed as fractions. The denominator increases first when an area trigger is activated. Then, once an object that was assigned to the area trigger shows up on screen, it will increase the numerator.
 
@@ -152,4 +151,3 @@ The last 4 are different in the sense that they are expressed as fractions. The 
 - **Scale:** Measures how many active objects are affected by the area scale trigger {{< img src="images/gd-emotes/triggers/area-scale.png" class="largeemote" >}}.
 
 - **ColOp:** Estimates how many active objects are affected by either the area fade {{< img src="images/gd-emotes/triggers/area-fade.png" class="largeemote" >}} or area tint {{< img src="images/gd-emotes/triggers/area-tint.png" class="largeemote" >}} triggers. If the same objects are affected by both area fade and area tint, the ColOp denominator will double.
-

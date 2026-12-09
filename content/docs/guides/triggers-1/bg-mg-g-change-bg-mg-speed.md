@@ -18,15 +18,16 @@ tags:
   - Grade 1
   - Effect Triggers
 ---
+
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
 
-* The BG, MG, and G Change triggers let you change the background, midground, and ground in your level. You may also change the defaults for these through the Level Settings menu.
-* The BG and MG Speed triggers let you change your background and midground's speed.
-* The MG trigger also lets you change the midground's position.
+- The BG, MG, and G Change triggers let you change the background, midground, and ground in your level. You may also change the defaults for these through the Level Settings menu.
+- The BG and MG Speed triggers let you change your background and midground's speed.
+- The MG trigger also lets you change the midground's position.
 
 {{< /callout >}}
 
-- - -
+---
 
 # 1: Recap
 

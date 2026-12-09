@@ -20,13 +20,14 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - The Time trigger turns counter labels into timers, useful for Platformer levels.
 - The Time Event trigger activates groups when specific times are reached.
 - The Time Control trigger activates or deactivates a timer.
 
 {{< /callout >}}
 
-** **
+---
 
 Before 2.2, timers were made using spawn loops. This process has been made much simpler in 2.2 with the addition of the Time, Time Event and Time Control triggers, which are useful for Platformer levels.
 

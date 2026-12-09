@@ -21,12 +21,13 @@ seo:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - The properties and functions of all collectable items.
 - How collectables can be used to make levels more interactive using counters.
 
 {{< /callout >}}
 
-** **
+---
 
 **Collectable items** are objects which players can collect by default, like keys or coins. Usually, when they are collected, they trigger an action. For instance, in Fingerdash the player must collect 10 small coins to receive a large one later on.
 
@@ -53,4 +54,3 @@ Collectable objects can be set to give the player points, [toggle](/docs/guides/
 {{< youtube rHlKqZXz470 >}}
 
 In the collectible tab you can also find the Silver Coin objects. Its edit special menu is different from the rest of the collectable objects, it has the same edit special menu as an [Animated Object](/docs/guides/deco-1/animated-objects/) would.
-

@@ -32,22 +32,22 @@ contributors:
 
 {{< /callout >}}
 
-- - -
+---
 
 # 1. Stacking
 
-**Stacking** is the act of **combining two or more triggers of *the same type* in order to mix their *prolonged* effects**. For example, an object targeted by two move triggers activated simultaneously will have both effects applied.
+**Stacking** is the act of **combining two or more triggers of _the same type_ in order to mix their _prolonged_ effects**. For example, an object targeted by two move triggers activated simultaneously will have both effects applied.
 
-It’s important to make the distinction between stacking and dependencies. A trigger **dependency** is **a relation between multiple triggers where they rely on each other in order to produce a desired output**. In this context, trigger stacking is a special type of dependency, but not all dependencies have to do with stacking. You can check more information about dependencies in the [Trigger Dependencies](</docs/guides/triggers-2/trigger-dependencies>) guide.
+It’s important to make the distinction between stacking and dependencies. A trigger **dependency** is **a relation between multiple triggers where they rely on each other in order to produce a desired output**. In this context, trigger stacking is a special type of dependency, but not all dependencies have to do with stacking. You can check more information about dependencies in the [Trigger Dependencies](/docs/guides/triggers-2/trigger-dependencies) guide.
 
 ## No Stacking
 
 Triggers that apply their effects instantly cannot be stacked. If multiple triggers of this type are activated simultaneously, their actions will be performed separately, regardless of their target properties. Some examples are:
 
-* {{< img src="images/gd-emotes/triggers/item-edit.png" class="emote">}} {{< img src="images/gd-emotes/triggers/g-change.png" class="emote">}} Instant Effect Triggers
-* {{< img src="images/gd-emotes/triggers/spawn.png" class="emote">}} {{< img src="images/gd-emotes/triggers/item-comp.png" class="emote">}} Instant Condition Triggers (Spawn, Instant Count, Item Comp, etc).
-* {{< img src="images/gd-emotes/triggers/count.png" class="emote">}} {{< img src="images/gd-emotes/triggers/collision.png" class="emote">}} Continuous Condition Triggers (Count, Collision, etc).
-* {{< img src="images/gd-emotes/triggers/ui.png" class="emote">}} {{< img src="images/gd-emotes/triggers/link-visible.png" class="emote">}} UI, Link Visible
+- {{< img src="images/gd-emotes/triggers/item-edit.png" class="emote">}} {{< img src="images/gd-emotes/triggers/g-change.png" class="emote">}} Instant Effect Triggers
+- {{< img src="images/gd-emotes/triggers/spawn.png" class="emote">}} {{< img src="images/gd-emotes/triggers/item-comp.png" class="emote">}} Instant Condition Triggers (Spawn, Instant Count, Item Comp, etc).
+- {{< img src="images/gd-emotes/triggers/count.png" class="emote">}} {{< img src="images/gd-emotes/triggers/collision.png" class="emote">}} Continuous Condition Triggers (Count, Collision, etc).
+- {{< img src="images/gd-emotes/triggers/ui.png" class="emote">}} {{< img src="images/gd-emotes/triggers/link-visible.png" class="emote">}} UI, Link Visible
 
 ## Override Stacking
 
@@ -63,9 +63,9 @@ If a trigger of this category is activated while another is active, the trigger 
 
 If a trigger of this category is activated while other ones are active, the trigger activated last will override the previous ones over time, which can also be altered by easing, if the option is available. This trigger's action will start from where the previous left off, and then transition smoothly toward its final state. Some examples are:
 
-* {{< img src="images/gd-emotes/triggers/color.png" class="emote">}} Color, Alpha.
-* {{< img src="images/gd-emotes/triggers/camera-zoom.png" class="emote">}} Zoom, Static, Offset.
-* {{< img src="images/gd-emotes/triggers/edit-color.png" class="emote">}} Shaders with fade times.
+- {{< img src="images/gd-emotes/triggers/color.png" class="emote">}} Color, Alpha.
+- {{< img src="images/gd-emotes/triggers/camera-zoom.png" class="emote">}} Zoom, Static, Offset.
+- {{< img src="images/gd-emotes/triggers/edit-color.png" class="emote">}} Shaders with fade times.
 
 Do note that when triggers are overridden by another trigger, the previous trigger’s action will stop completely.
 
@@ -73,15 +73,15 @@ Do note that when triggers are overridden by another trigger, the previous trigg
 
 ## Mixed Stacking
 
-Certain triggers can *combine* their effects if triggered within the duration time of other active triggers. The effects of this can vary depending on which triggers are used.
+Certain triggers can _combine_ their effects if triggered within the duration time of other active triggers. The effects of this can vary depending on which triggers are used.
 
 ### Additive Stacking
 
 When multiple triggers are active simultaneously, their effects are added. If an object is being affected, its state will be the net result of applying all transformations over time. Triggers of this type include:
 
-* {{< img src="images/gd-emotes/triggers/move.png" class="emote">}} {{< img src="images/gd-emotes/triggers/area-move.png" class="emote">}}Move, Area Move, Rotate, Area Rotate.
-* {{< img src="images/gd-emotes/triggers/keyframe.png" class="emote">}} Keyframe, when keyframes move or rotate objects.
-* {{< img src="images/gd-emotes/triggers/follow-player-y.png" class="emote">}} Follow Player Y.
+- {{< img src="images/gd-emotes/triggers/move.png" class="emote">}} {{< img src="images/gd-emotes/triggers/area-move.png" class="emote">}}Move, Area Move, Rotate, Area Rotate.
+- {{< img src="images/gd-emotes/triggers/keyframe.png" class="emote">}} Keyframe, when keyframes move or rotate objects.
+- {{< img src="images/gd-emotes/triggers/follow-player-y.png" class="emote">}} Follow Player Y.
 
 {{< youtube ZsK8spsg3zw >}}
 
@@ -97,8 +97,8 @@ Activating many multiplicative triggers at different times will still output a t
 
 **If you give an object multiple groups, all effects applied to each group will mix together**. This works for triggers that support additive and multiplicative stacking, where the result would be the same as applying them all to a single group. Some triggers that support override stacking can stack across groups too, which are:
 
-* {{< img src="images/gd-emotes/triggers/toggle.png" class="emote">}} Toggle Triggers: If an object has multiple groups, it will be toggled off if any one of the groups are toggled off. This is common for AND gates, which are covered in the [logic gates guide](/docs/guides/triggers-2/making-logic-gates/).
-* {{< img src="images/gd-emotes/triggers/alpha.png" class="emote">}} Alpha Triggers: If an object has multiple groups, its opacity will be the product of each group's opacity.
+- {{< img src="images/gd-emotes/triggers/toggle.png" class="emote">}} Toggle Triggers: If an object has multiple groups, it will be toggled off if any one of the groups are toggled off. This is common for AND gates, which are covered in the [logic gates guide](/docs/guides/triggers-2/making-logic-gates/).
+- {{< img src="images/gd-emotes/triggers/alpha.png" class="emote">}} Alpha Triggers: If an object has multiple groups, its opacity will be the product of each group's opacity.
 
 {{< youtube hAYcHdrSgzg >}}
 
@@ -110,9 +110,9 @@ Some triggers support multiple stacking types, allowing you to modify when and w
 
 The result of stacking {{< img src="images/gd-emotes/triggers/follow.png" class="emote">}} Follow triggers depends on how they are stacked:
 
-* Many groups can follow one group, and vice-versa. In this case, Follow triggers will stack *additively*.
-* If two or more triggers with the same target and center groups are activated, the latter will *override* the first. If you want to additively stack multiple follow triggers that target the same groups, you can use group stacking.
-* If one center group is another’s target group, then the results will vary upon activation order. In this case, an object’s final X/Y mod values are obtained by multiplying all the X/Y mod values from the Follow triggers it depends on.
+- Many groups can follow one group, and vice-versa. In this case, Follow triggers will stack _additively_.
+- If two or more triggers with the same target and center groups are activated, the latter will _override_ the first. If you want to additively stack multiple follow triggers that target the same groups, you can use group stacking.
+- If one center group is another’s target group, then the results will vary upon activation order. In this case, an object’s final X/Y mod values are obtained by multiplying all the X/Y mod values from the Follow triggers it depends on.
 
 {{< youtube UVhgGHfovU0 >}}
 
@@ -120,9 +120,9 @@ The result of stacking {{< img src="images/gd-emotes/triggers/follow.png" class=
 
 {{< img src="images/gd-emotes/triggers/pulse.png" class="emote">}} Pulse trigger modes can affect the way these triggers stack:
 
-* Pulse triggers in Color mode will use *Progressive Override stacking*, regardless of target type.
-* Pulse triggers in HSV mode will use *Mixed stacking*; Hue attributes always stack additively, while Saturation and Brightness attributes stack multiplicatively by default. They can stack additively if you enable their respective checkboxes.
-* If you combine multiple Pulse triggers with different pulse modes, every time a Color mode trigger or a HSV mode trigger that pulses with a specific color ID activates, it will override all the other effects acting on the target group/channel.
+- Pulse triggers in Color mode will use _Progressive Override stacking_, regardless of target type.
+- Pulse triggers in HSV mode will use _Mixed stacking_; Hue attributes always stack additively, while Saturation and Brightness attributes stack multiplicatively by default. They can stack additively if you enable their respective checkboxes.
+- If you combine multiple Pulse triggers with different pulse modes, every time a Color mode trigger or a HSV mode trigger that pulses with a specific color ID activates, it will override all the other effects acting on the target group/channel.
 
 {{< youtube UeUOhO9baX4 >}}
 
@@ -136,9 +136,9 @@ Additionally, if you enable **exclusive** on a pulse trigger, it will override a
 
 Area & Enter triggers have different types of stacking depending on which transformations are applied:
 
-* {{< img src="images/gd-emotes/triggers/area-rotate.png" class="emote">}} Area/Enter Move and Area/Enter Rotate stack additively.
-* {{< img src="images/gd-emotes/triggers/area-tint.png" class="emote">}} Area/Enter Scale, Area/Enter Fade and Area/Enter Tint multiply their output.
-* Each Area/Enter effect keeps its own effect areas, **conditioning stacking to only occur if an object intersects multiple effect areas**.
+- {{< img src="images/gd-emotes/triggers/area-rotate.png" class="emote">}} Area/Enter Move and Area/Enter Rotate stack additively.
+- {{< img src="images/gd-emotes/triggers/area-tint.png" class="emote">}} Area/Enter Scale, Area/Enter Fade and Area/Enter Tint multiply their output.
+- Each Area/Enter effect keeps its own effect areas, **conditioning stacking to only occur if an object intersects multiple effect areas**.
 
 {{< youtube S2IjRh7IqDU >}}
 
@@ -148,15 +148,15 @@ Area triggers have the option to change their priority; Area priority goes from 
 
 ## Advanced Follow Stacking
 
-When stacking multiple {{< img src="images/gd-emotes/triggers/advanced-follow.png" class="emote">}} Advanced Follow triggers, their effects mix together to produce complex movements which fall into override and additive stacking. When an object is under the influence of Advanced Follow, the game not only has to keep track of its position in 2D space, but also *its destination and how far it has to travel*. This is done with **velocity**, which is **a vector that points in the direction the object should move to**. On the example below, the velocity is the red arrow, where the object moves according to the velocity's direction, and how fast it moves is determined by the *length* of the vector and their components. For the purposes of this guide, we will refer to length as **speed**.
+When stacking multiple {{< img src="images/gd-emotes/triggers/advanced-follow.png" class="emote">}} Advanced Follow triggers, their effects mix together to produce complex movements which fall into override and additive stacking. When an object is under the influence of Advanced Follow, the game not only has to keep track of its position in 2D space, but also _its destination and how far it has to travel_. This is done with **velocity**, which is **a vector that points in the direction the object should move to**. On the example below, the velocity is the red arrow, where the object moves according to the velocity's direction, and how fast it moves is determined by the _length_ of the vector and their components. For the purposes of this guide, we will refer to length as **speed**.
 
 <div style="width: 100%; height: 450px; overflow: hidden; position: relative; display: flex; justify-content: center;">
   {{< gif src="https://lh3.googleusercontent.com/d/12ugKELzYiN81bvjR87apkV_yNrSDMSZq" style="position: center;" >}}
 </div>
 
-**Advanced Follow Triggers will adjust the velocity of the target group, then update the position of the group based on said velocity on *every frame***. The process works as follows:
+**Advanced Follow Triggers will adjust the velocity of the target group, then update the position of the group based on said velocity on _every frame_**. The process works as follows:
 
-1. The trigger with the highest priority value in a set of *n* amount of triggers acts first.
+1. The trigger with the highest priority value in a set of _n_ amount of triggers acts first.
 2. Reads the current positions of the target and follow groups, and then modifies the velocity of the target group according to the trigger’s parameters.
 3. Once the velocity has been changed, the trigger uses it to transform the position of the target group.
 4. Each trigger that succeeds the highest priority trigger will use the next new position as its starting point to apply changes to. This is repeated until all triggers have acted, where the final positions achieved will be the ones that are visible in-game.
@@ -167,11 +167,11 @@ This process is showcased in the video below. There, group ID 10 triggers the st
 
 Depending on the settings of the advanced follow triggers being stacked, **they can either overwrite the velocity, add small adjustments to it, or not change it at all**. In particular,
 
-* Mode 1: *Overwrites* the current velocity with a new one, calculated from the trigger’s parameters.
-* Modes 2 and 3: *Adds* to the existing velocity, altering its direction and speed over time. These also have the option to overwrite or add the target’s current velocity with the one specified in *startSpeed* and *startDir*. In those cases, the trigger first applies said velocity to the current one when it activates, and *then* proceeds to compute a new velocity normally.
-* If the speed of the resulting velocity from any mode exceeds the value in *maxSpeed*, the trigger will cap the speed to that value, but preserve the direction.
+- Mode 1: _Overwrites_ the current velocity with a new one, calculated from the trigger’s parameters.
+- Modes 2 and 3: _Adds_ to the existing velocity, altering its direction and speed over time. These also have the option to overwrite or add the target’s current velocity with the one specified in _startSpeed_ and _startDir_. In those cases, the trigger first applies said velocity to the current one when it activates, and _then_ proceeds to compute a new velocity normally.
+- If the speed of the resulting velocity from any mode exceeds the value in _maxSpeed_, the trigger will cap the speed to that value, but preserve the direction.
 
-There may be situations where the trigger won’t change the current speed. For instance, if the target group isn't within range of *maxRange* of the Follow group. In those cases, the trigger skips its transformation for that frame, letting the others resume normally.
+There may be situations where the trigger won’t change the current speed. For instance, if the target group isn't within range of _maxRange_ of the Follow group. In those cases, the trigger skips its transformation for that frame, letting the others resume normally.
 
 {{< callout context="caution" title="Caution: Even if an Advanced Follow trigger doesn't have any parameters, it will *still* modify the object's velocity." icon="outline/info-circle" >}}
 {{< /callout >}}
@@ -180,7 +180,7 @@ This can be seen in the following video, where triggering an "empty" Advanced Fo
 
 {{< youtube 4-C-N6DkKUg >}}
 
-Lastly, enabling **exclusive** on an Advanced Follow Trigger will stop other triggers from stacking their transformations onto the target group, regardless of Follow group or mode. If more triggers activate *while* the exclusive Advanced Follow is active, they won’t act unless the exclusive trigger is stopped. Do note that if multiple Advanced Follow triggers activate *before* enabling an exclusive trigger, the action of the previous ones won’t stop.
+Lastly, enabling **exclusive** on an Advanced Follow Trigger will stop other triggers from stacking their transformations onto the target group, regardless of Follow group or mode. If more triggers activate _while_ the exclusive Advanced Follow is active, they won’t act unless the exclusive trigger is stopped. Do note that if multiple Advanced Follow triggers activate _before_ enabling an exclusive trigger, the action of the previous ones won’t stop.
 
 {{< youtube -feKmJPFA6M >}}
 
@@ -188,8 +188,8 @@ Lastly, enabling **exclusive** on an Advanced Follow Trigger will stop other tri
 
 Stacking can be costly on performance in some cases, since the game needs to do a sizable amount of math for transformations. If a trigger modifies a target group based on a center group, then stacking several of them will:
 
-* **Multiply** the number of calculations by the number of different target groups if the center groups are the same, on all transformative triggers.
-* **Multiply** the number of calculations by the number of different center groups, if the target groups are the same (the only exception to this is the move trigger).
+- **Multiply** the number of calculations by the number of different target groups if the center groups are the same, on all transformative triggers.
+- **Multiply** the number of calculations by the number of different center groups, if the target groups are the same (the only exception to this is the move trigger).
 
 Notably, Move & Rotate triggers do **not** increase the number of calculations if all target groups and all center groups are the same. The rest of the transformative triggers **do** so. This means that Move & Rotate triggers are more optimized for stacking than the rest of the transformative triggers, so you may prefer them if your transformations affect a lot of objects. Note that this will also apply for keyframe animations, as long as no scaling is involved.
 
@@ -215,7 +215,7 @@ This is useful when you want certain parameters to behave independently, where o
 
 ## Cumulative Movements
 
-Stacking can also be used to *combine or cancel effects between triggers*. When stacking, their effects mix together, meaning you can create transformations that accelerate, decelerate, or oscillate depending on their interaction.
+Stacking can also be used to _combine or cancel effects between triggers_. When stacking, their effects mix together, meaning you can create transformations that accelerate, decelerate, or oscillate depending on their interaction.
 
 Sometimes, triggers stack in a **cumulative** manner, where **all triggers apply transformations that build up into a larger overall effect**.
 
@@ -233,17 +233,17 @@ Conversely, **triggers can be set to counteract each other**. If multiple trigge
 
 Keeping the stacking techniques described above in mind, **we can mix cumulative and counteracting movements with different parameters to create more complex effects**. There’s plenty of options on combining these methods, one key example being animation.
 
-In animation, *multiple components need to move together in a coordinated way*. A lot of the time, these movements may inherit another, if it depends on that movement. For instance, an enemy whose head, eyes, torso, and four limbs are moving may have some dependencies: the eyes may depend on the movement of the head, which may depend on the torsos’ movement. Every component will mesh together to create complex movements like blinking, head tilting, or walking cycles, using cumulative and counteractive movements.
+In animation, _multiple components need to move together in a coordinated way_. A lot of the time, these movements may inherit another, if it depends on that movement. For instance, an enemy whose head, eyes, torso, and four limbs are moving may have some dependencies: the eyes may depend on the movement of the head, which may depend on the torsos’ movement. Every component will mesh together to create complex movements like blinking, head tilting, or walking cycles, using cumulative and counteractive movements.
 
 {{< img src="https://lh3.googleusercontent.com/d/1XWp4UzYR7I6Vn-M7D_Y1VznM39wEWFGH" >}}
 
 To achieve this, we can use simple principles while creating animations. Keeping these in mind while animating will help you produce more intricate and better quality animations.
 
-* **Transform Individual Components:** Before we animate our subject, we must identify all the individual parts of it. Start by making animations for each part independently to give every component their own movements. In most cases, you may also need to add parent groups to each component, to set where their center of transformation is.
-* **Share Dependent Groups:** Components that move together or influence each other should share groups, so newer transformations will still influence earlier ones.
-* **Stacking:** Once both the individual movements and dependencies are made, stacking can help combine them all into one; all independent and dependent transformations contribute to allow cumulative and subtractive movements to occur.
+- **Transform Individual Components:** Before we animate our subject, we must identify all the individual parts of it. Start by making animations for each part independently to give every component their own movements. In most cases, you may also need to add parent groups to each component, to set where their center of transformation is.
+- **Share Dependent Groups:** Components that move together or influence each other should share groups, so newer transformations will still influence earlier ones.
+- **Stacking:** Once both the individual movements and dependencies are made, stacking can help combine them all into one; all independent and dependent transformations contribute to allow cumulative and subtractive movements to occur.
 
-Using the enemy example described earlier along with our principles, we will create two animations: *Idle and Walking*.
+Using the enemy example described earlier along with our principles, we will create two animations: _Idle and Walking_.
 
 **Individual and dependant components**<br>
 In this case, our enemy has a head, two eyes, a torso, and four limbs. We must give them separate groups as they will move independently of each other. For the eyes, we will only make a blink animation, so we can assing them the same group so they blink the same way.
@@ -289,9 +289,9 @@ An Advanced Follow trigger can move an object to another at an initial speed, ac
 
 Just a few Advanced Follow triggers are enough to create basic physics simulations; Advanced Follow triggers, when set up, will do the following:
 
-* Set an initial speed and direction.
-* Follow objects with a set acceleration to simulate different forces, which can either pull or repel targets from the Follow group. For example, an object can be set to follow the y-axis of another object that's a considerate distance away with a set acceleration as terminal velocity to simulate gravity.
-* Apply friction to dampen the movement of objects, which can be used to simulate things like air resistance.
+- Set an initial speed and direction.
+- Follow objects with a set acceleration to simulate different forces, which can either pull or repel targets from the Follow group. For example, an object can be set to follow the y-axis of another object that's a considerate distance away with a set acceleration as terminal velocity to simulate gravity.
+- Apply friction to dampen the movement of objects, which can be used to simulate things like air resistance.
 
 With these in mind, we can simulate the parabolic movement of a particle. A particle can be launched with a set speed and angle, following a parabolic path if gravity is applied. Friction can be set on the x-axis to replicate air resistance, and more Advanced Follow triggers can be used later to set a new initial speed and angle.
 
@@ -301,7 +301,7 @@ With these in mind, we can simulate the parabolic movement of a particle. A part
 
 {{< /callout>}}
 
-As we saw before on the Advanced Follow stacking subsection, **even if an Advanced Follow trigger does not contribute to the velocity of an object, it will *still* update the object's velocity based on the values layed by other Advanced Follow triggers**. This is why on the video above we use stop triggers when applying an extra velocity: once the set velocity is applied, if we don't stop the trigger it will keep updating the velocity, making it go faster everytime a new trigger activates.
+As we saw before on the Advanced Follow stacking subsection, **even if an Advanced Follow trigger does not contribute to the velocity of an object, it will _still_ update the object's velocity based on the values layed by other Advanced Follow triggers**. This is why on the video above we use stop triggers when applying an extra velocity: once the set velocity is applied, if we don't stop the trigger it will keep updating the velocity, making it go faster everytime a new trigger activates.
 
 Also, **the order on which Advanced Follow triggers activate highly matters as well**, because each trigger will update de position & velocity the other triggers pick up from. That's why if you need very precise simulations, you may need to switch to numerical methods for physics simulations, which we'll cover on another guide. But for simulating simple physics or for simulations that don't require that much precision, Advanced Follow triggers are enough.
 
@@ -309,8 +309,8 @@ Also, **the order on which Advanced Follow triggers activate highly matters as w
 
 In real life, forces come in pairs; if object $A$ exerts a force on object $B$, then $B$ applies an opposite force on $A$. The result can change depending on certain criteria of these forces:
 
-* Forces approaching each other are attractive, meaning the objects will come closer as time progresses. Opposing forces are the opposite of this.
-* One force approaching an object while another moves away is considered asymmetric.
+- Forces approaching each other are attractive, meaning the objects will come closer as time progresses. Opposing forces are the opposite of this.
+- One force approaching an object while another moves away is considered asymmetric.
 
 The diagram below illustrate these types of forces. The notation $F_{AB}$ indicates the force directed from object $A$ to object $B$, and $F_{BA}$ the force directed from object $B$ to object $A$.
 
@@ -334,9 +334,9 @@ In real life, two objects colliding will apply forces on each other upon contact
 
 We can use the NearDist option in Advanced Follows’ second and third modes to emulate such behaviour. NearDist should set the point where a collision should occur, so an opposite force can be applied to prevent phasing.
 
-* Low NearDist values apply force when both objects are closer, whereas larger ones happen further away. For scale, every 30 units in NearDist *approximately* equates to 1 full block in the editor.
-* High Acceleration values will make the objects repel or attract quickly, depending on whether it’s negative or positive. Lower Acceleration will repel or attract considerably slower.
-* If the Friction parameter is non-zero, the higher the value the more motion is lost on contact, until eventually all kinetic force is lost from the collision.
+- Low NearDist values apply force when both objects are closer, whereas larger ones happen further away. For scale, every 30 units in NearDist _approximately_ equates to 1 full block in the editor.
+- High Acceleration values will make the objects repel or attract quickly, depending on whether it’s negative or positive. Lower Acceleration will repel or attract considerably slower.
+- If the Friction parameter is non-zero, the higher the value the more motion is lost on contact, until eventually all kinetic force is lost from the collision.
 
 {{< youtube t6X3uF34iPA >}}
 
@@ -350,15 +350,17 @@ If you combine this with other triggers like Collision blocks, the possibilities
 
 Sometimes you’ll run into situations where stacking individual triggers isn’t efficient, for one reason or another. In these cases, Binary Stacking may help you to save time and/or groups. This technique does require pre-planning, but can heavily decrease the amount of groups used along with providing a performance increase.
 
-## What is Binary?
+## What Is Binary?
 
 Unlike our base$-$10 decimal system consisting of digits 0 to 9, binary represents numbers using only 1s and 0s, referred to as base$-$2. **Each place value in binary** is called a **bit**. Counting in decimal would look like this: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, and so on, whereas counting in binary would look like this: 0, 1, 10, 11, 100, 101, and so on.
 In base$-$10, each place value represents a power of 10; the rightmost digit is multiplied by $10^0$, the next digit by $10^1$, the next by $10^2$ and so on. For example, 3472 in decimal equals
+
 $$
 3\cdot 10^3 + 4\cdot 10^2 + 7\cdot 10^1 + 2\cdot 10^0.
 $$
 
 In binary, each bit represents a power of 2. For example, the number 1101 in binary equals
+
 $$
 1\cdot 2^3 + 1\cdot 2^2 + 0\cdot 2^1 + 1\cdot 2^0,
 $$
@@ -377,11 +379,11 @@ To convert from decimal into binary, start at the largest power of 2 that can fi
 
 For example, we will perform the inverse of our conversion from earlier:
 
-* The highest power 22 can fit into is 24 (16), so change the bit representing 16 to 1 and subtract 16 from 22 to get 6.
-* 8 cannot fit into 6, so leave the bit representing 8 as is.
-* 4 can fit into 6, so set the bit representing 4 to 1 and subtract 4 from 6 to get 2.
-* 2 can fit into 2, so set the bit representing 2 to 1 and subtract 2 from 2 to get 0.
-* Since there are no remainders from calculating the previous difference, we can leave the bit with power 20 (1) as is, finishing the conversion.
+- The highest power 22 can fit into is 24 (16), so change the bit representing 16 to 1 and subtract 16 from 22 to get 6.
+- 8 cannot fit into 6, so leave the bit representing 8 as is.
+- 4 can fit into 6, so set the bit representing 4 to 1 and subtract 4 from 6 to get 2.
+- 2 can fit into 2, so set the bit representing 2 to 1 and subtract 2 from 2 to get 0.
+- Since there are no remainders from calculating the previous difference, we can leave the bit with power 20 (1) as is, finishing the conversion.
 
 {{< youtube 8BHdjCa9HLQ >}}
 
@@ -389,11 +391,11 @@ For example, we will perform the inverse of our conversion from earlier:
 
 ## Toggle Logic
 
-We discussed earlier that Toggle Triggers essentially work like AND gates; if an object is linked to multiple groups, it will only be toggled on if *all* groups are toggled on. Because of this, you can see how Toggle Triggers relate to bits and Binary Counting; With one Toggle Trigger, you get 2 possible states, 2 triggers get you 3 states, 3 gets you 8 states, etc.
+We discussed earlier that Toggle Triggers essentially work like AND gates; if an object is linked to multiple groups, it will only be toggled on if _all_ groups are toggled on. Because of this, you can see how Toggle Triggers relate to bits and Binary Counting; With one Toggle Trigger, you get 2 possible states, 2 triggers get you 3 states, 3 gets you 8 states, etc.
 
 {{< img src="https://lh3.googleusercontent.com/d/1OLE9c3ZtT4XT0tfYuFBFDpq_pigJhdRr" >}}
 
-If we stack multiple Toggle Triggers, keeping Binary Counting in mind, we can save a lot of groups as the number of states increase *exponentially* the more bits you use. Any trigger with toggling capabilities can do this technique, but does require some setup:
+If we stack multiple Toggle Triggers, keeping Binary Counting in mind, we can save a lot of groups as the number of states increase _exponentially_ the more bits you use. Any trigger with toggling capabilities can do this technique, but does require some setup:
 
 1. You need to have a base set of Toggle triggers; one trigger that toggles one group on, and another to toggle another group off. We’ll refer to this setup as a “switch” from now on; this first switch will be for the Ones Digit.
 2. Next, place down any amount of Ones Digit switches so the groups being toggled alternate every time the triggers activate. Use as many as you need here.
@@ -417,7 +419,7 @@ Another example is Pulse Triggers. Since HSV values stack additively, you can pl
 
 {{< youtube 9g8k0kaLIM0 >}}
 
-The difference between the additive and multiplicative cases lies in *how the possible outcomes are distributed*. With additive triggers, every time you activate an extra “bit” you are adding a constant amount to the final result. This means the spacing between outcomes is always the same, like in the HSV example. **No matter how many triggers you add, the increments are uniform, and you can cover an entire range of numbers using evenly spaced steps**. This is essentially the same principle as binary numbers: each additional bit adds a fixed power of two, and the sum gives you a clean coverage of all numbers in between.
+The difference between the additive and multiplicative cases lies in _how the possible outcomes are distributed_. With additive triggers, every time you activate an extra “bit” you are adding a constant amount to the final result. This means the spacing between outcomes is always the same, like in the HSV example. **No matter how many triggers you add, the increments are uniform, and you can cover an entire range of numbers using evenly spaced steps**. This is essentially the same principle as binary numbers: each additional bit adds a fixed power of two, and the sum gives you a clean coverage of all numbers in between.
 Multiplicative triggers can’t cover a range of numbers in linear increments; **the spacing between outcomes grows/diminishes exponentially depending on the input**, so at best you can approximate even spacing like our parallax example.
 
 ## ID to Trigger Values Conversion
@@ -439,4 +441,4 @@ We use binary units to ensure the entire process is done within a frame. Since a
 
 # Sources
 
-- [Velocity GIF](<https://cl.pinterest.com/pin/703546773077635248/>)
+- [Velocity GIF](https://cl.pinterest.com/pin/703546773077635248/)

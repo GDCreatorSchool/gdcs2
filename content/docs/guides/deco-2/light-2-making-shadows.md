@@ -20,6 +20,7 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - Shadow constructions are essential for determining where light shines and is obscured, primarily in 3D scenarios. The most basic construction involves casting line shadows from a light source onto a "stick" to create a "light plane".
 - When casting shadows onto obstacles, identify where the light plane intersects the obstacle and extend a new "light stick" from that intersection to define the shadow's extent.
 - The approach used for shadow constructions varies depending on if the form is simple, complex, or an X-Y-Z form.
@@ -29,17 +30,17 @@ tags:
 
 {{< /callout >}}
 
-** **
+---
 
 **Note:** This guide applies to both 2D and 3D creations, but the skill ceiling for shadows is significantly higher in 3D scenarios. As such, it’s highly recommended that you familiarize yourself with advanced perspective techniques (at least up to Perspective 4).
 
-You can also use a reference like [Shading Reference](<https://shadingreference.com/>) to help guide how you shade shapes and construct shadows.
+You can also use a reference like [Shading Reference](https://shadingreference.com/) to help guide how you shade shapes and construct shadows.
 
 # 1: Basic Constructions & Basic Lights
 
 ## Casting Line Shadows in Perspective
 
-This is the most basic shadow construction, and all other constructions in this guide will depend on it. This shadow construction requires you to choose a **light source** (__a point in space__) and have a "stick" somewhere else in that space. You should know that light essentially travels in straight lines. As such, you just draw a line which goes from your light source into the ground, and rotate it so it barely touches your stick. The lines should only touch at one point.
+This is the most basic shadow construction, and all other constructions in this guide will depend on it. This shadow construction requires you to choose a **light source** (**a point in space**) and have a "stick" somewhere else in that space. You should know that light essentially travels in straight lines. As such, you just draw a line which goes from your light source into the ground, and rotate it so it barely touches your stick. The lines should only touch at one point.
 
 {{< img src="https://lh3.googleusercontent.com/d/1zhOKEzQAe8wI69HA7aDj2icZxEs8mN2T" >}}
 
@@ -47,14 +48,16 @@ You can do this with sticks of any size and rotation. It is strongly suggested y
 
 {{< img src="https://lh3.googleusercontent.com/d/16DZB6L53OKgva_Fz9EL2DJ1NDUv1By5N" >}}
 
-More generally, this shadow construction creates a **light plane**: __a flat 2D plane which light travels on__. Light planes are the fundamental idea behind creating shadows, since they basically work as a 2D “slice” of any form. If you’re familiar with calculus you’ll know that planes are technically infinite, but in practice you only need to care about the parts of the plane that are obscured by shadow.
+More generally, this shadow construction creates a **light plane**: **a flat 2D plane which light travels on**. Light planes are the fundamental idea behind creating shadows, since they basically work as a 2D “slice” of any form. If you’re familiar with calculus you’ll know that planes are technically infinite, but in practice you only need to care about the parts of the plane that are obscured by shadow.
 
 ## Multiple Sticks & Light Types
+
 Casting shadows with multiple sticks is still fairly simple, just draw the light planes for each stick, from your light source into the scene. The images above, in the prior section, show an example of this. Sometimes you will have sticks which exist on different height levels. For these, draw your light planes as normal, then mark the point on the stick where you want the height line to actually exist. Then, extend those points outwards from your stick until they hit your light plane.
 
 {{< img src="https://lh3.googleusercontent.com/d/1wjyR8IGX0wZXNpu8AV8FOFaazPJt2Oqd" >}}
 
 The types of constructions you make also depend on if you’re working with **local light** (e.g., a lamp) or **sunlight**.
+
 - With **local light**, your light source is at a finite distance away. As such, the light planes from the object are not parallel and intersect at the light source. Your constructions stay the same as what you’ve been doing so far.
 
 {{< img src="https://lh3.googleusercontent.com/d/1BhHUxIRQbJs6j1CV8-drKcV2yXsZOdT-" >}}
@@ -67,8 +70,9 @@ The types of constructions you make also depend on if you’re working with **lo
 
 {{< img src="https://lh3.googleusercontent.com/d/11FcWLaFdyQVmI36dP7JNrmvOj7flwffI" >}}
 
-## Casting Shadows onto Obstacles
-**Obstacles** are __forms which your light plane interacts with as the light travels__. These are crucial to understand as they block light from travelling further.
+## Casting Shadows Onto Obstacles
+
+**Obstacles** are **forms which your light plane interacts with as the light travels**. These are crucial to understand as they block light from travelling further.
 
 The basic construction for these is pretty simple. Construct your light plane normally so it goes through the ground (ideally on another E layer from your object). Then, find where it intersects with your object and mark the intersection on your form.
 
@@ -80,13 +84,14 @@ If your obstacle is in front of your main object, it’ll likely cast a shadow o
 
 You may end up spending a lot of time on these constructions, especially since obstacles and normal objects both cast their own shadows. However, you can simplify this a lot. When your obstacle’s shadows fully extend onto the ground, they will merge with the cast shadow from your main object. If the obstacle fully blocks light from your object, you don’t even need to worry about constructing that shadow at all, saving time especially with complex shapes.
 
-# 2: Casting shadows of forms
+# 2: Casting Shadows of Forms
 
-There are three main categories of forms we’ll go over here. **Simple forms**, like __cubes and spheres__, are crucial to understand so you can apply the basics. **Complex forms** are __combinations of simple ones__, so move onto those once you’re familiar with the simple forms. Finally, **X-Y-Z forms** are notably complex, and will require familiarity with the methods in the Perspective 4 guide. It’s recommended to only tackle these once you’re mechanically adept at working with perspective.
+There are three main categories of forms we’ll go over here. **Simple forms**, like **cubes and spheres**, are crucial to understand so you can apply the basics. **Complex forms** are **combinations of simple ones**, so move onto those once you’re familiar with the simple forms. Finally, **X-Y-Z forms** are notably complex, and will require familiarity with the methods in the Perspective 4 guide. It’s recommended to only tackle these once you’re mechanically adept at working with perspective.
 
 As a further note, since we’re moving from the basics of light into actual forms, the 2D diagrams won’t be used past this point. If you wish to understand light properly, it’s crucial to do so in perspective, even if you never use it for any 3D work past this point.
 
-## Simple forms
+## Simple Forms
+
 You can group simple forms into two types: those with hard edges and corners, like rectangles, and those with soft edges, like spheres. Some objects, like cylinders, will use both sets of techniques.
 
 - With forms that have hard edges and corners, create light planes that intersect with every corner of your form. Then, mark where your light planes intersect with the ground to create the rest of the shadow.
@@ -97,7 +102,7 @@ You can group simple forms into two types: those with hard edges and corners, li
 
 {{< img src="https://lh3.googleusercontent.com/d/1ZhCfyBfWGKvVYcDWp__7xoJqZWS2cXg6" >}}
 
-It may be difficult to initially tell where to put your light planes, but with shapes like cones and spheres there are a few crucial places. Most notably, you should construct a few light planes that are tangent to your shape. These define the **terminator**: __where light is parallel with your form, and it should rapidly get darker past this point.__
+It may be difficult to initially tell where to put your light planes, but with shapes like cones and spheres there are a few crucial places. Most notably, you should construct a few light planes that are tangent to your shape. These define the **terminator**: **where light is parallel with your form, and it should rapidly get darker past this point.**
 
 {{< img src="https://lh3.googleusercontent.com/d/1Ivp9YK3mdN5v0KnaHjkUjiKmNytLi4fe" >}}
 
@@ -110,6 +115,7 @@ Fundamentally, this requires the same skills as simple forms, as complex forms a
 {{< img src="https://lh3.googleusercontent.com/d/1TUkck0WpXUV5H969nlyrTjbSnbDgwi1S" >}}
 
 It is suggested to cast the shadows for the form one at a time.
+
 1. Start with the highest part of the form, and cast the shadows for the top part onto the ground/lower parts of the form.
 
 {{< img src="https://lh3.googleusercontent.com/d/1mPFbJbvLoqEH6dXSd6C2OXEUH2hV7Oam" >}}
@@ -128,7 +134,7 @@ Notice how the overhang shadow (on the right side of the form) was constructed u
 
 {{< img src="https://lh3.googleusercontent.com/d/1TWsWY3C-7qT6s14ubsU-5tWOtSt-jkLO" >}}
 
-## X-Y-Z forms
+## X-Y-Z Forms
 
 These forms are often too complex to render by making light planes for “every single corner” of your form. You’ll have to make multiple cross-sections of your form, create light planes that intersect through each cross-section, and then use these planes and your knowledge of that form to construct a shadow shape.
 
@@ -164,16 +170,17 @@ This can also be a stylistic choice. If you want more realistic-looking deco, in
 
 ## Highlights
 
-**Highlights** are __the spot on an object where light travels most directly to your eyes__. As such, they’re the brightest area on a form. There are technically two types of “highlights”:
+**Highlights** are **the spot on an object where light travels most directly to your eyes**. As such, they’re the brightest area on a form. There are technically two types of “highlights”:
+
 - What we commonly refer to as highlights are the spots where light bounces to your eyes most directly. These highlights move to different areas of the form depending on where you are.
-- There’s also **center light**: __the part of the form that receives the most direct light__. Center light always hits the same place.
-These two highlight types can overlap sometimes, such as when the light source is behind you, but they *are* distinct. The 3D model provided shows this: the highlight is marked in red, while the center light causes the edge of the form to be lit up.
+- There’s also **center light**: **the part of the form that receives the most direct light**. Center light always hits the same place.
+  These two highlight types can overlap sometimes, such as when the light source is behind you, but they _are_ distinct. The 3D model provided shows this: the highlight is marked in red, while the center light causes the edge of the form to be lit up.
 
 {{< img src="https://lh3.googleusercontent.com/d/1kbP9i6yeH-Qj-nSC6LmKsdqLeY4gJ9wO" >}}
 
 ## Reflected Light
 
-Light doesn’t just sit still—it bounces off objects and the ground constantly. **Reflected light** is __simply photons that bounce off the ground or other objects and light up your main object__. This is usually most visible in the form and cast shadows, as it makes them less intense over time. You can usually eyeball the construction for this, since it affects the darkness of your shadows and not their actual shape. However, you will be able to explicitly construct these after reading {{< img src="images/gd-emotes/custom-guide-icons/intermediate-deco/light-4-reflections.png" class="emote" >}} [Light 4](/docs/guides/deco-2/light-4-reflections/).
+Light doesn’t just sit still—it bounces off objects and the ground constantly. **Reflected light** is **simply photons that bounce off the ground or other objects and light up your main object**. This is usually most visible in the form and cast shadows, as it makes them less intense over time. You can usually eyeball the construction for this, since it affects the darkness of your shadows and not their actual shape. However, you will be able to explicitly construct these after reading {{< img src="images/gd-emotes/custom-guide-icons/intermediate-deco/light-4-reflections.png" class="emote" >}} [Light 4](/docs/guides/deco-2/light-4-reflections/).
 
 {{< img src="https://lh3.googleusercontent.com/d/1Htaq0YeLapdScklHwg-3s8Gd0ONLdkU1" >}}
 
@@ -186,4 +193,3 @@ Reflected light is what makes ambient occlusion possible, and it also makes shad
 - [Eclipses](https://www.astronomy.ohio-state.edu/pogge.1/Ast161/Unit2/eclipses.html)
 - [Sphere Lighting Reference](https://sketchfab.com/3d-models/sphere-lighting-reference-f6c6fcf7a7594b7698a206813f412c58)
 - [A Short Introduction to Light](https://jeffsearle.blogspot.com/2016/08/a-short-introduction-to-light.html)
-

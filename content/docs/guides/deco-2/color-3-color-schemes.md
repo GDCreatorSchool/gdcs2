@@ -20,19 +20,22 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - Understanding high and low contrast is crucial for managing the energy in your work.
 - Gamut mapping tools like Kgamut help organize colors for harmonious compositions.
 - Color schemes are an easy method for finding good color combinations.
 
 {{< /callout >}}
 
-** **
+---
+
 # 1: Color Contrast
 
-Here's a quick recap of contrast in case you've forgotten: __Contrast is basically how much something stands out from its surroundings.__ High contrast means that elements are very different from each other, while low contrast means that they’re similar to each other.
+Here's a quick recap of contrast in case you've forgotten: **Contrast is basically how much something stands out from its surroundings.** High contrast means that elements are very different from each other, while low contrast means that they’re similar to each other.
 The most important things in your decoration should stand out the most, while less important things should have lower contrast.
 
 Colour-wise, you should recall that value contrast is an important part of lighting as Light 3 discusses. Here, we’ll discuss how contrast relates to hue instead. Hue-wise, colors can contrast in both relative temperature and hue.
+
 ## Low Contrast
 
 Having low contrast in your colors can lower the overall energy in your decoration. This lower energy is neither positive nor negative. It depends on the usage.
@@ -84,7 +87,7 @@ Cooler color palettes often evoke a more dull mood. This is shown in this exampl
 
 {{< img src="https://lh3.googleusercontent.com/d/1Ijr0eFNAA6feMsEOKgxZF2jT1lkmQj_P" >}}
 
-*Note that while temperature is an integral part of how we see color, it’s not the full story when it comes to mood; shapes and context are also really important.* The warm colors in the first image could easily become too hot for comfort if the forest was replaced with a volcano, for example.
+_Note that while temperature is an integral part of how we see color, it’s not the full story when it comes to mood; shapes and context are also really important._ The warm colors in the first image could easily become too hot for comfort if the forest was replaced with a volcano, for example.
 
 {{< img src="https://lh3.googleusercontent.com/d/1U5q6ALtCxB8s6pMXHW1OH0_ZWTHs3h1N" >}}
 
@@ -94,41 +97,46 @@ Similarly, the more menacing cool colors in the second image could become much c
 
 # 3: Color Schemes
 
-A **color scheme** is a __collection of colors used to organize hue contrast in neat, easy-to-use ways.__
+A **color scheme** is a **collection of colors used to organize hue contrast in neat, easy-to-use ways.**
+
 ## Monochromatic
 
-A **Monochromatic** color scheme is one where the __hues of the colors don't change.__ Hue and color are often interchanged but hue is fundamentally different in that it does not involve how dark or how dull something is. Thus, these color schemes involve different values and saturation.
+A **Monochromatic** color scheme is one where the **hues of the colors don't change.** Hue and color are often interchanged but hue is fundamentally different in that it does not involve how dark or how dull something is. Thus, these color schemes involve different values and saturation.
 
 Monochromatic is tricky to use because it requires a good grasp and understanding of values. After all, you no longer have different colors to distinguish forms and shapes.
+
 ## Analogous
 
-**Analogous** color schemes involve __colors that are right next to each other on the color wheel__. An example of this is red, magenta, and purple.
+**Analogous** color schemes involve **colors that are right next to each other on the color wheel**. An example of this is red, magenta, and purple.
 
 They're considered the easiest color schemes to work with as you don't have to think about conflict and contrast, and are naturally pleasing the look at. However, analogous color schemes can become mundane after a lot of use.
 
 ## Complementary
 
-**Complementary** colors are __colors that are opposite to each other on the color wheel.__ Blue and orange is one good example.
+**Complementary** colors are **colors that are opposite to each other on the color wheel.** Blue and orange is one good example.
 Complementary colors are harder to use compared to analogous ones, as you need to balance the contrast so that it creates interest and isn't an eyesore.
+
 ## Split Complementary
 
-**Split Complementary** color schemes are the same as complementary colors, __except you split off one end and move to the 2 other colors on either side.__ This is considered a more “mature” version of the complementary color scheme. Two examples are yellow-orange and blue-purple.
+**Split Complementary** color schemes are the same as complementary colors, **except you split off one end and move to the 2 other colors on either side.** This is considered a more “mature” version of the complementary color scheme. Two examples are yellow-orange and blue-purple.
 
 These schemes are my personal favorite as you have the complementary color for contrast and creating interest, and you have extra colours to break up any eye strain.
+
 ## Triadic
 
-**Triadic** colors are __any 3 colors that are equidistant from each other in the color wheel. In other words, they have the same number of colors in between each of them.__ Drawing lines to connect them forms an equilateral triangle. An example of Triadic colors would be orange, purple, and green.
+**Triadic** colors are **any 3 colors that are equidistant from each other in the color wheel. In other words, they have the same number of colors in between each of them.** Drawing lines to connect them forms an equilateral triangle. An example of Triadic colors would be orange, purple, and green.
 
 Triadic colors, while still being decently contrasting, can normally be left at full value and saturation since they have another color that breaks up any eye strain. You normally see these colours in more positive settings due to them not overloading your eyes, while still being vibrant.
 
 ## Tetradic
 
-**Tetradic** colors are a __set of 4 colors that form a rectangle and can also be thought of as 2 sets of complementary colors.__
+**Tetradic** colors are a **set of 4 colors that form a rectangle and can also be thought of as 2 sets of complementary colors.**
 
 Tetradic colors are similar to triadic colors except the colors are a bit more contrasting, requiring a better understanding of balance. This color scheme can still usually be left relatively bright because they have other colors that break up the clashes.
+
 ## Polychromatic
 
-**Polychromatic** colors are simply put, __all the colors in the the color wheel.__
+**Polychromatic** colors are simply put, **all the colors in the the color wheel.**
 
 This set of colors is quite difficult to work with since it can get messy very quickly. You need to choose the most important colors and balance them properly.
 
@@ -150,6 +158,7 @@ This example by Majacko also has a nice usage of accents; very greyish blues are
 
 **Gamut Maps** are useful tools that can help organize your colors and make them more harmonious.
 They're represented by a color wheel which includes the different saturation levels of each color and a shape that is placed on top of the wheel. The objective you want with gamut maps is to have a fairly digestible and easily understood shape.
+
 ## Kgamut
 
 Kgamut is a software that allows you to see the gamut mapping of whatever image you choose. It can also show you the gamut map with the different values as well as showing the value range. Much like any other gamut map, the goal is to have some kind of organized shape without colors looking like dust in the wind. Here's the download link for the Kgamut tool; unfortunately it only works for Windows currently.
@@ -176,12 +185,10 @@ This is an example of what you don’t want your gamut maps to look like. There 
 
 {{< img src="https://lh3.googleusercontent.com/d/1NAv-Hu9bHZjX9NKbuHBsYagWvKI7i-6K" >}}
 
-
 # Sources
-- James Gurney: *Color and Light*, Pages 109-129
 
+- James Gurney: _Color and Light_, Pages 109-129
 
 **Video:**
 
 {{< youtube id=P2r4Z5kbx7M start=201 end=875 >}}
-

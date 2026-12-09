@@ -18,24 +18,16 @@ tags:
   - Grade 1
   - Types of Gameplay
 ---
+
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
-
-
-
-
 
 - Implementing sync into your level helps keep the level engaging for the player, and gives them a “foundation” for their clicks.
 - There are plenty of tools in the editor that allow you to create accurate sync, and can all be used to effectively build different types of sync.
 - Outside factors such as audio delay, polling rate, and speed portals can affect the result of how your gameplay syncs. Employing thorough playtesting can help combat these issues.
 
-
-
-
-
-
 {{< /callout >}}
 
-- - -
+---
 
 One of Geometry Dash’s core mechanics is the inclusion of music to go along with the gameplay; it helps keep the experience engaging for the player. You may notice that elements in the song sometimes line up with visuals or mechanics in a level, which is referred to as sync. In this guide, we will cover why it matters, how to properly sync gameplay to the music, and what things to consider when making sync.
 
@@ -81,7 +73,7 @@ This feature doesn’t work with vertical gameplay, limiting sync with things su
 
 Speed Hack can be useful for increasing precision with sync. This is mostly used for more difficult levels as they have less error for timings and would help the player to have a base for their click. Speed Hack should not be set to a drastically slow number, but enough to have a better idea on the position of the click; 0.5 - 0.75x usually works best. Doing this may cause the clicks to feel or appear different once the game speed is set back to 1x.
 
-# 3: Tips To Consider
+# 3: Tips to Consider
 
 ## Speed Portal Positions
 
@@ -105,15 +97,15 @@ This problem is common for mobile devices due to bad polling rate from the devic
 
 Using only one method of playtesting is generally not a good idea since many factors can affect the sync in noticeable ways. Using multiple methods to check for consistency helps greatly. Some examples of good playtesting methods include:
 
-* Using {{< img src="images/gd-emotes/triggers/start-pos.png" class="emote">}} **Start Positions** to playtest each part.
+- Using {{< img src="images/gd-emotes/triggers/start-pos.png" class="emote">}} **Start Positions** to playtest each part.
 
-* Using the {{< img src="images/gd-emotes/triggers/time-warp.png" class="emote">}} **TimeWarp trigger in combination with the** {{< img src="images/gd-emotes/triggers/edit-song.png" class="emote">}} **Edit Song trigger**, or if you have access to mods, **Speedhack** to slow the game down to check for sync and gameplay issues.
+- Using the {{< img src="images/gd-emotes/triggers/time-warp.png" class="emote">}} **TimeWarp trigger in combination with the** {{< img src="images/gd-emotes/triggers/edit-song.png" class="emote">}} **Edit Song trigger**, or if you have access to mods, **Speedhack** to slow the game down to check for sync and gameplay issues.
 
 {{< callout context="note" title="Tips and Tricks:" icon="outline/info-circle" >}}
 If you use the Edit Song trigger and TimeWarp trigger, you can slow the game down to 50% speed by inputting 0.5 in the TimeWarp trigger, and -12 in the Edit Song Trigger.
 {{< /callout >}}
 
-* Getting a **friend** to help playtest your level and check for issues you may have missed.
+- Getting a **friend** to help playtest your level and check for issues you may have missed.
 
 {{< callout context="caution" title="Important:" icon="outline/info-circle" >}}
 You should be specially wary of Speed portals, Arrow triggers and Teleport triggers placements, since the point where the player interacts with these can drastically change the sync of the song.

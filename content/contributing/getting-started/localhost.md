@@ -75,7 +75,7 @@ The typical set of steps to contribute to anything hosted on GitHub applies: for
 The step by step process to open a cloned repository is:
 
 Make a fork of the gdcs2 repository, which can be found [here](https://github.com/GDCreatorSchool/gdcs2/tree/main). The button used to fork should be near the top right.
-<span style="color: gray;">*Refer to the image below.*</span>
+<span style="color: gray;">_Refer to the image below._</span>
 
 {{< img src="https://lh3.googleusercontent.com/d/1GNRVlG5tjCV0s2jThHUUshlsXVjEzvpt" >}}
 
@@ -115,7 +115,7 @@ This should boot up a local copy of the website and give you the link to it.
 
 {{< img src="https://lh3.googleusercontent.com/d/1_gLgJNvyr3WC3wgwoycPZUNkkTUoUprP" >}}
 
-*Please note that if you already have run `npm install` in a given repository, you do not need to do it again and can instead skip straight to `npm run dev` to start the local copy.*
+_Please note that if you already have run `npm install` in a given repository, you do not need to do it again and can instead skip straight to `npm run dev` to start the local copy._
 Do be aware that as soon as you close the terminal, it will also stop hosting the link.
 
 # 4: Making a Pull Request

@@ -20,13 +20,14 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - Group IDs (when placed on an object) can contain an array of features that can enable certain functions to take place.
 - Parent IDs are available on many triggers, which allow further versatility when wanting to control a group of objects as their reference point.
 - The editor’s pause menu includes four buttons (Re-Group, New GroupX, New GroupY and Build Helper) to assist you when attempting to re-assign an object’s group.
 
 {{< /callout >}}
 
-** **
+---
 
 Groups are IDs that you assign to objects that help triggers know what objects to target. Triggers that target a group ID will affect any object(s) that have that same Group ID attached to them. This guide will explore the main ways to utilize the group ID feature.
 
@@ -39,6 +40,7 @@ Clicking the “Next Free” button will automatically set the number in the inp
 Adding a group will show a button in the space below the input box with the corresponding Group ID number the object is assigned. To remove a Group ID, simply click on the numbered button of the ID you want to remove.
 
 The button showing the ID will be colored differently based on certain conditions:
+
 - **Light Gray:** All selected objects have that Group ID.
 - **Navy:** Some selected objects have that Group ID.
 - **Pink:** One of the selected objects has a Parent ID (will be discussed later in the guide).
@@ -49,7 +51,7 @@ You can copy the groups an object uses by clicking the “Copy” button in the 
 
 Group IDs are also copied when you copy an object's values using the “Copy Values” button and then pasting the state onto other objects. This can be disabled by turning on the “Disable Paste State Group” setting in the settings menu on the pause screen.
 
-*If you have the “Show Object Info” setting in the pause menu enabled, you can see what groups an object or group of objects have by selecting them.* The Group ID numbers will appear under the “G:” section, and like with the button colors in the “Edit Group” menu, different symbols mean different things about the group:
+_If you have the “Show Object Info” setting in the pause menu enabled, you can see what groups an object or group of objects have by selecting them._ The Group ID numbers will appear under the “G:” section, and like with the button colors in the “Edit Group” menu, different symbols mean different things about the group:
 
 - **Just the number:** All selected objects have that Group ID.
 - **Number in parenthesis:** Some selected objects have that Group ID.
@@ -83,7 +85,7 @@ Adds the next free group to an object or group of objects, with the order of obj
 
 ## Build Helper
 
-This takes paired groups from objects/triggers and then replaces them with the next free group available. *The object and a trigger need to be selected in order for this feature to work and the trigger must hold a group held by the object* (groups that are not present in both the trigger and the object(s) will not be affected).
+This takes paired groups from objects/triggers and then replaces them with the next free group available. _The object and a trigger need to be selected in order for this feature to work and the trigger must hold a group held by the object_ (groups that are not present in both the trigger and the object(s) will not be affected).
 
 {{< youtube QGtR7MkDwPI >}}
 
@@ -91,7 +93,7 @@ This takes paired groups from objects/triggers and then replaces them with the n
 
 Parent IDs (also referred to as Group Parent IDs) are special IDs given to one object in a group that is able to link the objects in that group together, with the object of the Parent ID being the reference point.
 
-*Only one object can have a Parent ID per group.* If you give an object a Parent ID while a different object has that Parent ID, it will reassign the Parent ID to the new object.
+_Only one object can have a Parent ID per group._ If you give an object a Parent ID while a different object has that Parent ID, it will reassign the Parent ID to the new object.
 
 {{< youtube DLHEryIk7JY >}}
 
@@ -105,7 +107,7 @@ Utilizing the target or direction mode, using the same TargetPos Group ID as the
 
 ## Rotate
 
-The Parent ID object can be used to set the center of a rotating group. Note that the object will rotate around itself. Using aim or follow mode will make the rotating object target the Parent ID object. *Note that the Target Group ID and the Rot Target Group ID must be different.*
+The Parent ID object can be used to set the center of a rotating group. Note that the object will rotate around itself. Using aim or follow mode will make the rotating object target the Parent ID object. _Note that the Target Group ID and the Rot Target Group ID must be different._
 
 {{< youtube sxz4auDwO6w >}}
 
@@ -143,5 +145,4 @@ The Parent ID object will be used for the UI Target for reference in the UI.
 
 {{< youtube 33708LpF84M >}}
 
-*Concerning the Spawn Particle, Static, Edge, Song/Edit Song/SFX/Edit SFX (proximity targets), End, Gradient, and shader triggers w/ target: The Parent ID object will be used as the target.*
-
+_Concerning the Spawn Particle, Static, Edge, Song/Edit Song/SFX/Edit SFX (proximity targets), End, Gradient, and shader triggers w/ target: The Parent ID object will be used as the target._

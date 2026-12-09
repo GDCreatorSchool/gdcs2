@@ -27,7 +27,7 @@ seo:
 
 {{< /callout >}}
 
-** **
+---
 
 # 1: FX Processing / Post Processing
 
@@ -42,11 +42,11 @@ This lesson covers the latter in-depth. Let's start with one of the most notable
 
 Distortion is defined as **a way to deviate an audio waveform from its original state**. Other effects such as EQing and Phasing could also be considered distortion to an extent, but distortion itself is used to make your sound “warmer” as some sound engineers describe it. Distortion has a vast range of forms it can take on, but we're going to look at the ones used in a majority of post processing effects.
 
-First, we have downsampling, or referred to as bitcrushing. **Downsampling** is *lowering the sample rate of a sound*, effectively reducing the quality of it. The lower the sample rate, the more fuzzy or crunchy the sound becomes. In 8-bit hardware like the Gameboy and NES, the sound chip can only produce so high quality of a sound or is limited by cartridge space that the sounds effectively become downsampled. **Soft Clip** is also a means of producing crunchy audio, involving *saturating the sound to a degree where the “crunchiness” of a sound is more prominent*, but doesn't go past the threshold of clipping.
+First, we have downsampling, or referred to as bitcrushing. **Downsampling** is _lowering the sample rate of a sound_, effectively reducing the quality of it. The lower the sample rate, the more fuzzy or crunchy the sound becomes. In 8-bit hardware like the Gameboy and NES, the sound chip can only produce so high quality of a sound or is limited by cartridge space that the sounds effectively become downsampled. **Soft Clip** is also a means of producing crunchy audio, involving _saturating the sound to a degree where the “crunchiness” of a sound is more prominent_, but doesn't go past the threshold of clipping.
 
-Saturation is a commonly used form of distortion. **Saturation** *introduces harmonics to sounds while also adding in “warmth”*+ from earlier. This is usually used to make a sound louder in mixing. Another thing that makes saturation useful is the slight compression it yields, which will be covered later in the lesson.
+Saturation is a commonly used form of distortion. **Saturation** _introduces harmonics to sounds while also adding in “warmth”_+ from earlier. This is usually used to make a sound louder in mixing. Another thing that makes saturation useful is the slight compression it yields, which will be covered later in the lesson.
 
-**Hard Clip** is similar to Soft Clip, except *it has a sudden cutoff once it reaches the clipping threshold*. Due to this sudden cutoff, it creates aggressive tones that you don't get with Soft Clipping / Soft Knee.
+**Hard Clip** is similar to Soft Clip, except _it has a sudden cutoff once it reaches the clipping threshold_. Due to this sudden cutoff, it creates aggressive tones that you don't get with Soft Clipping / Soft Knee.
 
 The image below shows a representation of this difference in action.
 
@@ -54,11 +54,11 @@ The image below shows a representation of this difference in action.
 
 <span style="color: gray;">Source: abletonlessons.com</span>
 
-**Sine Fold / Wavefolding** is akin to Soft Clipping and Hard Clipping, however *once the clipping threshold is reached, the sound will be inverted into multiple waves* instead of crunching the sound, hence the name. Similarly to Saturation, this can be used to create harmonics.
+**Sine Fold / Wavefolding** is akin to Soft Clipping and Hard Clipping, however _once the clipping threshold is reached, the sound will be inverted into multiple waves_ instead of crunching the sound, hence the name. Similarly to Saturation, this can be used to create harmonics.
 
 [This video](https://www.youtube.com/watch?v=dqroIJ5wwfs) demonstrates the usage of sine fold on a sine wave using a ER-301 sound computer.
 
-**Linear Fold** works similarly to Sine Fold where the waveform will invert, but instead of producing sine waves, *it folds waveforms into triangular waves*. Increasing the drive multiplies the folds, potentially creating a higher pitch.
+**Linear Fold** works similarly to Sine Fold where the waveform will invert, but instead of producing sine waves, _it folds waveforms into triangular waves_. Increasing the drive multiplies the folds, potentially creating a higher pitch.
 
 {{< img src="https://lh3.googleusercontent.com/d/1FR34Lj8WbfmYl4LZAT6zbdJgPFTZM137" >}}
 
@@ -66,7 +66,7 @@ X-Shaper is a software that lets you create custom saturation waveshapes from Po
 
 {{< img src="https://lh3.googleusercontent.com/d/1KfUmlrB3jhOxqeGYeZFsqi-6YlBsFDb_" >}}
 
-**Asymmetrical Distortion** *creates a sharp curve leading up to the threshold and clips it*, which makes the waveshape asymmetrical. This could also be described as “shearing” the waveform.
+**Asymmetrical Distortion** _creates a sharp curve leading up to the threshold and clips it_, which makes the waveshape asymmetrical. This could also be described as “shearing” the waveform.
 
 {{< img-grid >}}
 
@@ -76,7 +76,7 @@ X-Shaper is a software that lets you create custom saturation waveshapes from Po
 
 {{< /img-grid>}}
 
-Expanding on asymmetrical distortion, **Phasing**, or phase-frequency distortion *changes the waveform by creating delay when merging two other waveforms*. Low frequencies increase the delay while higher ones do not. and thus, they create stronger inertia when played in real environments on speakers such as subwoofers.
+Expanding on asymmetrical distortion, **Phasing**, or phase-frequency distortion _changes the waveform by creating delay when merging two other waveforms_. Low frequencies increase the delay while higher ones do not. and thus, they create stronger inertia when played in real environments on speakers such as subwoofers.
 
 ## Compression
 
@@ -84,7 +84,7 @@ Compression in sound design **limits how loud a sound can get**. When sounds sta
 
 Standard Compression, as explained earlier, can be used to control the range of a sound. There’s also different compression ratios that control how much gain reduction is applied once it hits the threshold, being measured in ratios or percentages. (I.e. 4:1, or 60%)
 
-**Multi-Band Compression** *applies compression to each band (Low, Medium, and High Frequencies) of your sound separately*. Plugins such as OTT have features that can bring up quiet sounds to make them more noticeable and rich. Multi-Band Compressors use time as measurement  instead of ratios, which controls the attack and release rates to allow for more transients on the out gain.
+**Multi-Band Compression** _applies compression to each band (Low, Medium, and High Frequencies) of your sound separately_. Plugins such as OTT have features that can bring up quiet sounds to make them more noticeable and rich. Multi-Band Compressors use time as measurement instead of ratios, which controls the attack and release rates to allow for more transients on the out gain.
 
 In music production, combining different components in music often leads to clashing frequencies that sound messy in mixing. **Sidechain Compression** silences or ducks other components to bring focus to one or more components of a sound. This can be done through tools such as macros, which will be covered in Advanced Sound Design, or plugins like Nicky Romero’s Kickstart that automate this process (paid VST effect plugin).
 
@@ -129,7 +129,7 @@ The video below demonstrates this effect with a melody.
 
 ## Phaser
 
-Phasers are similar to Flangers, but with added complexity. Earlier, Flangers were compared to jet engines, while Phasers are akin to the sound of brushing your teeth. The same principle for Flangers apply for Phasers in its technicality; its audio is duplicated, but instead of being delayed, **it creates many  “all-time” filters to produce a phasing effect on its frequencies through a curve.**
+Phasers are similar to Flangers, but with added complexity. Earlier, Flangers were compared to jet engines, while Phasers are akin to the sound of brushing your teeth. The same principle for Flangers apply for Phasers in its technicality; its audio is duplicated, but instead of being delayed, **it creates many “all-time” filters to produce a phasing effect on its frequencies through a curve.**
 
 The video below demonstrates the difference between a phaser and a flanger using white noise. Volume adjustment is needed, as this video can be loud to some.
 
@@ -149,9 +149,9 @@ The video below demonstrates audio with and without chorus.
 
 # 3: Equalization / EQ
 
-Equalization (EQ) is the foundation of audio mixing, as it takes the entire frequency spectrum of the audio and *adjusts the volume around a frequency or a range of frequencies* called **bands**.
+Equalization (EQ) is the foundation of audio mixing, as it takes the entire frequency spectrum of the audio and _adjusts the volume around a frequency or a range of frequencies_ called **bands**.
 
-Low range frequencies (Lows) range from 0 to 300hz. The human ear can’t process frequencies that are lower than 10hz, so it's good practice to cut off frequencies below 30hz for the sake of safety. These frequencies are reserved for waves like bass and subs. In music production, it’s common to mono low ranges via side **Side EQ**, which *removes the stereo from the frequencies of a certain band*, effectively cleaning up your mix. This can be accomplished with plugins such as Fabfilter Pro-Q 3 (Paid). There are other options if you can’t afford some plugins, but note that not all EQ Plugins are capable of applying mono in this manner.
+Low range frequencies (Lows) range from 0 to 300hz. The human ear can’t process frequencies that are lower than 10hz, so it's good practice to cut off frequencies below 30hz for the sake of safety. These frequencies are reserved for waves like bass and subs. In music production, it’s common to mono low ranges via side **Side EQ**, which _removes the stereo from the frequencies of a certain band_, effectively cleaning up your mix. This can be accomplished with plugins such as Fabfilter Pro-Q 3 (Paid). There are other options if you can’t afford some plugins, but note that not all EQ Plugins are capable of applying mono in this manner.
 
 {{< img src="https://lh3.googleusercontent.com/d/1MmXSXZhoJFvJERWh9rDQsv5ZOKAvxUm5" >}}
 

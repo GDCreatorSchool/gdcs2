@@ -19,6 +19,7 @@ seo:
   canonical: ""
   noindex: false
 ---
+
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
 
 - The Build Tab has 14 different tabs that contain lots of different object types.
@@ -29,7 +30,7 @@ seo:
 
 {{< /callout >}}
 
-- - -
+---
 
 Objects are located in the tabs at the top of the heads-up display (HUD) bar.
 
@@ -39,12 +40,12 @@ Objects are located in the tabs at the top of the heads-up display (HUD) bar.
 
 Objects fall into different categories. These categories all have unique properties and uses. Here is a list of them below:
 
-* [Static Objects](/docs/guides/the-editor/static-objects/)
-* [Gameplay Objects](/docs/guides/gameplay-1/gameplay-objects/)
-* [Collectable Objects](/docs/guides/the-editor/collectable-objects/)
-* [Animated Objects](/docs/guides/deco-1/animated-objects/)
-* [Detail objects](/docs/guides/deco-1/detail-objects/)
-* [Custom Objects](/docs/guides/the-editor/custom-objects-autobuild/)
+- [Static Objects](/docs/guides/the-editor/static-objects/)
+- [Gameplay Objects](/docs/guides/gameplay-1/gameplay-objects/)
+- [Collectable Objects](/docs/guides/the-editor/collectable-objects/)
+- [Animated Objects](/docs/guides/deco-1/animated-objects/)
+- [Detail objects](/docs/guides/deco-1/detail-objects/)
+- [Custom Objects](/docs/guides/the-editor/custom-objects-autobuild/)
 
 You can check which category an object is in by turning on hitboxes or clicking on it while in the Build Tab, however you would need to at least understand the different types before you can use them sufficiently. You can get more information on each type of object by checking out their respective guides.
 
@@ -56,13 +57,13 @@ This is the first tab, and it consists of all objects that are used as block or 
 
 Most of the blocks are put into tilesets, which are basically a group of objects. Most tilesets include:
 
-* 1 x 1 object: a lonely object that doesn’t have to be put into a tileset
-* Edge object: goes along the edges of an object
-* Corner object: goes in the corner of a structure
-* Corner piece: goes inbetween two corners in order to connect them
-* Base object: used on the inside of a structure
-* Pillar head: used at the top of a pillar
-* Pillar object: used as a pillar rather than two edge objects
+- 1 x 1 object: a lonely object that doesn’t have to be put into a tileset
+- Edge object: goes along the edges of an object
+- Corner object: goes in the corner of a structure
+- Corner piece: goes inbetween two corners in order to connect them
+- Base object: used on the inside of a structure
+- Pillar head: used at the top of a pillar
+- Pillar object: used as a pillar rather than two edge objects
 
   Some tilesets might differ from this, but most tilesets consist of those objects. You can see an example of a tileset in the grid objects above.
 
@@ -87,7 +88,6 @@ The third tab consists of slope-related objects; it’s basically the first tab 
 # 6: 3D Lines
 
 **3D objects** are **pre-made objects meant to help your structures become 3D**. Most of the 3D objects come in tilesets that differ from the usual block tilesets. As detail objects, they don’t have a hitbox, so they can be used for art as well. Keep in mind that all the vanishing points of these objects are infinitely far away, which can break down some immersion. Perspective will be covered more in-depth in [Grade 2 guides](/docs/guides/deco-2/).
-
 
 {{< img src="https://lh3.googleusercontent.com/d/1fwHzsXw9wraRV1pHgerikqm5BoIGfKdi" >}}
 

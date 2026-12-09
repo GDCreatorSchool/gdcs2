@@ -19,23 +19,23 @@ contributors:
   - komatic5
   - illusion2
 ---
+
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
 
-* Everything you do in gameplay, especially your gamemode choices, should be with a purpose.
-* Each gamemode has unique properties that allow them to function in different situations. These properties should be used to choose your gamemodes.
-* There are a lot of unique interactions between gamemodes and other gameplay objects which you can use to your advantage.
-* This guide contains an overview on each gamemode's properties and interactions, and also includes good use cases for each gamemode.
-
+- Everything you do in gameplay, especially your gamemode choices, should be with a purpose.
+- Each gamemode has unique properties that allow them to function in different situations. These properties should be used to choose your gamemodes.
+- There are a lot of unique interactions between gamemodes and other gameplay objects which you can use to your advantage.
+- This guide contains an overview on each gamemode's properties and interactions, and also includes good use cases for each gamemode.
 
 {{< /callout >}}
 
-- - -
+---
 
 # 1: Introduction
 
-One of the most crucial parts of gameplay in Geometry Dash is knowing *how to use gamemodes*. These dictate how the player navigates levels, as well as the entire feeling of a part or level. As such, gamemode use can massively impact how fun or frustrating a level is.
+One of the most crucial parts of gameplay in Geometry Dash is knowing _how to use gamemodes_. These dictate how the player navigates levels, as well as the entire feeling of a part or level. As such, gamemode use can massively impact how fun or frustrating a level is.
 
-The key to using gamemodes, and creating gameplay as a whole, is to do **everything with intent**. You should pick your gamemodes for a *reason* and then utilize that reason to its fullest. For instance, don’t switch to Robot for ten seconds just for the player to do a single hold, as you’re not using the gamemode’s unique properties at all. Unless you have a *really good reason* to change gamemodes like this, it’s best to avoid it.
+The key to using gamemodes, and creating gameplay as a whole, is to do **everything with intent**. You should pick your gamemodes for a _reason_ and then utilize that reason to its fullest. For instance, don’t switch to Robot for ten seconds just for the player to do a single hold, as you’re not using the gamemode’s unique properties at all. Unless you have a _really good reason_ to change gamemodes like this, it’s best to avoid it.
 
 Knowing why you’re picking your gamemodes is a conscious skill that takes practice and knowledge of how each gamemode works. This guide outlines the properties of gamemodes, how to choose gamemodes based on their properties, and unique interactions with other portals and orbs which you can use to your advantage in gameplay.
 
@@ -45,32 +45,30 @@ The first thing to understand with gamemodes is **their properties and how to us
 
 ## Cube
 
-{{< img src="images/gd-emotes/objects/cube-button.png" class="emote">}} Cube is the simplest gamemode. Since it always moves on a preset path, it’s incredibly simple to make gameplay with it in any environment, making it a good jack of all trades. Its path is responsive enough for players to intuitively use it, but not so snappy that it’s incredibly limiting to make gameplay with. Due to its simplicity, *the Cube may need to rely on orbs or portals to function interestingly, a tradeoff you may have to balance*.
+{{< img src="images/gd-emotes/objects/cube-button.png" class="emote">}} Cube is the simplest gamemode. Since it always moves on a preset path, it’s incredibly simple to make gameplay with it in any environment, making it a good jack of all trades. Its path is responsive enough for players to intuitively use it, but not so snappy that it’s incredibly limiting to make gameplay with. Due to its simplicity, _the Cube may need to rely on orbs or portals to function interestingly, a tradeoff you may have to balance_.
 
-* Click to jump, Hold to keep jumping.
-* No air control, can only be controlled on the ground.
-* Jump arcs are always the same, smaller when in mini version.
-* Dies when hitting the side or bottom of a block.
-* Faster speeds makes it jump longer.
+- Click to jump, Hold to keep jumping.
+- No air control, can only be controlled on the ground.
+- Jump arcs are always the same, smaller when in mini version.
+- Dies when hitting the side or bottom of a block.
+- Faster speeds makes it jump longer.
 
 {{< img src="https://lh3.googleusercontent.com/d/1D6pKF9VB00QZU0PVsuzQi-5yfaign5Hc" >}}
-
 
 | **Pros**  | **Cons**                          |
 | --------- | --------------------------------- |
 | Versatile | Fixed path can be boring at times |
 | Snappy    | Used in virtually every level     |
 
-
 ## Ship
 
 {{< img src="images/gd-emotes/objects/ship-button.png" class="emote">}} The Ship is probably the most complicated gamemode for the player to use, requiring a deep understanding of the game’s physics to master. As you can see from the image below, the Ship takes a long time to go back up after clicking whenever the player is falling down, but goes up almost immediately when the player is moving up. It’s not always snappy and responsive, and requires a lot of player control. Because the Ship gets floatier the higher the speed, slow Ship parts will require much more control than fast Ships.
 
-* Hold to fly up, release to stop flying.
-* Has air control.
-* Movement of the Ship depends on its previous momentum, more gravity when in mini version.
-* Dies when hitting the side of a block.
-* Becomes floatier as speed increases.
+- Hold to fly up, release to stop flying.
+- Has air control.
+- Movement of the Ship depends on its previous momentum, more gravity when in mini version.
+- Dies when hitting the side of a block.
+- Becomes floatier as speed increases.
 
 {{< img src="https://lh3.googleusercontent.com/d/1cbYsm2ZkiQ-Cp3btsRXzdM6BLpokYdmQ" >}}
 
@@ -80,126 +78,112 @@ In 2.2, RobTop updated the ship gamemode's physics while upside down and in a du
 
 {{< youtube Wt76QZqF-os >}}
 
-
 | **Pros**                                                               | **Cons**                                                                          |
 | ---------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
 | Uses holds and releases in varied ways                                 | Requires the most player control and understanding, difficult to fully understand |
 | Works well in slower parts where an immediate response isn't necessary | Prior to 2.2, inconsistant physics between gravity & dual modes.                  |
 
-
 ## Ball
 
 {{< img src="images/gd-emotes/objects/ball-button.png" class="emote">}} The Ball isn’t as snappy as the Cube, but it’s still relatively fast. It’s extremely simple and acts like a blue orb, yet that alone is enough to be really interesting. Since its movement is the same each time, it’s predictable and repetitive. Unlike the Cube though, you can click on platforms much faster. You don’t need to wait for the Ball to fall down or stabilize or anything as the movement is basically a straight line, giving more freedom when designing gameplay.
 
-* Click to swap gravity.
-* No air control.
-* Path when clicking is always the same.
-* Dies when hitting the side of a block.
-* Path through the air gets steeper as speed decreases.
+- Click to swap gravity.
+- No air control.
+- Path when clicking is always the same.
+- Dies when hitting the side of a block.
+- Path through the air gets steeper as speed decreases.
 
 {{< img src="https://lh3.googleusercontent.com/d/1cfrDo4ReuL6mgpS6LMBQfwCRvl5KZAOl" >}}
-
 
 | **Pros**                                               | **Cons**                          |
 | ------------------------------------------------------ | --------------------------------- |
 | Smooth, but snappy enough to work in fast environments | Fixed path can be boring at times |
 | Great at creating controlled repetition                | Simpler in nature                 |
 
-
 ## UFO
 
 {{< img src="images/gd-emotes/objects/ufo-button.png" class="emote">}} This is the most snappy air gamemode, apart from Wave which is a whole other story. That alone makes it unique from the rest. Though it may seem like a floating Cube, the decreased gravity and air control allows it to be used in many different situations. For instance, you may see UFO parts where you must rapidly click to ascend, which isn’t easy to achieve with the Cube. Just like Cube however, the UFO doesn’t have too much control due to its snappiness and low gravity, so most UFO parts you see will usually have a set path for the UFO to follow.
 
-* Click to jump midair.
-* Has air control.
-* Jump arcs are always the same, but smaller when mini.
-* Dies when hitting the side of a block.
-* Jumps go farther as speed increases.
+- Click to jump midair.
+- Has air control.
+- Jump arcs are always the same, but smaller when mini.
+- Dies when hitting the side of a block.
+- Jumps go farther as speed increases.
 
 {{< img src="https://lh3.googleusercontent.com/d/1lxIblNcu5TqdF9RaFYeq-QTIkYwXuoDh" >}}
-
 
 | **Pros**                | **Cons**                   |
 | ----------------------- | -------------------------- |
 | Snappy air gamemode     | Simple, like the Cube      |
 | Still relatively floaty | Has set paths while midair |
 
-
 ## Wave
 
 {{< img src="images/gd-emotes/objects/wave-button.png" class="emote">}} This is one the snappiest gamemode with air control, instantly changing direction when the player holds or releases. Due to the insanely fast response and the air control, this is also known to be one of the most precise and difficult gamemodes to play. The trail behind the Wave is a consistent line, which helps create repetition like the Ball gamemode. It can be used in parts that have high speeds or in parts that require control in a sharper way than the Ship. Be careful of combining it in high speeds with other gamemodes though; because it has no physics and travels in straight lines, it can very easily disrupt the flow of a part and feel extremely jarring. Because nothing changes as the speed increases, inputs have to be much more precise at high speeds; you don’t get any additional leeway like other gamemodes.
 
-* Hold to fly diagonally up, release to fly diagonally down.
-* Has air control.
-* Travels in a straight 45° line in normal size, and roughly 63.43° in mini size.
-* Dies when hitting everything except for the camera border grounds.
-* Nothing changes as speed increases.
+- Hold to fly diagonally up, release to fly diagonally down.
+- Has air control.
+- Travels in a straight 45° line in normal size, and roughly 63.43° in mini size.
+- Dies when hitting everything except for the camera border grounds.
+- Nothing changes as speed increases.
 
 {{< img src="https://lh3.googleusercontent.com/d/1H-4MFWGHdww5GlyRZHBzY3RPTiN0IojH" >}}
-
 
 | **Pros**                                            | **Cons**                                                                    |
 | --------------------------------------------------- | --------------------------------------------------------------------------- |
 | Has no physics, different from every other gamemode | Sharp, requires a lot of control                                            |
 | Very fast and snappy                                | The most limiting fixed path of any gamemode - high risk of becoming boring |
 
-
 ## Robot
 
 {{< img src="images/gd-emotes/objects/robot-button.png" class="emote">}} The Robot functions similarly to the Cube, but uses holds instead. Due to this it requires more control, but the fact that it isn’t an air gamemode makes it a lot simpler to use. The Robot is good for a lot of long holds and emphasizing specific clicks, but because the jump height depends on the hold length, it’s harder to do high-click-per-second gameplay with a lot of movement. The gamemode may be similar to the Cube, but the changes make it useful in many different situations.
 
-* Hold to jump higher until the maximum height, release to stop jumping.
-* Limited air control - can choose when to release when in midair.
-* Has an arc that changes in height depending on when you release.
-* Dies when hitting the side or bottom of the block.
-* Jumps go farther as speed increases.
+- Hold to jump higher until the maximum height, release to stop jumping.
+- Limited air control - can choose when to release when in midair.
+- Has an arc that changes in height depending on when you release.
+- Dies when hitting the side or bottom of the block.
+- Jumps go farther as speed increases.
 
 {{< img src="https://lh3.googleusercontent.com/d/1Ge_DeWj2ejgu-ridp7zvqquMw51aq9S3" >}}
-
 
 | **Pros**                        | **Cons**                                                          |
 | ------------------------------- | ----------------------------------------------------------------- |
 | Floatier, and less snappy       | Micro-clicks (releasing shortly after holding) can be frustrating |
 | Good at emphasizing long clicks | Harder to use in high-cps parts                                   |
 
-
 ## Spider
 
 {{< img src="images/gd-emotes/objects/spider-button.png" class="emote">}} This IS the snappiest gamemode in the game, hands down. The instant teleportation of the Spider allows for an extreme amount of movement in the shortest amount of time. Unfortunately, due to the instant teleportation, the player may die instantly without knowing why, as slightly mistiming a click can lead to you completely missing a platform. The Spider doesn’t need to wait to reach the ground or anything after clicking, meaning you can perform high-cps parts more easily with the Spider while still emphasizing the clicks a lot. Repetition will work for this gamemode too, due to the movements being straight vertical lines.
 
-* Click to teleport up and reverse your gravity.
-* No air control.
-* Travels in a vertical line every time.
-* Dies when hitting the side or bottom of a block.
-* Nothing changes as speed increases.
+- Click to teleport up and reverse your gravity.
+- No air control.
+- Travels in a vertical line every time.
+- Dies when hitting the side or bottom of a block.
+- Nothing changes as speed increases.
 
 {{< img src="https://lh3.googleusercontent.com/d/1yKKnsqA_4IUzKnz1mCGks8Xso_XoqXZA" >}}
-
 
 | **Pros**                                | **Cons**                                                   |
 | --------------------------------------- | ---------------------------------------------------------- |
 | Great for click emphasis and repetition | Precision can make it buggier with certain platform setups |
 | Can perform high cps parts well         | Can easily become repetitive                               |
 
-
 ## Swing
 
 {{< img src="images/gd-emotes/objects/swing-button.png" class="emote">}} The Swing is the least responsive of all the gamemodes; it will take a while for you to actually see that you changed gravity and are going the other direction. Some argue that this makes Swing the worst gamemode, while others believe it’s unique because of it. The Swing requires an understanding of the physics as well as control over your gravity, and the movement of the gamemode allows for very curvy gameplay. As most recent gamemode, it’s unfamiliar to a majority of the playerbase. Due to the obviously different mechanics from the Ship, controlled gameplay shaped around the movement of the Swing will work a lot better than trying to substitute it into Ship parts.
 
-* Click to change gravity midair.
-* Has air control.
-* Movement of the Swing depends on its previous momentum, more gravity when mini.
-* Dies when hitting the side of a block.
-* Floatier as speed increases.
+- Click to change gravity midair.
+- Has air control.
+- Movement of the Swing depends on its previous momentum, more gravity when mini.
+- Dies when hitting the side of a block.
+- Floatier as speed increases.
 
 {{< img src="https://lh3.googleusercontent.com/d/1KdbKUPQeXGSKNhSS5EUBs72EuDFmRejH" >}}
-
 
 | **Pros**                               | **Cons**                                                            |
 | -------------------------------------- | ------------------------------------------------------------------- |
 | Creates very curvy and smooth gameplay | Can be unresponsive at times                                        |
 | Can make for great flow gameplay       | Requires understanding of the physics and control over your gravity |
-
 
 # 3: Techniques & Interactions
 

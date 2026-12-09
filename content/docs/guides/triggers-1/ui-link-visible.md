@@ -21,12 +21,13 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - The UI Trigger lets you create a UI that stays on screen at all times.
 - The Link Visible Trigger lets you force objects in a group to always render.
 
 {{< /callout >}}
 
-** **
+---
 
 # 1: UI Trigger
 
@@ -72,5 +73,4 @@ For this to work you must have an object that can be rendered at all times actin
 
 {{< youtube XIAXrFaaOuc >}}
 
-The scaled-up object will remain rendered until the reference block goes off the screen. You can add more reference blocks to continue rendering the scaled object. __Once the trigger is activated it cannot be stopped.__
-
+The scaled-up object will remain rendered until the reference block goes off the screen. You can add more reference blocks to continue rendering the scaled object. **Once the trigger is activated it cannot be stopped.**

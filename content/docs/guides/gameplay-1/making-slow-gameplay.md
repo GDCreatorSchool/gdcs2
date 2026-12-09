@@ -18,8 +18,8 @@ tags:
   - Grade 1
   - Types of Gameplay
 ---
-{{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
 
+{{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
 
 - Slow speed gameplay is usually at 0.5x or 1x speed (sometimes 2x depending on the context). Good slow gameplay takes advantage of the fact that the player can see what’s coming.
 - Slow gameplay gives you more opportunities to play around with gameplay and make more complex, less readable parts. Complex gameplay can use a variety of techniques to keep the player engaged and on their toes:
@@ -27,10 +27,9 @@ tags:
 - Fake orbs, pads, and portals
 - Gamemode switches
 
-
 {{< /callout >}}
 
-- - -
+---
 
 # 1: Why Slow Gameplay Matters
 
@@ -40,9 +39,9 @@ Slow gameplay is also trickier to make, as some treat this as filler between int
 
 Good slow gameplay takes advantage of the fact that the player can see what’s coming. Traps and gimmicks that may seem unfair at higher speeds become an interesting and unique challenge at slower ones. Making gameplay that isn’t as straightforward can also add to the contrast between slower and faster parts.
 
-It’s generally recommended to use slow gameplay during calmer or slower parts of the song, but you can also use *slower* gameplay as a buildup for the “drop” to transition between a slow and fast part.
+It’s generally recommended to use slow gameplay during calmer or slower parts of the song, but you can also use _slower_ gameplay as a buildup for the “drop” to transition between a slow and fast part.
 
-# 2: How To Make Slow Gameplay
+# 2: How to Make Slow Gameplay
 
 Slow gameplay gives the player time to think instead of relying on muscle memory. This includes where and why they click. You can be a lot more variable with the player’s click speed, as well as the gamemodes that you use. Additionally, try experimenting with complex gameplay. Making gameplay that is harder to sight read can add a lot more value to a part, forcing the player to think through what they are doing. You can make gameplay more complex by adding fake elements that the player must avoid interacting with; for example, let’s take a look at `Polargeist`.
 

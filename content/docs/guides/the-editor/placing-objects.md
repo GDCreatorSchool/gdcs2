@@ -33,7 +33,7 @@ seo:
 
 {{< /callout >}}
 
-** **
+---
 
 **If you've ever been confused by the Geometry Dash level editor, you're not alone.** The editor looks quite complex on first glance, but it is a lot simpler than you think. All levels are made of objects, and the level editor lets you place, edit, and delete them.
 
@@ -58,15 +58,15 @@ On the **left side** of the screen, you'll see these {{< img src="images/gd-emot
 
 # 2: The Build Tab
 
-{{< img src="images/gd-emotes/buttons/build-tab.png" class="largeemote">}} The **Build** tab is where you can find and place objects. To place an object, *click on its button* in the Build tab, then *click* anywhere in the open space.
+{{< img src="images/gd-emotes/buttons/build-tab.png" class="largeemote">}} The **Build** tab is where you can find and place objects. To place an object, _click on its button_ in the Build tab, then _click_ anywhere in the open space.
 
-Once you place an object, it will be **selected**. Any changes you make in other tabs, such as the Edit tab, will *only apply to objects you have selected*. You can use the {{< img src="images/gd-emotes/buttons/de-select.png" class="emote">}} **De-Select** button to stop selecting an object.
+Once you place an object, it will be **selected**. Any changes you make in other tabs, such as the Edit tab, will _only apply to objects you have selected_. You can use the {{< img src="images/gd-emotes/buttons/de-select.png" class="emote">}} **De-Select** button to stop selecting an object.
 
 {{< callout context="" title="Fun Fact" icon="outline/info-circle" >}}
 
 If you click on an object while in the Build tab, the tab will **show you where to find that object again**.
 
-Doing this while the object is **selected** lets you *copy its properties*, such as its size and color, when placing a new one.
+Doing this while the object is **selected** lets you _copy its properties_, such as its size and color, when placing a new one.
 {{< /callout >}}
 
 {{< youtube BS2FuhxDZ6Y >}}
@@ -75,7 +75,7 @@ Doing this while the object is **selected** lets you *copy its properties*, such
 
 But what if you want to place many objects at once?
 
-If you want to do that, look in the *bottom-right corner* of your editor, and find the {{< img src="images/gd-emotes/buttons/swipe.png" class="emote">}} **Swipe** button. While you're in the Build tab, this lets you **click and drag** to place lots of objects on the grid.
+If you want to do that, look in the _bottom-right corner_ of your editor, and find the {{< img src="images/gd-emotes/buttons/swipe.png" class="emote">}} **Swipe** button. While you're in the Build tab, this lets you **click and drag** to place lots of objects on the grid.
 
 {{< callout context="caution" title="Caution: Swipe and Navigation" icon="outline/alert-triangle" >}}
 
@@ -88,7 +88,7 @@ While **Swipe** is enabled, clicking and dragging will **not** move you around t
 
 {{< img src="images/gd-emotes/buttons/edit-tab.png" class="largeemote">}} The **Edit** tab is where you can change an object’s location, size, and rotation. You must **select** objects before you can edit these properties.
 
-To **select** objects, either *place a new one* from the Build tab, or *click on an existing one* while in the Edit tab. If you want to **select multiple objects**, click on the {{< img src="images/gd-emotes/buttons/swipe.png" class="emote">}} **Swipe** button.
+To **select** objects, either _place a new one_ from the Build tab, or _click on an existing one_ while in the Edit tab. If you want to **select multiple objects**, click on the {{< img src="images/gd-emotes/buttons/swipe.png" class="emote">}} **Swipe** button.
 
 As before, use the {{< img src="images/gd-emotes/buttons/de-select.png" class="emote">}} **De-Select** button to de-select every object.
 
@@ -108,18 +108,19 @@ The {{< img src="images/gd-emotes/buttons/edit-tab-arrow.png" class="emote">}} a
 You can find out about the rest of the movement options in [this guide](/docs/guides/the-editor/transforming-objects/#1-arrow-buttons) once you feel ready to explore this area of the editor more.
 
 In the **bottom right** of the editor, you can find the {{< img src="images/gd-emotes/buttons/free-move.png" class="emote">}} **Free Move** and {{< img src="images/gd-emotes/buttons/snap.png" class="emote">}} **Snap** buttons.
-- The {{< img src="images/gd-emotes/buttons/free-move.png" class="emote">}} **Free Move** button lets you *drag objects* to new places on the screen.
-- While using **Free Move**,  the {{< img src="images/gd-emotes/buttons/snap.png" class="emote">}} **Snap** button lets you *snap those objects to the grid*.
+
+- The {{< img src="images/gd-emotes/buttons/free-move.png" class="emote">}} **Free Move** button lets you _drag objects_ to new places on the screen.
+- While using **Free Move**, the {{< img src="images/gd-emotes/buttons/snap.png" class="emote">}} **Snap** button lets you _snap those objects to the grid_.
 
 ## Rotating and Flipping Objects
 
-- {{< img src="images/gd-emotes/buttons/rotate-cw.png" class="emote">}} {{< img src="images/gd-emotes/buttons/rotate-ccw.png" class="emote">}} The **rotate buttons** rotate objects by 90 degrees, either *clockwise* or *counter-clockwise*.
+- {{< img src="images/gd-emotes/buttons/rotate-cw.png" class="emote">}} {{< img src="images/gd-emotes/buttons/rotate-ccw.png" class="emote">}} The **rotate buttons** rotate objects by 90 degrees, either _clockwise_ or _counter-clockwise_.
 
 - {{< img src="images/gd-emotes/buttons/rotate45-cw.png" class="emote">}} {{< img src="images/gd-emotes/buttons/rotate45-ccw.png" class="emote">}} The **45 degree rotate buttons** rotate objects by 45 degrees.
 
-- {{< img src="images/gd-emotes/buttons/free-rotate.png" class="emote">}} The **Free Rotate** button lets you rotate objects by *any amount of degrees*.
+- {{< img src="images/gd-emotes/buttons/free-rotate.png" class="emote">}} The **Free Rotate** button lets you rotate objects by _any amount of degrees_.
 
-- {{< img src="images/gd-emotes/buttons/snap-rotate.png" class="emote">}} When *placing an object near a slope*, you can use the **Snap Rotate** button to snap the object's rotation with the slope.
+- {{< img src="images/gd-emotes/buttons/snap-rotate.png" class="emote">}} When _placing an object near a slope_, you can use the **Snap Rotate** button to snap the object's rotation with the slope.
 
 - {{< img src="images/gd-emotes/buttons/flip.png" class="emote">}} {{< img src="images/gd-emotes/buttons/flip-y.png" class="emote">}} The **flip buttons** let you flip objects horizontally or vertically.
 
@@ -141,16 +142,17 @@ In the **bottom right** of the editor, you can find the {{< img src="images/gd-e
 
 {{< img src="images/gd-emotes/buttons/delete.png" class="emote">}} You can use the **trash** button to delete any objects you have selected.
 
-While in this tab, the {{< img src="images/gd-emotes/buttons/swipe.png" class="emote">}} **Swipe** button lets you **delete many objects** by *clicking and dragging*.
+While in this tab, the {{< img src="images/gd-emotes/buttons/swipe.png" class="emote">}} **Swipe** button lets you **delete many objects** by _clicking and dragging_.
 
-The other buttons in this tab let you *filter what objects you delete* based on their properties. This is explained in more detail [in this guide](/docs/guides/the-editor/organizing-objects/#2-select-filter).
+The other buttons in this tab let you _filter what objects you delete_ based on their properties. This is explained in more detail [in this guide](/docs/guides/the-editor/organizing-objects/#2-select-filter).
 
 {{< youtube XzBn1lW2eXo >}}
 
 # 5: The View Tab
 
-This tab houses different settings that affect how you view the editor. You can enable or disable these settings for visual clarity, playtesting, or other purposes. **They do *not* change the level's appearance when playing said level outside of the editor.** For now, the most useful settings for you will likely be:
-- {{< img src="images/gd-emotes/buttons/damage-off.png" class="emote">}}  **Ignore Damage**: Allows you to playtest your level in the editor **without fear of crashing**. This option can also be toggled in the pause menu while playing outside of the editor.
+This tab houses different settings that affect how you view the editor. You can enable or disable these settings for visual clarity, playtesting, or other purposes. **They do _not_ change the level's appearance when playing said level outside of the editor.** For now, the most useful settings for you will likely be:
+
+- {{< img src="images/gd-emotes/buttons/damage-off.png" class="emote">}} **Ignore Damage**: Allows you to playtest your level in the editor **without fear of crashing**. This option can also be toggled in the pause menu while playing outside of the editor.
 - **Hitbox**: Allows you to toggle the **internal hitboxes** of your level.
 - **Ground**: Allows you to toggle the **ground** of your level in the editor.
 
@@ -160,4 +162,4 @@ If you'd like to know more, this tab is explained in detail in the {{< img src="
 
 # Wrap-Up
 
-With this guide complete, you should now understand the basics of navigating the Geometry Dash level editor. In the next guide, you'll learn how to edit more object properties, such as their *colors*.
+With this guide complete, you should now understand the basics of navigating the Geometry Dash level editor. In the next guide, you'll learn how to edit more object properties, such as their _colors_.

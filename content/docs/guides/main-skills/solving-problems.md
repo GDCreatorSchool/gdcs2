@@ -20,13 +20,14 @@ seo:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - Problems will appear in your creating process; part of your ability to grow is in handling and overcoming them.
 - There are many frameworks to handling problems but a good starting point is to use productive thinking; this is like a detective starting an investigation; most of the time, this would be enough for solving simple problems.
 - Effectively solving complex problems, however, will need to be further broken down through issue trees, and first principles.
 - If you struggle with finding the right solution, you can also invert your thinking by exploring the wrong solutions and eliminating your possibilities from there.
-{{< /callout >}}
+  {{< /callout >}}
 
-** **
+---
 
 # Overview: Productive Thinking
 
@@ -115,7 +116,7 @@ When you are first framing your problem, it helps to define it as high-level or 
 
 When you play Geometry Dash, your individual taps are a low-level task, while learning the game’s mechanics and the level’s gameplay is a high-level task. When driving your car, your individual actions like steering and braking are a higher level than the individual valves and pumps inside the engine, but also lower-level than directing the car from one location to another. Even these guides have abstraction levels where you learn low-level actions in the editor section, and high level actions here in the main skills section.
 
-To better frame your questions, you can start with a medium-level question. Then use *why* questions to get more abstract and move up the ladder to high-level questions, and *how* questions to move down to lower-level ones. You can then re-evaluate your problem with a new perspective.
+To better frame your questions, you can start with a medium-level question. Then use _why_ questions to get more abstract and move up the ladder to high-level questions, and _how_ questions to move down to lower-level ones. You can then re-evaluate your problem with a new perspective.
 
 For example, let’s say you’re trying to make a trigger setup that figures out the player’s speed and stores that value in an Item ID. Despite your efforts, the system isn’t working properly. You can divide this system into three major levels:
 
@@ -123,11 +124,11 @@ For example, let’s say you’re trying to make a trigger setup that figures ou
 - Medium level: What triggers & objects are involved and how they will interact with each other.
 - Low level: The exact settings each trigger & object uses.
 
-From here, a good medium-level question would be *Can these objects interact with each other in this way?*. There are multiple ways to detect the player’s speed, such as collision blocks or area triggers, but not all of these can be used practically.
+From here, a good medium-level question would be _Can these objects interact with each other in this way?_. There are multiple ways to detect the player’s speed, such as collision blocks or area triggers, but not all of these can be used practically.
 
-If there isn’t a medium-level problem, you could then ask a low-level question, like *How should these objects be set up?*. You can then double-check how everything is configured to see if you made a mistake with the setup.
+If there isn’t a medium-level problem, you could then ask a low-level question, like _How should these objects be set up?_. You can then double-check how everything is configured to see if you made a mistake with the setup.
 
-If figuring out the player’s speed is truly impossible, you can climb up to the highest level, ask yourself *Why do I need the player’s speed?*, and find a solution accordingly.
+If figuring out the player’s speed is truly impossible, you can climb up to the highest level, ask yourself _Why do I need the player’s speed?_, and find a solution accordingly.
 
 # 2: Issue Trees & First Principles
 
@@ -140,7 +141,7 @@ This is where issue trees and first principles come into play. They let you brea
 1. People don’t know your levels exist.
 2. People do know, but don’t like your levels.
 
-There are two types of issue trees: **Problem Trees**, which break a broad problem into smaller parts by repeatedly asking *Why*, and **Solution Trees**, that break a broad solution into small parts by constantly asking *How*. While this is useful, it’s more effective to ask a wider range of questions, which is where first principles come in.
+There are two types of issue trees: **Problem Trees**, which break a broad problem into smaller parts by repeatedly asking _Why_, and **Solution Trees**, that break a broad solution into small parts by constantly asking _How_. While this is useful, it’s more effective to ask a wider range of questions, which is where first principles come in.
 
 **First principles** break problems into their most basic truths - ones simple enough that you can’t break them down any further. In math, these are referred to as **axioms** or **givens** - statements you just assume are true because there’s not a way to prove them. For example, if you want to understand why rotate triggers need a center group, you can break it down as follows:
 
@@ -156,6 +157,7 @@ First principles work excellently with the most fundamental types of questions -
 - How can they be implemented inside the editor?
 
 The easiest way to use these tools together is as follows:
+
 1. Start with Step 3 of Productive Thinking. It also helps to use Abstraction Laddering in Steps 1-2.
 2. Take your problem statement and use First Principles to break it into the most basic principles.
 3. Use Issue Trees to organize these axioms into related groups.
@@ -180,4 +182,4 @@ Referring back to the diagram above, many solutions are provided to improve in c
 
 # Sources
 
-- [Tools for Better Thinking](<https://untools.co/>)
+- [Tools for Better Thinking](https://untools.co/)

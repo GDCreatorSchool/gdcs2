@@ -16,8 +16,7 @@ The step by step process to open a cloned repository is:
 
 1. Make a fork of the gdcs2 repository – refer to the image below.
 <img width="1267" height="451" alt="image" src="https://github.com/user-attachments/assets/80fe3d2a-8131-4f5a-a3e7-e4963b4591d0" />
-2. Open up GitHub desktop, the repository should be under **Your repositories.** Make sure it's selected and then press on
-**Clone <Username>/gdcs2.** Afterwards a window should appear saying **Clone a repository;** You may change the local path here if you like, but for now everything else should remain the same. Press on clone to continue, this may take a bit of time.
+2. Open up GitHub desktop, the repository should be under **Your repositories.** Make sure it's selected and then press on **Clone <Username>/gdcs2.** Afterwards a window should appear saying **Clone a repository;** You may change the local path here if you like, but for now everything else should remain the same. Press on clone to continue, this may take a bit of time.
 
 After successfully cloning the repository, a window will appear asking how you will use the fork. Select **To contribute to the parent project** and then press continue.
 
@@ -28,6 +27,7 @@ There are a few options here, but the one we will be paying attention to is **Op
 3. Once inside the local clone, you can install the local dependencies using the following command: `npm install`.
 
 ## Testing Changes
+
 To run a locally hosted version of the website with your changes applied, there are a few steps. **You must first locate where the repository is in your pc.** This can be done in multiple ways depending on where you installed it to; but generally it can be found inside of the GitHub folder in documents.
 
 Leave the file manager on the side for now, and open command prompt once again.
@@ -45,6 +45,7 @@ After changing the directory, run the command `npm run dev`. If all goes well, y
 <img width="602" height="259" alt="image" src="https://github.com/user-attachments/assets/2f82820f-5c74-4903-9542-7bbb90a364d0" />
 
 ## Committing to a Branch
+
 Committing is step one when making any pull request, and doing so is quite simple.
 
 Upon opening up GitHub Desktop and you should see your current selected repository. Make sure gdcs2 is selected as your current repository and go to the changes tab if you aren't already there. You should see a list of the files that you have modified in the bar on the left side. That should look like this:

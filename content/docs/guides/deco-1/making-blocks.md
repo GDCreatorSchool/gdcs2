@@ -19,6 +19,7 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - Blocks always start with a hitbox from the gameplay. You can leave the gameplay’s structures as they are, or you can remake them to suit your deco needs.
 - Once you’re done making structures, you can make a base, which is a simple version of your block with very few details inside.
 - When making details, it’s best if you place most of them at the edges & corners of your blocks. You can keep some on the inside, but they shouldn’t be a majority at all.
@@ -26,7 +27,7 @@ tags:
 
 {{< /callout >}}
 
-** **
+---
 
 # 1: Structuring Blocks
 
@@ -37,11 +38,11 @@ To make things easier, you can reuse the structures that already existed from th
 Here’s how to restructure gameplay to make decorating easier:
 
 - Play the gameplay. Identify every platform and hazard that the player will touch, and mark them down. These must stay the same once you’re done structuring.
-{{< img src="https://lh3.googleusercontent.com/d/1YY2lp_OatXFEmJLBRNRKD5NJhLqhDkyx" >}}
+  {{< img src="https://lh3.googleusercontent.com/d/1YY2lp_OatXFEmJLBRNRKD5NJhLqhDkyx" >}}
 - Make changes to the existing structures. You might change hazards from spikes to saws, for example. Just make sure you playtest and fix any skips or bugs that may arise.
-{{< img src="https://lh3.googleusercontent.com/d/1iyceO_yda5PwMh5faUM_AdDTVSMsoAjH" >}}
+  {{< img src="https://lh3.googleusercontent.com/d/1iyceO_yda5PwMh5faUM_AdDTVSMsoAjH" >}}
 - Create any non-essential structures. These are ones that the player won’t touch during gameplay, but still fill up space. Once again, be sure to playtest before committing to anything.
-{{< img src="https://lh3.googleusercontent.com/d/1iwRc6OCwQrhOqP-5MEWHvPzotMT6QJKL" >}}
+  {{< img src="https://lh3.googleusercontent.com/d/1iwRc6OCwQrhOqP-5MEWHvPzotMT6QJKL" >}}
 
 Once you’re perfectly fine with the structures, proceed to the next step.
 
@@ -73,7 +74,7 @@ This phenomenon is something you can notice in real life, not just in this game.
 
 {{< img src="https://lh3.googleusercontent.com/d/1YVgQO2L9B2OlPflYOXap7Qcn4Md5GdX3" >}}
 
-Here’s a more complex example from Hollow Knight. This one I won’t explain to you; instead, you should try to pick out a *specific asset*, like the bell, and look at where the details are placed. Get into the habit of analyzing blocks and other decoration as it'll help you in the long run.
+Here’s a more complex example from Hollow Knight. This one I won’t explain to you; instead, you should try to pick out a _specific asset_, like the bell, and look at where the details are placed. Get into the habit of analyzing blocks and other decoration as it'll help you in the long run.
 
 {{< img src="https://lh3.googleusercontent.com/d/1NxV4525itpO-2XEl3WjE-pPpgkzzjNc7" >}}
 
@@ -97,4 +98,4 @@ Here are some assets from my Emerald Realm part . After making the assets, espec
 
 One benefit of making custom assets is that you get a lot of freedom with your blocks, no matter what theme you’re working with. If you’re making glow designs, you can use them to the same degree that you would with custom art. Additionally, assets make it a lot easier to explore your ideas or make many versions of blocks, which’ll help you improve faster.
 
-Do be aware that optimization becomes crucial with assets. If you make one that uses a lot of objects, you’ll have to replace *every single one* when optimizing it. You could try to optimize them before putting them into use, but that’d also take up more time. Feel free to experiment with which you prefer most.
+Do be aware that optimization becomes crucial with assets. If you make one that uses a lot of objects, you’ll have to replace _every single one_ when optimizing it. You could try to optimize them before putting them into use, but that’d also take up more time. Feel free to experiment with which you prefer most.

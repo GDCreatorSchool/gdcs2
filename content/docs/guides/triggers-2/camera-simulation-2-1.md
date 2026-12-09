@@ -25,6 +25,7 @@ As of Update 2.2, this guide is now functionally useless. It will remain for leg
 {{< /callout >}}
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - The rectangular field that you can see on screen is the camera.
 - There are 2 modules to simulate this camera: with borders and without borders.
 - The camera simulation with borders cost at least three groups.
@@ -34,13 +35,13 @@ As of Update 2.2, this guide is now functionally useless. It will remain for leg
 
 {{< /callout >}}
 
-** **
+---
 
 Recreating mechanics in future updates before the official release is a common trend after every sneak peek starting from Update 2.0. When the teleport portal was introduced, creators stacked slopes in Update 1.9 to simulate it. In regards to Update 2.2, and Geometry Dash Subzero, the main mechanic that creators aim to simulate is the camera itself. For example, [Page Not Found by TDP9](https://youtu.be/JirC9E9bW98?t=85) has a cube part where its background moves along with the camera. In this guide, we’ll tackle how Geometry Dash’s camera works and how to simulate its movements.
 
 # 1: Camera
 
-Before we go to the meaty part of this guide, let’s take a look at the **camera**. Simply put, __it captures the screen of the device; the rectangular field that constantly follows the player__. Regardless of your device, your screen’s height will remain exactly `10 ⅔` blocks tall. However, your screen’s length depends on your device’s aspect ratio: Standard Aspect Ratio (`22` blocks) vs. Widescreen (`24` blocks). But there are other lengths beyond these two ratios.
+Before we go to the meaty part of this guide, let’s take a look at the **camera**. Simply put, **it captures the screen of the device; the rectangular field that constantly follows the player**. Regardless of your device, your screen’s height will remain exactly `10 ⅔` blocks tall. However, your screen’s length depends on your device’s aspect ratio: Standard Aspect Ratio (`22` blocks) vs. Widescreen (`24` blocks). But there are other lengths beyond these two ratios.
 
 {{< img src="https://lh3.googleusercontent.com/d/143OLGl-IVvywoqZpSMG44NJStYzA1PF0" >}}
 
@@ -52,7 +53,7 @@ In addition, you’ll notice that most gamemodes have fixed borders at the top a
 
 {{< youtube fPXLGli6XGw >}}
 
-# 2: Camera Simulation with Borders
+# 2: Camera Simulation With Borders
 
 {{< img src="https://lh3.googleusercontent.com/d/1-p29Rjw-yf8K3hhSwzdi6qRRvkFktAGx" >}}
 
@@ -204,4 +205,3 @@ Ultimately, the borderless camera setup with gravity changes is complete.
 {{< youtube x7TdySbK9E4 >}}
 
 As a precaution, stick to building either the bordered or borderless setup separately.
-

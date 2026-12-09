@@ -23,6 +23,7 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - Levels tend to lag due to high object densities and complex object properties, especially with trigger usage.
 - Tick “High Detail” to an object to toggle it off when Low Detail Mode is on or use toggle triggers if you need more customization.
 - Optimization refers to reducing the amount of objects used without affecting its appearance, which is important for creating less lag when playing levels.
@@ -31,14 +32,15 @@ tags:
 
 {{< /callout >}}
 
-** **
+---
 
-# 1: How Levels are Rendered
+# 1: How Levels Are Rendered
 
 Generally speaking, the game does calculations for every object in a level. By that logic, the more frequent and complex the calculations are, the laggier the level.
 For the scope of this guide, 2 factors come to mind: **active object counts** and **object properties**.
 
- ## Active Objects
+## Active Objects
+
 [Show Info Label](/docs/guides/the-editor/testing-levels/#4-show-info-label) has a description that measures the amount of active objects that are visible on screen at any given moment.
 
 Every detail created, every orb that was placed, and every trigger that was set up contributes to your level’s object count. Those corner pieces and low-opacity blocks that you might have used for parallax or texturing will also add up in the object count. **With high active object counts, the risk of lag and input delays increase, which can affect the level’s experience as a whole.**
@@ -63,7 +65,7 @@ These features snowballed to Updates 2.1 and 2.2 where players grew more concern
 
 # 2: Low Detail Mode
 
-**Low Detail Mode** (LDM) __gives the player an option to limit the amount of visuals in a level to improve its performance and playability__. This is especially useful for lower-end devices. As of 2.2, there are 2 methods of doing LDM: Ticking High Detail and using Toggle Triggers.
+**Low Detail Mode** (LDM) **gives the player an option to limit the amount of visuals in a level to improve its performance and playability**. This is especially useful for lower-end devices. As of 2.2, there are 2 methods of doing LDM: Ticking High Detail and using Toggle Triggers.
 
 ## 1a High Detail
 
@@ -78,6 +80,7 @@ With that said, you can make objects only appear in Low Detail Mode if you set a
 If High Detail is too unintuitive to use, you can create your own custom LDM with toggle triggers.
 
 Following that idea, sometimes you might want to give the players more customization in which details could be set to LDM. You can even use collectible objects or toggle orbs to activate said LDM. For example, in Sedulous by Samifying, there are 4 different detail modes:
+
 1. Full Detail Mode
 2. Normal Mode
 3. Normal with LDM ticked
@@ -116,17 +119,17 @@ If the details you created are more intricate, the higher the active object coun
 
 ## Primitive Shapes
 
-**Primitive shapes** are __objects that can be found in the editor without doing anything besides scaling__, these can include squares, spike triangles, hexagons, stars and circles. When designing a base for your decoration, these will be very helpful as they only add 1 object.
+**Primitive shapes** are **objects that can be found in the editor without doing anything besides scaling**, these can include squares, spike triangles, hexagons, stars and circles. When designing a base for your decoration, these will be very helpful as they only add 1 object.
 
 ## Complex Shapes
 
-**Complex shapes** are __created once you start combining or skewing shapes to create new ones__. For example, pentagons don't exist in the editor as one object, so you need to make 1 yourself.
+**Complex shapes** are **created once you start combining or skewing shapes to create new ones**. For example, pentagons don't exist in the editor as one object, so you need to make 1 yourself.
 
 While there are curved objects available in the editor, sometimes they might not match your level’s vision. To that effect, you may want to make your own curves as explained in the [Using Deco Objects](/docs/guides/deco-1/using-deco-objects/) guide. However, these creations consume more objects that increase the risk of lag, especially when locked into triggers for effects.
 
 # 4: Methods of Optimization
 
-**Optimizing** within the context of decoration is described as __reducing the object count of a level’s visuals while maintaining its detail and quality__. Like a puzzle game, the aim is to get the same visual quality with less objects. There are certain methods on how to achieve this:
+**Optimizing** within the context of decoration is described as **reducing the object count of a level’s visuals while maintaining its detail and quality**. Like a puzzle game, the aim is to get the same visual quality with less objects. There are certain methods on how to achieve this:
 
 ## Common Methods
 
@@ -158,11 +161,11 @@ As much as creators can use toggles for LDM, toggles can also be used for optimi
 
 ## Miscellaneous Methods
 
-## Glow-related Optimization
+## Glow-Related Optimization
 
 In the context of glow objects, gradient trigger overlays are usually less laggy than scaled up glow. The reason for this is that the gradient barely adds glow to empty space rather than adding an active object count.
 
-## Trigger-related Optimization
+## Trigger-Related Optimization
 
 In the case of trigger usage for visual effects, there are 3 points worth noting for the current update: misusing shaders, particle objects, and link visible trigger.
 

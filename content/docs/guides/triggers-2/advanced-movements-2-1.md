@@ -19,12 +19,14 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - Many trigger setups let you use movements in unique and interesting ways.
 - Target Tracking, Movement Tracing, and Vector Rotation are three such ways to use movements in more interesting ways than the normal Move trigger can provide.
 
 {{< /callout >}}
 
-** **
+---
+
 # 1: Movement Tracing
 
 Movement tracing is useful to create complex or precise shapes, primarily for decoration. The best way to make these complex shapes is to plot out points which you can connect using various objects, and move triggers are the easiest method of accurately creating these shapes.
@@ -53,6 +55,7 @@ The [most accurate version](https://cdn.discordapp.com/attachments/1108884718440
 # 3: Vector Rotation
 
 This last setup is a bit less useful than Movement Tracing and Target Tracking, but it is still somewhat interesting. To put it simply, it allows you to treat a movement as a vector, and rotate that vector by any angle.
+
 ## Use Target Method
 
 This method costs two groups to [produce](https://cdn.discordapp.com/attachments/1108884718440693850/1126656428103434270/Geometry_Dash_2023-07-06_19-29-13.mp4), and works smoothly with all easings.
@@ -76,4 +79,3 @@ Here's a [video](https://cdn.discordapp.com/attachments/1108884718440693850/1126
 5. Then, do the same rotation trick from step 2. This time, use a much higher rotation value - I recommend using values so you get about 5 full rotations per second. To get the most accuracy, place another Follow trigger and have it target your perpendicular object; set the X mod to 2.40, and the Y mod to 0.
 
 Here's a [video](https://cdn.discordapp.com/attachments/1108884718440693850/1126658528367628388/8_TranslatePlayerYtoX.mp4) of this being fully applied.
-

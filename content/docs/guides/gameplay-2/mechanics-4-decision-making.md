@@ -23,17 +23,18 @@ desccription: This guide explains different kinds of choices (obvious, uninforme
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - Choices are an integral part of game design, making a game strategic and interesting
 - Interested choices strike a balance between giving enough information and leaving room for player preference
 - Tradeoffs and risk vs reward add nuance to choices and allow players to experiment with different playstyles
 
 {{< /callout >}}
 
-** **
+---
 
-# 1: What are Choices?
+# 1: What Are Choices?
 
-A **choice** is a __decision that a player has to make during gameplay__. These can range from a small movement during a fight to a permanent upgrade for a weapon or character. They can also be long term day to day actions like deciding which chore to do first, or which movie to watch tonight.
+A **choice** is a **decision that a player has to make during gameplay**. These can range from a small movement during a fight to a permanent upgrade for a weapon or character. They can also be long term day to day actions like deciding which chore to do first, or which movie to watch tonight.
 
 Generally, when you’re presented with any decision between two things, no matter how inconsequential it seems, you’re making a choice.
 
@@ -58,7 +59,7 @@ However, there is still a use to an obvious choice. They’re useful in tutorial
 
 ## Interested Choices
 
-After looking at uninformed and obvious choices, the next sensible step is to try to find a nice middle ground. There we find interested choices. **Interested choices** are __choices which contain some information, but not enough to make the choice entirely devoid of strategy__.
+After looking at uninformed and obvious choices, the next sensible step is to try to find a nice middle ground. There we find interested choices. **Interested choices** are **choices which contain some information, but not enough to make the choice entirely devoid of strategy**.
 
 Interested choices don’t have to be exactly in the middle between uninformed and obvious choices. Sometimes, if you want the player to think through their options thoroughly before making a choice, you can lean towards giving more limited information. If you want a choice that requires some strategy, but can be done quickly, you can lean towards giving more extensive information.
 
@@ -70,9 +71,9 @@ Both of these examples are interesting prospects, and they don’t really have a
 
 The last choice we introduced can be considered an example of a tradeoff. These are an important aspect to consider when designing interested choices, and when implemented properly help create variety in your game overall.
 
-## What is a Tradeoff?
+## What Is a Tradeoff?
 
-In simple terms, a **tradeoff** is __a decision where there isn’t a clear best option__. Regardless of what you do, there will be benefits and drawbacks. These serve to cater to specific preferences, as mentioned before.
+In simple terms, a **tradeoff** is **a decision where there isn’t a clear best option**. Regardless of what you do, there will be benefits and drawbacks. These serve to cater to specific preferences, as mentioned before.
 
 Note that we still need to figure out what preferences a player might have in a given game. These are crucial to understand, as they’re the essence of tradeoffs themselves. Traditionally, this can be accomplished by extensive playtesting, but it can also be done by identifying your target audiences and adapting to their needs.
 
@@ -112,7 +113,7 @@ This checks all the boxes that we’d look for in a good tradeoff. It values pla
 
 Another thing that’s worth considering when making tradeoffs is that they don’t always have to follow a “win this, lose this” dynamic. The act of choosing one option means you won’t be able to choose the other. The tradeoff is contained in the choice, prioritizing one benefit over the other.
 
-An example of this is given in the roguelike game *Hades*.
+An example of this is given in the roguelike game _Hades_.
 
 {{< img src="https://lh3.googleusercontent.com/d/1Q4jZEN8VJ3U8JuSZUcclXtMiuviv5TWn" >}}
 
@@ -124,15 +125,15 @@ An example of this is given in the roguelike game *Hades*.
 
 The last concept we’ll cover here is risk vs. reward.
 
-**Risk vs Reward** is __an important concept related to tradeoffs, which relates the **risk** of performing a task to the **reward** from completing it__. The gist of risk and reward is to reward players for performing risky actions and to provide less of a reward to players for performing easier, low-risk actions.
+**Risk vs Reward** is **an important concept related to tradeoffs, which relates the **risk** of performing a task to the **reward** from completing it**. The gist of risk and reward is to reward players for performing risky actions and to provide less of a reward to players for performing easier, low-risk actions.
 
 In other words, low risk usually equals low reward, and high risk usually equals high reward.
 
 However, risk vs reward has a lot more nuance to unpack than this.
 
-If you leverage risk vs reward cleverly, you can be able to generate types of choices other than just tradeoffs. Making one playstyle *situationally* have a slight edge over another is a great way to force players to adapt and weigh risk and reward in real time. In other words, you’re making the player **learn** your game.
+If you leverage risk vs reward cleverly, you can be able to generate types of choices other than just tradeoffs. Making one playstyle _situationally_ have a slight edge over another is a great way to force players to adapt and weigh risk and reward in real time. In other words, you’re making the player **learn** your game.
 
-As an example, many RPGs, such as the Xenoblade Chronicles series, almost *force* the player to juggle between taking risks and playing things safe. For example, it’s usually better to risk fighting more enemies than to actively avoid them. If you avoid them, you won’t be able to collect the enemies’ loot, and you might be underleveled later on. However, other times you’ll have to be able to avoid and pick out enemies one at a time, so you don’t end up dying to them.
+As an example, many RPGs, such as the Xenoblade Chronicles series, almost _force_ the player to juggle between taking risks and playing things safe. For example, it’s usually better to risk fighting more enemies than to actively avoid them. If you avoid them, you won’t be able to collect the enemies’ loot, and you might be underleveled later on. However, other times you’ll have to be able to avoid and pick out enemies one at a time, so you don’t end up dying to them.
 
 Hollow Knight also implements risk and reward in a neat way. Players unlock trinkets called charms. Charms act like extra skills/accessories which need notches (kind of like slots) to use. Another thing to note is that stronger charms use more notches, which creates an interesting tradeoff. You can’t use as many stronger charms as weaker charms, as they’ll take up more notches. However, you wouldn’t really want to use weaker charms, would you? This forces players to find the right balance of charms that fit.
 
@@ -147,4 +148,3 @@ More powerful charms take up more notches. This screenshot is from later in the 
 However, I'd like to state that Risk vs Reward is one of those concepts that is very difficult to implement properly. If done incorrectly, it can lead to a game being more unbalanced than if it had not implemented risk vs reward.
 
 Adding on to this, it’s definitely worth knowing that not every game needs risk vs reward mechanics. As with a lot of other concepts, **it’s important to have your target audience in mind when choosing to implement or exclude them**.
-

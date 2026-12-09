@@ -20,17 +20,19 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - Data Storage systems detect and store various types of data, such as player telemetry.
 - You can make a variety of simple data detection systems to detect if the player’s in LDM, Practice Mode, the Editor, or just completed the level.
 - You can also make complex data storage systems like save codes, to save the player’s data between play sessions so they don’t lose all their progress upon exiting.
 
 {{< /callout >}}
 
-** **
+---
 
 Data is a useful tool for knowing what the player’s doing at a given moment, which makes it useful for many trigger setups. If you need a system to store data about the player or the game’s state, you’ll most likely use a **data storage system**. There are many types of data storage, like save codes, detectors, and data structures; we’ll go over the first two in this guide.
 
 Here are some levels which use data storage to their benefit:
+
 - MasterGame by Serponge
 - BlockDude by Zejoant
 - Geometry Dash Platformer (Discontinued) by V1ewSh0t
@@ -88,11 +90,12 @@ As before, you can use this for many purposes. You can blur your level’s endsc
 As with Practice Detection, this is useful for preventing cheeses. It’s also very practical if you need debug objects in the editor, or notes only you can only see.
 
 Before making an editor detection system, you must understand two things:
+
 - Gameplay portals like the Cube and Gravity portals count as one object in the editor, but two in-game.
 - Rotate triggers (and other triggers which require a center group) don’t work when multiple objects are in the center group. In the case of rotate triggers, the target group’s objects will rotate around themselves.
 
 1. Place any gameplay portal and give it group A. I used a cube portal for this example.
-2. Place two collision blocks; one two blocks to the *left* and the other two blocks *down* from the portal. The collision block on the left needs a Block ID (such as 2), while the one below the portal needs another Block ID (such as 1), a Group ID (i.e. B), and the “Dynamic Block” option activated.
+2. Place two collision blocks; one two blocks to the _left_ and the other two blocks _down_ from the portal. The collision block on the left needs a Block ID (such as 2), while the one below the portal needs another Block ID (such as 1), a Group ID (i.e. B), and the “Dynamic Block” option activated.
 
 {{< gif src="https://lh3.googleusercontent.com/d/1XBb0dMeLGFuXhZTbixrRZ5PPbeswHiGA" >}}
 
@@ -147,7 +150,7 @@ This system assigns a Spawn & Multi-Triggered Pickup trigger to increment each I
 
 {{< youtube HpgjGLXqoms >}}
 
-*If you guessed that the Item ID’s are going above 9, then you would be correct!*
+_If you guessed that the Item ID’s are going above 9, then you would be correct!_
 
 To fix this, I’ll use Item Compare triggers to check when each Item ID is at our maximum amount, such as 9. If the Item IDs surpass this maximum value, their value will be reset to 0. Each Item Compare trigger will be activated by the same State Block as their corresponding Pickup trigger.
 
@@ -168,6 +171,7 @@ Before that, we need to figure out what exactly we want to save and load. This i
 {{< img src="https://lh3.googleusercontent.com/d/1JiUi4pmpfi4vRk1f4Oj5qNXWV2aNQEUl" >}}
 
 We also need to figure out what constitutes a valid save code. For this example, these are the conditions I will be using.
+
 - 0 < Lives < 4
 - 0 < Level <16
 - 1 < Money <100
@@ -202,6 +206,7 @@ This example uses a fairly simple save & load system, but you can make it much m
 # 3: Combining Save Systems
 
 While having all these different ways of data storage is useful on their own, here are some ideas you can use to combine them!
+
 1. You could use the Level Complete Detector in conjunction with the Save Code System to display a save code once you complete the level. That way, when you play again, you could have a different route.
 2. You could use the Practice Mode Detector in conjunction with the Save Code System to display a different save code for practice mode vs normal mode.
 3. You could use the LDM Detector in conjunction with the Level Complete Detector to show a different end screen depending on if you are playing with LDM or not.

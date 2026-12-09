@@ -18,12 +18,13 @@ seo:
   canonical: ""
   noindex: false
 ---
+
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
 
-* The Visibility tab lets you hide the editor interface.
-* The Grid tab gives you the ability to modify the grid size.
-* The View tab shows options for changing what visuals are shown.
-* The Helper tab enables the use of auxiliary tools to speed up creation.
+- The Visibility tab lets you hide the editor interface.
+- The Grid tab gives you the ability to modify the grid size.
+- The View tab shows options for changing what visuals are shown.
+- The Helper tab enables the use of auxiliary tools to speed up creation.
 
 {{< /callout >}}
 
@@ -65,27 +66,27 @@ Here is an image of the new View Tab:
 
 The list of options here is:
 
-* **Preview Mode:** Preview the level as you would see it in-game when you are playing it.
-* **Hitbox:** Shows hitboxes of objects.
-* **Hide Invis:** Toggles on or off showing objects with the "Hide" option enabled in Edit Group -> Extra.
-* **LDM:** Preview the level how you would see it in-game with Low-Detail Mode.
-* **Anims:** Toggles on/off animations of objects in the animated tab.
-* **Particle:** Toggles on/off previewing particle objects in the editor.
-* **Shader:** Toggles on/off previewing shaders in the editor.
-* **Ground:** Shows/Hides the ground.
-* **O Info**: Shows/Hides object information when selecting them.
-* **Grid:** Toggles on/off the editor grid.
-* **Select Filter:** Toggles on/off the select filter option, allowing you to select certain objects.
-* **Ignore Damage:** Ignores deaths during playtesting in the editor.
-* **Effect Lines:** Toggles on/off trigger lines that show when it will occur.
-* **Dur Lines:** Toggles on/off trigger lines that show the duration of the trigger.
-* **Song Lines:** Shows/Hides lines you make yourself in Custom Song Selection -> Create Lines.
-* **BPM Lines:** Shows/Hides lines made from the BPM trigger.
-* **Local Markers:** Shows/Hides where you have died in the level.
-* **Global Markers:** Shows/Hides where everyone has died in the level.
-* **Marker Labels:** Shows/Hides the number of times someone has died there.
-* **Trace In:** Traces the trigger that activates/affects the selected object.
-* **Trace Out:** Traces the objects that the trigger activates/affects; the opposite of Trace In.
+- **Preview Mode:** Preview the level as you would see it in-game when you are playing it.
+- **Hitbox:** Shows hitboxes of objects.
+- **Hide Invis:** Toggles on or off showing objects with the "Hide" option enabled in Edit Group -> Extra.
+- **LDM:** Preview the level how you would see it in-game with Low-Detail Mode.
+- **Anims:** Toggles on/off animations of objects in the animated tab.
+- **Particle:** Toggles on/off previewing particle objects in the editor.
+- **Shader:** Toggles on/off previewing shaders in the editor.
+- **Ground:** Shows/Hides the ground.
+- **O Info**: Shows/Hides object information when selecting them.
+- **Grid:** Toggles on/off the editor grid.
+- **Select Filter:** Toggles on/off the select filter option, allowing you to select certain objects.
+- **Ignore Damage:** Ignores deaths during playtesting in the editor.
+- **Effect Lines:** Toggles on/off trigger lines that show when it will occur.
+- **Dur Lines:** Toggles on/off trigger lines that show the duration of the trigger.
+- **Song Lines:** Shows/Hides lines you make yourself in Custom Song Selection -> Create Lines.
+- **BPM Lines:** Shows/Hides lines made from the BPM trigger.
+- **Local Markers:** Shows/Hides where you have died in the level.
+- **Global Markers:** Shows/Hides where everyone has died in the level.
+- **Marker Labels:** Shows/Hides the number of times someone has died there.
+- **Trace In:** Traces the trigger that activates/affects the selected object.
+- **Trace Out:** Traces the objects that the trigger activates/affects; the opposite of Trace In.
 
 Here is a video showcasing these options:
 
@@ -103,25 +104,25 @@ The Helper Tab holds buttons that were previously in the Pause Menu prior to the
 
 The list of options here is:
 
-* **Regroup:** Assigns existing triggers the lowest next free group.
-* **Build Helper:** Assigns the next free group IDs when copying a trigger setup.
-* **Create Loop:** Quickly sets up a spawn loop for your trigger setup.
-* **Create Gradient:** Quickly sets up a gradient with vertex mode and assigns group IDs for the corners of the gradient.
-* **Align X:** Equally distributes selected objects horizontally.
-* **Align Y:** Equally distributes selected objects vertically.
-* **Distribute X:** Evenly distributes selected objects on the X axis with the same spacing.
-* **Distribute Y:** Evenly distributes selected objects on the Y axis with the same spacing.
-* **Select All:** Selects every object in the current layer; can be used with Select Filter option in the Delete tab.
-* **Select All Left:** Selects every object in the current layer, but only to the left of the editor; can be used with Select Filter option in the Delete tab.
-* **Select All Right:** Selects every object in the current layer, but only to the right of the editor; can be used with the Select Filter option in the Delete tab.
-* **New Group X:** For multiple groups, new IDs are ordered horizontally, from least to greatest (Left to right).
-* **New Group Y:** For multiple groups, new IDs are ordered vertically, from greatest to least (Top to bottom).
-* **Copy + Color:** Copies an object while saving its color; good for transferring assets over to other levels.
-* **Paste + Color:** Pastes an object keeping its color using the next available Color channels.
-* **Create Extras:** Adds extra details for certain objects such as filling in the 2.1 rock objects.
-* **Unlock Layers:** Unlocks every locked layer at once.
-* **Reset Unused:** Resets every color channel that is not targeting an object to white. (Unused color channels)
-* **Uncheck Portals:** Removes the lines that mark a game mode portal’s border when you enable the "Preview" option in the edit group.
+- **Regroup:** Assigns existing triggers the lowest next free group.
+- **Build Helper:** Assigns the next free group IDs when copying a trigger setup.
+- **Create Loop:** Quickly sets up a spawn loop for your trigger setup.
+- **Create Gradient:** Quickly sets up a gradient with vertex mode and assigns group IDs for the corners of the gradient.
+- **Align X:** Equally distributes selected objects horizontally.
+- **Align Y:** Equally distributes selected objects vertically.
+- **Distribute X:** Evenly distributes selected objects on the X axis with the same spacing.
+- **Distribute Y:** Evenly distributes selected objects on the Y axis with the same spacing.
+- **Select All:** Selects every object in the current layer; can be used with Select Filter option in the Delete tab.
+- **Select All Left:** Selects every object in the current layer, but only to the left of the editor; can be used with Select Filter option in the Delete tab.
+- **Select All Right:** Selects every object in the current layer, but only to the right of the editor; can be used with the Select Filter option in the Delete tab.
+- **New Group X:** For multiple groups, new IDs are ordered horizontally, from least to greatest (Left to right).
+- **New Group Y:** For multiple groups, new IDs are ordered vertically, from greatest to least (Top to bottom).
+- **Copy + Color:** Copies an object while saving its color; good for transferring assets over to other levels.
+- **Paste + Color:** Pastes an object keeping its color using the next available Color channels.
+- **Create Extras:** Adds extra details for certain objects such as filling in the 2.1 rock objects.
+- **Unlock Layers:** Unlocks every locked layer at once.
+- **Reset Unused:** Resets every color channel that is not targeting an object to white. (Unused color channels)
+- **Uncheck Portals:** Removes the lines that mark a game mode portal’s border when you enable the "Preview" option in the edit group.
 
 Here is a video showcasing the Helper tab:
 

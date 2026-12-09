@@ -28,21 +28,25 @@ seo:
 
 {{< /callout >}}
 
-** **
+---
 
 ## Why Optimize and Organize?
-**Optimizing** __is the practice of enhancing a system to run faster, be more accurate, or have little to no bugs__. On the other hand, **Organization** __is the practice of reordering the various elements of a system to enhance their readability__. These two practices are crucial to ensure a pleasant experience for both the creators and players.
+
+**Optimizing** **is the practice of enhancing a system to run faster, be more accurate, or have little to no bugs**. On the other hand, **Organization** **is the practice of reordering the various elements of a system to enhance their readability**. These two practices are crucial to ensure a pleasant experience for both the creators and players.
 
 # 1: Optimization
 
 ## Lag
+
 One of the main reasons you’d want to optimize your systems is to minimize lag, which causes frame drops and, in the worst case, can crash the game. The following reasons are the main contributors to lag issues within a trigger system:
+
 - **Overloading:** Too many triggers running at the same time, especially the more complicated or demanding ones, consume a great amount of resources.
 - **Creator bugs:** These bugs are caused by an incorrect use of triggers or a faulty implementation of your system.
 - **Game bugs:** These bugs cannot be fixed, due to them being caused by the game code. If you encounter a bug, make sure to report it to RobTop or an elder mod.
-There are other causes for lag that aren’t related to trigger usage but are worth checking out, for that read the Deco 1 [Optimizing guide]({{< ref "docs/guides/Deco 1/Optimizing.md">}}). Note that, while there are various factors that affect the general performance of your level, it hugely depends on the device you’re playing in; a powerful computer would suffer less lag than an old mobile phone.
+  There are other causes for lag that aren’t related to trigger usage but are worth checking out, for that read the Deco 1 [Optimizing guide]({{< ref "docs/guides/Deco 1/Optimizing.md">}}). Note that, while there are various factors that affect the general performance of your level, it hugely depends on the device you’re playing in; a powerful computer would suffer less lag than an old mobile phone.
 
-## Correct choice of triggers
+## Correct Choice of Triggers
+
 Each trigger performs differently due to the way it’s coded, so it's important to determine a trigger’s strength and when to use it over another. For example, a move trigger is very performant, but its follow feature is very unreliable compared to Advanced follow. The graph below shows how much different triggers affect the game’s performance. The metric used is frames per second (FPS) as it’s the most affected. Since triggers are mostly based on the CPU, objects have been toggled off in order to prevent decreasing the FPS due to the graphical rendering.
 
 **CPU used:** AMD Ryzen 5 7600 X.
@@ -70,6 +74,7 @@ Write down an algorithm for your system before building it, this can help you fi
 
 **Fast, Cheap, Good**<br>
 In multiple cases, you will be met with a choice between 3 features: fast, cheap and good. You can almost always only choose 2 out of the 3:
+
 - Good and cheap, but not fast.
 - Good and fast, but not cheap.
 - Cheap and fast, but not good.
@@ -87,8 +92,8 @@ $$
 1 + \frac{x}{1} + \frac{x^2}{2\cdot 1} + \frac{x^3}{3\cdot 2\cdot 1} + \frac{x^4}{4\cdot 3\cdot 2\cdot 1 } + \cdots
 $$
 
-
 We can build this using the following algorithm:
+
 ```
 Objects:
   X: Real variable // already set
@@ -107,6 +112,7 @@ End
 ```
 
 The algorithm can be translated to GD as such:
+
 - X = Item ID 1.
 - Exp = Item ID 2 set as timer.
 - k = Item ID 3.
@@ -129,7 +135,9 @@ You can notice the difference between both setups in the video below: the first 
 Level ID: `115004354`.
 
 ## ID Simplification and Spawn Remapping
+
 The simpler a trigger setup is, the less prone it is to bugs and lag, and the easier it is to understand. Avoid adding unnecessary complexity to your system like extra triggers or IDs. 2.2 brought new ID types which can reduce the complexity of your setups:
+
 - Group ID parent removes the need for an extra Center ID, and can even fix bugs, like moving objects that rotate around a center.
 - Group parent allows the use of one Advanced Follow trigger for multiple complex shapes, as all linked objects follow the movement of their group parent.
 - Area parent is similar to group parent in that all linked objects follow their parent, removing the need for any extra follow triggers.
@@ -140,6 +148,7 @@ Reuse IDs when possible; objects that have the same movement can use the same gr
 # 2: Organization
 
 This section discusses practices that help in the readability of your trigger setups. To make your systems more comprehensible, make sure to:
+
 - Leave space between trigger setups to improve clarity and reserve some space for extra modifications.
 - Keep your triggers next to the objects or space they act on to improve navigation.
 - Each trigger must be visible. Avoid placing triggers on top of each other.
@@ -147,7 +156,8 @@ This section discusses practices that help in the readability of your trigger se
 How you **sort** and **label** trigger setups is important as well, as doing that helps to convey much easier what the setups actually do. We’ll cover each of these in more detail.
 
 ## Trigger Sorting
-**Trigger sorting** __describes how you can place your triggers in relation to others to improve the readability of your systems__. These sorting methods are not exclusive, and can be modified or mixed together depending on your needs.
+
+**Trigger sorting** **describes how you can place your triggers in relation to others to improve the readability of your systems**. These sorting methods are not exclusive, and can be modified or mixed together depending on your needs.
 
 **Box sorting**<br>
 You can highlight trigger setups by surrounding them in a frame. This method groups triggers that work for a specific task, and help the reader easily identify trigger setups and differentiate between them.
@@ -176,6 +186,7 @@ This method has been improved by @TheMilkCat, below are some of the guidelines t
 {{< img src="https://lh3.googleusercontent.com/d/1oUwMI-IRJ5ntX5ZamlYfxXAQw5-JAzrG" >}}
 
 ## Labeling
+
 Labeling trigger setups helps with their readability and makes it easier for the reader to figure out the function of your systems. There are multiple ways to label setups:
 
 **Naming Functions**<br>
@@ -200,21 +211,25 @@ In large trigger clumps, you can give related triggers the same editor layer to 
 - The comment on top explains what both functions do without describing each one individually, as they can be understood from the triggers used.
 
 ## Balance
+
 While these methods can greatly improve the readability of your trigger setups, remember that overusing them will eventually make your triggers hard to navigate. For instance:
+
 - Box sorting is useful for medium to large sized trigger structures, using it for every small trigger setup defeats its purpose.
 - Comments are to be kept simple and short, they describe the general idea of a system, not the details.
 - Color coding too many triggers can make your setup very distracting.
-Choose the labeling method(s) that make you comfortable, while keeping things understandable for readers.
+  Choose the labeling method(s) that make you comfortable, while keeping things understandable for readers.
 
-## ID management
+## ID Management
+
 It’s good practice to dedicate a range of IDs for a specific system. For example, when making an enemy, I can use group IDs 100-110 for deco objects, item IDs 111-115 for health and/or damage…, block IDs 116-119 for collisions, etc.
 This makes tasks like spawn remapping much easier, as the next enemy will use IDs 120-139 and so on.
 However, managing IDs can be challenging to pull off correctly, as it can raise various issues:
+
 - **Case 1:** a tight range of IDs prevents further additions to a trigger setup. For the previous example, adding a second attack for the enemy would require me to use a couple of IDs above 120, which are already used by the second enemy.
 - **Case 2:** a loose range of IDs creates wasted IDs. In the same enemy example, if I used IDs 100-139 (accounting for the first case), then 20 IDs would go to waste if kept unused.
 
-To mitigate this, you can use multiple types of ID within a single remap. In the example above, IDs 100-110 can host the group IDs for deco, the item IDs for health, *and* the block IDs for collisions, while saving the rest for additional features. Although, if you do this you’d need more comprehensive ID tracking. You can check the [Using IDs guide]({{< ref "docs/guides/The Editor/Using IDs.md" >}}). for more information. In any case, this step should be used close to finalizing the trigger system or in advanced trigger setups where ID management is mandatory.
-
+To mitigate this, you can use multiple types of ID within a single remap. In the example above, IDs 100-110 can host the group IDs for deco, the item IDs for health, _and_ the block IDs for collisions, while saving the rest for additional features. Although, if you do this you’d need more comprehensive ID tracking. You can check the [Using IDs guide]({{< ref "docs/guides/The Editor/Using IDs.md" >}}). for more information. In any case, this step should be used close to finalizing the trigger system or in advanced trigger setups where ID management is mandatory.
 
 # Sources
+
 - <a href="/downloads/pdf/Trigger Building Guidelines.pdf" download>Trigger Building Guidelines</a> by **@TheMilkCat**

@@ -20,13 +20,14 @@ seo:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - Being open-minded and objective will allow you to better accept the shortcomings of your work, which will help you avoid those mistakes in the future and improve
 - Taking negative criticism can be harsh. Rather than rejecting it or letting it discourage you, use it as an opportunity to grow.
 - Don’t beat yourself up when nothing in your level seems to look right. Frustration is normal, but don’t let it overwhelm you. Persisting through difficulties is a hallmark of a mature creator.
 - Developing an entirely new attitude towards your work can be daunting. A change of mind is never easy, so take your time.
-{{< /callout >}}
+  {{< /callout >}}
 
-** **
+---
 
 # 1: Staying Objective
 
@@ -54,11 +55,10 @@ In addition to being too lenient on your work, you can also be too harsh on it. 
 
 Exploring your ideas takes a lot of perseverance and grit. It can be hard to persist through an “ugly phase” in your level when nothing seems to look right. This is why getting started always seems to be the hard part. Once you get the ball rolling, it will only get easier to keep adding to whatever you’re creating.
 
-# 4: Improvement Is A Process
+# 4: Improvement Is a Process
 
 It is hard to change the way you think about criticism. It is important to be patient with yourself; developing an open mind won’t happen overnight. Much like creating itself, improving won’t be a convenient or streamlined process, and it can take a while before any sign of progress appears. What matters most is to frequently practice open-mindedness simply by asking for feedback more often from creators who can give you useful criticism.
 
-
 # Sources
 
-- [What ‘Kill Your Darlings’ Does and Doesn’t Mean](<https://writingcooperative.com/what-kill-your-darlings-does-and-doesn-t-mean-cd8d533dd627>)
+- [What ‘Kill Your Darlings’ Does and Doesn’t Mean](https://writingcooperative.com/what-kill-your-darlings-does-and-doesn-t-mean-cd8d533dd627)

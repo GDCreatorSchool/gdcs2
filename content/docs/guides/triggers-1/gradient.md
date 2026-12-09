@@ -21,6 +21,7 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - The gradient trigger lets you create gradients in a certain range. It also has four different blending modes.
 - The layer which the gradient is rendered on can be changed via the 'disable' option and the gradient color, you have to change the color channels that the gradient is using.
 - Vertex mode enables a mesh to occur between four exact points of the editor, which can generate a variety of effects.
@@ -28,7 +29,8 @@ tags:
 
 {{< /callout >}}
 
-** **
+---
+
 # 1: Basic Mode
 
 The Gradient trigger has two major settings: Edit Object and Special Edit.
@@ -38,6 +40,7 @@ The U (up), D (down), L (left), and R (right) boxes are used to limit where the 
 ID is for the ID of the gradient effect. There cannot be two gradient effects with the same id and you can also modify gradients within the same id.
 
 Blending changes the way the gradient blends. There are 4 blending modes:
+
 - **Normal:** No blending.
 - **Additive:** Acts the same as [blending in a color channel](/docs/guides/deco-1/blending-masks/). Adds its RGB values with objects below.
 - **Multiply:** Multiplies RGB values with the values of objects below.
@@ -54,7 +57,7 @@ To change the gradient color, you have to change the color of the color channels
 
 # 2: Vertex Mode
 
-Vertex mode allows you to draw a mesh between 4 points in the editor. *Enabling it will change the U, D, L and R parameters to BL (bottom left), BR (bottom right), TL (top left) and, and TR (top right).*
+Vertex mode allows you to draw a mesh between 4 points in the editor. _Enabling it will change the U, D, L and R parameters to BL (bottom left), BR (bottom right), TL (top left) and, and TR (top right)._
 
 These parameters use one-object groups, just like the center group on a Rotate trigger. This allows you to make 2D meshes, as moving the points changes the gradient's shape. If you want to make a triangle instead of a square, you can use the same group for two parameters, like TL and TR.
 
@@ -67,7 +70,5 @@ Let's take an effect and see how it uses the gradient trigger:
 This effect is created by using a lot of vertex triggers to make trapezoids. Moving the individual points also moves the mesh. Furthermore, the mesh will stay connected because some of the gradients share the same groups.
 
 The curves here are created by using the Area Move trigger to smoothly move the objects around.
-
-
 
 **Video:** [Geometry Dash 2.2’s OP Gradient Trigger! (Tutorial)](https://youtu.be/jhP4Tt_OpA0)

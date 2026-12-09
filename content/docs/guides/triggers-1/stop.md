@@ -20,12 +20,14 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - The Stop trigger ends the action of an active trigger.
 - The Pause option puts the target trigger “on hold” and allows it to be resumed by the Resume option.
 
 {{< /callout >}}
 
-** **
+---
+
 # 1: Stop Trigger
 
 The Stop trigger is the 4th trigger found in the trigger section in the editor. The Stop trigger halts any active triggers it targets. Any triggers with a finite duration, like Pulse, Color, or Move, can be stopped using it.
@@ -48,4 +50,4 @@ To use these options, place down a Stop trigger, go to {{< img src="images/gd-em
 
 The Resume option does not have to target the same group as the original Pause option. As long as a trigger has been affected by a Pause, a Resume trigger can resume its actions.
 
-These triggers also interact with each other in unique ways. For example, you can’t use a Pause or Stop trigger on another Pause/Resume trigger. If you want to stop/pause a Resume trigger, you have to stop or pause the original group. Similarly, you can’t pause or resume a trigger which has been stopped *until it’s activated again*.
+These triggers also interact with each other in unique ways. For example, you can’t use a Pause or Stop trigger on another Pause/Resume trigger. If you want to stop/pause a Resume trigger, you have to stop or pause the original group. Similarly, you can’t pause or resume a trigger which has been stopped _until it’s activated again_.

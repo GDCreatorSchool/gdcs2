@@ -20,16 +20,17 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - The Pickup trigger lets you modify the value of an Item ID. Its checkboxes give you more control of how you modify it.
 - The Counter object lets you display the value of an Item ID.
 
 {{< /callout >}}
 
-** **
+---
 
 # 1: Item IDs & Pickup Trigger
 
-**Item IDs** __essentially store numbers__. If you want to change the value of an Item ID, set a pickup trigger to target it then change the value in the “Count” box.
+**Item IDs** **essentially store numbers**. If you want to change the value of an Item ID, set a pickup trigger to target it then change the value in the “Count” box.
 
 The blue plus button lets you select the next free Item ID.
 There are three checkboxes within the interface of the pickup trigger that you need to know.
@@ -69,4 +70,3 @@ This will allow you to count your in-game attempts and display them as a number 
 This works by setting the center of the pickup trigger to the digit in that position. For example, if it’s in left align and the number is “123”, the center will be the number 1, which means that digit is stuck to that position and will never move, if “right align” is on and the number is 456, the center is the number 6, and it will be stuck to that position.
 
 {{< youtube cWGsHqN0FiE >}}
-

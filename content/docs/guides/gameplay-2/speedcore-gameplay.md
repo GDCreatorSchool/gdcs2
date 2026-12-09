@@ -20,6 +20,7 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - Speedcore is a genre of gameplay that’s focused on speed, intensity, and ordered chaos (at the sacrifice of readability and simplicity).
 - Wherever you can, you should try to add player movement to your speedcore parts.
 - The click pattern should be consistent yet also have variety, and focus on the strongest notes of the song.
@@ -28,11 +29,11 @@ tags:
 
 {{< /callout >}}
 
-** **
+---
 
 # 1: Fundamentals
 
-When making speedcore gameplay, there are some things that you must know. These things will help you **understand the concept** of speedcore itself as well as how to properly create it. *However, please keep in mind that these fundamentals are not set in stone;* Geometry Dash’s editor is a sandbox game, so you can always **bend the rules if it fits your needs.** Most of the rules of fast-paced gameplay apply here as well, so take note of that too.
+When making speedcore gameplay, there are some things that you must know. These things will help you **understand the concept** of speedcore itself as well as how to properly create it. _However, please keep in mind that these fundamentals are not set in stone;_ Geometry Dash’s editor is a sandbox game, so you can always **bend the rules if it fits your needs.** Most of the rules of fast-paced gameplay apply here as well, so take note of that too.
 
 ## Player Movement
 
@@ -46,15 +47,15 @@ Remember that you do not always have to follow this rule exactly. The gameplay c
 
 In high BPM songs, it can be hard to decide which beats to click to. An obvious answer is to just find a consistent and satisfying click pattern, but you should remember some other stuff as well. One of the other things to remember is to **click on the stronger notes;** There are always some beats that have more power than others. You can determine if a note is strong or not by its sound (e.g., if there's a kick in the background that most of the other notes don’t have).
 
-You can also click on the first note of a measure (a phrase of a song), although this is harder to understand if you don’t have prior knowledge about music. You can split up songs into measures, and measures into beats. Usually the strongest beat of a measure is the 1st beat; followed by the 3rd, after that the 2nd, and then the 4th; however, you can also use the half-beat (aka an 8th note) right before the 1st or the 3rd note to enhance it. *This is important to know when choosing which beats to sync to.* There are some other notable ways you can induce movement, aka holds. In the image below, you can see a measure, the beats (also known as the count), and the notes that accompany it.
+You can also click on the first note of a measure (a phrase of a song), although this is harder to understand if you don’t have prior knowledge about music. You can split up songs into measures, and measures into beats. Usually the strongest beat of a measure is the 1st beat; followed by the 3rd, after that the 2nd, and then the 4th; however, you can also use the half-beat (aka an 8th note) right before the 1st or the 3rd note to enhance it. _This is important to know when choosing which beats to sync to._ There are some other notable ways you can induce movement, aka holds. In the image below, you can see a measure, the beats (also known as the count), and the notes that accompany it.
 
 {{< img src="https://lh3.googleusercontent.com/d/1ZNMZ3er2fQMnNMNKniIDmmP_MhXd3Zym" >}}
 
-There are also notable “techniques” in speedcore that you can use to your advantage, being holds. **Holds** __allow for more variation in click pattern__ and also enable the opportunity to induce vertical motion, as stated before. For example, you can use miniwave holds into an array of portals so that a zigzagging pattern appears, or you can have the player hold and buffer cube clicks or spider clicks.
+There are also notable “techniques” in speedcore that you can use to your advantage, being holds. **Holds** **allow for more variation in click pattern** and also enable the opportunity to induce vertical motion, as stated before. For example, you can use miniwave holds into an array of portals so that a zigzagging pattern appears, or you can have the player hold and buffer cube clicks or spider clicks.
 
 ## Creating Speed
 
-Speed obviously plays a big part in speedcore. Rather than just putting down a speed change, you can use other tactics to increase speed like moving the level towards the player. Speed is the change in distance over time, so therefore if the player moves farther relative to the gameplay in the same amount of time, you would feel faster. Most importantly, however, you can use contrast to enhance the impact of speed. **Contrast** is the __difference between two things__; the greater the difference, the more the impact. For example, to enhance a speedcore part to the max, you can have the gameplay around it be slow. Once you get into a speedcore part, the change in speed is abrupt and noticeable, and you subconsciously feel as if the part is a lot faster. This is why 2x speed can feel fast in a level primarily in 0.5x speed, and why it can feel slow in a level primarily in 4x speed. The best example is with color contrast. In the image below, you can see a yellow square put on top of a variety of different colored backgrounds. The yellow square blends in more on the yellow BG, white BG, and green BG because those colors are very similar, whereas it’s more obvious on the red BG, blue BG, and black BG.
+Speed obviously plays a big part in speedcore. Rather than just putting down a speed change, you can use other tactics to increase speed like moving the level towards the player. Speed is the change in distance over time, so therefore if the player moves farther relative to the gameplay in the same amount of time, you would feel faster. Most importantly, however, you can use contrast to enhance the impact of speed. **Contrast** is the **difference between two things**; the greater the difference, the more the impact. For example, to enhance a speedcore part to the max, you can have the gameplay around it be slow. Once you get into a speedcore part, the change in speed is abrupt and noticeable, and you subconsciously feel as if the part is a lot faster. This is why 2x speed can feel fast in a level primarily in 0.5x speed, and why it can feel slow in a level primarily in 4x speed. The best example is with color contrast. In the image below, you can see a yellow square put on top of a variety of different colored backgrounds. The yellow square blends in more on the yellow BG, white BG, and green BG because those colors are very similar, whereas it’s more obvious on the red BG, blue BG, and black BG.
 
 {{< img src="https://lh3.googleusercontent.com/d/1gti0EjL73rEyuWRpwL0-EY0IPkY3fOUx" >}}
 
@@ -71,11 +72,13 @@ Waves on the other hand are a lot more fun because they are snappy like the spid
 Speedcore is more risk-reward; it’s one of the best in some areas but one of the worst in others.
 
 **Pros**<br>
+
 - Intensity: One of the most intense gameplay genres is speedcore.
 - Satisfaction: Speedcore gameplay is visually daunting, which makes it feel really good once you’ve nailed it down.
 - Ordered Chaos: Speedcore nails the chaotic feel and is perfect for when you want this atmosphere.
 
 **Cons**<br>
+
 - Readability: You have to sacrifice almost all of your readability for speedcore.
 - Simplicity: Sometimes you’d want to aim for a simple drop. However, speedcore is the opposite of simple.
 
@@ -83,7 +86,7 @@ You should keep in mind all of these factors before creating a speedcore section
 
 # 2: Thought Process
 
-In order to help you understand, I’ve compiled an example of me making a speedcore part and I’ll be walking you through my thought process below. This will help you understand what it's like to create speedcore and what creators need to think about on the spot, *but keep in mind that this is completely subjective*. Other people can have completely different ways of creating and you don’t have to create speedcore like I do.
+In order to help you understand, I’ve compiled an example of me making a speedcore part and I’ll be walking you through my thought process below. This will help you understand what it's like to create speedcore and what creators need to think about on the spot, _but keep in mind that this is completely subjective_. Other people can have completely different ways of creating and you don’t have to create speedcore like I do.
 
 The first thing to note when creating speedcore gameplay is to split it up into chunks. This can help simplify your gameplay and help it not feel like a big mess. You can focus on the complexity of a small chunk in order to make each part unique and varied. Not every chunk has to feel entirely distinct, in fact, having chunks that are similar can help your part feel more cohesive.
 
@@ -101,7 +104,7 @@ Here is the final product extended past the 2 images above. As you can see, desp
 
 # 3: Examples
 
-Of course, *you can’t truly understand material without a tangible source to take inspiration from*. Below here is a list of compiled speedcore layouts, as well as an analysis on what makes it good.
+Of course, _you can’t truly understand material without a tangible source to take inspiration from_. Below here is a list of compiled speedcore layouts, as well as an analysis on what makes it good.
 
 INSANE SPEEDCORE LAYOUT by ‘Bloodstorm’
 

@@ -18,6 +18,7 @@ seo:
   canonical: ""
   noindex: false
 ---
+
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
 
 - Make sure to set realistic Goals as doing this and accomplishing these goals will keep you motivated.
@@ -26,11 +27,11 @@ seo:
 
 {{< /callout >}}
 
-- - -
+---
 
 Goals are an aspect a lot of creators overlook. A lot of creators don't set goals and build for the sake of building without any clear direction. Geometry Dash is not only a platformer game, it's an artistic canvas that allows you to transform your imagination into immersive and challenging experiences for players worldwide. However, navigating this creative landscape requires more than just raw talent. It demands a clear vision, motive, and the ability to set goals that guide your progress and keep you wanting to build.
 
-# 1: What are Goals?
+# 1: What Are Goals?
 
 A **goal** is **something you want to achieve or do over a specific period of time**. Goals can be mainly divided into Two Categories: **Long-term Goals** and **Short-term Goals**.
 
@@ -42,10 +43,10 @@ A good example of using long-term and short-term goals in the context of Geometr
 
 Setting goals in Geometry Dash level creation offers numerous benefits that can enhance your creative journey and overall experience as well as increased motivation and direction. Here are some advantages of setting goals:
 
-* With goals, you'll be less likely to get lost in the vastness of possibilities, ensuring that your efforts align with your vision. Goals provide a clear direction and purpose for your level creation.
-* Goals act as powerful motivators, driving you to improve and make efficient progress. As you work towards achieving your goals, you'll experience a sense of accomplishment and satisfaction with each milestone you reach. This positive reinforcement fuels your motivation to continue pushing and become more efficient in your level creating journey.
-* Setting concrete goals allows you to measure your progress effectively. You can track your accomplishments, whether it's in improving decoration skills, refining gameplay mechanics, or completing sections of your level.
-* Time-bound goals encourage you to manage your time efficiently. It prevents procrastination and helps you allocate time wisely with playtesting and designing your levels. This also allows for efficiency when creating so you can meet deadlines you have set for yourself or have been set for you, whether it’s a collab part or your own levels.
+- With goals, you'll be less likely to get lost in the vastness of possibilities, ensuring that your efforts align with your vision. Goals provide a clear direction and purpose for your level creation.
+- Goals act as powerful motivators, driving you to improve and make efficient progress. As you work towards achieving your goals, you'll experience a sense of accomplishment and satisfaction with each milestone you reach. This positive reinforcement fuels your motivation to continue pushing and become more efficient in your level creating journey.
+- Setting concrete goals allows you to measure your progress effectively. You can track your accomplishments, whether it's in improving decoration skills, refining gameplay mechanics, or completing sections of your level.
+- Time-bound goals encourage you to manage your time efficiently. It prevents procrastination and helps you allocate time wisely with playtesting and designing your levels. This also allows for efficiency when creating so you can meet deadlines you have set for yourself or have been set for you, whether it’s a collab part or your own levels.
 
 Overall, setting goals is a transformative practice that not only enhances your level creation abilities but also empowers you to grow as a creator. It provides direction, motivation, and a framework for measuring your success, ultimately making your creative endeavours in Geometry Dash more fulfilling.
 
@@ -53,11 +54,11 @@ Overall, setting goals is a transformative practice that not only enhances your 
 
 In order to set realistic and achievable goals you can follow the **SMART** goal setting method. SMART stands for **Specific, Measurable, Achievable, Relevant, and Time-bound**. This is how you would set SMART goals for making a Geometry Dash level:
 
-* Specific: Clearly define what you want to achieve in your level. Are you aiming to create challenging and unique gameplay, a visually stunning environment, or a combination of both? Be specific about the elements and features you want to include and what your level's theme is.
-* Measurable: Determine how you will measure your progress. For instance, you could set a goal to complete a certain percentage of the level's layout or have a specific number of block designs you want to decorate.
-* Achievable: Ensure your goal is realistic and within your skill level. Setting an achievable goal prevents frustration and burnout.
-* Relevant: Make sure your goal aligns with your overall objectives for the level. Is it contributing to the theme or style you're aiming for? If so it may be best to include this as an objective.
-* Time-bound: Set a clear timeframe for completing your goal. This could be a deadline for finishing the level layout, adding decorations, or testing and refining gameplay mechanics. Having a time limit keeps you focused and accountable.
+- Specific: Clearly define what you want to achieve in your level. Are you aiming to create challenging and unique gameplay, a visually stunning environment, or a combination of both? Be specific about the elements and features you want to include and what your level's theme is.
+- Measurable: Determine how you will measure your progress. For instance, you could set a goal to complete a certain percentage of the level's layout or have a specific number of block designs you want to decorate.
+- Achievable: Ensure your goal is realistic and within your skill level. Setting an achievable goal prevents frustration and burnout.
+- Relevant: Make sure your goal aligns with your overall objectives for the level. Is it contributing to the theme or style you're aiming for? If so it may be best to include this as an objective.
+- Time-bound: Set a clear timeframe for completing your goal. This could be a deadline for finishing the level layout, adding decorations, or testing and refining gameplay mechanics. Having a time limit keeps you focused and accountable.
 
 For example, a SMART goal for making a level could be: "By the end of the next two weeks, I will complete the basic layout for the first 30 seconds of my level, including three unique gameplay mechanics." Doing this when making levels would make the creating process much easier and rewarding.
 
@@ -74,5 +75,5 @@ Doing this can give you significantly more time to work on big goals. Alternativ
 
 # Sources
 
-* [The Importance, Benefits, and Value of Goal Setting](https://positivepsychology.com/benefits-goal-setting/)
-* [The Science of Setting Goals - and How to Achieve Them](https://www.icslearn.co.uk/blog/study-advice/the-science-of-setting-goals-and-how-to-achieve-them/#:~:text=Dopamine%20is%20considered%20a%20%27reward,of%20motivation%2C%20satisfaction%20and%20productivity.)
+- [The Importance, Benefits, and Value of Goal Setting](https://positivepsychology.com/benefits-goal-setting/)
+- [The Science of Setting Goals - and How to Achieve Them](https://www.icslearn.co.uk/blog/study-advice/the-science-of-setting-goals-and-how-to-achieve-them/#:~:text=Dopamine%20is%20considered%20a%20%27reward,of%20motivation%2C%20satisfaction%20and%20productivity.)

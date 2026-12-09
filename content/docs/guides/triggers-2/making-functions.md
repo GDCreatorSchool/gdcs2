@@ -31,10 +31,10 @@ seo:
 
 {{< /callout >}}
 
-
 {{< callout context="caution" title="Important" icon="outline/info-circle" >}}
 
-Before reading this guide, you *must* already have some experience with the remapping system and with using logic in trigger setups. In particular, these guides could come in handy:
+Before reading this guide, you _must_ already have some experience with the remapping system and with using logic in trigger setups. In particular, these guides could come in handy:
+
 - [Making Loops](/docs/guides/triggers-2/making-loops)
 - [Making Logic Gates](/docs/guides/triggers-2/making-logic-gates)
 - [Using Remap Properties](/docs/guides/triggers-2/using-remap-properties)
@@ -43,15 +43,16 @@ Additionally, having a basic understanding in any programming language will be h
 
 {{< /callout >}}
 
-** **
+---
 
-# 1. What are Functions?
+# 1. What Are Functions?
 
-At its core, a function is a mathematical concept that describes a special kind of relationship between inputs and outputs. Imagine a machine: you put something in (*an input*), and it consistently gives you a specific result out (an *output*). In a computational context, a function still adheres to the mathematical principle of mapping inputs to a single, deterministic output. However, *how* this mapping occurs shifts from abstract mathematical notation to a concrete sequence of operations performed by a computing system. **The core idea is that a computational function is a procedure that receives inputs, performs a defined sequence of operations, and may produce outputs or modify the state of a program.** This procedure must be finite and *unambiguous*, much like a mathematical function.
+At its core, a function is a mathematical concept that describes a special kind of relationship between inputs and outputs. Imagine a machine: you put something in (_an input_), and it consistently gives you a specific result out (an _output_). In a computational context, a function still adheres to the mathematical principle of mapping inputs to a single, deterministic output. However, _how_ this mapping occurs shifts from abstract mathematical notation to a concrete sequence of operations performed by a computing system. **The core idea is that a computational function is a procedure that receives inputs, performs a defined sequence of operations, and may produce outputs or modify the state of a program.** This procedure must be finite and _unambiguous_, much like a mathematical function.
 
 {{< img src="https://lh3.googleusercontent.com/d/1nkj42iLTL1HLMoBLDgk-yWixHwmov_rB">}}
 
 A function has three main attributes:
+
 - **Input Data**: These are the parameters you give to the function. Computationally, inputs are concrete pieces of data like numbers, objects, or other functions, among other data types.
 - **Processing Logic**: This is the algorithm or set of instructions that takes the input data and transforms it into the output.
 - **Output Data**: The final result produced by the function. It may produce a new piece of data, change attributes of other data, or do both.
@@ -68,6 +69,7 @@ function function_name(input) {
 We first declare this set of instructions will be a function with the keyword `function`, then provide its name in `function_name`, followed by the input parameters `input` inside parenthesis. Inside the brackets, we declare the steps the function must follow in `instructions`. The keyword `return` declares what the function will output.
 
 For instance, let's say we want to compute the average between two numbers. We can do it by defining a function that takes two numbers $A$ and $B$ as input, and outputs the average. That can be written like this:
+
 ```c
 function average(A, B) {
     sum = A + B         // the function stores A + B in a new variable sum
@@ -75,9 +77,11 @@ function average(A, B) {
     return average      // finally, the function outputs the result
 }
 ```
+
 We can use this function to compute the average between any pair of numbers we input; it should verify that $\rm{average}(2,8) = 5$, $\rm{average}(2,1) = 1.5$, and $\rm{average}(-3,3) = 0$, for example.
 
 The main advantage of using functions is that they let you group a set of instructions and freely reuse them. This makes coding much easier:
+
 - It lets you avoid repetition as you don't have to write the same instructions every time.
 - It simplifies managing your code, because if something breaks you can test the function in isolation.
 - It can improve readability, as you can give functions meaningful names and purposes to make your code more understandable, not just to yourself but to others as well.
@@ -92,7 +96,7 @@ Now that we understand what functions are and their advantages, how can we make 
 
 {{< /callout >}}
 
-The goal is to introduce ***abstraction*, so that we can express the behavior of a function clearly and objectively before translating it into triggers**, allowing us to write down the logic of our functions independently of specific setup implementations. In particular, we can structure functions in this way:
+The goal is to introduce **_abstraction_, so that we can express the behavior of a function clearly and objectively before translating it into triggers**, allowing us to write down the logic of our functions independently of specific setup implementations. In particular, we can structure functions in this way:
 
 ```c
 GID function_name(inputIDs) {
@@ -101,13 +105,13 @@ GID function_name(inputIDs) {
 }
 ```
 
-Instead of identifying functions by their name, *we identify them using the group ID (GID) that the Spawn trigger activates* when it runs the function. Also, using remapping we can tell the Spawn trigger what input IDs *and* output IDs to use, so the instructions make modifications to the output IDs depending on what the input IDs do.
+Instead of identifying functions by their name, _we identify them using the group ID (GID) that the Spawn trigger activates_ when it runs the function. Also, using remapping we can tell the Spawn trigger what input IDs _and_ output IDs to use, so the instructions make modifications to the output IDs depending on what the input IDs do.
 
 Let’s take for example this setup. Here, the Item Edit trigger is taking the original value of Item ID 1 as its input, and performs "$\rm{I1 = I1 \cdot 2}$", outputting the result back in $\rm I1$.
 
 {{< img src="https://lh3.googleusercontent.com/d/1BcepCAH8EI_639fj6Ya6tueB442fB0ZZ">}}
 
-This means that, GID 10 is a function that remaps ID 1 to both the input and output ID declared via remapping. This setup allows us to reuse the same logic to double *any* item ID, without needing to create a separate copy of the trigger setup each time.
+This means that, GID 10 is a function that remaps ID 1 to both the input and output ID declared via remapping. This setup allows us to reuse the same logic to double _any_ item ID, without needing to create a separate copy of the trigger setup each time.
 
 {{< youtube 4YsuOYMV3l8 >}}
 
@@ -146,13 +150,14 @@ ID_A object
 ID_B enemy
 ```
 
-which declares `object` and `enemy` are associated with two different in-game IDs. They might correspond to IDs 1 and 2 in one setup, or 1203 and 7204 in another: *the actual numeric values are assigned when the function is instantiated through remapping*.
+which declares `object` and `enemy` are associated with two different in-game IDs. They might correspond to IDs 1 and 2 in one setup, or 1203 and 7204 in another: _the actual numeric values are assigned when the function is instantiated through remapping_.
 
 # 3. ID Types
 
-Functions don't necessarily have to rely only on item IDs. In fact, when a Spawn trigger remaps an ID, it doesn’t just affect one ID type; <span style="color: red;">**_all_**</span> the ID types will be remapped as well. That is, if you remap ID $A$ into ID $B$, then group ID $A$ remaps to group ID $B$, item ID $A$ remaps to item ID $B$, block ID $A$ remaps to block ID $B$, and so on. For this reason, when designing your functions, **you must be mindful not just of which IDs you are using, but also which ID *types* you are using from each ID remapped.**
+Functions don't necessarily have to rely only on item IDs. In fact, when a Spawn trigger remaps an ID, it doesn’t just affect one ID type; <span style="color: red;">**_all_**</span> the ID types will be remapped as well. That is, if you remap ID $A$ into ID $B$, then group ID $A$ remaps to group ID $B$, item ID $A$ remaps to item ID $B$, block ID $A$ remaps to block ID $B$, and so on. For this reason, when designing your functions, **you must be mindful not just of which IDs you are using, but also which ID _types_ you are using from each ID remapped.**
 
 For instance, let's say we want to make a function that moves an object to the player, only if the object is "active". If $A$ is our object, then we can represent "being active" with an item ID that takes the value of 1 if $A$ is active, or 0 if it's not. We could use two different IDs, one for $A$ and another for the item ID, but we could also use only ID $A$, where we move the object using group ID $A$ and store its active state in item ID $A$. We can write that function like this:
+
 ```c
 // object.item denotes the item ID of object
 // object.group denotes the group ID of object
@@ -164,7 +169,7 @@ GID_B move_if_active(ID_A object) {
 }
 ```
 
-Note that the function above doesn't give precise instructions on how to translate that into Geometry Dash *yet*, but it does specify **the logic behind our idea**, which is representable in any programming language. In-game, we can translate it as follows:
+Note that the function above doesn't give precise instructions on how to translate that into Geometry Dash _yet_, but it does specify **the logic behind our idea**, which is representable in any programming language. In-game, we can translate it as follows:
 
 {{< youtube kKI92c-3gxY >}}
 
@@ -176,15 +181,15 @@ Using IDs in a compact way like this (instead of using a lot of IDs for differen
 
 From now on, function setups in this guide (and upcoming ones) will stick to this approach of ID usage, in order to make them as efficient as possible. Also, our code will adopt the following notation, which will help us clearly indicate what kind of ID is being used, while keeping the code easy to read. For any other ID type, the notation will be specified later if needed, but you can probably guess how it would be denoted.
 
-| ID Type | Notation | Meaning |
-| :--- | :--- | :--- |
-| Group | variable.group | Group ID of the variable |
-| Item | variable.item | Item ID of the variable |
-| Time | variable.time | Time ID of the variable |
-| Block | variable.block | Block ID of the variable |
+| ID Type | Notation         | Meaning                    |
+| :------ | :--------------- | :------------------------- |
+| Group   | variable.group   | Group ID of the variable   |
+| Item    | variable.item    | Item ID of the variable    |
+| Time    | variable.time    | Time ID of the variable    |
+| Block   | variable.block   | Block ID of the variable   |
 | Control | variable.control | Control ID of the variable |
 
-Since repeatedly writing expressions such as `object.item` or `enemy.time` can become cumbersome, throughout this guide we'll use the operator `:=` to create *aliases*. An alias simply gives a more descriptive name to an existing ID and each one of its types; **it does not create a new variable or copy its value**. Furthermore, each type of the ID can have different aliases to represent different ideas. For instance, we can write the previous function equivalently as
+Since repeatedly writing expressions such as `object.item` or `enemy.time` can become cumbersome, throughout this guide we'll use the operator `:=` to create _aliases_. An alias simply gives a more descriptive name to an existing ID and each one of its types; **it does not create a new variable or copy its value**. Furthermore, each type of the ID can have different aliases to represent different ideas. For instance, we can write the previous function equivalently as
 
 ```c
 GID_B move_if_active(ID_A object) {
@@ -222,14 +227,14 @@ For example, consider the $\verb|average|$ function we defined before:
 
 ```js
 function average(A, B) {
-    sum = A + B
-    return sum / 2
+  sum = A + B;
+  return sum / 2;
 }
 ```
 
 Here, sum is a local variable. It is created when the function begins executing, used to perform the calculation, and destroyed once the function returns. If another part of the program also creates a variable called sum, the two variables are completely unrelated. This makes functions easier to reuse as each call to $\verb|average|$ gets its own independent copy of sum, so multiple calls can run without interfering with each other.
 
-Geometry Dash however, works **very** differently. In GD, every single ID and their respective types already exists globally throughout the level, and will always be the same. A Spawn trigger doesn't create a new set of IDs for its exclusive use when it spawns, it simply remaps existing IDs to different ones. As a result, **functions in GD don't have local variables**: every ID a function uses refers to an ID that also exists outside that function's scope. Therefore, two functions that use a shared pool of IDs may produce unexpected results if used in conjunction, and *will* do so if you're not careful.
+Geometry Dash however, works **very** differently. In GD, every single ID and their respective types already exists globally throughout the level, and will always be the same. A Spawn trigger doesn't create a new set of IDs for its exclusive use when it spawns, it simply remaps existing IDs to different ones. As a result, **functions in GD don't have local variables**: every ID a function uses refers to an ID that also exists outside that function's scope. Therefore, two functions that use a shared pool of IDs may produce unexpected results if used in conjunction, and _will_ do so if you're not careful.
 
 {{< callout context="note" title="Because of this, writing functions in GD requires deciding which IDs should be shared between every function call and which ones should be remapped independently." icon="outline/info-circle" >}}
 {{< /callout >}}
@@ -257,11 +262,11 @@ GID_D horizontal_move(ID_A object, ID_B steps) {
 }
 ```
 
-This will work the first time the function is called, as `counter` will be exactly equal to $n$ once the loop finishes. However, *it won't necessarily work the next time*, due to `temp` being different than 0 now, and therefore the next call of this function will produce a different amount of steps as intended.
+This will work the first time the function is called, as `counter` will be exactly equal to $n$ once the loop finishes. However, _it won't necessarily work the next time_, due to `temp` being different than 0 now, and therefore the next call of this function will produce a different amount of steps as intended.
 
 {{< youtube WiTTO6eeYXk >}}
 
-We can fix this by resetting the value of `temp` *inside* the function, which we can interpret as "creating" the `temp` variable when activating $\verb|horizontal_move|$, even though ID $C$ is still a global ID that every trigger can access.
+We can fix this by resetting the value of `temp` _inside_ the function, which we can interpret as "creating" the `temp` variable when activating $\verb|horizontal_move|$, even though ID $C$ is still a global ID that every trigger can access.
 
 ```c
 GID_D horizontal_move(ID_A object, ID_B steps) {
@@ -283,7 +288,7 @@ Now, every time we run this function, ID $C$ will start counting from scratch, w
 
 {{< youtube sj-RtOAnn78 >}}
 
-However, **this function *still* has a problem**. What would happen if we activate multiple instances of the function while other ones are still running? As each instance of $\verb|horizontal_move|$ is using the same `ID_C` as its `temp` variable, which is *not* local, then if we activate an instance while another one is running, it will reset `temp` to 0 while another one is still moving an object, completely changing the final result like we saw in the example above.
+However, **this function _still_ has a problem**. What would happen if we activate multiple instances of the function while other ones are still running? As each instance of $\verb|horizontal_move|$ is using the same `ID_C` as its `temp` variable, which is _not_ local, then if we activate an instance while another one is running, it will reset `temp` to 0 while another one is still moving an object, completely changing the final result like we saw in the example above.
 
 ## How to Handle Local Variables
 
@@ -292,7 +297,7 @@ Given this, whenever you create a function, it is good practice to classify ever
 - **Function arguments** (IDs that should be remapped independently for each instance).
 - **Shared state** (IDs that are intentionally global across every instance).
 
-Thinking about this distinction *before* building the setup greatly reduces accidental conflicts. Once you do that, think about how your shared state variables and their associated functions will be used.
+Thinking about this distinction _before_ building the setup greatly reduces accidental conflicts. Once you do that, think about how your shared state variables and their associated functions will be used.
 
 Here's a few tips on how to handle them. In practice, it's better to use a combination of all these tips, preferring the less cumbersome option if available.
 
@@ -306,7 +311,7 @@ In these situations, **using a fixed Item ID is the simplest solution**, and add
 
 ### 2. Reusing Existing Arguments
 
-If the above option is not feasible, *you can reuse existing input IDs in order to temporarily store information*. This gives you less freedom of ID choice as you depend on the number of arguments the function has, and also restricts the uses of the ID as some ID types are needed merely for the function to work. Although, this can become less of an issue if your function has a lot of ID arguments where to hold local information.
+If the above option is not feasible, _you can reuse existing input IDs in order to temporarily store information_. This gives you less freedom of ID choice as you depend on the number of arguments the function has, and also restricts the uses of the ID as some ID types are needed merely for the function to work. Although, this can become less of an issue if your function has a lot of ID arguments where to hold local information.
 
 Looking at our previous example, if we aren't using the item ID of $O$, we can give it a temporary use to store the `temp` counter as follows:
 
@@ -361,36 +366,36 @@ On the example above we were stumbling into problems when multiple instances act
 
 ## Synchronous & Asynchronous Functions
 
-In most programming languages, **the instructions you give to functions are run in a specific order, one step at a time**. Take a look at the following piece of code for example. It takes a number $a$, an integer $n$, and outputs $a^n$. Notice that to do that, it follows the instructions from top to bottom, where it first defines the output, then it enters a for loop where it multiplies the output by $a$ as many times as $n$ dictates. After doing *all* the multiplications step by step, it finally outputs the result.
+In most programming languages, **the instructions you give to functions are run in a specific order, one step at a time**. Take a look at the following piece of code for example. It takes a number $a$, an integer $n$, and outputs $a^n$. Notice that to do that, it follows the instructions from top to bottom, where it first defines the output, then it enters a for loop where it multiplies the output by $a$ as many times as $n$ dictates. After doing _all_ the multiplications step by step, it finally outputs the result.
 
 ```js
 // Javascript code example
 
 function power(a, n) {
-    output = 1;
-    counter = n;
-    while (counter > 0) {
-	    output = output * a;
-	    counter = counter - 1;
-    }
-    return output;
+  output = 1;
+  counter = n;
+  while (counter > 0) {
+    output = output * a;
+    counter = counter - 1;
+  }
+  return output;
 }
 ```
 
-These are called **synchronous functions**. When a synchronous function is called, *the program pauses and waits for it to finish before continuing to the next instruction*. This means that these functions follow a strict set of sequences, one at a time. While one operation is being performed, other task instructions are halted until the operation is finished.
+These are called **synchronous functions**. When a synchronous function is called, _the program pauses and waits for it to finish before continuing to the next instruction_. This means that these functions follow a strict set of sequences, one at a time. While one operation is being performed, other task instructions are halted until the operation is finished.
 
-In GD, triggers don't *exactly* work this way. If a trigger spawns, **it will *not* halt the execution of other triggers**. If two Spawn triggers spawn on the same frame, such that the first one activates a loop, and the other one does an instantaneous action, the second Spawn trigger won't wait until the loop finishes, and it will execute its action no matter if the loop stops or not.
+In GD, triggers don't _exactly_ work this way. If a trigger spawns, **it will _not_ halt the execution of other triggers**. If two Spawn triggers spawn on the same frame, such that the first one activates a loop, and the other one does an instantaneous action, the second Spawn trigger won't wait until the loop finishes, and it will execute its action no matter if the loop stops or not.
 
 This means that functions in GD are **asynchronous**, as multiple operations can run concurrently without waiting for other tasks to complete. This function behaviour is beneficial in most cases, as:
 
 - Different setups can function independently from each other, allowing for a lot of processes being run at the same time.
 - Multiple instances of a single setup can run in parallel via remapping, making repetitive tasks more manageable.
 
-This is great for GD, as levels can have lots of movements, color changes and other processes handled every frame without much issues. However, if we need operations that must execute in a strict sequence, or perform tasks that are dependent on other ones, we have to be *extra* careful of processes being handled in the correct order, especially for the ones that require more than a single frame to be completed.
+This is great for GD, as levels can have lots of movements, color changes and other processes handled every frame without much issues. However, if we need operations that must execute in a strict sequence, or perform tasks that are dependent on other ones, we have to be _extra_ careful of processes being handled in the correct order, especially for the ones that require more than a single frame to be completed.
 
 ## Sequential Execution
 
-Recall from the [Spawn Order guide](/docs/guides/triggers-2/spawn-order/) that Spawn triggers will activate triggers from left to right on the X-axis, where every trigger that shares the same X-position will be triggered according to priority order. Because of this, **trigger setups are better read from left to right instead of top to bottom**, thus if we have to make setups that follow instructions sequentially, we *must* order triggers this way in order to avoid problems. Also, because of order inheritance, if a Spawn trigger activates multiple Spawn triggers, then whatever these triggers spawn will do so in the order in which the parent Spawn triggers activate.
+Recall from the [Spawn Order guide](/docs/guides/triggers-2/spawn-order/) that Spawn triggers will activate triggers from left to right on the X-axis, where every trigger that shares the same X-position will be triggered according to priority order. Because of this, **trigger setups are better read from left to right instead of top to bottom**, thus if we have to make setups that follow instructions sequentially, we _must_ order triggers this way in order to avoid problems. Also, because of order inheritance, if a Spawn trigger activates multiple Spawn triggers, then whatever these triggers spawn will do so in the order in which the parent Spawn triggers activate.
 
 Below is an example showcasing how order works, notice that it isn't purely from left to right but it obeys the order of the Spawn triggers; once a Spawn trigger finishes, it jumps back to the parent to keep executing new triggers.
 
@@ -400,7 +405,7 @@ In order for functions to execute sequentially, **make every task work in a sing
 
 ### Example: Modulo Function
 
-The *modulo* is a function that returns the remainder of the division of two numbers $A$ and $B$. It's notated as $A$ % $B$ and it's a very useful function for modular arithmetic. Although it isn't an option in the Edit Item trigger, we can make a setup for it, following these instructions:
+The _modulo_ is a function that returns the remainder of the division of two numbers $A$ and $B$. It's notated as $A$ % $B$ and it's a very useful function for modular arithmetic. Although it isn't an option in the Edit Item trigger, we can make a setup for it, following these instructions:
 
 ```c
 GID_D modulo(ID_A, ID_B, ID_C) {
@@ -418,13 +423,14 @@ The function has three instructions that must be performed from top to bottom, o
 
 {{< youtube Gi9b6doyCv0 >}}
 
-In general, functions that involve computing numbers will follow the same logic. Place the triggers in order from left to right to make sure the calculations are done correctly. As long as you don't use loops, this type of functions in most cases can compute an output within a single tick, so you can reuse them immediately *(more on this later)*.
+In general, functions that involve computing numbers will follow the same logic. Place the triggers in order from left to right to make sure the calculations are done correctly. As long as you don't use loops, this type of functions in most cases can compute an output within a single tick, so you can reuse them immediately _(more on this later)_.
 
 ## Concurrent Execution
 
-Notice that so far most of our examples have been sequential, but most triggers or setups don't behave that way. Particularly, triggers that have a *duration* like transformative triggers and triggers that *wait an event to happen* like Collision & Count triggers won't stop executing if other triggers on your function are activated. If we spawn other triggers after the said triggers have already been activated, then **all of those triggers become active concurrently**, meaning their actions will be active at the same time.
+Notice that so far most of our examples have been sequential, but most triggers or setups don't behave that way. Particularly, triggers that have a _duration_ like transformative triggers and triggers that _wait an event to happen_ like Collision & Count triggers won't stop executing if other triggers on your function are activated. If we spawn other triggers after the said triggers have already been activated, then **all of those triggers become active concurrently**, meaning their actions will be active at the same time.
 
 From now on we will need a way to denote specific triggers. We will do it as follows:
+
 ```c
 move(GID target, float move_time, int move_x, int move_y, ...)
 
@@ -435,7 +441,8 @@ advanced_follow(GID target, GID follow, float easing, ...)
 // every other trigger follows an analogous structure...
 
 ```
-These are ***built-in*** functions (provided by the game, not made by us) that take as arguments specific IDs, like `target`, `center` or `follow` IDs, which correspond to those specific IDs in their associated triggers. Additionally, they take up other arguments **that are not remappable**, and are instead fixed values that once placed *cannot* be changed, like `move_time`, `easing`, `move_x`, etc. These functions will model directly a trigger *placement*. However, when and for how long these are active will depend on the functions that spawn the triggers.
+
+These are _**built-in**_ functions (provided by the game, not made by us) that take as arguments specific IDs, like `target`, `center` or `follow` IDs, which correspond to those specific IDs in their associated triggers. Additionally, they take up other arguments **that are not remappable**, and are instead fixed values that once placed _cannot_ be changed, like `move_time`, `easing`, `move_x`, etc. These functions will model directly a trigger _placement_. However, when and for how long these are active will depend on the functions that spawn the triggers.
 
 Now that we defined that, let's look at the following code:
 
@@ -449,9 +456,9 @@ move(target=variable2.group, move_time=1.5, move_x=-10, move_y=-10)
 
 {{< gif src="https://lh3.googleusercontent.com/d/1LrPuqnYEFNTz8SIezkxN-Un-vrB8dv9W">}}
 
-Here, the Move trigger that targets $\verb|variable1|$ will *activate first*, given our previous top-to-bottom order of execution. However, the Move trigger that targets $\verb|variable2|$ will *immediately* follow, giving the final result that the two move triggers will be active at the same time during the first 0.5 second window of activation. After that, the first move trigger will have finished its execution, but the other one will be active for another full second. In that process, IDs $A$ and $B$ could be doing other stuff, like using block IDs to detect collisions, which requires other collision triggers to work concurrently with the move triggers to actually register the collision.
+Here, the Move trigger that targets $\verb|variable1|$ will _activate first_, given our previous top-to-bottom order of execution. However, the Move trigger that targets $\verb|variable2|$ will _immediately_ follow, giving the final result that the two move triggers will be active at the same time during the first 0.5 second window of activation. After that, the first move trigger will have finished its execution, but the other one will be active for another full second. In that process, IDs $A$ and $B$ could be doing other stuff, like using block IDs to detect collisions, which requires other collision triggers to work concurrently with the move triggers to actually register the collision.
 
-Speaking of that, we will represent triggers that *wait for an event to happen* with the `on` keyword. This is an **event handler**, meaning that the code inside an `on` block is not executed when the function is spawned. Instead, it is registered as a call that will execute **every time the specified condition is met**. For instance, look at this code:
+Speaking of that, we will represent triggers that _wait for an event to happen_ with the `on` keyword. This is an **event handler**, meaning that the code inside an `on` block is not executed when the function is spawned. Instead, it is registered as a call that will execute **every time the specified condition is met**. For instance, look at this code:
 
 ```c
 on collision(ID_A.block, ID_B.block) {
@@ -467,9 +474,9 @@ on event(player_jump) {
 }
 ```
 
-Here, block 1 executes when a collision between block IDs $A$ and $B$ happens, block 2 executes the instant item ID $A$ is greater than or equal to 100, and block 3 executes when the player jumps. Under the hood there's a Collision, Count and Event trigger associated with each call. Event handlers are *persistent*: **once registered, they continue existing after the function finishes executing all its instructions**, and remain active until they are explicitly stopped. Note that this also applies for the Advanced Follow trigger, and triggers that support infinite duration like dynamic rotate triggers.
+Here, block 1 executes when a collision between block IDs $A$ and $B$ happens, block 2 executes the instant item ID $A$ is greater than or equal to 100, and block 3 executes when the player jumps. Under the hood there's a Collision, Count and Event trigger associated with each call. Event handlers are _persistent_: **once registered, they continue existing after the function finishes executing all its instructions**, and remain active until they are explicitly stopped. Note that this also applies for the Advanced Follow trigger, and triggers that support infinite duration like dynamic rotate triggers.
 
-Time for an example. Let's say we want to code the interaction between the player and some enemies. *Both the player and the enemies are entities that can exist concurrently*, so to register interactions between them we will need Collision triggers to check for collisions. The enemy will chase the player, and we will give the player a sword that can damage the enemy. If the enemy's health reaches zero, we will make it disappear. Those ideas are shown in the code below:
+Time for an example. Let's say we want to code the interaction between the player and some enemies. _Both the player and the enemies are entities that can exist concurrently_, so to register interactions between them we will need Collision triggers to check for collisions. The enemy will chase the player, and we will give the player a sword that can damage the enemy. If the enemy's health reaches zero, we will make it disappear. Those ideas are shown in the code below:
 
 ```c
 ID_A sword  // ID for the player's sword. We will treat this as a global variable
@@ -504,15 +511,15 @@ Here's the implementation in GD:
 
 {{< youtube 29rrm9je54I >}}
 
-The current implementation may look good at first, but it has a huge problem. Once the enemy despawns, **if we don't stop the Advanced Follow & Collision triggers, they will keep running *forever* even though the enemy no longer exists**, as seen from the video where the enemies keep chasing the player after their health is 0. A first attempt might be to simply add a Stop trigger when the enemy dies. But if we do that, the Stop trigger would stop **every** Advanced Follow and Collision trigger that belongs to the setup, including those used by every other enemy currently alive, which isn't probably what we want.
+The current implementation may look good at first, but it has a huge problem. Once the enemy despawns, **if we don't stop the Advanced Follow & Collision triggers, they will keep running _forever_ even though the enemy no longer exists**, as seen from the video where the enemies keep chasing the player after their health is 0. A first attempt might be to simply add a Stop trigger when the enemy dies. But if we do that, the Stop trigger would stop **every** Advanced Follow and Collision trigger that belongs to the setup, including those used by every other enemy currently alive, which isn't probably what we want.
 
 {{< youtube noiC8R5QeTI >}}
 
-The issue comes from the fact that these triggers are persistent. Unlike instantaneous or triggers that hold for a set duration, they continue existing after the function finishes executing, so *they need a way to distinguish which function instance they belong to*. This is the issue Control IDs are meant to fix.
+The issue comes from the fact that these triggers are persistent. Unlike instantaneous or triggers that hold for a set duration, they continue existing after the function finishes executing, so _they need a way to distinguish which function instance they belong to_. This is the issue Control IDs are meant to fix.
 
 ## Control IDs
 
-A Control ID **acts as an *instance-specific controller* for persistent triggers**. Assigning a Control ID to the triggers of a function lets each function instance control its own triggers independently. That way, Pause, Resume and Stop triggers can target that Control ID, affecting **only the triggers that belong to that particular instance**.
+A Control ID **acts as an _instance-specific controller_ for persistent triggers**. Assigning a Control ID to the triggers of a function lets each function instance control its own triggers independently. That way, Pause, Resume and Stop triggers can target that Control ID, affecting **only the triggers that belong to that particular instance**.
 
 This is what allows asynchronous functions to clean up after themselves without interfering with other copies of the same function. Using Control IDs, our enemy function can therefore be rewritten as follows:
 
@@ -546,7 +553,7 @@ GID_C spawn_enemy(ID_B enemy) {
 }
 ```
 
-Notice that both the Advanced Follow trigger and the Collision trigger use the same Control ID, stored in `enemy.control`. When the enemy dies, the Stop trigger that handles the `stop(target=behaviour, use_control=true)` operation only stops the triggers associated with *that particular enemy*. Every other enemy has its own Control ID, so its behaviour continues unaffected.
+Notice that both the Advanced Follow trigger and the Collision trigger use the same Control ID, stored in `enemy.control`. When the enemy dies, the Stop trigger that handles the `stop(target=behaviour, use_control=true)` operation only stops the triggers associated with _that particular enemy_. Every other enemy has its own Control ID, so its behaviour continues unaffected.
 
 {{< youtube uuUGW55ubQo >}}
 
@@ -562,26 +569,29 @@ Although multi-tick functions are sometimes unavoidable, many trigger setups can
 
 ## 0-Tick Supporting Triggers
 
-To make 0-tick functions you need to know **which triggers support 0-tick behaviour in the first place**. In case you didn't know, not every trigger activates instantly upon being called: *some have a 1-tick delay before activating.* Given that, we can classify triggers depending if they are 0-tick or not:
+To make 0-tick functions you need to know **which triggers support 0-tick behaviour in the first place**. In case you didn't know, not every trigger activates instantly upon being called: _some have a 1-tick delay before activating._ Given that, we can classify triggers depending if they are 0-tick or not:
 
 **0-tick triggers**<br>
 These are the triggers that activate immediately after being spawned. They are usually triggers that are under these categories:
+
 - {{< img src="images/gd-emotes/triggers/spawn.png" class="emote">}} Condition triggers (Spawn, Stop, Advanced Random, Instant Collision, etc...).
 - {{< img src="images/gd-emotes/triggers/item-edit.png" class="emote">}} Item triggers (Pickup, Item Edit, Item Comp).
 - {{< img src="images/gd-emotes/triggers/toggle.png" class="emote">}} Toggle trigger.
 
 **1-tick triggers**<br>
 These triggers will wait for a tick before activating. They are mostly triggers that perform a transformation or that wait for an event to happen in order to trigger:
+
 - {{< img src="images/gd-emotes/triggers/move.png" class="emote">}} Transformative triggers (Move, Rotate, Scale, Pulse).
 - {{< img src="images/gd-emotes/triggers/area-move.png" class="emote">}} All Area triggers.
 - {{< img src="images/gd-emotes/triggers/collision.png" class="emote">}} Event triggers (Collision, Event, Time Event).
 
 There are a few interesting exceptions to the categories above.
-- **Move trigger**: Normally, it behaves like a 1-tick function, but if you enable silent mode *it behaves like a 0-tick function*. That can be very useful, as it's the only transformative trigger with this behaviour. For example, it can be used to move an object to a position instantly and then transforming it as you wish on the next frame, without needing to use special delay setups.
-- **Count trigger**: Unlike other event triggers, the Count trigger *is* a 0-tick trigger.
+
+- **Move trigger**: Normally, it behaves like a 1-tick function, but if you enable silent mode _it behaves like a 0-tick function_. That can be very useful, as it's the only transformative trigger with this behaviour. For example, it can be used to move an object to a position instantly and then transforming it as you wish on the next frame, without needing to use special delay setups.
+- **Count trigger**: Unlike other event triggers, the Count trigger _is_ a 0-tick trigger.
 - **Alpha trigger**: The alpha trigger is a 0-tick trigger, unlike Area Fade.
-- **Time trigger**: Unlike other item triggers, the Time trigger *is not* a 0-tick trigger.
-- **Keyframe trigger**: The *keyframe* trigger is a 0-tick trigger, as it will call instantly the keyframe animation upon activation. However, the *keyframe animation* itself waits a tick in order to be activated, like Move, Rotate & Scale triggers.
+- **Time trigger**: Unlike other item triggers, the Time trigger _is not_ a 0-tick trigger.
+- **Keyframe trigger**: The _keyframe_ trigger is a 0-tick trigger, as it will call instantly the keyframe animation upon activation. However, the _keyframe animation_ itself waits a tick in order to be activated, like Move, Rotate & Scale triggers.
 
 The claims above were tested in the following setup. Here, all triggers are activated without being stopped in order to see their full, seemingly instant effect, and then they are activated again but a Stop trigger is placed at the end so all the activated triggers immediately stop after being called. This will filter out triggers that wait for a tick to take effect, as 0-tick functions will activate before the Stop trigger activates.
 
@@ -601,7 +611,7 @@ The modulo function from the previous sections is already an example of a 0-tick
 
 ### ID Conversion Setups
 
-Another example is the *ID to trigger values conversion setup* found in the [Stacking Properties guide](/docs/guides/triggers-2/stacking-properties.md). There we took advantage of spawn order and that Item Edit & Item Comp are 0-tick functions, so that the binary conversion takes place in a single tick and thus that single setup can be reused multiple times by a lot of different IDs simultaneously via remapping, without altering the behaviour of each other. Do note that the transformation you choose for the conversion (Move, Rotate, Pulse, etc) will most likely still be triggered one frame after spawning the setup, **so although the logic is 0-tick, the final effect *is not***.
+Another example is the _ID to trigger values conversion setup_ found in the [Stacking Properties guide](/docs/guides/triggers-2/stacking-properties.md). There we took advantage of spawn order and that Item Edit & Item Comp are 0-tick functions, so that the binary conversion takes place in a single tick and thus that single setup can be reused multiple times by a lot of different IDs simultaneously via remapping, without altering the behaviour of each other. Do note that the transformation you choose for the conversion (Move, Rotate, Pulse, etc) will most likely still be triggered one frame after spawning the setup, **so although the logic is 0-tick, the final effect _is not_**.
 
 {{< youtube 3M5twZpBMFU >}}
 
@@ -609,13 +619,13 @@ Since this function completes within the same tick, the temporary ID $A$ used ca
 
 ## Loop Unrolling
 
-There is an important limitation when trying to create 0-tick loops: <span style="color: red;">***A single trigger can't activate itself more than once during the same tick***</span>. Therefore, simply making every trigger or function involved in a loop 0-tick does *not* allow the loop to perform an arbitrary number of iterations in one tick. **Each time the same trigger needs to execute again, another tick must pass before it can activate again**, which is why ordinary loops usually need some kind of delay between iterations.
+There is an important limitation when trying to create 0-tick loops: <span style="color: red;">_**A single trigger can't activate itself more than once during the same tick**_</span>. Therefore, simply making every trigger or function involved in a loop 0-tick does _not_ allow the loop to perform an arbitrary number of iterations in one tick. **Each time the same trigger needs to execute again, another tick must pass before it can activate again**, which is why ordinary loops usually need some kind of delay between iterations.
 
-However, a function can perform several iterations within the same tick if *different trigger instances* are responsible for those iterations. The idea is that, instead of having one trigger activate itself repeatedly, **we place several copies of the same operation in succession**. In a way, we are expanding or *unrolling* the contents of the loop explicitly, instead of letting the game handle the loop logic itself.
+However, a function can perform several iterations within the same tick if _different trigger instances_ are responsible for those iterations. The idea is that, instead of having one trigger activate itself repeatedly, **we place several copies of the same operation in succession**. In a way, we are expanding or _unrolling_ the contents of the loop explicitly, instead of letting the game handle the loop logic itself.
 
 {{< img src="https://lh3.googleusercontent.com/d/1RcpfACdW0ASj-wlBVyd9f5aFKwF4tLz5" >}}
 
-In this case, since each copy is a different trigger instance, *they can all activate during the same tick*, as long as the operations themselves support 0-tick execution. This technique is known as **loop unrolling**, akin to how programming languages like C expand the body of loops, although you may often see this technique referred to as **Zero Tick Loops (ZTL)** as well.
+In this case, since each copy is a different trigger instance, _they can all activate during the same tick_, as long as the operations themselves support 0-tick execution. This technique is known as **loop unrolling**, akin to how programming languages like C expand the body of loops, although you may often see this technique referred to as **Zero Tick Loops (ZTL)** as well.
 
 For our pseudocode, to avoid writing repeated pieces of code, we will introduce the `repeat` keyword. It'll be structured as follows:
 
@@ -625,7 +635,7 @@ repeat (index; range) {
 }
 ```
 
-Here, `range` is a finite list of values, and `index` takes each value in that list. The important part is that `repeat` does *not* represent a `for` or `while` loop that executes repeatedly in-game. Instead, it's a shortcut for writing several copies of the same block explicitly.
+Here, `range` is a finite list of values, and `index` takes each value in that list. The important part is that `repeat` does _not_ represent a `for` or `while` loop that executes repeatedly in-game. Instead, it's a shortcut for writing several copies of the same block explicitly.
 
 For example, writing
 
@@ -670,7 +680,7 @@ GID_E power(ID_A base, ID_B exponent, ID_C output) {
 }
 ```
 
-The problem is that this loop is inherently multi-tick if the same triggers are responsible for repeatedly executing the loop's body. Because of that, we will introduce a restriction: *we will assume that the exponent will never exceed 5*. With that in mind, we can unroll the `while` loop like this:
+The problem is that this loop is inherently multi-tick if the same triggers are responsible for repeatedly executing the loop's body. Because of that, we will introduce a restriction: _we will assume that the exponent will never exceed 5_. With that in mind, we can unroll the `while` loop like this:
 
 ```c
 ID_D temp
@@ -694,7 +704,7 @@ GID_E power_5(ID_A base, ID_B exponent, ID_C output) {
 }
 ```
 
-Now, the function $\verb|power_5|$ works for any exponent from 0 through 5, where all iterations can occur within the same tick. This will work because we *know* that the loop can execute at most five iterations. The `counter > 0` condition is necessary in each iteration because the function doesn't know how many of the five iterations are actually required. Each copy represents one potential iteration, so once counter reaches zero, the remaining copies must do nothing.
+Now, the function $\verb|power_5|$ works for any exponent from 0 through 5, where all iterations can occur within the same tick. This will work because we _know_ that the loop can execute at most five iterations. The `counter > 0` condition is necessary in each iteration because the function doesn't know how many of the five iterations are actually required. Each copy represents one potential iteration, so once counter reaches zero, the remaining copies must do nothing.
 
 {{< youtube jpOoYlADYvc >}}
 
@@ -728,7 +738,7 @@ GID_D ID_to_move_conversion(ID_A X, ID_B object) {
 }
 ```
 
-This technique works well when the maximum number of iterations is known and reasonably small. The tradeoff is that the setup becomes larger as the number of iterations increases, and thus it becomes harder to maintain. For instance, if you make a change to the iteration, you'd have to change all copies of the iterations as well. For this reason, it's recommended to use loop unrolling *only when you really need to*.
+This technique works well when the maximum number of iterations is known and reasonably small. The tradeoff is that the setup becomes larger as the number of iterations increases, and thus it becomes harder to maintain. For instance, if you make a change to the iteration, you'd have to change all copies of the iterations as well. For this reason, it's recommended to use loop unrolling _only when you really need to_.
 
 ### Arbitrary Loops
 
@@ -751,7 +761,7 @@ GID_C horizontal_move(ID_A object, ID_B steps) {
 }
 ```
 
-Its loop can perform an arbitrary number of iterations depending on the value of steps, so we can't simply use loop unrolling as before and expect the same results. However, we can take advantage of loop unrolling even within the context of arbitrary loops. **It's possible to rearrange a loop into an outer and inner loop, where the inner loop *iterates $m$ iterations within a single tick*, and then outer loop iterates those inner loops**. In this sense, we convert a loop into a nested loop, where the loop inside is 0-tick while the outside loop is not. The resulting loop is therefore not itself a 0-tick loop when $n>m$, as it still requires multiple ticks to complete. **What we have changed is the number of loop iterations performed per tick**.
+Its loop can perform an arbitrary number of iterations depending on the value of steps, so we can't simply use loop unrolling as before and expect the same results. However, we can take advantage of loop unrolling even within the context of arbitrary loops. **It's possible to rearrange a loop into an outer and inner loop, where the inner loop _iterates $m$ iterations within a single tick_, and then outer loop iterates those inner loops**. In this sense, we convert a loop into a nested loop, where the loop inside is 0-tick while the outside loop is not. The resulting loop is therefore not itself a 0-tick loop when $n>m$, as it still requires multiple ticks to complete. **What we have changed is the number of loop iterations performed per tick**.
 
 On our $\verb|horizontal_move|$ example, we can repeat the move & counter instructions $m$ times using loop unrolling, and for the outer loop we can keep the same condition we had.
 
@@ -774,7 +784,7 @@ GID_C horizontal_move(ID_A object, ID_B steps) {
 }
 ```
 
-With this, we can perform $m$ iterations of the loop in a single tick instead of just one, and we retain the arbitrary loop behaviour that comes with using a variable as the amount of times the loop iterates. Do note that if the loop stops *inside* the nested unrolled loop (for example, at a position $i<m$), the other $m-i$ iterations will *still* execute, so you must add conditions so that the leftover iterations don't alter the final result. In the implementation of $\verb|horizontal_move|$ above, that's achieved by checking the counter condition in each subiteration, so that if the counter variable reaches $n$, the next subiterations won't execute.
+With this, we can perform $m$ iterations of the loop in a single tick instead of just one, and we retain the arbitrary loop behaviour that comes with using a variable as the amount of times the loop iterates. Do note that if the loop stops _inside_ the nested unrolled loop (for example, at a position $i<m$), the other $m-i$ iterations will _still_ execute, so you must add conditions so that the leftover iterations don't alter the final result. In the implementation of $\verb|horizontal_move|$ above, that's achieved by checking the counter condition in each subiteration, so that if the counter variable reaches $n$, the next subiterations won't execute.
 
 {{< youtube uj9gf3Ov4n0 >}}
 
@@ -782,9 +792,9 @@ We gained two major advantages with this setup. The first is that the new functi
 
 ## Limitations
 
-Although 0-tick execution allows several operations to take place within the same tick, *it doesn't give us unrestricted control over the order in which those operations are processed*. **GD still follows its own internal trigger execution rules**, which you can check on [HDanke's Editor Docs](https://uhdanke.github.io/gd_docs/triggers/general/game_loop). In particular, even if several triggers activate during the same tick, their effects are still processed according to GD's internal rules, and therefore spawn order can't impose every arbitrary ordering between different kinds of trigger effects. This becomes important for functions where the result depends on several transformations being performed in a specific order. A sequence of 0-tick triggers may therefore produce a different result from the same sequence spread across multiple ticks.
+Although 0-tick execution allows several operations to take place within the same tick, _it doesn't give us unrestricted control over the order in which those operations are processed_. **GD still follows its own internal trigger execution rules**, which you can check on [HDanke's Editor Docs](https://uhdanke.github.io/gd_docs/triggers/general/game_loop). In particular, even if several triggers activate during the same tick, their effects are still processed according to GD's internal rules, and therefore spawn order can't impose every arbitrary ordering between different kinds of trigger effects. This becomes important for functions where the result depends on several transformations being performed in a specific order. A sequence of 0-tick triggers may therefore produce a different result from the same sequence spread across multiple ticks.
 
-Consider a *shear transformation*, which you can achieve using the Warp feature, but it can't be done natively with GD triggers.
+Consider a _shear transformation_, which you can achieve using the Warp feature, but it can't be done natively with GD triggers.
 
 {{< gif src="https://people.willamette.edu/~gorr/classes/GeneralGraphics/Transforms/images/shearAnimate.gif" >}}
 
@@ -794,11 +804,11 @@ One way to apply a shear to an object using triggers is by combining three trans
 - Scale the object;
 - Rotate the object back by $\theta_2$.
 
-These operations must happen *precisely* in this order. If they are all executed under the same tick, however, GD's internal processing order will execute the scale before the rotations, and therefore the resulting transformation will not be the intended shear.
+These operations must happen _precisely_ in this order. If they are all executed under the same tick, however, GD's internal processing order will execute the scale before the rotations, and therefore the resulting transformation will not be the intended shear.
 
 {{< youtube 14PHr4CAcR8 >}}
 
-Therefore, *in these situations we have to forcefully abide by the game's limitations and use multi-tick functions*. If two operations cannot be guaranteed to occur in the required order within the same tick, the simplest solution is to separate them across ticks, making each operation activate the next one only after the previous operation has been processed.
+Therefore, _in these situations we have to forcefully abide by the game's limitations and use multi-tick functions_. If two operations cannot be guaranteed to occur in the required order within the same tick, the simplest solution is to separate them across ticks, making each operation activate the next one only after the previous operation has been processed.
 
 In general, when a function can't be made completely 0-tick, **you can still try to minimize the number of ticks it requires**. Keep as many compatible operations as possible within the same tick, and only introduce delays at the points where the game requires them. In the shear example, the first rotation can be executed in a tick, and the scaling and second rotation can follow in the next tick. The function will no longer be 0-tick, but its execution order now gives us what we want in the least amount of ticks possible.
 
@@ -810,4 +820,4 @@ Note that we didn't cover function composition, classes or memory allocation, wh
 
 # Sources
 
-- [Shear Gif](<https://people.willamette.edu/~gorr/classes/GeneralGraphics/Transforms/transforms2d.htm>)
+- [Shear Gif](https://people.willamette.edu/~gorr/classes/GeneralGraphics/Transforms/transforms2d.htm)

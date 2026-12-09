@@ -20,13 +20,14 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - The Keyframe system can be used to create advanced animations. A keyframe animation is composed of linked and ordered keyframes.
 - Each keyframe holds information concerning position, rotation, scale, and transition duration.
 - The keyframe animation trigger applies an animation to a groupID, the second page allows to set modifiers for general properties of the used animation.
 
 {{< /callout >}}
 
-** **
+---
 
 # 1: General Info
 
@@ -37,16 +38,18 @@ In Geometry Dash, **keyframes** transform 3 properties: Movement, Rotation and S
 A group of linked keyframes is called an **animation**.
 
 The keyframe system is composed of 2 different triggers:
+
 - The keyframe trigger, which works as a keyframe
 - The keyframe animation trigger, which applies an animation on a group of objects
 
 {{< img src="https://lh3.googleusercontent.com/d/1FjNj5MYloFob3UFAXRZoJC2B5JCKoByS" >}}
 
-# 2: Basic setup
+# 2: Basic Setup
 
 In order to better understand the keyframe system, we will start by creating a simple setup:
 
 1. Give the objects you want to animate a groupID A.
+
 - Place a keyframe trigger.
 - Copy the keyframe trigger and move it to a new location, you can also rotate and scale new keyframes, you can repeat this step multiple times.
 - Give any keyframe trigger a new groupID B, at least one keyframe trigger must have this groupID.
@@ -57,6 +60,7 @@ When playing the level, we will notice that our object moves in the same pattern
 {{< youtube VjnQY7qQhck >}}
 
 Notes:
+
 - Horizontal and vertical warping is not supported in the keyframe system. Instead, the target will rotate and scale based on the theoretical rotation and scale properties of the warped keyframe:
 
 {{< img src="https://lh3.googleusercontent.com/d/1JZXHq3DotIGq1fX4Dun8DBNUFHEPU-sd" >}}
@@ -72,6 +76,7 @@ This is the actual object you use to create keyframes with. Here's the Keyframe 
 The number next to “setup keyframe” defines the order of that keyframe, with 0 being the first keyframe in an animation, 1 the second, 2 the third, and so on.
 
 The keyframe object contains many settings, which can be grouped into multiple categories.
+
 ## Time and Path Settings
 
 {{< img src="https://lh3.googleusercontent.com/d/17zfZBZwKEtzHzPbG3WpIhJa4gsiZwVOu" >}}
@@ -124,7 +129,7 @@ These settings can help with the editor workflow, like changing the appearance o
 
 - **LineOpacity**: Changes the opacity of the line connecting this keyframe with the next one, with 0 being fully invisible and 1 being fully opaque.
 - **Auto layer**: Copying a keyframe will automatically layer it on top of the previous keyframe and below the next.
-Note: this option does not function as of 2.205/2.206. However, Dup Anim automatically layers keyframes correctly, this can be a temporary solution to Auto layer.
+  Note: this option does not function as of 2.205/2.206. However, Dup Anim automatically layers keyframes correctly, this can be a temporary solution to Auto layer.
 - **Select all**: Selects all keyframes in an animation.
 - **Dup Anim**: Copies the entire animation without linking it to the original.
 
@@ -138,7 +143,7 @@ One useful feature of using art preview is that Keyframe animation triggers with
 
 # 4: The Keyframe Animation Trigger
 
- This is where you actually activate your animations and assign them to a group.
+This is where you actually activate your animations and assign them to a group.
 
 Here's the UI for the first page:
 

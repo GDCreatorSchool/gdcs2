@@ -27,6 +27,7 @@ With update 2.209, a lot of changes were made to the editor. This guide on its c
 {{< /callout >}}
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - IDs give objects specific roles in levels.
 - Groups are the most common and versatile ID, and they can also assist other IDs.
 - Depending on your level's complexity, you may end up integrating multiple types of IDs.
@@ -34,7 +35,7 @@ With update 2.209, a lot of changes were made to the editor. This guide on its c
 
 {{< /callout >}}
 
-** **
+---
 
 # 1: Group IDs
 
@@ -43,6 +44,7 @@ Let’s start with the most common and versatile ID in the editor: **group IDs**
 As of Update 2.2, the maximum group IDs that you can use is 9999, up from 999 in Update 2.1.
 
 To add a group ID to an object/group of objects, you will have to do these four steps:
+
 1. Select the objects
 2. Press “Edit Group”
 3. Choose a desired group
@@ -53,6 +55,7 @@ We will revisit group IDs in a later section, because they have a certain proper
 # 2: Simple IDs
 
 These IDs are straightforward to set up and only rarely depend on other IDs to work. There are six IDs that will be explained here:
+
 1. Color IDs/Color Channels
 2. Force IDs
 3. Song Channel IDs
@@ -66,7 +69,7 @@ Color IDs refer to the color channels when you press {{< img src="images/gd-emot
 
 Of course, the type of objects you use will affect how the color appears. Some objects only have a base color or a detail color, and others will appear brighter, darker, or more transparent because of how the base sprite was made. This is the oldest ID type in the game.
 
-You may notice that when copying objects across levels, they don’t retain their colors. This is because the color channels they use may have different values across levels. If you want to __copy objects and the specific colors they use__, click the **Copy + Color** button in the editor’s pause menu. You can then use **Paste + Color** to paste the objects with their colors & HSV intact, even across different levels.
+You may notice that when copying objects across levels, they don’t retain their colors. This is because the color channels they use may have different values across levels. If you want to **copy objects and the specific colors they use**, click the **Copy + Color** button in the editor’s pause menu. You can then use **Paste + Color** to paste the objects with their colors & HSV intact, even across different levels.
 
 {{< youtube 28DmrjoweBg >}}
 
@@ -126,9 +129,10 @@ The triggers in the second category are used for custom enter effects. With thes
 
 {{< img src="https://lh3.googleusercontent.com/d/19l7g_G-DySjAWGk-sczHjf8rn_imamJn" >}}
 
-# 3: Medium complexity IDs
+# 3: Medium Complexity IDs
 
 The next set of IDs are easy to grasp on their own, but they also depend on other IDs to work, usually Group IDs. There are four IDs in this category:
+
 1. Effect IDs
 2. Block IDs
 3. Unique IDs / SFX Group IDs
@@ -161,9 +165,11 @@ The last group contains Edit Area Triggers. **You must enable “Use EID” to u
 Another crucial note about EffectIDs is that Area and Enter triggers can share these IDs. Since the Edit Area & Edit Enter triggers are separate, these triggers can occupy the same ID and be stopped separately.
 
 ## Block IDs
+
 BlockIDs are assigned to collision blocks, which are used by the {{< img src="images/gd-emotes/custom-guide-icons/basic-triggers/collision-instant-collision.png" class="emote" >}} [Collision and Instant Collision triggers](/docs/guides/triggers-1/collision-instant-collision/). You’ll need at least one BlockID to set up these triggers – usually two, but you can also use the player’s hitbox as well. When using a trigger with two BlockIDs, one of them needs to have “Dynamic Block” enabled.
 
 ## Unique IDs / SFX Group IDs
+
 UniqueIDs and SFXGroupIDs are used for the {{< img src="images/gd-emotes/triggers/sfx.png" class="emote" >}} [SFX and Edit SFX triggers](/docs/guides/triggers-1/sfx-edit-sfx/). Just like EffectIDs, they let you edit existing SFX triggers by specifying an ID to modify. The difference between them is that multiple SFX triggers can share a SFX Group, but only one trigger within a SFX Group can have a Unique ID.
 
 When combined with a one object group, you can adjust the sound’s proximity, where the noise changes depending on the player’s distance.
@@ -176,9 +182,10 @@ Unlike effect IDs, you can only assign one gradient ID for one gradient trigger.
 
 Additionally, note that GradientIDs have a maximum value of 999, unlike other IDs.
 
-# 4: High complexity IDs
+# 4: High Complexity IDs
 
 These IDs have many varied applications, but can also be tedious to set up. Make sure you’re aware of how you’re using them because they can be difficult to bugfix otherwise. Besides Group IDs which have their own section, there are three IDs which will be explained here:
+
 1. Control IDs
 2. Item IDs/Timer IDs
 3. Trigger Channels
@@ -203,7 +210,7 @@ Trigger Channels act like a separate limiter on objects. When you’re playing t
 
 You can change trigger channels using the {{< img src="images/gd-emotes/triggers/arrow.png" class="emote" >}} [Arrow Trigger](/docs/guides/triggers-1/reverse-arrow/).
 
-## Group IDs (again)
+## Group IDs (Again)
 
 To come full circle, let’s revisit group IDs once more. Because of their use cases, they are basically the simplest and most complex ID at the same time. Not only are they necessary for many of the triggers used in this game, but they also come with many different labels:
 
@@ -230,4 +237,3 @@ Luckily, we have a [logistics template](https://docs.google.com/spreadsheets/d/1
 {{< img src="https://lh3.googleusercontent.com/d/1Pxwi2vVkIr3J5ipq8dWa6QAgB-HFLZub" >}}
 
 Of course, this is optional. Unless you have an ambitious project where you need a variety of IDs for your details or trigger setups, let this template serve as a guide.
-

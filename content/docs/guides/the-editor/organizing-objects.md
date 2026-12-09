@@ -19,6 +19,7 @@ seo:
   canonical: ""
   noindex: false
 ---
+
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
 
 - Editor layers are separate layers in a level. You can use these to sort and organize objects and easily select specific objects.
@@ -29,7 +30,7 @@ seo:
 
 {{< /callout >}}
 
-- - -
+---
 
 # 1: Editor Layers
 
@@ -41,9 +42,9 @@ The **"All"** layer shows you every single layer. Every layer after that is numb
 
 {{< youtube rwxonhVcQ3Y >}}
 
-* If you place objects down on the "All" section, those objects go to layer 0 by default.
-* If you have an object selected and press the {{< img src="images/gd-emotes/buttons/go-to-layer.png" class="emote">}} **Go To Layer** button above the layer interface, you are brought to the layer that the object is in.
-* If you have the "[Show Object Info](/docs/guides/the-editor/editor-settings/#left-screen-options)" setting enabled, you can see which layers an object is on by selecting it and looking at the "EL:" category. This does not work with multiple objects with different editor layers attached.
+- If you place objects down on the "All" section, those objects go to layer 0 by default.
+- If you have an object selected and press the {{< img src="images/gd-emotes/buttons/go-to-layer.png" class="emote">}} **Go To Layer** button above the layer interface, you are brought to the layer that the object is in.
+- If you have the "[Show Object Info](/docs/guides/the-editor/editor-settings/#left-screen-options)" setting enabled, you can see which layers an object is on by selecting it and looking at the "EL:" category. This does not work with multiple objects with different editor layers attached.
 
 ## Changing Editor Layers
 
@@ -69,7 +70,7 @@ To unlock all layers in your level, press the "[Unlock Layers](/docs/guides/the-
 
 # 2: Select Filter
 
-* **Select filter** is a setting you can enable in the editor [view tab](/docs/guides/the-editor/editor-settings/#left-screen-options). It allows you to select objects that have specified attributes on them.
+- **Select filter** is a setting you can enable in the editor [view tab](/docs/guides/the-editor/editor-settings/#left-screen-options). It allows you to select objects that have specified attributes on them.
 
 {{< img-grid >}}
 {{< img src="https://lh3.googleusercontent.com/d/11_Fg8yqZhxj_6ahDlM71RJH19PD2Y7fX" >}}
@@ -87,8 +88,8 @@ The top button with a number is for **filtering out GroupIDs**, and the button b
 
 The trash button to the left of these filters resets the GroupID and Color Channel filters back to 0.
 
-* The Color Filter has extra options to select Special Colors by pressing the blue plus button: Obj, Lighter, 3DL, P1, and P2.
-* The trash button in the top right of the filter menus resets the current filter.
+- The Color Filter has extra options to select Special Colors by pressing the blue plus button: Obj, Lighter, 3DL, P1, and P2.
+- The trash button in the top right of the filter menus resets the current filter.
 
 {{< youtube R8WHURiq_U0 >}}
 
@@ -98,11 +99,10 @@ Out of the four right buttons, **the bottom right button is the only one that wo
 
 **Select all** selects every object in the current editor layer. You can do this by pressing one of the three select all buttons in the editor pause menu.
 
-
 {{< youtube DxATV1HaSIQ >}}
 
-* **Select All**: Selects every object in the current editor layer.
-* **Select All Left**: Selects every object to the left of the center of the screen (indicated by an opaque vertical line on the screen).
-* **Select All Right**: Selects every object to the right of the center of the screen.
+- **Select All**: Selects every object in the current editor layer.
+- **Select All Left**: Selects every object to the left of the center of the screen (indicated by an opaque vertical line on the screen).
+- **Select All Right**: Selects every object to the right of the center of the screen.
 
 **Each of the Select All buttons works with select filter.** If you filter for only objects of a specific type, then use select all, you will select all objects of that type on the current editor layer.

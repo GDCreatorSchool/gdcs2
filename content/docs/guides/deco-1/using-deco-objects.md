@@ -17,14 +17,16 @@ seo:
   canonical: ""
   noindex: false
 ---
+
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
-* All decoration is made with shapes, and all shapes are made from objects. You can use a variety of methods to create your own custom shapes and curves, which usually comes down to choosing objects and dissecting them to make shapes.
-* Shapes are also colored, which can be done by setting new color channels for your objects. You can also use Blending and Opacity to use colors in more interesting ways.
-{{< /callout >}}
 
-- - -
+- All decoration is made with shapes, and all shapes are made from objects. You can use a variety of methods to create your own custom shapes and curves, which usually comes down to choosing objects and dissecting them to make shapes.
+- Shapes are also colored, which can be done by setting new color channels for your objects. You can also use Blending and Opacity to use colors in more interesting ways.
+  {{< /callout >}}
 
-# 1: Choosing Objects By Shape
+---
+
+# 1: Choosing Objects by Shape
 
 As a new decorator, you might wonder how to choose objects. Should you look at an object’s texture? Its size? Color? While those are good to consider, they’re largely unimportant.
 
@@ -142,7 +144,7 @@ The process for making a texture should be familiar by now; identify the materia
 
 There are two main ways to stack objects; using Blending and using Opacity. Objects generally will not show underneath other objects without one of these being present.
 
-## Stacking with Blending
+## Stacking With Blending
 
 Blending (or Additive Blending) combines colors together when they’re placed on top of each other. On a technical level it adds the colors together, so blending on black is invisible and blending objects don’t show up on white.
 
@@ -162,7 +164,7 @@ When using blending objects on top of non-blending objects, make sure the non-bl
 
 {{< img src="https://lh3.googleusercontent.com/d/1uIYX3mpoQNzDHi02hqdV3E1JuyWZGkU8" >}}
 
-## Stacking with Opacity
+## Stacking With Opacity
 
 {{< img src="images/gd-emotes/triggers/alpha.png" class="emote" >}} Opacity makes objects transparent or see-through. This is useful when you want to lower the visibility of an object, such as a gradient or something with blending colors. It is also useful with objects that have complex shapes, like animated objects and some objects from the particle tab.
 

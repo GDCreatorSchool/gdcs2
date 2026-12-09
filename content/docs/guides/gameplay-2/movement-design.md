@@ -19,6 +19,7 @@ seo:
   canonical: ""
   noindex: false
 ---
+
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
 
 - Movement is the core of most systems and can make something as simple as traversing feel fun.
@@ -29,7 +30,7 @@ seo:
 
 {{< /callout >}}
 
-- - -
+---
 
 # 1: What Is Movement Design?
 
@@ -43,9 +44,9 @@ If you want your player to feel like their inputs are WORKING in your game, you�
 
 {{< youtube hh6PKEF0hpQ >}}
 
-<span style="color: gray; font-size: 13px">*When swapping directions, you don’t immediately reverse which can lead to unintended results like falling off the platform at the end.*</span>
+<span style="color: gray; font-size: 13px">_When swapping directions, you don’t immediately reverse which can lead to unintended results like falling off the platform at the end._</span>
 
-This can be incredibly important depending on the game you’re making. For instance, if you want to make a precise platformer, you need your controls to be responsive to the point where the action happens *immediately* after the button is pressed. Input delay would make the game seem extremely unfair and annoying (which probably isn't fun). It isn’t a be-all end-all, though, because unresponsive controls can feel more limiting, which will need new forms of gameplay as mentioned later on in the guide and also in {{< img src="images/gd-emotes/custom-guide-icons/intermediate-gameplay/mechanics-5-limitations-strategy.png" class="emote" >}} [Mechanics 5](/docs/guides/gameplay-2/mechanics-5-limitations-strategy/), as long as it feels intended and still fun to use.
+This can be incredibly important depending on the game you’re making. For instance, if you want to make a precise platformer, you need your controls to be responsive to the point where the action happens _immediately_ after the button is pressed. Input delay would make the game seem extremely unfair and annoying (which probably isn't fun). It isn’t a be-all end-all, though, because unresponsive controls can feel more limiting, which will need new forms of gameplay as mentioned later on in the guide and also in {{< img src="images/gd-emotes/custom-guide-icons/intermediate-gameplay/mechanics-5-limitations-strategy.png" class="emote" >}} [Mechanics 5](/docs/guides/gameplay-2/mechanics-5-limitations-strategy/), as long as it feels intended and still fun to use.
 
 ## Consistency
 
@@ -53,13 +54,13 @@ This can be incredibly important depending on the game you’re making. For inst
 
 {{< youtube 2mfxtT3p0Z8 >}}
 
-<span style="color: gray; font-size: 13px">*Small differences can lead to different results, even though the player did almost all of the inputs correctly. This is an example of a small part from Zip Lash by GD Colon*</span>
+<span style="color: gray; font-size: 13px">_Small differences can lead to different results, even though the player did almost all of the inputs correctly. This is an example of a small part from Zip Lash by GD Colon_</span>
 
 This might seem easy to do, but it really depends on how your mechanics are made. Having a movement that’s heavily influenced by other subtle aspects can feel inconsistent, even though you still generally get the same movement, because small things like the timing and the direction you’re moving can change a lot.
 
-## Level design
+## Level Design
 
-Level design comes into play when you have a certain mechanic you want to use in the level. If you want your movement to seem like it's actually *useful* in your game, make sure the level requires them to use it when needed. If I have a dash mechanic, and nowhere in the level does it feel useful, why would I ever need it (if not to wave dash back and forth whenever I get bored ???) For every mechanic, there should be areas in the game where the player would find that “X mechanic works best here.”
+Level design comes into play when you have a certain mechanic you want to use in the level. If you want your movement to seem like it's actually _useful_ in your game, make sure the level requires them to use it when needed. If I have a dash mechanic, and nowhere in the level does it feel useful, why would I ever need it (if not to wave dash back and forth whenever I get bored ???) For every mechanic, there should be areas in the game where the player would find that “X mechanic works best here.”
 
 There are plenty more layers to level design, but that’s outside the scope of this guide, so instead I’ll link you to the {{< img src="images/gd-emotes/custom-guide-icons/intermediate-gameplay/game-design-1-level-design.png" class="emote" >}} [Level Design](/docs/guides/gameplay-2/level-design/) guide.
 
@@ -69,7 +70,7 @@ There are plenty more layers to level design, but that’s outside the scope of 
 
 {{< youtube W2uyB0gc6Zc >}}
 
-<span style="color: gray; font-size: 13px">*The movement feels much more substantial and satisfying after the visuals and sound effects.*</span>
+<span style="color: gray; font-size: 13px">_The movement feels much more substantial and satisfying after the visuals and sound effects._</span>
 
 Here are also some more complex, but important ideas that should be thought about:
 
@@ -103,4 +104,4 @@ Here’s another example; a basic wall jump that you see in lots of levels. It g
 
 {{< youtube bV-GZKTEiO0 >}}
 
-To fix the player feedback, we can just simply add more **cues** (**visual/audio effects for the player to see**). Particles now appear when you wall jump, and a sound effect plays when you grab a wall, helping the player know that they *can* wall jump. The wall jump also now bounces the player out a bit, making the jump feel smoother (and actually like a jump) instead of weird sliding, while adding another visual cue to the wall jump. The player can also now slide down the wall rather than just fall, giving more overall freedom and making it more obvious (and noticeable) that the player can wall jump.
+To fix the player feedback, we can just simply add more **cues** (**visual/audio effects for the player to see**). Particles now appear when you wall jump, and a sound effect plays when you grab a wall, helping the player know that they _can_ wall jump. The wall jump also now bounces the player out a bit, making the jump feel smoother (and actually like a jump) instead of weird sliding, while adding another visual cue to the wall jump. The player can also now slide down the wall rather than just fall, giving more overall freedom and making it more obvious (and noticeable) that the player can wall jump.

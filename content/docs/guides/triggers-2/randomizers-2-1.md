@@ -29,9 +29,9 @@ As of Update 2.2, this guide is now functionally useless. It will remain for leg
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
 
-  - Randomizers can be used to change a level every attempt, from simple color changes to randomizing the layout every few seconds.
-  - Most randomizers require player input, with the exception of the Shake Trigger randomizer.
-  - No randomizer is truly random, as most of them can be "cheated" through specific click patterns. The exception to this is once again, the Shake Trigger randomizer.
+- Randomizers can be used to change a level every attempt, from simple color changes to randomizing the layout every few seconds.
+- Most randomizers require player input, with the exception of the Shake Trigger randomizer.
+- No randomizer is truly random, as most of them can be "cheated" through specific click patterns. The exception to this is once again, the Shake Trigger randomizer.
 
 {{< /callout >}}
 
@@ -43,7 +43,7 @@ A green orb's hitbox rotates with its texture. Using this odd property, it's pos
 
 ## Setup:
 
-1. Place a green orb in a way where the player has to buffer-click it, and then scale it past 4.00x. *Note that you can scale it up to 2.00x if Scale Hack isn't available.*
+1. Place a green orb in a way where the player has to buffer-click it, and then scale it past 4.00x. _Note that you can scale it up to 2.00x if Scale Hack isn't available._
 
 {{< img src="https://lh3.googleusercontent.com/d/1BV40hpxTV3hwl0n-L7pm-SStAcaEXyIM" >}}
 
@@ -66,12 +66,12 @@ This method uses a circle of collision blocks to randomize the group toggled on.
 {{< img src="https://lh3.googleusercontent.com/d/1Atg0JmB8OYFuN-x7o2XeaZr78ffFj7V-" >}}
 
 2. Assign unique collision IDs to each of these blocks.
-3. Place another collision block with a new group on the circumference of this circle. Make sure it has a unique collision ID and is a Dynamic Block. We'll call this collision block `` A.``
-4. Place a Rotate trigger which rotates collision block ``A`` on the circumference. which means it needs the same center point as the circle, just with a different group. There's no specific parameters for this trigger, but large rotations or even multiple loops are preferable. Give this trigger a new group and enable Spawn Triggered and Multi-Triggered.
+3. Place another collision block with a new group on the circumference of this circle. Make sure it has a unique collision ID and is a Dynamic Block. We'll call this collision block ` A.`
+4. Place a Rotate trigger which rotates collision block `A` on the circumference. which means it needs the same center point as the circle, just with a different group. There's no specific parameters for this trigger, but large rotations or even multiple loops are preferable. Give this trigger a new group and enable Spawn Triggered and Multi-Triggered.
 5. Place a touch trigger which toggles the group with the rotate trigger. Enable Hold Mode.
 6. Assign each collision block on the circle their own unique collisions that toggle their variant ON and toggle all other variants OFF.
 
-For example, when collision block ``A`` hits collision block ``B``, its variant with a group ``C`` toggles ON while all other collision blocks on the circle toggle OFF.
+For example, when collision block `A` hits collision block `B`, its variant with a group `C` toggles ON while all other collision blocks on the circle toggle OFF.
 
 There's your collision roulette! It's one of the best randomizers, as it's almost fully random. However, It can be quite complicated to make if you aren't experienced with the collision trigger.
 
@@ -81,15 +81,15 @@ This randomizer uses a count trigger loop to activate groups based on the number
 
 ## Setup:
 
-1. Place a counter and give it a new ``item ID A``. This is an optional step, but it's recommended for convenience.
-2. Place a spawn trigger. Give it a new group ``B`` and set the delay to 0.02. Enable spawn and multi-triggered. The target should be its own group.
-3. Place a pickup trigger and give it the same group from the previous step. Set the target to item ID ``A`` or any other free ID if you haven't placed a counter. Enable Spawn and Multi Triggered.
-4. Place a count trigger at the start of the level which targets a new group ``C`` and has item ID ``A``. The target count is the number of outcomes you want. Set this trigger to Activate Group and Multi activate.
-5. Place a Pickup trigger with item ID ``B``. The count is the number of outcomes, but negative. Give it group ID ``C``.
+1. Place a counter and give it a new `item ID A`. This is an optional step, but it's recommended for convenience.
+2. Place a spawn trigger. Give it a new group `B` and set the delay to 0.02. Enable spawn and multi-triggered. The target should be its own group.
+3. Place a pickup trigger and give it the same group from the previous step. Set the target to item ID `A` or any other free ID if you haven't placed a counter. Enable Spawn and Multi Triggered.
+4. Place a count trigger at the start of the level which targets a new group `C` and has item ID `A`. The target count is the number of outcomes you want. Set this trigger to Activate Group and Multi activate.
+5. Place a Pickup trigger with item ID `B`. The count is the number of outcomes, but negative. Give it group ID `C`.
 6. Place a Spawn trigger which targets group `B`. The randomizer will start when this trigger activates.
-7. Place a Touch trigger above this spawn trigger which targets a new group ``D``. Enable Toggle On.
-8. Place a Stop trigger which targets group ``B``. Enable Spawn and Multi triggered. Give it group ``D.``
-9. Place Instant Count triggers which have group ``D`` and target item ID ``A.``
+7. Place a Touch trigger above this spawn trigger which targets a new group `D`. Enable Toggle On.
+8. Place a Stop trigger which targets group `B`. Enable Spawn and Multi triggered. Give it group `D.`
+9. Place Instant Count triggers which have group `D` and target item ID `A.`
 
 The Target ID is the group you want to activate. Make sure each trigger has a different Target Count. Enable Activate Group, Spawn Triggered and Multi Triggered.
 
@@ -106,7 +106,7 @@ This randomizer abuses an interaction between the shake trigger and dual mode in
 ## Setup:
 
 1. Create a dual, preferably a cube.
-2. Place down a shake trigger. Set the strength to around 5, the interval to around 0.2 and the duration to 0.1. *The interval must be greater than the duration.*
+2. Place down a shake trigger. Set the strength to around 5, the interval to around 0.2 and the duration to 0.1. _The interval must be greater than the duration._
 3. Place down a dynamic collision block. Add a new group and block ID to it.
 4. Place down a move trigger, enable lock to the player's y-axis, and set the target group to the collision block from the previous step.
 5. Place 2 collision blocks, one below the dynamic block, and one above it. Make a very small gap between these and the dynamic block.
@@ -120,5 +120,5 @@ This randomizer does not require any player input, and is fully random. However,
 
 # Sources
 
-- [How I Made A Randomized Geometry Dash Level](<https://youtu.be/LbPYygtpxJk>)
-- [How I Made a RANDOM TRIGGER in Geometry Dash 2.1!](<https://www.youtube.com/watch?v=guOzs1aU_Us>)
+- [How I Made A Randomized Geometry Dash Level](https://youtu.be/LbPYygtpxJk)
+- [How I Made a RANDOM TRIGGER in Geometry Dash 2.1!](https://www.youtube.com/watch?v=guOzs1aU_Us)

@@ -20,17 +20,18 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - The Event Link trigger is used to detect player inputs and activate a group based on what the player does.
 
 {{< /callout >}}
 
-** **
+---
 
 # 1: Features
 
 The Event Link trigger {{< img src="images/gd-emotes/triggers/event-link.png" class="emote">}} spawns a group if certain conditions are met. It allows you to detect up to 6 player inputs for building a controller. Before 2.2, we had to rely on quirky setups that were 3 times less efficient, but now we can achieve much more using only a few groups and little to no effort.
 
-*NOTE: Event Link ONLY works as a Spawn trigger, not a Toggle trigger.*
+_NOTE: Event Link ONLY works as a Spawn trigger, not a Toggle trigger._
 
 {{< img src="https://lh3.googleusercontent.com/d/1NVPiP8oIrishMVNT5kGQOXkizjP068Ko" >}}
 
@@ -39,9 +40,9 @@ Its features are as follows:
 - **Group ID:** This is the assigned group that will activate once a certain action takes place.
 - **Extra ID:** Activates if the player interacts with a corresponding object that matches its Material ID. You can set an object's Material ID in {{< img src="images/gd-emotes/buttons/edit-group.png" class="emote" >}} EditGroup -> Extra2.
 - **Extra ID2:** Useful If you want to use the 2 player mode in order to access all 6 different inputs.
- - 0 = Can be activated by both players
- - 1 = Activated by P1
- - 2 = Activated by P2
+- 0 = Can be activated by both players
+- 1 = Activated by P1
+- 2 = Activated by P2
 - Select Event Menu:
 
 {{< img src="https://lh3.googleusercontent.com/d/1ObGU6j7MxJKgOUBCmmFKMsoeYvZIJ-BX" >}}

@@ -29,7 +29,7 @@ seo:
 
 # 1: Frontmatter
 
-Every page starts with a **frontmatter** section. It defines metadata such as the page title, description, and visibility. The frontmatter *must* be included at the top of every file, and it's very important to configure correctly to ensure that more people will see your work.
+Every page starts with a **frontmatter** section. It defines metadata such as the page title, description, and visibility. The frontmatter _must_ be included at the top of every file, and it's very important to configure correctly to ensure that more people will see your work.
 
 To do this, modify the frontmatter for your page. Every page starts with a frontmatter which is inside `---` triple dash areas. Here's an example from the [Making Optimized Setups](/docs/guides/triggers-2/making-optimized-setups) guide:
 
@@ -57,6 +57,7 @@ seo:
 We'll now cover what each of these attributes mean.
 
 ## Title
+
 It's the title that shows on the website.
 
 {{< img-grid >}}
@@ -66,6 +67,7 @@ It's the title that shows on the website.
 If you want to display a guide emote alongside the title, you should go to the location `assets/images/gd-emotes/custom-guide-icons` of the repository, and save the emote in a corresponding folder. The name of the file should be the `title` set on the frontmatter, written in [kebab-case](https://www.theserverside.com/definition/Kebab-case). For instance, the emote of the Using Gamemodes guide is stored in `assets/images/gd-emotes/custom-guide-icons/basic-gameplay/using-gamemodes.png`
 
 ## Weight
+
 The `weight` of the page determines its order: lower weight means a page shows up first. For example, Data Storage has a weight of 6140, Making Optimized Setups has a weight of 6150, and Control Schemes has a weight of 6160.
 
 {{< img-grid >}}
@@ -77,14 +79,17 @@ The "Next" and "Previous" buttons also use page weight to link between pages.
 {{< img src="https://lh3.googleusercontent.com/d/15AfbNg4qpEPqKTwT0kulPjiK6ivEMfau" >}}
 
 ## Draft
+
 Whether the guide should be committed as a draft. If `true`, the page will not be published on the website.
 
 ## Date
-The date of when the guide is officially ***published*** on the site. It must follow the `YYYY-MM-DD` convention, and everything starting from the `T` (including it) can be ommited.
+
+The date of when the guide is officially _**published**_ on the site. It must follow the `YYYY-MM-DD` convention, and everything starting from the `T` (including it) can be ommited.
 
 This parameter is mainly used to display the most recent guides on the frontpage. If a guide has been set to a future date, it won't be published on the site until that day arrives, even if `draft` is set to `false`.
 
 ## Math
+
 Whether to enable math formatting in this guide. If `true`, you'll be able to use MathJax for richer math syntax. It is an optional attribute, set to `false` by default.
 
 ## SEO
@@ -116,7 +121,7 @@ The property `authors` is a subset of `contributors`. It specifies which contrib
 
 To fill the authors and contributors attributes in the frontmatter, **you must register the username of the contributors**, not the ID nor preferredUsername. If a new contributor not in [data/contributors.yaml](https://github.com/GDCreatorSchool/gdcs2/blob/main/data/contributors.yaml) needs to be credited on a guide, their attributes should be added to that file.
 
-Do note that filling these is optional, but it is recommended to include them so everyone's work gets recognized directly on the site. Either way, all contributions get registered on GitHub and show up on the *Recent Page Edits* section of the [homepage](/).
+Do note that filling these is optional, but it is recommended to include them so everyone's work gets recognized directly on the site. Either way, all contributions get registered on GitHub and show up on the _Recent Page Edits_ section of the [homepage](/).
 
 {{< callout context="caution" title="Note: adding contributors through Decap is not currently supported. If you want to add or change the attributes of a contributor, do it yourself through localhost or ask a contributor in the discord server to do it." icon="outline/info-circle" >}}
 {{< /callout >}}
@@ -135,48 +140,52 @@ Markdown is a markup language that you can use to add formatting to text documen
 
 Headers use hashtags (#) followed by a space. The number of hashtags determines the size and hierarchy.
 
-| Syntax | Result |
-|--------|--------|
-| `# Large Headers` | <h1> Large Headers </h1> |
+| Syntax              | Result                    |
+| ------------------- | ------------------------- |
+| `# Large Headers`   | <h1> Large Headers </h1>  |
 | `## Medium Headers` | <h2> Medium Headers </h2> |
-| `### Small Headers` | <h3> Small Headers </h3> |
+| `### Small Headers` | <h3> Small Headers </h3>  |
 
 Using more hashtags will make headers appear smaller but we only use the header sizes specified below. Large headers are used for main sections, medium headers for subsections, and small headers for subsubsections (these are rare).
 
 ### Italics
 
 To italicize your text, surround it in single asterisks (*).
-| Syntax | Result |
-|--------|--------|
-| `Your text *here*.` | Your text *here*. |
-| `*Your text* here.` | *Your text* here. |
+
+| Syntax              | Result            |
+| ------------------- | ----------------- |
+| `Your text *here*.` | Your text _here_. |
+| `*Your text* here.` | _Your text_ here. |
 
 ### Bold
+
 To bold your text, surround it in double asterisks (**) or double underscores (__).
 
-| Syntax | Result |
-|--------|--------|
+| Syntax                | Result              |
+| --------------------- | ------------------- |
 | `Your text **here**.` | Your text **here**. |
-| `Your text __here__.` | Your text __here__. |
+| `Your text __here__.` | Your text **here**. |
 | `**Your text** here.` | **Your text** here. |
-| `__Your text__ here.` | __Your text__ here. |
+| `__Your text__ here.` | **Your text** here. |
 
 ### Code Blocks
 
-To create *inline* code blocks, surround your text in backticks (`). This is useful for highlighting text that must obey a strict or specific syntax.
+To create _inline_ code blocks, surround your text in backticks (`). This is useful for highlighting text that must obey a strict or specific syntax.
 
-| Syntax | Result |
-|--------|--------|
-| ``Your text `here`.`` | Your text `here`. |
+| Syntax                 | Result            |
+| ---------------------- | ----------------- |
+| ``Your text `here`.``  | Your text `here`. |
 | `` `Your text` here.`` | `Your text` here. |
 
-You can also create *fenced* code blocks, using three or more backticks to surround the text. These are used for displaying multi-line code segments with precise formatting. For example, the text
+You can also create _fenced_ code blocks, using three or more backticks to surround the text. These are used for displaying multi-line code segments with precise formatting. For example, the text
+
 ````
 ```
 const message = "Hello, World!";
 console.log(message);
 ```
 ````
+
 will be displayed as follows.
 
 ```
@@ -185,13 +194,16 @@ console.log(message);
 ```
 
 To enable syntax highlighting, add a language identifier (like `js`, `cpp`, or `json`) after the first set of backticks. This way, the text
+
 ````
 ```js
 const message = "Hello, World!";
 console.log(message);
 ```
 ````
+
 will render like this.
+
 ```js
 const message = "Hello, World!";
 console.log(message);
@@ -202,11 +214,13 @@ console.log(message);
 To create a blockquote, place an angle bracket (>) before your text. You can extend quotes across multiple lines by adding > to each line. Here are a few examples.
 
 **Single quote**<br>
-The line ` > This is a quote. ` gets rendered as:
+The line `> This is a quote.` gets rendered as:
+
 > This is a quote.
 
 **Multiline quote**<br>
 The block
+
 ```
 > This is a multiline quote
 >
@@ -214,7 +228,9 @@ The block
 >
 > and here.
 ```
+
 gets rendered as:
+
 > This is a multiline quote
 >
 > that continues here
@@ -222,11 +238,12 @@ gets rendered as:
 > and here.
 
 ### Embed Links
+
 Links are formatted as `[text you want](link you want)`. You can link to external websites or internal pages of GDCS.
 
-| Syntax | Result |
-|--------|--------|
-| `[Object Types](/docs/guides/the-editor/object-types)` | [Object Types](/docs/guides/the-editor/object-types) |
+| Syntax                                                   | Result                                                 |
+| -------------------------------------------------------- | ------------------------------------------------------ |
+| `[Object Types](/docs/guides/the-editor/object-types)`   | [Object Types](/docs/guides/the-editor/object-types)   |
 | `[Youtube](https://www.youtube.com/watch?v=BbeeuzU5Qc8)` | [Youtube](https://www.youtube.com/watch?v=BbeeuzU5Qc8) |
 
 For internal links, use the folder/file path shown on the website URL, not the GitHub file path. For instance, if you want to link to the page `https://www.gdcreatorschool.com/docs/guides/the-editor/object-types`, use the URL `/docs/guides/the-editor/object-types`.
@@ -234,17 +251,20 @@ For internal links, use the folder/file path shown on the website URL, not the G
 ### Tables
 
 Tables are created using vertical bars (`|`) to separate columns, and hyphens (`-`) to define the header row. Each row must have the same number of columns. Here's an example of a simple table:
+
 ```
 | Header 1 | Header 2 |
 |----------|----------|
 | Cell 1 | Cell 2 |
 | Cell 3 | Cell 4 |
 ```
+
 This will render as follows.
+
 | Header 1 | Header 2 |
-|----------|----------|
-| Cell 1 | Cell 2 |
-| Cell 3 | Cell 4 |
+| -------- | -------- |
+| Cell 1   | Cell 2   |
+| Cell 3   | Cell 4   |
 
 You can align text within columns by adding colons (:) to the separator row:
 
@@ -253,16 +273,18 @@ You can align text within columns by adding colons (:) to the separator row:
 - `---:`: Right-aligned
 
 For instance, the following table:
+
 ```
 | Left | Center | Right |
 | :--- | :----: | ---: |
 | Text | Text | Text |
 ```
+
 will have this display.
 
 | Left | Center | Right |
-| :--- | :----: | ---: |
-| Text | Text | Text |
+| :--- | :----: | ----: |
+| Text |  Text  |  Text |
 
 ## HTML
 
@@ -276,7 +298,6 @@ Check the [Sharing Levels](/docs/guides/the-editor/sharing-levels/) guide for a 
 Check the [Making Vectors](/docs/guides/triggers-2/making-vectors/) guide for a working example.
 {{< /callout >}}
 
-
 # 3: Shortcodes
 
 Shortcodes are predefined components used throughout the site to handle elements that Markdown or HTML alone cannot easily format without extensive bits of code. Since they're standardized, it's much easier to use them compared to working from scratch.
@@ -288,6 +309,7 @@ Use shortcodes whenever you need to embed media (such as images, videos, or audi
 We typically use Google Drive for guide images. In fact, you can find the full list of images [here](https://drive.google.com/drive/folders/1K5_PvefU8SsakcN2kDn-xiTEA-Pbl5Np). However, Google Drive is famously fussy when it comes to linking images from it.
 
 To ensure your images show up properly and don't error out when building, follow these steps:
+
 1. Find the image you want to show. Right-click on it, press "Share", and click "Copy link".
 2. You should have a link in the form `https://drive.google.com/file/d/12rLUgwsms6AQZVJp51PdN34McN8R1kA2/view?usp=drive_link`. What you want from this link is the File ID. This can be found between the `/file/d/` part, and the `/view?` part. For this example, the **file ID** is `12rLUgwsms6AQZVJp51PdN34McN8R1kA2`.
 3. Create a new link with the form `https://lh3.googleusercontent.com/d/{FILE ID}`. For this example, the link would be `https://lh3.googleusercontent.com/d/12rLUgwsms6AQZVJp51PdN34McN8R1kA2`.
@@ -296,6 +318,7 @@ To ensure your images show up properly and don't error out when building, follow
 {{< img src="https://lh3.googleusercontent.com/d/12rLUgwsms6AQZVJp51PdN34McN8R1kA2" >}}
 
 You can quickly place multiple images in the same row using the `{{</* img-grid */>}}` shortcode, which works like an HTML tag. To use it, place the opening tag `{{</* img-grid */>}}`, place your image shortcodes, and then close it with `{{</* /img-grid */>}}`. Here's an example:
+
 ```
 {{</* img-grid */>}}
 
@@ -305,6 +328,7 @@ You can quickly place multiple images in the same row using the `{{</* img-grid 
 
 {{</* /img-grid */>}}
 ```
+
 The images will render as follows.
 
 {{< img-grid >}}
@@ -349,17 +373,16 @@ For instance, the shortcode `{{</* audio src=/audio/sync-rhythm/1-unsyncopated.m
 
 You can check audio shortcodes being used in the [Note Representation](/docs/guides/gameplay-2/note-representation) guide.
 
-
 ## Callouts
 
 Callouts are used to highlight important information such as summaries, tips, or warnings. They appear as visually distinct blocks, making them useful for separating key content from the rest of the page.
 
- Guide summaries / TLDRs, such as the one shown below, should use callouts to make them easier to find and read.
+Guide summaries / TLDRs, such as the one shown below, should use callouts to make them easier to find and read.
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
 
-  - Click and drag in the editor to move around.
-  - Use the Build tab to place objects, the Edit tab to edit objects, and the Delete tab to remove them.
+- Click and drag in the editor to move around.
+- Use the Build tab to place objects, the Edit tab to edit objects, and the Delete tab to remove them.
 
 {{< /callout >}}
 
@@ -375,6 +398,7 @@ Here is the shortcode used for the callout above.
 ```
 
 A few things to note:
+
 - Callouts come in different types, known as "contexts". The example above uses the note context, but others exist, such as **tip**, **caution**, and **danger**. A full list of callout types can be found [here](https://getdoks.org/docs/basics/shortcodes/).
 - There are two shortcodes here: the `{{</* callout */>}}` one starts the callout, and the `{{</* /callout */>}}` one ends it. You must include both for a callout, otherwise the page will not work properly.
 - Keep callout content concise. They are meant to emphasize key points, not replace the main text.

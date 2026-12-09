@@ -22,16 +22,17 @@ seo:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - Patience is a key ingredient when it comes to creating in Geometry Dash.
 - It allows you to take the time needed to create a well-designed level, to test and refine your level until it's balanced and enjoyable, to deal with setbacks and obstacles in a calm and productive way, and to enjoy the process of creating.
 - You can become more patient by being open to making changes in your levels, doing your best to stay calm, and taking breaks.
-{{< /callout >}}
+  {{< /callout >}}
 
-** **
+---
 
 # 1: What Patience Is
 
-**Patience** is __the ability or willingness to suppress annoyance when confronted with delay__. In other words, patience deals with your attitude to things that take a long time to complete.
+**Patience** is **the ability or willingness to suppress annoyance when confronted with delay**. In other words, patience deals with your attitude to things that take a long time to complete.
 
 Let's not confuse patience with waiting, however. Just because you're waiting doesn't always mean it's done patiently. Imagine a 5-year old kid screaming at their mom to GIVE THEM THE ICE CREAM NOW! The kid is waiting for ice cream, however they are not patient at all.
 
@@ -43,11 +44,11 @@ If you are waiting for something to happen but can still do something productive
 
 # 2: Why Patience Matters
 
-First and foremost, creating a level in Geometry Dash is *not* something that can be done quickly or easily. There are a lot of elements to consider, such as the layout of the level, the placement of obstacles and collectibles, and the timing of jumps and movements. All of these factors need to be carefully considered and tested before the level is ready to be shared with others.
+First and foremost, creating a level in Geometry Dash is _not_ something that can be done quickly or easily. There are a lot of elements to consider, such as the layout of the level, the placement of obstacles and collectibles, and the timing of jumps and movements. All of these factors need to be carefully considered and tested before the level is ready to be shared with others.
 
 Even studying the GD editor and its mods will take time and practice to navigate around. Rushing through the process or cutting corners can result in a level that is frustrating or unenjoyable to play.
 
-While there are exceptions as shown in Build Jams and mini creator contests, **there's a *mostly* high positive correlation between a level's quality and the time taken to complete**. This is why it's recommended to not focus too much on quality when making a Build Jam level as within 3 days, your only aim is to complete the level.
+While there are exceptions as shown in Build Jams and mini creator contests, **there's a _mostly_ high positive correlation between a level's quality and the time taken to complete**. This is why it's recommended to not focus too much on quality when making a Build Jam level as within 3 days, your only aim is to complete the level.
 
 Secondly, you need to be patient with yourself if you want to build well. You probably know how it feels to try making a level, only to give up because what you're making is far worse than what you imagined. You can’t rush yourself to make a perfect level, and as such you need to have patience with yourself.
 

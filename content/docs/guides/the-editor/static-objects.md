@@ -20,6 +20,7 @@ seo:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - Static objects are objects in the GD editor that have hitboxes the play can interact with; they include: blocks, slopes, spikes, and saws.
 - Blocks can be stood on the top, but if the player hits them on the sides or the bottom, they will be killed.
 - Slopes are similar to blocks, but they have an slanted side on the top and an angular hitbox.
@@ -29,11 +30,11 @@ seo:
 
 {{< /callout >}}
 
-** **
+---
 
 # 1: Blocks
 
-**Blocks** are contained in the first and second tab of the editor. They are solid, meaning they __can be stood on without death__. However, if a player comes into contact on the sides or bottom, they will be killed. Their hitboxes are always a rectangle, being identical to how they appear visually.
+**Blocks** are contained in the first and second tab of the editor. They are solid, meaning they **can be stood on without death**. However, if a player comes into contact on the sides or bottom, they will be killed. Their hitboxes are always a rectangle, being identical to how they appear visually.
 
 {{< img src="https://lh3.googleusercontent.com/d/1G4IXGbzo7vRcRTJfrGZOaM35VjU_MBWJ" >}}
 
@@ -42,6 +43,7 @@ Blocks, due to being a solid, cannot be rotated. The rotate trigger simply moves
 {{< img src="https://lh3.googleusercontent.com/d/1pR_VpQziA3ejZpAsYraNzBoDQRBi4X41" >}}
 
 There are four types of blocks:
+
 - The Square:
 
 {{< img src="https://lh3.googleusercontent.com/d/1G2Q_Z8mEiuhLtRzz7K3rErbKACW0yb3A" >}}
@@ -59,18 +61,20 @@ There are four types of blocks:
 {{< img src="https://lh3.googleusercontent.com/d/1KSZFzbDUP7ILZOGD6wLU2TmMD0bKn5dU" >}}
 
 ## Outline Blocks
-**Outline Blocks** __act identically to blocks, but work better as a blank canvas for decoration__, giving the player a clearer idea of what is and isn't decorational.
+
+**Outline Blocks** **act identically to blocks, but work better as a blank canvas for decoration**, giving the player a clearer idea of what is and isn't decorational.
 
 {{< img src="https://lh3.googleusercontent.com/d/1H3gKKFafLstmH6L02riW9taO6OErHCWB" >}}
 
 They have many more variations than just a simple box, having a single line (which has a different hitbox), an L shape, the pillar blocks, and a corner piece. There are also three different thicknesses.
 
 ## Other Blocks
-**Breakable Blocks** get __destroyed when approached from the side or the bottom__. In Platformer mode, hitting it from the bottom bounces the player off of the block as if it has an H block on it, but in Classic mode they go through it.
+
+**Breakable Blocks** get **destroyed when approached from the side or the bottom**. In Platformer mode, hitting it from the bottom bounces the player off of the block as if it has an H block on it, but in Classic mode they go through it.
 
 {{< img src="https://lh3.googleusercontent.com/d/10zqkGBANs1QPmRqwsj3tsAEaapxeBrjA" >}}
 
-**Vanishing Blocks** __slowly fade away, reaching a near-zero opacity as they get closer to the player__. This effect then reverses as it moves away. This is purely visual, and does not have an effect on how the player interacts with it. This opacity can change depending on whether âNoGlowâ is ticked in the Edit Group's Extra menu. For the examples below, NoGlow is disabled.
+**Vanishing Blocks** **slowly fade away, reaching a near-zero opacity as they get closer to the player**. This effect then reverses as it moves away. This is purely visual, and does not have an effect on how the player interacts with it. This opacity can change depending on whether âNoGlowâ is ticked in the Edit Group's Extra menu. For the examples below, NoGlow is disabled.
 
 {{< img src="https://lh3.googleusercontent.com/d/1w9IbDE6aAnn0fRfA6GSLfY7wdB9CmGuh" >}}
 
@@ -99,11 +103,13 @@ There are only two types of slopes:
 {{< img src="https://lh3.googleusercontent.com/d/1CsVSjR5eVtOaTrv8okL_wYRv4UEe1N_5" >}}
 
 ## Outline Slopes
+
 Slopes also have outlines, although they have no thickness variations except on the corner pieces. They are still just as useful for decoration.
 
 {{< img src="https://lh3.googleusercontent.com/d/1Pb3gF6igYwPxrZiVizW41CIcq9Y97dmE" >}}
 
 ## Vanishing Slopes
+
 Vanishing Slopes do the exact same thing as Vanishing Blocks.
 
 {{< img src="https://lh3.googleusercontent.com/d/1-sJIqRYn3FgZYyExyfi5SapWujLLwdcw" >}}
@@ -114,7 +120,7 @@ Vanishing Slopes do the exact same thing as Vanishing Blocks.
 
 # 3: Spikes
 
-**Spikes** are located in the fourth tab of the editor. They are hazards, __killing the player upon contact__. Their hitbox is rectangular, being elevated around ~Â¼ of the spike's height.
+**Spikes** are located in the fourth tab of the editor. They are hazards, **killing the player upon contact**. Their hitbox is rectangular, being elevated around ~Â¼ of the spike's height.
 
 {{< img src="https://lh3.googleusercontent.com/d/1dRr20ezZcc9PiaycVrsoROVQShLtQNff" >}}
 
@@ -141,12 +147,15 @@ There are four types of spikes:
 {{< img src="https://lh3.googleusercontent.com/d/1r5ETG8yDAp-GWWXaF32M8mi16p5mTQiB" >}}
 
 Unlike solids, spikes do not have outline objects. They can be recreated using the color spikes, but they are not a default object in the editor.
+
 ## Ground Spikes
-**Ground Spikes** are __spikes made to be put on the ground__. They are often used to catch the player, preventing skips while looking more natural in groups. They are more useful for decoration, but are still good to know about. Their hitboxes vary, and don't follow the same conventions that traditional spikes do.
+
+**Ground Spikes** are **spikes made to be put on the ground**. They are often used to catch the player, preventing skips while looking more natural in groups. They are more useful for decoration, but are still good to know about. Their hitboxes vary, and don't follow the same conventions that traditional spikes do.
 
 {{< img src="https://lh3.googleusercontent.com/d/1G-mNV9530BGGzddOFwEMrNlRW7ZJgHl-" >}}
 
 ## Other Spikes
+
 Vanishing Spikes act the same way as any other Vanishing object.
 
 {{< img src="https://lh3.googleusercontent.com/d/1KSaYn20I6JbNQU9jb0aueA0aZWnACnsy" >}}
@@ -157,7 +166,7 @@ Some of the spikes have slightly unconventional hitboxes.
 
 # 4: Saws
 
-**Saws** are located in the twelfth tab of the editor. __Just like spikes, saws are hazards and kill the player upon contact. Instead of the spike's rectangular hitbox, the saws' hitboxes have a circular shape__, usually extending (approximately) until the teeth.
+**Saws** are located in the twelfth tab of the editor. **Just like spikes, saws are hazards and kill the player upon contact. Instead of the spike's rectangular hitbox, the saws' hitboxes have a circular shape**, usually extending (approximately) until the teeth.
 
 {{< img src="https://lh3.googleusercontent.com/d/1RYtcqJ_0fEQrRDG7vVIyAiPpkD3pIywL" >}}
 

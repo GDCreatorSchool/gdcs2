@@ -20,6 +20,7 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - The Adv. Follow trigger allows you to create more complex movements for objects that regular Follow triggers can't do.
 - The trigger is split into 3 separate triggers which allow for more freedom.
 - It contains three follow modes which change the behavior of the objects.
@@ -27,11 +28,11 @@ tags:
 
 {{< /callout >}}
 
-** **
+---
 
 # 1: Basics
 
-Advanced Follow is split into three triggers: **Advanced Follow**, **Edit Adv Follow**, and **Re-Target Adv Follow**. *Note that the last two triggers require an active advanced follow in the level to function.*
+Advanced Follow is split into three triggers: **Advanced Follow**, **Edit Adv Follow**, and **Re-Target Adv Follow**. _Note that the last two triggers require an active advanced follow in the level to function._
 
 Active Advanced Follow triggers persist even when toggled off. To stop them, you need to use a Stop or Pause trigger. This also applies to Edit Advanced Follow and Re-target Advanced Follow triggers targeting an active Advanced Follow trigger.
 
@@ -42,11 +43,12 @@ As with Area triggers, you can use "Group Parent" on an object and link it to ot
 # 2: Advanced Follow
 
 This trigger is the one you use to set up the initial movement and other settings to your liking.
+
 ## First Page - Basic Setup
 
 - **Target GID**: The target group which follows another specified group. It can have as many objects as you like.
 - **Follow GID**: The group which the Target GID follows. This is a one-object group. In a sense, it's the “center” of the trigger.
-P1, P2, and C are special centers which are respectively assigned to Player 1, Player 2, and the bottom left corner of the camera.
+  P1, P2, and C are special centers which are respectively assigned to Player 1, Player 2, and the bottom left corner of the camera.
 - **Priority:** Sets the order in which movements are applied if an object is targeted by more than one advanced follow trigger.
 - **Exclusive:** Turns the trigger into the only one that can affect the target object(s). This cannot be changed by other advanced follow triggers.
 
@@ -72,6 +74,7 @@ The **Pre** button allows you to choose ready-made presets. There are only two c
 ## Second Page - Follow Modes
 
 You can see what mode you're currently on and change the modes by selecting the 1/2/3 buttons in the top right corner.
+
 ## Mode 1: Standard Follow
 
 - **Delay**: The time in seconds an object waits before following the target.
@@ -79,28 +82,30 @@ You can see what mode you're currently on and change the modes by selecting the 
 - **MaxRange**: the maximum distance the Follow GID has to be from the Target GID for it to move toward the. One block is 30 units with 0 being at the object’s or structure’s center.
 - **Easing**: Adds easing to the start and end of the movement. Uses the “Ease in out” easing type.
 
-The box next to the max range is the **Range Center ID**. Normally, when you set a MaxRange the target GID(s) will use their own center or the structure’s center. Entering a group into this box will set the group as the range center. *This is also a one-object group.*
+The box next to the max range is the **Range Center ID**. Normally, when you set a MaxRange the target GID(s) will use their own center or the structure’s center. Entering a group into this box will set the group as the range center. _This is also a one-object group._
 
 {{< youtube 5WRY1AA2AG8 >}}
 
 ## Mode 2: Accelerated Follow
 
 In this mode, you can edit how objects move based on their distance from the Follow GID.
+
 - **Startspeed:** The speed the objects have when they start moving.
-The box next to this option is its multiplier. For example, inputting `2` will double the current speed of the target objects.
+  The box next to this option is its multiplier. For example, inputting `2` will double the current speed of the target objects.
 - **StartDir**: The direction in degrees the objects face when RotateDir is enabled and move toward when they start moving. Positive values shift to the right, negative to the left, and 0 is straight up.
-The box beside this option allows you to input a singular object's group. The target objects will then rotate towards it.
+  The box beside this option allows you to input a singular object's group. The target objects will then rotate towards it.
 - **Acceleration:** Sets the objects’ acceleration. They will continue to accelerate until the max speed is reached.
 - **Friction**: The friction applied to the objects as they move.
-- **NearDist:** Sets the distance for which objects are considered near the target. *Note that one block is equal to 30 units.*
+- **NearDist:** Sets the distance for which objects are considered near the target. _Note that one block is equal to 30 units._
 - **NearFriction**: The object’s friction when it near the target. What counts as near is configured by the NearDist value.
 - **NearAccel**: The object’s acceleration when it moves near the target. What counts as near is configured by the NearDist value.
 
 {{< youtube 5Gp9EL9s-ZI >}}
 
-## Mode 3: Complex follow
+## Mode 3: Complex Follow
 
 Unlike the previous modes, this follow mode has 2 pages of settings and is much more configurable.
+
 - **Steerforce**: The force applied when the objects steer (turn) toward the target.
 - **SpeedRangeLow:** sets the Target GID’s speed range to be considered low.
 - **SteerForceLow:** Sets the Target GID’s steer force when it’s below the speed range set in SpeedRangeLow.
@@ -129,7 +134,7 @@ This trigger lets you edit certain properties of an active advanced follow trigg
 - **Speed**: Modifies the speed of the object’s Y movement. The object will move up when the trigger is activated. This direction can be edited by the Dir setting. If it’s 0 it gets ignored.
 - **Dir**: Modifies the movement direction in degrees. 0 is straight up, positive values rotate to the right, and negative to the left.
 - **Target Control ID**: Allows you to target a specific group ID when using remapping. For example, if you remap a Spawn trigger to use group IDs 1, 2, and 3, and you need to target 3, you can enter a Control ID after enabling the option in the trigger, and input the control id in the upper box. You can find the Control ID option in Extra 2 after clicking Edit Group with the trigger selected.
-*Note that Control ID may not appear in Extra 2 due to a possible bug, but this may be fixed in the future.*
+  _Note that Control ID may not appear in Extra 2 due to a possible bug, but this may be fixed in the future._
 - **Redirect Dir**: Redirects the direction towards a reference object, whose group you input in an input box towards the bottom right.
 
 In this video, there are 3 edit advanced follow triggers. The first one accelerates the spike toward the top of the screen. This can be changed by setting an angle in “Dir”.

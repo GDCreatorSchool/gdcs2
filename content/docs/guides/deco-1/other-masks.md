@@ -19,8 +19,9 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - This guide explains some miscellaneous masks, which we didn't cover in the prior guides.
-{{< /callout >}}
+  {{< /callout >}}
 
 # 1: Saturation Cancel Mask
 
@@ -52,11 +53,13 @@ Here's an example of how this looks in action.
 This mask can make colors look a bit pale, so make sure your background colors and details compensate for that.
 
 ## Pros:
+
 - Insane range of colors
 - Very versatile, can allow for multiple masks
 - Widely increasing in popularity
 
 ## Cons:
+
 - Background colors may look a bit faded
 - Masked patterns cannot feature any overlapping
 - Can be object heavy
@@ -91,6 +94,7 @@ This masking technique is similar to the normal [color pair mask](/docs/guides/d
 {{< img src="https://lh3.googleusercontent.com/d/14NEzFrJyFvtzvO5bqd9-eklhn4YaL7Rq" >}}
 
 4. Overlay the layers. Place a gray block in between these two layers, and if done correctly, both colors will show on the block. Tweak the colors if the background color does not match with the mask color, using the HSV slider.
+
 - _This is not an exact science._ If using a secondary color that isn’t white, the colors will not match 100% correctly. However, given the mask color and base color only connect at corners, it is very difficult to notice.
 
 {{< img src="https://lh3.googleusercontent.com/d/1MLZsyVJap0asOncMkLNONOqH9dtV0ZdF" >}}
@@ -110,10 +114,12 @@ Note that the colors are slightly off, as previously stated.
 {{< img src="https://lh3.googleusercontent.com/d/1h-aPQcmTTox0_C5Mrv9jCgwXSGSaxkvM" >}}
 
 ## Pros
+
 - Large range of colors
 - Blocks can include overlapping
 
 ## Cons
+
 - Block designs usually look simplistic
 - Tricky to incorporate other colors
 
@@ -138,6 +144,7 @@ This masking method is similar to the [color pair mask](/docs/guides/deco-1/laye
 Once again, it uses multiple layers to do this.
 
 ## Setup
+
 1. Take a black block and put it on a low layer.
 2. Copy-paste it and make the copy blending white at around `0.65` opacity. Put it on a higher layer and the end result should be gray.
 
@@ -148,9 +155,10 @@ Once again, it uses multiple layers to do this.
 {{< img src="https://lh3.googleusercontent.com/d/1Yxv8QS542nAZAce_xuZjmvUlTNI8ZQGj" >}}
 
 3. Make your structures. Similar to a Background Mask, make a cutout of the gameplay, filling in everything except the block structures.
- - Make this around the same dark gray as the color combination, and put it between the two layers.
- - Behind this, put a light gray background which should be as identical to the light gray from before as possible.
- - The layering is tricky, so make sure to use the labeled layers in the images while learning the effect.
+
+- Make this around the same dark gray as the color combination, and put it between the two layers.
+- Behind this, put a light gray background which should be as identical to the light gray from before as possible.
+- The layering is tricky, so make sure to use the labeled layers in the images while learning the effect.
 
 {{< img src="https://lh3.googleusercontent.com/d/15wrvXayiFdIk4gCh7RGfinK1-wpZMF-2" >}}
 
@@ -163,9 +171,11 @@ You can add color to the effect, by overlaying gradients and low opacity colors.
 {{< img src="https://lh3.googleusercontent.com/d/10Urq_CFw2OcH9FpdEho7JAqEmZNq0-Gw" >}}
 
 ## Pros
+
 - Interesting visuals
 
 ## Cons
+
 - Hard to use
 - Colors are difficult to manage
 
