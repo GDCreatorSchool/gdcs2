@@ -2898,11 +2898,29 @@ Both of these are regular old polynomials, this equates to evaluating two polyno
 
 {{< callout context="note" icon="outline/photo" >}}
 
+(The limited range implementation)
+
+{{< /callout >}}
+
+This setup only works for inputs from $0$ to $\pi$. To extend this, we can use the following properties:
+
+$$ \sin(x) = \sin(x + 2\pi) $$
+$$ \sin(x) = -\sin(-x) $$
+
+This lets us transform the input as follows:
+
+- Reduce range by round-dividing by $2\pi$
+- If input is negative, negate both input and output
+
+The complete implementation will look like:
+
+{{< callout context="note" icon="outline/photo" >}}
+
 (The full implementation)
 
 {{< /callout >}}
 
-This setup only works for inputs from $0$ to $\pi$, and the error range can be as large as 2%. This can usually be ignored in most applications, but if your level requires more accuracy, accumulating via Taylor will work better.
+The error range for this approximation can be as large as 2%. This can usually be ignored in most applications, but if your function demands more accuracy, accumulating via Taylor will work better.
 
 ## B. Area Triggers as Math Functions
 
@@ -2912,7 +2930,31 @@ This setup only works for inputs from $0$ to $\pi$, and the error range can be a
 
 {{< /callout >}}
 
-## C. Reference Implementations
+## C. Remapping and Spawn Limits
+
+You may have noticed that we are not performing any ID remaps. Usually, for each of the functions listed I have specified `C:1`/`T:1` for the input and `C:2`/`T:2` for the output. This is convenient for two main reasons:
+
+- Since only two endpoints are relevant, remaps need not concern themselves with other IDs.
+- Naming is simplified since `1` always stands for "Input" and `2` always stands for "Output."
+
+There are two main approaches to calling these functions:
+
+1. **Item setting:** the input is directly set, and the function is called without remaps. This is used when nesting functions inside a bigger function (e.g. $\tan(x)$). The inner function can only be called once per tick by the outer function, but the outer function can be used infinitely many times for a tick.
+2. **Remaps:** The inputs are directly remapped onto IDs `1` and `2`. Use this approach for external calls (player motion, coin conditions, enemy AI, etc.). The remapping would make the function only usable once per tick.
+
+{{< callout context="note" icon="outline/photo" >}}
+
+*(example remap)*
+
+{{< /callout >}}
+
+{{< callout context="tip" title="Further Reading: Variable Remaps" icon="outline/book" >}}
+
+More information about remaps can be found in the [Adding Remappable Local Variables](/docs/guides/triggers-2/making-functions#3-adding-remappable-local-variables) section of the Making Functions guide.
+
+{{< /callout >}}
+
+## D. Reference Implementations
 
 A list of useful functions presented in this guide.
 The code snippets provided can be copied and pasted directly into the game.
@@ -2938,7 +2980,7 @@ These are constants that you will have to set before the function is run. Their 
 
 ### Binary Stacked Move, Small Step
 
-- **Entry Point:** Group 5
+- **Entry Point:** Ghttps://sunbird.tools/roup 5
 - **Target:** Group 10
 - **Extra Groups:** 11-20
 
