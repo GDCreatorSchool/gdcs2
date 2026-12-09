@@ -17,6 +17,8 @@ seo:
   description: How to use Geometry Dash's level editor, going over how to navigate the editor, and the build, edit, and delete tabs.
   canonical: placing-objects
   noindex: false
+aliases:
+  - Placing Objects
 ---
 
 {{< callout context="caution" title="Some emojis are outdated or missing" icon="alert-triangle" >}}
