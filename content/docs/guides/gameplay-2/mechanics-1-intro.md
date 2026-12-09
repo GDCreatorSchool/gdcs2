@@ -20,15 +20,16 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - Effective mechanics generally follow these 3 principles: Extensiveness, Immersion, and Engagement.
 - Mechanics need to be introduced to the player, but be careful to not forget about them and cause burnout.
 - Knowing how to combine existing mechanics to create new ones and introduce those is also important as well.
 
 {{< /callout >}}
 
-** **
+---
 
-**Mechanics** are __rules or gimmicks in gameplay that add more to the existing gameplay a level has__. An example of this is the health bar, where once it’s depleted, you die. What makes mechanics interesting is their ability to completely change how the player approaches the level, giving the opportunity to make creative gameplay.
+**Mechanics** are **rules or gimmicks in gameplay that add more to the existing gameplay a level has**. An example of this is the health bar, where once it’s depleted, you die. What makes mechanics interesting is their ability to completely change how the player approaches the level, giving the opportunity to make creative gameplay.
 
 This guide will explain the process behind creating custom mechanics for your gameplay. For implementing them, you should check out the [Intermediate Triggers](/docs/guides/triggers-2/the-trigger-process/) unit for its logic-based guides.
 
@@ -54,7 +55,7 @@ These are some steps toward establishing a good mechanic:
 
 2. **Experimentation** - After establishing the rules for your new mechanic, give the player some time to experiment with it. It’s fine to assume that they’ve already mastered a default mechanic in-game, but when adding new mechanics you should let them understand it first. If a player can’t understand the mechanic, it’s likely not to be used; if that mechanic is integral to your gameplay, then you’ve just lost a player. For example, Hollow Knight provides you with the Dash ability shortly after one of the early bosses in the game. You’re given the information you need to know on dashing, but as you leave the arena you have to dash over some small pits of acid. These dashes start off simple, and after the first few dashes are done you then get shown that you can dash in midair. Past this point you’ve mastered that mechanic and it can be added to the gameplay loop.
 
-3. **Burnout** - Using a skill consistently makes the gameplay feel more tied together. Players will forget about mechanics that serve no integral purpose to the gameplay, ultimately undermining its purpose. Those who try to master that skill will be unable to if it’s not used, and people who have already mastered that skill will stop using it without being given that chance. In either case, that mechanic is now wasted, causing **burnout** - __a skill which you introduced is no longer seen as important for the player.__
+3. **Burnout** - Using a skill consistently makes the gameplay feel more tied together. Players will forget about mechanics that serve no integral purpose to the gameplay, ultimately undermining its purpose. Those who try to master that skill will be unable to if it’s not used, and people who have already mastered that skill will stop using it without being given that chance. In either case, that mechanic is now wasted, causing **burnout** - **a skill which you introduced is no longer seen as important for the player.**
 
 Burnout can occur early in your level; introducing a mechanic but the player never figures out how it could be applied is a good example. On the flipside, it can occur later; chances to meaningfully use the mechanic are less frequent, so they stop caring about it. Burnout is a sign of boredom, so it’s crucial to watch out for it when playtesting.
 
@@ -62,9 +63,9 @@ Burnout can occur early in your level; introducing a mechanic but the player nev
 
 Sometimes mechanics can be combined to add to the gameplay flow. For example, spears in Rain World can be used to damage enemies, but it can also be used as a grabbable bar for platforming. Communicating when mechanics are used at the same time is important as well. If you want the player to learn how to apply existing skills they’ve learned, consider telling the player upfront how to combine certain skills together. An example of this is how you can stack orbs and portals together, requiring the player to understand both mechanics to know how the new one works. If you want the player to master your gameplay by learning new combinations of skills, consider leaving the skills as things the player themselves can discover.
 
-You can use a **Skill Chain**, or a __combination of skills which the player learns in a sequence__, to determine which mechanics will work together. For example, you must know how to pick up a pencil before you can learn how to write.
+You can use a **Skill Chain**, or a **combination of skills which the player learns in a sequence**, to determine which mechanics will work together. For example, you must know how to pick up a pencil before you can learn how to write.
 
-All skill chains start with **pre-existing skills**, which are __skills already mastered by the player__. Within Geometry Dash, you’re safe to assume that the player knows the fundamental mechanics before they play your level. From here, introducing skills and mechanics will make players form connections to their pre-existing skills. You can map out a skill chain to understand the order in which players may learn new skills, such as in this example here.
+All skill chains start with **pre-existing skills**, which are **skills already mastered by the player**. Within Geometry Dash, you’re safe to assume that the player knows the fundamental mechanics before they play your level. From here, introducing skills and mechanics will make players form connections to their pre-existing skills. You can map out a skill chain to understand the order in which players may learn new skills, such as in this example here.
 
 {{< img src="https://lh3.googleusercontent.com/d/1l8Qrjv1UEpHMgOol6F9uBwZ-Q7SLgcRM" >}}
 
@@ -72,6 +73,5 @@ Making a flowchart like this makes identifying the pre-existing skills players n
 
 # Sources
 
-- [Adapting Cognitive Task Analysis to Elicit the Skill Chain of a Game](<https://www.researchgate.net/publication/319537800_Adapting_Cognitive_Task_Analysis_to_Elicit_the_Skill_Chain_of_a_Game>)
-- [The Chemistry of Game Design](<https://lostgarden.home.blog/2021/03/13/the-chemistry-of-game-design-2/>)
-
+- [Adapting Cognitive Task Analysis to Elicit the Skill Chain of a Game](https://www.researchgate.net/publication/319537800_Adapting_Cognitive_Task_Analysis_to_Elicit_the_Skill_Chain_of_a_Game)
+- [The Chemistry of Game Design](https://lostgarden.home.blog/2021/03/13/the-chemistry-of-game-design-2/)

@@ -20,22 +20,24 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - The BPM trigger lets you accurately make guidelines for your song, which is helpful for syncing gameplay properly.
 - You can find the BPM of your song using a site like Tunebat.
 
 {{< /callout >}}
 
-** **
+---
+
 # 1: BPM Trigger
 
-Place down the {{< img src="images/GDEmotes/Triggers/BPM.png" class="emote">}} BPM Trigger and go to {{< img src="images/GDEmotes/Buttons/EditObject.png" class="emote">}} Edit Object. You should see this menu:
+Place down the {{< img src="images/gd-emotes/triggers/bpm.png" class="emote">}} BPM Trigger and go to {{< img src="images/gd-emotes/buttons/edit-object.png" class="emote">}} Edit Object. You should see this menu:
 
 {{< img src="https://lh3.googleusercontent.com/d/1eXp_TaIdbOEhPRh5So0-VuSAS1KAxqeR" >}}
 
 - **BPM** - the number of major beats per minute in your song. You can usually tell the song's BPM based on the percussion, but there are other means to determine it as you'll see later. Using this will add yellow guidelines at the appropriate time in your level.
 - **BPB** - the number of secondary beats in between each major beat. Setting this anything larger than 1 will add orange guidelines which are used to indicate the frequency of the secondary beats.
 - **Duration** - the number of seconds that the trigger will draw guidelines for.
-- **Speed** - lets you adjust the guidelines' position based on the player's speed. You can click on the button to change the speed, as with the {{< img src="images/GDEmotes/Triggers/StartPos.png" class="largeemote">}} trigger.
+- **Speed** - lets you adjust the guidelines' position based on the player's speed. You can click on the button to change the speed, as with the {{< img src="images/gd-emotes/triggers/start-pos.png" class="largeemote">}} trigger.
 - **Disable** - lets you hide the guidelines as necessary.
 
 # 2: Finding Song BPM
@@ -61,4 +63,3 @@ In my case the song's BPM is 146, so I configure the BPM trigger accordingly and
 {{< img src="https://lh3.googleusercontent.com/d/1p4Oxiym-f4_mUWFPzUJify84gfJH2HU8" >}}
 
 {{< img src="https://lh3.googleusercontent.com/d/1HCnGzLVr5AaS6V6PwTxpbQvbRPMkxg-s" >}}
-

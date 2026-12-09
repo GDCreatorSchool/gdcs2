@@ -20,6 +20,7 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - Texture is a type of detail that communicates how an object might feel to touch.
 - Although it’s very tempting to make textures by spamming objects, being smart about how you place your objects will save you time and make your textures more effective.
 - Many materials like metal, wood, and glass have distinct properties which you can leverage when making textures. It’s a good idea to employ photo reference and do some basic research on materials not covered here.
@@ -27,30 +28,34 @@ tags:
 
 {{< /callout >}}
 
-** **
+---
+
 When people talk about textures, they typically refer to them as means for more “realistic” decoration to communicate what materials an object is made of.
 
-However, textures are useful for more than just realism. The following art was made by [NAKA](<https://naka.bio/>) as part of an abstract art prompt, and even though it’s not depicting any real-life objects, the texture and form still help you imagine what it might feel like to touch it. Here we will explain how to render certain materials and use textures in more interesting ways, such as the art below.
+However, textures are useful for more than just realism. The following art was made by [NAKA](https://naka.bio/) as part of an abstract art prompt, and even though it’s not depicting any real-life objects, the texture and form still help you imagine what it might feel like to touch it. Here we will explain how to render certain materials and use textures in more interesting ways, such as the art below.
 
 {{< img src="https://lh3.googleusercontent.com/d/1SKdRx3_Jqf8ivTtjIgHu0QqpM2NTQPqv" >}}
 
-
 # 1: Using Textures
 
-Before we get into specifics of how to create textures, it’s important to lay down a few principles about how they work. Many creators end up with messy, spammed textures in their work because they don’t think about the *how* of using textures when building.
-## Implied Texture
-**Implied texture** is crucial for making efficient textures. This is when viewers use visual context clues to “fill in” details in your decoration, even when those details don’t actually exist. This will help you save time and objects when making textures, since you don’t *actually* need to lay down every single line and shape in a complex texture.
+Before we get into specifics of how to create textures, it’s important to lay down a few principles about how they work. Many creators end up with messy, spammed textures in their work because they don’t think about the _how_ of using textures when building.
 
-For instance, take this digital painting by [Philipp Urlich](<https://urlich.art/projects>). The grass is very detailed up front, but it quickly gets simplified into flat swathes of color with some basic hue variation. This also occurs with the trees; the trees closer to the viewer have far more texture than the more distant trees, which only have one or two colors on them.
+## Implied Texture
+
+**Implied texture** is crucial for making efficient textures. This is when viewers use visual context clues to “fill in” details in your decoration, even when those details don’t actually exist. This will help you save time and objects when making textures, since you don’t _actually_ need to lay down every single line and shape in a complex texture.
+
+For instance, take this digital painting by [Philipp Urlich](https://urlich.art/projects). The grass is very detailed up front, but it quickly gets simplified into flat swathes of color with some basic hue variation. This also occurs with the trees; the trees closer to the viewer have far more texture than the more distant trees, which only have one or two colors on them.
 
 {{< img src="https://lh3.googleusercontent.com/d/1KwYFa37UYP4fFeGGcjBjuw6_NfgFhWaj" >}}
 
 ## Texture Density
-Implied texture also relates to **texture density**, or __how intricate a texture is__. People don’t just simplify textures to save time, but because that effort could be completely wasted. If you try to make extremely small and dense textures, they’ll often just turn an object into a noisy, indistinguishable mess rather than adding to it in a positive way.
+
+Implied texture also relates to **texture density**, or **how intricate a texture is**. People don’t just simplify textures to save time, but because that effort could be completely wasted. If you try to make extremely small and dense textures, they’ll often just turn an object into a noisy, indistinguishable mess rather than adding to it in a positive way.
 
 Texture is one of those things where it's a good idea to build up from a point of simplicity and not to go overboard with it. You can start by trying to find large shapes with major value changes and then start to get more detailed as you develop the textures further.
 
 ## Focus
+
 But which objects should you give more texture than others? Well besides objects that are closer to the camera, you should give texture to objects that you want to emphasize more. Textures are another way to create contrast, just like shapes and colors, so a more textured object will stand out more than a less textured one assuming everything else about those objects are the same.
 
 Generally the more detailed a texture is, the wider the value range and the more attention that object will demand. This links back to [Depth of Field](/docs/guides/deco-2/light-5-texture/) and [Atmospheric Perspective](/docs/guides/deco-2/light-5-texture/), since they’re both ways to control the viewer’s focus and make certain details less prominent.
@@ -58,6 +63,7 @@ Generally the more detailed a texture is, the wider the value range and the more
 # 2: Rendering Specific Materials
 
 ## Metals
+
 There are many types of metals you can render, as well as different conditions and properties that change how you render them. You will need a different approach if you're rendering something like polished chrome compared to rusted copper.
 
 **Reflective Metals**
@@ -88,6 +94,7 @@ With that in mind, I made a 10 minute drawing to simulate both of these parts of
 {{< img src="https://lh3.googleusercontent.com/d/1sZpIY2ctspBBk3_4XL-CxvzS57hx7Ay8" >}}
 
 ## Water
+
 Water is another very reflective texture, like the reflective metals mentioned earlier. There are three water scenarios we’ll cover here, being flat water, slightly rippled water and wind/rain on water.
 
 **Flat Water**
@@ -113,7 +120,8 @@ The basic shape of waves are triangles with some added flow in their shape. More
 {{< img src="https://lh3.googleusercontent.com/d/1ItwOPcDELc0b80Z5OGEZqChjla0NB_Oz" >}}
 
 ## Glass
-Glass can be interesting to render just because there's so much you can do with it. If it is a clear glass like a cup or window, then there's very little you need to render. If you’re making a window, then aside from the panes you can make it reflect the outside world. For any clear glass, you can define the shapes with just some highlights to the edges which is where the light can make it shine. This can be used for rendering objects like a drinking glass, such as this painting by [John Stone](<https://www.artstation.com/johnstone>).
+
+Glass can be interesting to render just because there's so much you can do with it. If it is a clear glass like a cup or window, then there's very little you need to render. If you’re making a window, then aside from the panes you can make it reflect the outside world. For any clear glass, you can define the shapes with just some highlights to the edges which is where the light can make it shine. This can be used for rendering objects like a drinking glass, such as this painting by [John Stone](https://www.artstation.com/johnstone).
 
 {{< img src="https://lh3.googleusercontent.com/d/1h-NFsgDTUgFsPTOhybiBcCssFxllOD7X" >}}
 
@@ -136,7 +144,7 @@ Of course, there's more to bark than just the color. There are many types of tre
 
 Bigger and older trees will have a less cylindrical shape than smaller and younger trees. This is very much useful in conveying the age and even the importance of a tree.
 
-Take the White Tree of Gondor from the *Lord of the Rings* films. You can see how gnarled the tree looks. This gives a sense of how ancient it is and due to the context of its surroundings, you can infer that it has some kind of significance even if you haven’t been told what it symbolises.
+Take the White Tree of Gondor from the _Lord of the Rings_ films. You can see how gnarled the tree looks. This gives a sense of how ancient it is and due to the context of its surroundings, you can infer that it has some kind of significance even if you haven’t been told what it symbolises.
 
 {{< img src="https://lh3.googleusercontent.com/d/1kGUfK9kHQTSnPA3C1MDdKZfO0UZhjGXD" >}}
 
@@ -145,19 +153,19 @@ Once trees are cut into planks and boards, you’ll need a different texture for
 
 These four photos show the different ways that the wood grain can appear. Wood grain can be put into two different categories; open grain and tight grain. Open grain will have more value contrast, whereas tight grain looks much softer and has less overall contrast like the 1st image. You can also categorize wood grain by how much “straightness” there is; it’ll usually have straight lines with some “rings” scattered, or it’ll have far more swirls and rings in it, depending on how the wood was cut out.
 
--# *Straight, tight grain*
+-# _Straight, tight grain_
 
 {{< img src="https://lh3.googleusercontent.com/d/1EiX6Ta4SaffMhYrIf6vuYJj4F3wuAN-h" >}}
 
--# *Straight, open grain*
+-# _Straight, open grain_
 
 {{< img src="https://lh3.googleusercontent.com/d/1HFrpo3917BnREjdNHnx86LrdO78NTeTk" >}}
 
--# *Circular, open grain*
+-# _Circular, open grain_
 
 {{< img src="https://lh3.googleusercontent.com/d/11eaJmfnhVEbYaZuBWUYIdVctxXMq06mH" >}}
 
--# *Circular, tight grain*
+-# _Circular, tight grain_
 
 {{< img src="https://lh3.googleusercontent.com/d/1aMWoKnr8TSMFOTsUFATB-joGa4I_Ci42" >}}
 
@@ -173,7 +181,9 @@ This was a quick study I did of an egg in the past. You can tell that the wood i
 # 3: Rendering Texture Effects
 
 There are many visual effects you can create with textures. This section will go over many of them.
+
 ## Subsurface Scattering
+
 Subsurface scattering is the effect where light hits a translucent object, resulting in the rays of light bouncing all around the inside of the object. This effectively makes the object glow.
 
 You can take the actual name of this effect to understand how it works. Subsurface means beneath the surface, so you can infer that the light scatters beneath the surface of an object. Subsurface scattering can normally be seen in bits of the skin such as ears, nose and fingers.
@@ -195,25 +205,28 @@ However, it is good to know that SSA can occur in other places like in plants or
 {{< img src="https://lh3.googleusercontent.com/d/1fhZtLPh6V_N-MSL4tHhokB6UUUfqV3_7" >}}
 
 ## Depth of Field
-Many cameras have an automatic or manual focusing feature, where they __focus on a specific area or object and blur the rest of the scene__. This is actually how our eyes work and the effect that happens is called **depth of field**. It is a hard thing to try and actively notice with your eyes as whenever you try to focus on the blurred part, it instantly becomes unblurred.
+
+Many cameras have an automatic or manual focusing feature, where they **focus on a specific area or object and blur the rest of the scene**. This is actually how our eyes work and the effect that happens is called **depth of field**. It is a hard thing to try and actively notice with your eyes as whenever you try to focus on the blurred part, it instantly becomes unblurred.
 
 Depth of field is a useful thing to try and implement as it can help to control the viewers area of focus and to distinguish between what is important and what isn’t. Keep in mind that you don’t need your depth of field to only focus on one object or range; you can lower its strength and only use it on objects very close or far away from the viewer.
 
 {{< img src="https://lh3.googleusercontent.com/d/1wx4Omcbqmetvc6uSuKdNg3JvnvFqGsHd" >}}
 
 ## Atmospheric Perspective
-**Atmospheric Perspective**, sometimes referred to as Aerial perspective, is the __softening of details and contrast levels the further away objects are__ (normally in an open area with a sky). As objects recede away from the viewer or viewing point, they will become closer to the color of the sky, blending in a bit more and appearing less detailed. It helps to think of it as seeing objects through tons and tons of layers of air or fog.
+
+**Atmospheric Perspective**, sometimes referred to as Aerial perspective, is the **softening of details and contrast levels the further away objects are** (normally in an open area with a sky). As objects recede away from the viewer or viewing point, they will become closer to the color of the sky, blending in a bit more and appearing less detailed. It helps to think of it as seeing objects through tons and tons of layers of air or fog.
 
 {{< img src="https://lh3.googleusercontent.com/d/1jWe_pNMolYPVxe_Hpbaq-TeJx95avVLH" >}}
 
-Take this screenshot from the game *Little Nightmares II*. You can clearly see that the buildings get less detailed, and beyond a certain point, the houses all seem to merge into a foggy haze that starts taking up the color of the farthest point.
+Take this screenshot from the game _Little Nightmares II_. You can clearly see that the buildings get less detailed, and beyond a certain point, the houses all seem to merge into a foggy haze that starts taking up the color of the farthest point.
 
 Of course depending on the scenario, atmospheric perspective can and often will be much less intense, but it all depends on context. A strong atmospheric perspective with lots of haze can make it a whole lot gloomier but it also gives you an opportunity to focus on making sure everything else looks good. The viewer won’t care much about a point that doesn't convey lots of visual information and that isn’t where they should be focusing on.
 
 ## Fresnel Effect
-The **Fresnel effect** is an effect in optics __relating the angle of incidence to the intensity of the reflection__. Fully understanding why this happens requires some physics, but not too much so do not worry.
 
-The *2nd Law of Reflection* states that the angle of incidence is the same as the angle of reflection, which we measure with respect to the normal of the surface. The normal is an imaginary line that is perpendicular to its surface, and the incident ray is the ray of light that falls onto the surface. Therefore, the reflected ray is the same as the ray of light that is reflected from the surface.
+The **Fresnel effect** is an effect in optics **relating the angle of incidence to the intensity of the reflection**. Fully understanding why this happens requires some physics, but not too much so do not worry.
+
+The _2nd Law of Reflection_ states that the angle of incidence is the same as the angle of reflection, which we measure with respect to the normal of the surface. The normal is an imaginary line that is perpendicular to its surface, and the incident ray is the ray of light that falls onto the surface. Therefore, the reflected ray is the same as the ray of light that is reflected from the surface.
 
 {{< img src="https://lh3.googleusercontent.com/d/13Au7QLl6MTrnx69QOAzNPP69s8qtuGlm" >}}
 
@@ -227,8 +240,6 @@ It's good to know that almost everything follows the Fresnel effect, and not jus
 
 These three photos are of the same leaf, with just a change to the angle they were taken. You can see that the greens start getting bluer and reflecting the color of the sky.
 
-
 # Sources
 
 - Scott Robertson: How to Render, Chapter 10
-

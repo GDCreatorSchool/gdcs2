@@ -10,3 +10,4 @@ LICENSE
 .npmrc
 .gitkeep
 *.woff*
+*.json

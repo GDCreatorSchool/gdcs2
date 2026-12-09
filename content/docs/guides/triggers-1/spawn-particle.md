@@ -20,13 +20,14 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - The Spawn Particle trigger lets you spawn particle objects at a group of your choosing.
 
 {{< /callout >}}
 
-** **
+---
 
-The {{< img src="images/GDEmotes/Triggers/SpawnParticle.png" class="largeemote" >}} Spawn Particle trigger copies particles in the group you specify, and spawns them at a new location without moving the particle objects. *Note that this trigger requires your particles to have finite duration to work.*
+The {{< img src="images/gd-emotes/triggers/spawn-particle.png" class="largeemote" >}} Spawn Particle trigger copies particles in the group you specify, and spawns them at a new location without moving the particle objects. _Note that this trigger requires your particles to have finite duration to work._
 
 # 1: Spawn Particle
 
@@ -42,4 +43,3 @@ The {{< img src="images/GDEmotes/Triggers/SpawnParticle.png" class="largeemote" 
 The +/- sliders next to “Scale” and “Rotation” is variance and will randomize their respective options’ values each attempt.
 
 {{< youtube rv8ACa8Km5I >}}
-

@@ -20,6 +20,7 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - Your trigger workflow needs to have three things: functions, modules, and truth conditions.
 - Functions show the trigger's specific tasks; make them clear and descriptive.
 - Modules are parts that execute the function. They are recursive in nature.
@@ -28,10 +29,11 @@ tags:
 
 {{< /callout >}}
 
-** **
+---
+
 # 1: Functions
 
-A **function** is a __set of triggers that performs a certain task.__ What do you want your triggers to do? Make the background pulse? Move text onto the screen? It's essential to specify your function in the beginning, because it sets your workflow's end goal. *The more specifications you give to a function, the more complex the trigger setup.*
+A **function** is a **set of triggers that performs a certain task.** What do you want your triggers to do? Make the background pulse? Move text onto the screen? It's essential to specify your function in the beginning, because it sets your workflow's end goal. _The more specifications you give to a function, the more complex the trigger setup._
 
 For example, let's say you want a system that increases a number when the player clicks. If you decide to add double clicks to this system by increasing a seperate number, the trigger setup becomes more complex.
 
@@ -39,11 +41,11 @@ Functions are your endpoint, but you still need the pieces to make the function 
 
 # 2: Modules
 
-A **module** is a __trigger or group of triggers that serves the function.__ They are the parts that make a set of objects move, pulse, or rotate, the list goes on. What makes these modules special is their **recursive** nature - __they can trigger other modules__, which can then trigger other modules and so on. It's good practice to label these modules and their links so that you don't get lost in the creating process. With the function and module set in place, there is still an issue: they won’t know when to activate.
+A **module** is a **trigger or group of triggers that serves the function.** They are the parts that make a set of objects move, pulse, or rotate, the list goes on. What makes these modules special is their **recursive** nature - **they can trigger other modules**, which can then trigger other modules and so on. It's good practice to label these modules and their links so that you don't get lost in the creating process. With the function and module set in place, there is still an issue: they won’t know when to activate.
 
 # 3: Truth Conditions
 
-Whether you want one module to activate first or simultaneously, you will need to set the module’s **Truth Conditions**: __they dictate when a module will activate.__ You'll find some examples of these explained in the Spawn lesson.
+Whether you want one module to activate first or simultaneously, you will need to set the module’s **Truth Conditions**: **they dictate when a module will activate.** You'll find some examples of these explained in the Spawn lesson.
 
 Like language, there are many ways to paraphrase a function. These truth conditions can be stacked or used in many different ways. If you want to build a click counter, what modules and truth conditions can you use?
 
@@ -63,7 +65,7 @@ For this section, have the GD Editor open with you; let's apply this workflow to
 
 ## Example 1: Adaptive Gameplay
 
-For this example, the gameplay will change depending on the player’s Y position. If the player’s height increases, *some blocks will move up and others will move down.*
+For this example, the gameplay will change depending on the player’s Y position. If the player’s height increases, _some blocks will move up and others will move down._
 
 Here’s a flowchart which shows its function:
 
@@ -71,9 +73,9 @@ Here’s a flowchart which shows its function:
 
 For the function, there are 2 modules you can use.
 
-- __Follow Player Y__ trigger to lock an object to the player’s Y position.
+- **Follow Player Y** trigger to lock an object to the player’s Y position.
 
-- __Follow triggers & Y Mods__ to change how different blocks move.
+- **Follow triggers & Y Mods** to change how different blocks move.
 
 The truth condition here will be the default: the triggers activate when the player passes by them.
 
@@ -85,7 +87,7 @@ This can also be combined with other modules: by using collision triggers as a t
 
 ## Example 2: Double Click
 
-Here, the background will pulse red when the player clicks once, and green when they double click. A **double click** will be defined as __clicking twice within `0.25` seconds__.
+Here, the background will pulse red when the player clicks once, and green when they double click. A **double click** will be defined as **clicking twice within `0.25` seconds**.
 
 Here’s a flowchart which shows how this function works:
 
@@ -93,11 +95,11 @@ Here’s a flowchart which shows how this function works:
 
 Here, we'll use three modules in total:
 
-- __Touch trigger__ that sets off the whole mechanism when the player clicks for the first time.
+- **Touch trigger** that sets off the whole mechanism when the player clicks for the first time.
 
-- Module that __detects when they click a second time__,
+- Module that **detects when they click a second time**,
 
-- and a __Timer__ that can be easily reset.
+- and a **Timer** that can be easily reset.
 
 To make this work, you can use a collision trigger & move triggers in conjunction. When the player clicks, the touch trigger activates a move trigger which moves a collision block instantly. If the player clicks twice, the block will therefore move into another collision.
 

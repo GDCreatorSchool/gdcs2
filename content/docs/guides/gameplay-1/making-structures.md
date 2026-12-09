@@ -20,12 +20,13 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - Structuring affects both the gameplay and the decoration of a level. Creating good structures makes a level more readable and more intuitive to play. You can do this by directing the player towards essential points, which are platforms and hazards they need to be aware of.
 - Structuring can also be used to fix some issues not related to the actual level, such as skips. You'll have to do playtesting to identify and fix skips correctly.
 
 {{< /callout >}}
 
-** **
+---
 
 # 1: Why Structure?
 
@@ -35,11 +36,11 @@ Additionally, they can help prevent bugs by making it hard for people to skip se
 
 # 2: Guiding the Player
 
-Structures have **essential points**. __These contain the areas the player will interact with, and the hazards they will avoid__. Some examples of essential points are the tops of platforms and any spikes the player can die to, as they guide a majority of the player’s actions.
+Structures have **essential points**. **These contain the areas the player will interact with, and the hazards they will avoid**. Some examples of essential points are the tops of platforms and any spikes the player can die to, as they guide a majority of the player’s actions.
 
 {{< img src="https://lh3.googleusercontent.com/d/1NY5lx7VEcdsCii4T7OAFgeYan6NBYo0T" >}}
 
-The rest of your structures should be oriented so they point towards your essential points. This will clarify what the player should aim for and avoid. In this example, a player can easily identify where the platforms are, and where they *shouldn’t* click if they want to make it to the right ones.
+The rest of your structures should be oriented so they point towards your essential points. This will clarify what the player should aim for and avoid. In this example, a player can easily identify where the platforms are, and where they _shouldn’t_ click if they want to make it to the right ones.
 
 {{< img src="https://lh3.googleusercontent.com/d/10LUsXZam7B8pW21q9UWFy0Oc_yjAePSu" >}}
 
@@ -63,6 +64,6 @@ If all else fails, put a wall of spikes at the floor and ceiling of your level. 
 
 # 4: Tips for Decoration
 
-Avoid structuring using {{< img src="images/GDEmotes/Buttons/FreeMove.png" class="emote" >}} Free Move, as this can be quite annoying for decorators. Try {{< img src="images/GDEmotes/Buttons/Snap.png" class="emote" >}} snapping your structures to the grid, or aligning them with the half or quarter sized grids.
+Avoid structuring using {{< img src="images/gd-emotes/buttons/free-move.png" class="emote" >}} Free Move, as this can be quite annoying for decorators. Try {{< img src="images/gd-emotes/buttons/snap.png" class="emote" >}} snapping your structures to the grid, or aligning them with the half or quarter sized grids.
 
 Additionally, try to make your structures using simple shapes, like blocks and slopes. Leave more complex details up to the decorator.

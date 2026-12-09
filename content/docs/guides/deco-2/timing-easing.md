@@ -19,6 +19,7 @@ tags:
   - Grade 2
   - Animation
 ---
+
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
 
 - Timing measures movement in terms of frames: slow moving objects have more frames in between while fast moving objects have less frames.
@@ -29,11 +30,11 @@ tags:
 
 {{< /callout >}}
 
-- - -
+---
 
 # 1: Timing
 
-While time is measured in seconds, animation is measured in **frames**, *which are single images captured at a particular point in time*. Timing shows how many frames are required to complete a specific action. Assuming the creator is using the same framerate, more frames between poses create slower actions, while less frames between poses seem faster. Knowing when to use slow or fast timings will give you a strong foundation to animate.
+While time is measured in seconds, animation is measured in **frames**, _which are single images captured at a particular point in time_. Timing shows how many frames are required to complete a specific action. Assuming the creator is using the same framerate, more frames between poses create slower actions, while less frames between poses seem faster. Knowing when to use slow or fast timings will give you a strong foundation to animate.
 
 {{< img src="https://lh3.googleusercontent.com/d/1QmuaIRG4iFh1emuYhbtKnXo_qCVHaqIk" >}}
 
@@ -121,7 +122,7 @@ As you can see, Squidward clearly looks happy and relaxed, as he plops into the 
 
 {{< gif src="https://media1.tenor.com/m/8UmntBwQJSsAAAAd/spongebob-spongebob-squarepants.gif" >}}
 
-Or even here, where  Squidward is annoyed and quickly packs up his lawn chair. If it had a smooth, slow ease, it would probably look like he was gently packing up everything, looking happy and calm. If it didn't have any real timing at all, the movement would look robotic, like an emotionless task being completed. Because it starts slow and Squidward rushes back to his house, it tells us he is doing that out of pure spite and annoyance.
+Or even here, where Squidward is annoyed and quickly packs up his lawn chair. If it had a smooth, slow ease, it would probably look like he was gently packing up everything, looking happy and calm. If it didn't have any real timing at all, the movement would look robotic, like an emotionless task being completed. Because it starts slow and Squidward rushes back to his house, it tells us he is doing that out of pure spite and annoyance.
 
 ## Example 4: Jiequan
 

@@ -20,17 +20,18 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - Backgrounds should express a slightly different interpretation of your main ideas compared to the blocks.
 - When making your background, make sure that it contrasts from the blocks in terms of details and colors. This will help keep the level’s gameplay readable.
 - Finally, you can use multiple layers in your background, and an effect called Parallax, to make your level feel like it’s a 3D space. To complement this, you can create depth by having a lot of varying shape sizes and using overlap.
 
 {{< /callout >}}
 
-** **
+---
 
 # 1: Creating Fitting Backgrounds
 
-Backgrounds are **the non-interactive visual elements behind a level's layout and block designs**. They should always help the block design express the key ideas or themes of a part. Their main point shouldn’t be to just fill space, *but to provide another way to show your ideas*.
+Backgrounds are **the non-interactive visual elements behind a level's layout and block designs**. They should always help the block design express the key ideas or themes of a part. Their main point shouldn’t be to just fill space, _but to provide another way to show your ideas_.
 
 Picture what things would make sense to be with the block design, and mark them as candidates to be put into the background. As an example, suppose your part takes place in a factory, where your block design might be based on the factory’s industrial machinery. Then, a good choice may be to include conveyor belts and foundries in the background to elaborate further upon the theme.
 
@@ -86,9 +87,9 @@ A background and foreground can work spectacularly together to create depth, an 
 
 ## Parallax
 
-This is an easy way to create depth in your part. The basic principle of **parallax** is this: __As something moves further into the background, it will move slower on the screen__. For example, a mountain deep in the background should appear to hardly move on the screen at all, while the foreground moves backwards at a faster rate. The following video demonstrates how parallax works intuitively.
+This is an easy way to create depth in your part. The basic principle of **parallax** is this: **As something moves further into the background, it will move slower on the screen**. For example, a mountain deep in the background should appear to hardly move on the screen at all, while the foreground moves backwards at a faster rate. The following video demonstrates how parallax works intuitively.
 
-{{< youtube 2z4OTRFuLP8 >}} 
+{{< youtube 2z4OTRFuLP8 >}}
 
 To implement parallax in GD, get some object to follow player X and player Y using a move trigger. Then, use the follow trigger on the background layers and set the trigger’s follow group to the group of the aforementioned object. To tweak the speed of the background layer, you can vary the “XMod” and “YMod” properties on the trigger.
 
@@ -115,4 +116,3 @@ Making shapes smaller as they move further back in the background layers isn't a
 From the figure below, there are two pairs of rectangles. In the left pair, the blue rectangle appears to be in front in space despite being smaller than the red rectangle. This is because there is a clear overlap of the blue rectangle over the red rectangle. However, once the overlap is removed as it is in the right pair, the relationship between the two rectangles in space becomes ambiguous, making it harder to create depth.
 
 {{< img src="https://lh3.googleusercontent.com/d/1F6HLzpcoNGWK1h_Of5MYWAsTCxkXgEZY" >}}
-

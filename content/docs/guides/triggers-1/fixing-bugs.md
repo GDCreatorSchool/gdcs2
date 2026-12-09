@@ -18,24 +18,24 @@ tags:
   - Grade 1
   - Trigger Concepts
 ---
+
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
 
 - Bugs are errors that don’t match what you intended.
 - You can find the cause of a bug by checking the groups and the triggers.
 - How you fix a bug depends on the type of bug and its complexity.
 
-
 {{< /callout >}}
 
-- - -
+---
 
-# 1: What is a Bug?
+# 1: What Is a Bug?
 
-A **bug** is when **something happens in-game you didn’t intend for**. The first step to fixing any bug in your level is to identify *what* the problem is. While working with triggers, you should playtest often in order to spot a bug before the trigger work gets complex, and harder to bugfix. Before starting, you should have a *clear vision of the process and the result*. This can be made simpler by adding text objects as labels to organize your work. When playtesting, keep your eye out for anything that doesn't match your said vision. Once you have identified any bug, move on to the next step.
+A **bug** is when **something happens in-game you didn’t intend for**. The first step to fixing any bug in your level is to identify _what_ the problem is. While working with triggers, you should playtest often in order to spot a bug before the trigger work gets complex, and harder to bugfix. Before starting, you should have a _clear vision of the process and the result_. This can be made simpler by adding text objects as labels to organize your work. When playtesting, keep your eye out for anything that doesn't match your said vision. Once you have identified any bug, move on to the next step.
 
-# 2: Why are These Bugs Occurring?
+# 2: Why Are These Bugs Occurring?
 
-Now that we know a bug exists, our next step is to examine *why* these bugs happen. This is the most complex step, as there’s no clear cause of why they occur. Many creators get stuck on this step. Fortunately, there are different ways to check the reasoning behind a bug:
+Now that we know a bug exists, our next step is to examine _why_ these bugs happen. This is the most complex step, as there’s no clear cause of why they occur. Many creators get stuck on this step. Fortunately, there are different ways to check the reasoning behind a bug:
 
 1. **Analyze what happens:** See what goes wrong and what could potentially be related. Use logic to pinpoint what might have happened. This helps narrow down the process a lot, however it’s still okay if you haven’t figured out why the bug or bugs happen.
 2. **Check the groups:** You should always check the groups of the object that you’re trying to fix. You always need to make sure that you don’t have any miscellaneous groups overlapping, to prevent unintended movements, rotations, pulses, etc.
@@ -47,25 +47,25 @@ In complex trigger setups, finding bugs tends to be more difficult. But there ar
 
 # 3: Debugging
 
-Now you know why a bug occurs, all you have left is to fix the bug. Debugging completely differs depending on the bug you’re trying to fix. However, make sure that your fix *works and doesn’t introduce new problems*. If you know the cause of a bug, but you don’t know how to fix it, you can try again with a different trigger setup. To make the process easier, you can make a post in #bug-help to get bug fixing help.
+Now you know why a bug occurs, all you have left is to fix the bug. Debugging completely differs depending on the bug you’re trying to fix. However, make sure that your fix _works and doesn’t introduce new problems_. If you know the cause of a bug, but you don’t know how to fix it, you can try again with a different trigger setup. To make the process easier, you can make a post in #bug-help to get bug fixing help.
 
 # 4: Common Mistakes
 
 To make it easier to find mistakes, here’s a list of common mistakes that almost all creators tend to make:
 
-* A move trigger could have the wrong X/Y value, leading your object to be misdirected.
-* When duplicating move triggers, you could unknowingly paste a move trigger with Lock to Player X/Y, and forget to deactivate it.
-* There’s a chance that you forgot to change an alpha trigger’s opacity value to a different number, making it so your object's opacity won’t change.
-* When toggling on/off objects, make sure to correctly activate Toggle On/Toggle Off. These mistakes are easier to identify because toggle triggers turn red or green depending on their state.
-* Rotate triggers almost always require a center group ID. When building, make sure that your objects have 1 center. If your objects rotate awkwardly, the problem is most likely that you have the center group set wrong or you have more than one center binded to the same group.
-* When playtesting in the editor, rotate triggers tend to break whatever is rotating over time. Keep this in mind as it could ruin rotations.
-* Pulse triggers that overlap tend to cancel eachother, so check that all pulse triggers are spaced apart correctly.
+- A move trigger could have the wrong X/Y value, leading your object to be misdirected.
+- When duplicating move triggers, you could unknowingly paste a move trigger with Lock to Player X/Y, and forget to deactivate it.
+- There’s a chance that you forgot to change an alpha trigger’s opacity value to a different number, making it so your object's opacity won’t change.
+- When toggling on/off objects, make sure to correctly activate Toggle On/Toggle Off. These mistakes are easier to identify because toggle triggers turn red or green depending on their state.
+- Rotate triggers almost always require a center group ID. When building, make sure that your objects have 1 center. If your objects rotate awkwardly, the problem is most likely that you have the center group set wrong or you have more than one center binded to the same group.
+- When playtesting in the editor, rotate triggers tend to break whatever is rotating over time. Keep this in mind as it could ruin rotations.
+- Pulse triggers that overlap tend to cancel eachother, so check that all pulse triggers are spaced apart correctly.
   Mixing up Count and Instant Count triggers is possible, but they have some distinct differences that can make a difference in your trigger-work. Instant Count triggers have 3 options: Equal, Larger, and Smaller, while Count triggers do not. Check if the correct one is selected.
-* Touch, Collision, On Death, Count, and Instant Count all have the option to select Activate Group. Make sure that you have this option correctly selected/unselected.
-* Collision Triggers have an option to Trigger On Exit. On setups that require this, it's possible that you missed selecting it.
-* When you make a setup with collision triggers, every moving collision block needs to have Dynamic Block enabled.
-* Stop triggers only work when they are stopping any triggers that are in the middle of working. You are not able to stop triggers later in the level unless the stop trigger is spawned after the trigger you want to stop.
-* Activate Multi-Triggered when necessary. This is a common mistake people make when making spawn loops.
+- Touch, Collision, On Death, Count, and Instant Count all have the option to select Activate Group. Make sure that you have this option correctly selected/unselected.
+- Collision Triggers have an option to Trigger On Exit. On setups that require this, it's possible that you missed selecting it.
+- When you make a setup with collision triggers, every moving collision block needs to have Dynamic Block enabled.
+- Stop triggers only work when they are stopping any triggers that are in the middle of working. You are not able to stop triggers later in the level unless the stop trigger is spawned after the trigger you want to stop.
+- Activate Multi-Triggered when necessary. This is a common mistake people make when making spawn loops.
 
 # 5: Example: Double Click
 
@@ -75,7 +75,7 @@ In the image above, we have a double click detector. When making a trigger setup
 
 {{< youtube -3pb9vP5w8M >}}
 
-In this video, we see Block 1 moving too far to the left, which *goes against our vision*. We have now *identified* the bug, which goes to the next step, which is to *examine* the bug.
+In this video, we see Block 1 moving too far to the left, which _goes against our vision_. We have now _identified_ the bug, which goes to the next step, which is to _examine_ the bug.
 
 To start, we analyze what happened; Block 1 moved too far to the left. However, looking closer shows that as soon as Block 1 moved onto Block 2, the collision trigger moved Block 1 to its starting position, and then soon after, Block 1 shifted left by 2 grid spaces with a small delay in between. With logical thinking, we can infer that the problem came from the stop trigger and the move trigger that shifts Block 1 to the left by 1 grid space.
 

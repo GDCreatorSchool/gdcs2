@@ -27,11 +27,11 @@ seo:
 
 {{< callout context="caution" title="Important" icon="outline/info-circle" >}}
 
-Before reading this guide, you must understand the contents of the [Making Functions](</docs/guides/triggers-2/making-functions>) guide.
+Before reading this guide, you must understand the contents of the [Making Functions](/docs/guides/triggers-2/making-functions) guide.
 
 {{< /callout >}}
 
-** **
+---
 
 # Motivation
 
@@ -42,6 +42,7 @@ Even so, GD currently has enough features so that we can create setups that appr
 # 1. Understanding Integer & Float Numbers
 
 Talk about:
+
 - how integer & floats are stored in computers
 - differences between 32bit & 64bit
 - go a bit in depth on floating point precision
@@ -157,6 +158,7 @@ GID_D ID_to_trigger_conversion(ID_A X, ID_B object) {
     }
 }`
 ```
+
 (ID to Values - Precision)
 
 {{< callout context="caution" title="Important" icon="outline/info-circle" >}}
@@ -269,34 +271,39 @@ Compute the polynomial given by the Taylor expansion in GD, using any method.
 
 Here’s an example for the exponential function. Let’s say we want to compute $\exp(x)$ for values of $x$ close to 0. Because all the derivatives of $\exp(x)$ equal to $\exp(x)$ itself, and $\exp(0) = 1$, then the Taylor expansion centered around 0 is given by
 
-This equation is valid for any value of $x$, meaning we can compute the exponential of any number as long as there are enough terms. Also, we know the form of all the terms as a closed expression, so we can compute the polynomial in two main ways: First, we can iteratively add terms of the form $\frac{x^n}{n!}$ to an ID $P$ using loops, and stop once the doesn’t change much upon each iteration. The problem would be that this process doesn’t carry on within a single frame. The other way we could do this is by using a fixed amount of terms, and then compute those. The issue here would be that we can’t be as precise as we want, as there’s only so many terms we can choose. Both methods are done [here](<https://discord.com/channels/414295025883545600/1230631371211276298/1351286097887363272>).
+This equation is valid for any value of $x$, meaning we can compute the exponential of any number as long as there are enough terms. Also, we know the form of all the terms as a closed expression, so we can compute the polynomial in two main ways: First, we can iteratively add terms of the form $\frac{x^n}{n!}$ to an ID $P$ using loops, and stop once the doesn’t change much upon each iteration. The problem would be that this process doesn’t carry on within a single frame. The other way we could do this is by using a fixed amount of terms, and then compute those. The issue here would be that we can’t be as precise as we want, as there’s only so many terms we can choose. Both methods are done [here](https://discord.com/channels/414295025883545600/1230631371211276298/1351286097887363272).
 
 This already shows one of the limitations with the Taylor series: they slowly converge to the real function, and are only valid if the input numbers are close to the point from which the series is expanded. There are multiple ways we can work around this though, depending on the functions chosen
 
 ## Periodic Functions
+
 - How to compute periodic functions
 - Sine, cosine examples
 - Transform any function into a periodic one + examples
 
 ## Range Reduction
+
 - What it is
 - Log example
 - Exponential example
 
 ## Other Polynomial Approximation Methods
+
 - Faster convergence than taylor but requires additional software
 - Chebyshev polynomials
 - Arctan example
 
 ## Newton-Raphson’s Method
+
 - What it is
 - Square root example
 
 ## Function Composition
+
 - Composition using already defined functions (tan example)
 - Composition using expansions of other functions
 
-# 4. Multiple entries per ID
+# 4. Multiple Entries per ID
 
 Item and time IDs can hold numbers up to 999.999.999 and 9.999.999,999 respectively (these numbers are outdated), but most of the time the values we want to store are much smaller. This grants the possibility of storing a large string of values, but interpret it as a set of concatenated smaller values or substrings. For example, the number 280.038.212 can be read as 280-038-212, where 280, 38 and 212 are separated numbers that can be put to different uses independently. In this way, a single ID can hold multiple entries on its item and time ID, allowing for more space efficient storing and making spawn remapping easier, as you will be using less IDs to store more information. Given this idea, we want a way to read a large number and extract a specific part of it, while keeping the original number intact in order to not alter its information.
 
@@ -305,6 +312,7 @@ Item and time IDs can hold numbers up to 999.999.999 and 9.999.999,999 respectiv
 In order to achieve this, we will need the floor and modulo functions. The floor function receives any number $A$ and rounds it down to the nearest integer. It's represented by the symbol $\lfloor A \rfloor$, and luckily its implemented natively on the item edit trigger, so no special setup is needed to use it. The modulo on the other hand, is a function that returns the remainder of the division of two numbers $A$ and $B$. It's notated as $A \bmod B$ and we will have to use a [custom setup](/docs/guides/triggers-2/making-functions/#example-modulo-function) to perform it as it isn't an option in the item edit trigger.
 
 The reason we need these functions is because of the following:
+
 - If $B$ is the $n$-th power of 10, then $A \bmod 10^n$ will output the first $n$-th digits of $A$ (counting from right to left). (e.g. $280.038.212 \bmod 10^5 = 38.212$).
 - If we take a number $A$, divide it by $10^m$, and then apply floor, the result is equivalent to removing the first $m$ digits of $A$ (counting from right to left). (e.g. $\lfloor 38.212 / 10^2 \rfloor = 382$).
 
@@ -314,7 +322,7 @@ We can use these two ideas to extract any subset of digits within a larger numbe
 
 ## How to Use It
 
-Once we can store a subset of a number in an ID $T$, we can use it to do any sort of operation or control flow. The idea now is to extract a subset of $A$ and store it in ID $T$, perform operations using $T$, and then free ID $T$ once it is no longer needed in order to store other substrings. In a sense, **ID $T$ is only temporarily holding subsets of $A$ as long as they are required**. However, *you have to be really careful of how you manage your original large ID $A$ and your temporal IDs in operations and comparisons to not break the setup*.
+Once we can store a subset of a number in an ID $T$, we can use it to do any sort of operation or control flow. The idea now is to extract a subset of $A$ and store it in ID $T$, perform operations using $T$, and then free ID $T$ once it is no longer needed in order to store other substrings. In a sense, **ID $T$ is only temporarily holding subsets of $A$ as long as they are required**. However, _you have to be really careful of how you manage your original large ID $A$ and your temporal IDs in operations and comparisons to not break the setup_.
 
 - When you store a subset of $A$ in ID $T$, perform the operation you want using $T$ immediately after updating $T$. This is to ensure the value of $T$ isn't modified by other instances of temporal substring storing. Once you do the operation, $T$ can be used to store other substrings freely. Order of operations is extremely important here, so keep that in mind.
 

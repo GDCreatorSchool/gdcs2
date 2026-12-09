@@ -20,35 +20,36 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - Consistency is an integral part of creating a good and fair player experience in a level
 - Playtesting and study can help you identify common inconsistencies in your level
 - Using gameplay objects, game physics, and the options trigger are great ways to fix bugs
 
 {{< /callout >}}
 
-** **
+---
 
-# 1: What is Consistent Gameplay?
+# 1: What Is Consistent Gameplay?
 
-**Consistent gameplay** is __having a level play similarly every time you play through it__. Gameplay where you randomly die because you clicked a little off or randomly pass a part when you were supposed to die is considered inconsistent. Having very similar clicks and very different results in the gameplay is where inconsistency can hurt the quality of a level. When designing gameplay, inconsistencies in the player’s inputs should be taken into account; they should not cause significant changes in the player’s experience.
+**Consistent gameplay** is **having a level play similarly every time you play through it**. Gameplay where you randomly die because you clicked a little off or randomly pass a part when you were supposed to die is considered inconsistent. Having very similar clicks and very different results in the gameplay is where inconsistency can hurt the quality of a level. When designing gameplay, inconsistencies in the player’s inputs should be taken into account; they should not cause significant changes in the player’s experience.
 
-## Why is it Important to Have Consistent Gameplay?
+## Why Is It Important to Have Consistent Gameplay?
 
-When a player dies in a level, *they should understand why they died and how they can avoid dying next time*. When the gameplay in a level is inconsistent, players don’t feel like the deaths are their fault, meaning they don’t feel like they can improve and learn from each death. Having consistent gameplay is important to avoid making the player feel punished for doing something that isn't their fault. Levels that have inconsistent gameplay are often heavily criticized, with players saying that the level is bad, the level did not get playtested, and they would rather not beat the level. This negatively affects the perception of the level in one of the worst ways possible, making consistent gameplay one of the most important features in a high-quality level.
+When a player dies in a level, _they should understand why they died and how they can avoid dying next time_. When the gameplay in a level is inconsistent, players don’t feel like the deaths are their fault, meaning they don’t feel like they can improve and learn from each death. Having consistent gameplay is important to avoid making the player feel punished for doing something that isn't their fault. Levels that have inconsistent gameplay are often heavily criticized, with players saying that the level is bad, the level did not get playtested, and they would rather not beat the level. This negatively affects the perception of the level in one of the worst ways possible, making consistent gameplay one of the most important features in a high-quality level.
 
 # 2: Identifying Gameplay Errors
 
-In order to make consistent gameplay, we must identify gameplay errors. **Gameplay errors** are __moments when a player’s path is altered greatly from a slight mistake__. Often this causes the player to die to something that isn’t necessarily their fault. There are many different types of gameplay errors, all of which can ruin a level.
+In order to make consistent gameplay, we must identify gameplay errors. **Gameplay errors** are **moments when a player’s path is altered greatly from a slight mistake**. Often this causes the player to die to something that isn’t necessarily their fault. There are many different types of gameplay errors, all of which can ruin a level.
 
 ## Unjustified Deaths
 
-An **unjustified death**, often known as a bug, is __an area in a level where slight changes in click delay cause a death__. Jumping a little earlier than what is intended, clicking on an orb slightly early or late, or not landing on a gravity portal correctly can lead you to a different path which will kill you before being able to make the next input.
+An **unjustified death**, often known as a bug, is **an area in a level where slight changes in click delay cause a death**. Jumping a little earlier than what is intended, clicking on an orb slightly early or late, or not landing on a gravity portal correctly can lead you to a different path which will kill you before being able to make the next input.
 
 {{< img src="https://lh3.googleusercontent.com/d/19RW0mp9XgmuJFrm6kPLjteqSerPcuBY7" >}}
 
 ## Unfair Transitions
 
-Momentum and icon position are very important when transitioning into another gamemode. *It is important to consider the player’s movement speed since this will change where the player is going to land*. For example, clicking with a cube right before entering a ball portal can have different results if there is a slight timing difference. Entering with a wave into a ship portal will have different results when holding and when releasing before entering the portal. Touching a portal a bit late or a bit early can also have a huge difference in result even if the difference in position is small.
+Momentum and icon position are very important when transitioning into another gamemode. _It is important to consider the player’s movement speed since this will change where the player is going to land_. For example, clicking with a cube right before entering a ball portal can have different results if there is a slight timing difference. Entering with a wave into a ship portal will have different results when holding and when releasing before entering the portal. Touching a portal a bit late or a bit early can also have a huge difference in result even if the difference in position is small.
 
 ## Slopes
 
@@ -69,6 +70,7 @@ There are several ways to fix gameplay errors. Implementing gameplay objects to 
 ## Adding Other Gameplay Objects
 
 There are many different types of gameplay objects such as slopes, pads, portals, and certain triggers that can be used to correct the player's path.
+
 - **Slopes** can be used to fix the player's path by leaving a gridblock space to reset the player’s Y position during transitions.
 
 {{< img src="https://lh3.googleusercontent.com/d/1hErNpe-EnsSHcOos6QjWkLgwLCRkrmW-" >}}
@@ -83,7 +85,7 @@ There are many different types of gameplay objects such as slopes, pads, portals
 {{< img src="https://lh3.googleusercontent.com/d/1hU-XdErJTRpKRwmuEg7rpoJF374PzUVs" >}}
 
 **Drawbacks**<br>
-Using this method could make the rest of the gameplay different than originally planned since you are resetting the player's momentum. Using other gameplay objects could increase the risk of encountering new bugs right after the fixed part. *You need to consider which objects to use based on the gameplay that follows afterwards*. The gameplay might feel unnatural due to sudden changes in the gameplay. These changes may be visually unpleasant and can make the gameplay feel forced. The player might not expect the sudden changes which might cause confusion, making the gameplay feel unfair. With any method you use to fix the player's trajectory you might need to move around a few structures to keep the gameplay consistent throughout.
+Using this method could make the rest of the gameplay different than originally planned since you are resetting the player's momentum. Using other gameplay objects could increase the risk of encountering new bugs right after the fixed part. _You need to consider which objects to use based on the gameplay that follows afterwards_. The gameplay might feel unnatural due to sudden changes in the gameplay. These changes may be visually unpleasant and can make the gameplay feel forced. The player might not expect the sudden changes which might cause confusion, making the gameplay feel unfair. With any method you use to fix the player's trajectory you might need to move around a few structures to keep the gameplay consistent throughout.
 
 ## Using Game Physics
 
@@ -93,7 +95,7 @@ Platforms and structures are essential. When jumping or falling off platforms, t
 
 Orbs and Pads will launch the player at the same speed and height in every attempt, as long as the player enters or clicks the object at roughly the same spot every time. Using several orbs consecutively is not ideal since the player's position will be altered depending on when you click the orb. As explained in the previous point, using orbs can be consistent if you use them when jumping or falling off a platform.
 
-Flying Game Modes (Ship, UFO, Wave, Swing) are more likely to cause issues with consistency, especially during transitions. Using orbs with ship and swing, wave spam sections, gravity changes and slopes with UFO, and clicking right before entering any portal can cause potential inconsistencies, causing players to die unfairly due to the variation in potential outcomes. To avoid this, *you need to consider how the game modes behave, keeping things like acceleration and position in mind*. You can also place portals before orbs as it will make the gameplay more understandable and consistent. The images below show how inconsistent orb clicks into portals can be. These inconsistencies can be fixed by simply moving the portal slightly in front of the orb.
+Flying Game Modes (Ship, UFO, Wave, Swing) are more likely to cause issues with consistency, especially during transitions. Using orbs with ship and swing, wave spam sections, gravity changes and slopes with UFO, and clicking right before entering any portal can cause potential inconsistencies, causing players to die unfairly due to the variation in potential outcomes. To avoid this, _you need to consider how the game modes behave, keeping things like acceleration and position in mind_. You can also place portals before orbs as it will make the gameplay more understandable and consistent. The images below show how inconsistent orb clicks into portals can be. These inconsistencies can be fixed by simply moving the portal slightly in front of the orb.
 
 {{< img src="https://lh3.googleusercontent.com/d/1cuQNnSS2i9_Nmz4DxOWfC0ySZ-5_rsLz" >}}
 
@@ -122,4 +124,3 @@ Many players are more used to seeing the icon's movement rather than focusing on
 # 4: Conclusion
 
 Consistency is a key aspect of the enjoyment and quality of a level. The techniques described above are great ways to keep your gameplay consistent and fix bugs. However, the best strategy will always be to playtest your levels. Study parts in other levels you’ve played that feel inconsistent or consistent and apply those principles to your own gameplay. Finally, getting playtesters for your levels is a great way to get outside opinions on the consistency and fairness of your gameplay.
-

@@ -20,17 +20,18 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - The Sequence Trigger activates groups in a certain sequence.
 - You can make it require a certain time to reactivate, loop or activate the last step continuously. It can reset one step back or to the beginning after a certain time.
 - You can make a remap of a sequence, and make T Flip Flops with it.
 
 {{< /callout >}}
 
-** **
+---
 
 The sequence trigger is a trigger that spawns a sequence of groups a certain number of times you want, from left to right in the trigger interface. It will trigger the next group id every time the trigger is activated.
 
-*NOTE: Sequence ONLY works as a Spawn trigger, not a Toggle trigger.*
+_NOTE: Sequence ONLY works as a Spawn trigger, not a Toggle trigger._
 
 # 1: Adding & Removing Steps
 
@@ -39,7 +40,7 @@ When you open the Sequence trigger, you'll see a few UI items. Here are the impo
 - **Group ID:** The group that you want to spawn/activate.
 
 - **Count:** The amount of times the group should get spawned.
-For example if you have 2 groups (1,2), where Group 1 has a count of 2 and Group 2 has a count of 1, you would need to activate the trigger 3 times, twice for Group 1 and once for Group 2. In short, you need to activate the sequence trigger the same amount of times as the sum of all count values.
+  For example if you have 2 groups (1,2), where Group 1 has a count of 2 and Group 2 has a count of 1, you would need to activate the trigger 3 times, twice for Group 1 and once for Group 2. In short, you need to activate the sequence trigger the same amount of times as the sum of all count values.
 
 In the example given above, it would be 2+1 = 3 times. Together these two numbers form a “step” in the trigger, with the group id being on the left and the count on the right.
 
@@ -80,7 +81,7 @@ Note that you cannot disable both Reset Full and Reset Step simultaneously as we
 
 # 4: Unique Remap & T-Flip-Flops
 
-- **Unique remap:** Works in conjunction with the spawn remapping system and __lets each sequence act independently__ instead of being influenced by other sequences.
+- **Unique remap:** Works in conjunction with the spawn remapping system and **lets each sequence act independently** instead of being influenced by other sequences.
 
 For example, when you have 1 sequence that loops groups 1-4 and [spawn remap](/docs/guides/triggers-1/spawn/) this sequence to a different set of groups like 5-8, when one sequence ends the next one will start there. In the example above, if you spawn one sequence up until group 2 and start the remapped sequence, it will start at 7.
 
@@ -92,7 +93,6 @@ In the example below you can see what happens when unique remap is off compared 
 
 - Finally, this trigger also makes T Flip Flops very easily, requiring only 2 groups and the “Mode Loop” option.
 
-A **T Flip Flop** *(Toggle flip flop)* is a logic circuit that takes only one input and holds or toggles its output, meaning if you enable it once, it will switch on and stay on and if you pulse it again it will turn off and stay off.
+A **T Flip Flop** _(Toggle flip flop)_ is a logic circuit that takes only one input and holds or toggles its output, meaning if you enable it once, it will switch on and stay on and if you pulse it again it will turn off and stay off.
 
 {{< youtube 9fSX8ijhR0E >}}
-

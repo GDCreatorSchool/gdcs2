@@ -35,6 +35,7 @@ seo:
 {{< callout context="tip" title="Useful Stuff" icon="outline/book" >}}
 
 While there are no hard pre-requisites for reading this guide, the following guides may also be helpful when read in conjunction.
+
 - [Using IDs](/docs/guides/the-editor/using-ids) provides instructions on how assign names to your variables. A lot of numerical-based functions can be clunky to read through, and ItemID/TimerID names provide the needed context for understanding them.
 - [Making Functions](/docs/guides/triggers-2/making-functions) goes deep into how functions operate, as well as how they can be represented in the structure of a programming language. Pseudocode may be provided as an alternative for video tutorials if a more intuitive explanation of a procedure is needed.
 - [Stacking Properties](/docs/guides/triggers-2/stacking-properties) has a detailed explanation on binary stacking and ID conversion setups. This stacking technique will be frequently employed in this guide to handle repeated multiplications with doubling numbers.
@@ -57,7 +58,7 @@ Hello! I’m Kelly, your favorite soybean drone! I talk a lot, so don’t mind m
 
 {{< /callout >}}
 
-# 0. A Gentle Introduction into Variables
+# 0. A Gentle Introduction Into Variables
 
 {{< callout context="success" title="1. Variable" title="1. Variable" icon="outline/movie" >}}
 
@@ -191,7 +192,7 @@ Both pickup triggers will activate in order.
 
 Congratulations, you have just made your first function in the game!
 
-## Making it proper
+## Making It Proper
 
 The attentive among you might have noticed that I’m modifying the input and might be yelling at me for creating so-called “side effects.” In real life, functions do not produce an output by writing on top of the input. This is why I instructed you to make two variables rather than one, such that the second one can serve as our function’s output.
 
@@ -237,7 +238,7 @@ Set the first operation button to `-`.
 
 This will subtract the Mod (`1.000`) from the output `I2`.
 
-*Spawn + Multi + Group 3*
+_Spawn + Multi + Group 3_
 
 `I2 = I2 - 1.000` From now on, only this section is shown for this trigger.
 
@@ -254,7 +255,7 @@ The item edit trigger has quite a lot of buttons, and I mean it! This is because
 I have sorted the main properties of each kind of ID on a table, as well as some triggers that interact with them.
 
 |              | ItemID                                     | TimerID                       |
-|--------------|--------------------------------------------|-------------------------------|
+| ------------ | ------------------------------------------ | ----------------------------- |
 | **Values**   | Whole numbers (e.g. $342$)                 | Decimals (e.g. $3.42$)        |
 | **Lowest**   | $-2,147,483,648$                           | $-9,999,999.00$               |
 | **Highest**  | $2,147,483,647$ (Displayed as `999999999`) | $9,999,999.00$                |
@@ -268,7 +269,7 @@ You are not required to understand how numbers are stored in Geometry Dash to fo
 
 {{< /callout >}}
 
-### Whole numbers (a.k.a.) Integers
+### Whole Numbers (a.k.a.) Integers
 
 The letter `I` here stands for "Item," or a number to count items, this is typically done with **whole numbers**.
 
@@ -347,6 +348,7 @@ This clamps our range of numbers between $-2,147,483,648$ and $2,147,483,647$, a
 {{< callout context="caution" title="Note" icon="outline/info-circle" >}}
 
 I'll spare you most of the details of 64-bit values, since
+
 - They aren't needed for the vast majority of setups
 - They lack out of the box implementaions, so you'll have to implement one yourself.
 
@@ -354,7 +356,7 @@ As they have double the bits, two item counters can do the trick. And similar to
 
 {{< /callout >}}
 
-### Decimals and floating-point values
+### Decimals and Floating-Point Values
 
 Whole numbers have one bit for the sign (the sign bit) and 31 for everything else... great. The problem comes when you try to put a decimal point somewhere.
 
@@ -441,7 +443,7 @@ The Item Edit trigger sets a soft limit for what timer values it can output, bet
 
 {{< /callout >}}
 
-# 2. Numerical IDs as trigger values
+# 2. Numerical IDs as Trigger Values
 
 {{< callout context="note" icon="outline/photo" >}}
 
@@ -485,7 +487,7 @@ The right hand side should be the number 1.
 
 Set TrueID to 6.
 
-*Spawn + Multi + Group 4*
+_Spawn + Multi + Group 4_
 
 Now, place a color trigger.
 
@@ -573,7 +575,7 @@ Look at how far your object should move.
 
 Keep numbers small and easy.
 
-> 1   2    4    8    16    32    64    128    256    512    1024    2048
+> 1 2 4 8 16 32 64 128 256 512 1024 2048
 
 Then, in this doubling sequence, find the number that’s “just smaller” than the maximum.
 
@@ -795,7 +797,7 @@ I don't think, therefore, I don't am. (Kelly brain empty)
 
 Nevertheless this is not the end of the world when it comes to implementing coordinates. You can set an object to be an aribitrary origin, and then track/reposition other objects relative to it via two ItemIDs.
 
-### Tracking the player
+### Tracking the Player
 
 The idea is that every time the player moves, you update its position to where it currently is. If the player moves 15 units up, you add 15 to its Y-position counter.
 
@@ -813,7 +815,7 @@ Place four collisions 1-4.
 
 Space them apart from the player collider 1 purple unit.
 
-Make a TPS loop *Group 5*
+Make a TPS loop _Group 5_
 
 Place an instant collision trigger.
 
@@ -825,7 +827,7 @@ Enable Silent on move trigger to avoid bugs.
 
 Do the same for the other 3 sensors.
 
-*Spawn + Multi + Group 5*
+_Spawn + Multi + Group 5_
 
 ▶️
 
@@ -843,7 +845,7 @@ Kelly caging a random player.
 
 {{< /callout >}}
 
-### Repositioning objects
+### Repositioning Objects
 
 We have taken a look at how ID conversion works when moving objects. One chain moves in one direction, so two of them will move in both directions!
 
@@ -892,7 +894,7 @@ Place a spawn trigger.
 
 Set its delay to a very small number, `0.0001`.
 
-*Spawn + Multi + Group 2*
+_Spawn + Multi + Group 2_
 
 GID 2 executes when there is still delay.
 
@@ -900,7 +902,7 @@ In that case, decrease the tick by 1. `I2 = I2 - 1.000`
 
 Place a pulse trigger. Pulse it yellow.
 
-*Spawn + Group 3*
+_Spawn + Group 3_
 
 To the left of it, place an item compare trigger
 
@@ -942,7 +944,7 @@ Kelly holding a wrench and a screwdriver.
 
 ## Polynomials
 
-### A number, times itself
+### A Number, Times Itself
 
 Remember last time? You made a function that doubles the input, subtracts 1 from it, and writes it to the output. This is one of the simplest kinds of functions you can encounter, and a function that does this is **linear**, meaning that it is somehow related to lines.
 
@@ -1029,7 +1031,7 @@ Double-check the provided values.
 
 {{< /callout >}}
 
-### Constructing the polynomial
+### Constructing the Polynomial
 
 Let’s finish off this group of functions with my ultimate final boss:
 
@@ -1153,7 +1155,7 @@ T:2 =
 
 You will see that with this iterative method you can easily tackle any power within a reasonable amount of objects and time.
 
-### The alternative method
+### The Alternative Method
 
 Watch.
 
@@ -1205,9 +1207,9 @@ Don’t you sweat it, baby, $x$’s alright!
 
 As we know how to compute polynomials, we can move on to more complicated functions. Trying to calculate arbitrary functions is trickier because they won’t necessarily be defined by using only summation and multiplication; the exponential functions is defined as a limit, the logarithm as the inverse of the exponential, sin and cosine as the projections on the x and y plane respectively of the unit circle, and so on. We can't apply these definitions using the item edit trigger since it only allows basic operations.
 
-Fortunately, we can work around this. Even though functions like the exponential, logarithm or sine aren't defined directly by basic arithmetic, we can *approximate* them using polynomials, and although the approximation may not be perfect, it can come extremely close to the actual result. This is the key idea behind the **Taylor series**. Given this, if we can write a complicated function as a sum of polynomial terms, then we can compute it using the methods already discussed.
+Fortunately, we can work around this. Even though functions like the exponential, logarithm or sine aren't defined directly by basic arithmetic, we can _approximate_ them using polynomials, and although the approximation may not be perfect, it can come extremely close to the actual result. This is the key idea behind the **Taylor series**. Given this, if we can write a complicated function as a sum of polynomial terms, then we can compute it using the methods already discussed.
 
-From now on, we will introduce derivatives into the mix. If you’re not familiar with them, or calculus as a whole, *and* you want to understand the logic of the stuff we will use, it’s highly recommended that you watch the Essence of Calculus series by 3Blue1Brown, as it intuitively explains where do derivatives come from and why they are useful, among other stuff.
+From now on, we will introduce derivatives into the mix. If you’re not familiar with them, or calculus as a whole, _and_ you want to understand the logic of the stuff we will use, it’s highly recommended that you watch the Essence of Calculus series by 3Blue1Brown, as it intuitively explains where do derivatives come from and why they are useful, among other stuff.
 
 The main takeaway here is that **you do not need to actually memorize the definition** of a Taylor series, just know that a lot of the following functions you’re constructing will make use of this idea at some point.
 
@@ -1384,7 +1386,7 @@ Both objects end up the same...
 
 This is the core idea behind periodic functions: those that cycle over one pattern, over and over again. You will see yourself using them from time to time when dealing with motion, so do keep this in mind.
 
-### Sine and cosine - $\sin(x), \cos(x)$
+### Sine and Cosine - $\sin(x), \cos(x)$
 
 Try to focus on the up-down motion of that red dot: it goes up, smootly glides over the top, goes down, glides over the bottom, then back up. This motion generates a wavy pattern that is extremely satisfying to watch!
 
@@ -1423,11 +1425,14 @@ For this guide, we will assume that **units are given in radians**. If you have 
 Their Taylor series are the following:
 
 $$
+
 \sin(x) = \frac {x^1} {1!} - \frac {x^3} {3!} + \frac {x^5} {5!} - \frac {x^7} {7!} + \frac {x^9} {9!} - \frac {x^{11}} {11!} + \cdots
-$$
 
 $$
+$$
+
 \cos(x) = \frac {x^0} {0!} - \frac {x^2} {2!} + \frac {x^4} {4!} - \frac {x^6} {6!} + \frac {x^8} {8!} - \frac {x^{10}} {10!} + \cdots
+
 $$
 
 These two functions look quite similar, and they in fact are. The key idea is that we can use the same loop for both sine and cosine. Let's see how the terms relate:
@@ -1463,7 +1468,7 @@ T:6=2.40 (Input) T:7 = ??? (Output) T:8 = ??? (Term) I:9 = 5
 
 `I9 = I9 + 1.000` $n+1 \to n+2$
 
-*(Spawn + Trigger + Multi + G21)*
+_(Spawn + Trigger + Multi + G21)_
 
 {{< /callout >}}
 
@@ -1481,7 +1486,7 @@ T:6=2.40 (Input) T:7 = ??? (Output) T:8 = ??? (Term) I:9 = 5
 
 `I9 = 1.000` Divide by $1$ and $2$ next
 
-*(Spawn + Trigger + Multi + G22)*
+_(Spawn + Trigger + Multi + G22)_
 
 Using 5 iterations...
 
@@ -1503,7 +1508,7 @@ T:6=2.40 (Input) T:7 = ??? (Output) T:8 = ??? (Term) I:9 = 5
 
 `I9 = 2.000` Divide by $2$ and $3$ next
 
-*(Spawn + Trigger + Multi + G23)*
+_(Spawn + Trigger + Multi + G23)_
 
 Using 5 iterations again...
 
@@ -1515,7 +1520,7 @@ Is way more than enough!
 
 Now that you have working sine and cosine functions, let's take a look on how to make them work for large inputs!
 
-### Watching waves repeat
+### Watching Waves Repeat
 
 You will see that you need a lot of iterations for $\sin(666)$ to ever approach an acceptable value, and probably waste a lot of your precious computing resources.
 
@@ -1537,7 +1542,7 @@ T:6 (Remainder) C:10 (Quotient) T:11=24000 (Input)
 
 `T6 = T6 - I10 · 6.283`
 
-*(Spawn + Trigger + Multi + G22 + G23)*
+_(Spawn + Trigger + Multi + G22 + G23)_
 
 ▶️
 
@@ -1660,7 +1665,7 @@ In both cases, initialize conditions for sine, then loop.
 
 This will ensure that inputs stay very close to the center $0$ and produce accurate results.
 
-### Making everything periodic
+### Making Everything Periodic
 
 Periodicity is not limited to the most special classes of functions, in fact you can construct any periodic function using another function as a base.
 
@@ -1712,7 +1717,7 @@ This way, the range of inputs will be perfectly aligned onto the input range.
 
 ## Range Reduction
 
-### What it is
+### What It Is
 
 {{< callout context="note" icon="outline/photo" >}}
 
@@ -1734,7 +1739,7 @@ Certain functions also possess this property of repeating themselves, but the tw
 
 This is evident when we look at how factors of $2$ show up in the exponentiation, and how better approximations can be done with this method.
 
-### A second look at the exponential
+### A Second Look at the Exponential
 
 Our exponential function is remarkably accurate for small inputs, but its error also grows exponentially. This is where range reduction becomes useful, it allows us to work with smaller inputs and then scale the output consistently.
 
@@ -1843,8 +1848,6 @@ $$\ln(m) = 2 \cdot \left(z + \frac{z^3}{3} + \frac{z^5}{5} + \frac{z^7}{7} + \cd
 where $z = \frac {(m - 1)} {(m + 1)}$.
 
 This is easy enough to implement.
-
-
 
 {{< callout context="success" title="42. Logarithm" icon="outline/movie" >}}
 T:1 = 12 (Input) T:2 (Output) T:3 ($m-1$) T:4 ($z$) T:5 (${2z^k}$) C:6 ($2k + 1$)
@@ -2155,7 +2158,7 @@ $$ g(50) = 5T_4(50) + 7T_3(50) + 3T_2(50) + 5T_1(50) + 9T_0(50) $$
 
 The numbers $5, 7, 3, 5$ and $9$ scale these polynomials. Our objective is to find numbers like these for our $\tan^{-1}(x)$.
 
-Now, plug in a value, like $50$. Aim it to the "actual result" of $\tan^{-1}(50)$. We get a linear system of equations after 5 tries. Do it 1000 times over and we will approach the *perfect* combination of these.
+Now, plug in a value, like $50$. Aim it to the "actual result" of $\tan^{-1}(50)$. We get a linear system of equations after 5 tries. Do it 1000 times over and we will approach the _perfect_ combination of these.
 
 {{< callout context="note" icon="outline/photo" >}}
 
@@ -2362,17 +2365,17 @@ G:10 (Sine) G:11 (Cosine) T:1 (Sine/Cosine Input), T:2 (Sine/Cosine Output) T:12
 
 `T1 = T12`
 
-*Spawn G10*
+_Spawn G10_
 
 `T13 = T2`
 
-*Spawn G11*
+_Spawn G11_
 
 `T13 = T13 / T2`
 
 {{< /callout >}}
 
-### Cheating the square root - $x^{0.5}$
+### Cheating the Square Root - $x^{0.5}$
 
 The square root has an alternative notation! $\sqrt{x} = x^{0.5} ~~ (x \ge 0)$
 
@@ -2388,11 +2391,11 @@ G:10 (Exp) G:11 (Log) T:1 (Exp/Log Input), T:2 (Exp/Log Output) T:12=1.4 (Input)
 
 `T1 = T12`
 
-*Spawn G10* (Logarithm)
+_Spawn G10_ (Logarithm)
 
 `T1 = T2 / 2.000` (Divide logarithm by 2 before exponentiating)
 
-*Spawn G11* (Exponential)
+_Spawn G11_ (Exponential)
 
 `T13 = T2` (Wrap output)
 
@@ -2400,7 +2403,7 @@ G:10 (Exp) G:11 (Log) T:1 (Exp/Log Input), T:2 (Exp/Log Output) T:12=1.4 (Input)
 
 While it may give more accurate results than naive Newton's Method, it generally does not perform as well once range reduction comes into play, and the computational overhead for this kind of exchange is quite expensive. This example only exists here for demonstration purposes.
 
-### Calling it twice - $\sin(\sin(x))$
+### Calling It Twice - $\sin(\sin(x))$
 
 One of the downsides to calling via spawn triggers is that you can only spawn them once, there is apparently a limit to triggers.
 
@@ -2428,7 +2431,7 @@ Now you have the function $\sin(\sin(x))$.
 T:7=-0.75 T:10=0.84
 {{< /callout >}}
 
-# 4. Multiple entries per ID
+# 4. Multiple Entries per ID
 
 We've looked at how ItemIDs can go up to 2 billion, it is quite big by all means, but such a size is not always necessary. Sometimes we might prefer to store three, even four smaller numbers within a bigger number.
 
@@ -2759,7 +2762,7 @@ Try these values out! (Diagram with an arrow pointing each small thorn to a valu
 
 {{< /callout >}}
 
-## Binary-maxxing, Sign-maxxing
+## Binary-Maxxing, Sign-Maxxing
 
 You may have realized that we're not making use of the last digit, or even the leftovers of very large or very small quantities. We have also left out all of the potentially useful negative numbers like $-2,067,420,666$. This is partly due to how ItemIDs are stored: binary, not decimal.
 
@@ -2944,7 +2947,7 @@ There are two main approaches to calling these functions:
 
 {{< callout context="note" icon="outline/photo" >}}
 
-*(example remap)*
+_(example remap)_
 
 {{< /callout >}}
 
@@ -2998,7 +3001,7 @@ These are constants that you will have to set before the function is run. Their 
 1,1817,2,5505,3,375,20,3,57,30,155,1,62,1,87,1,36,1,80,3,77,-512,449,1;1,1817,2,5565,3,375,20,3,57,29,155,1,62,1,87,1,36,1,80,3,77,-256,449,1;1,1817,2,5625,3,375,20,3,57,28,155,1,62,1,87,1,36,1,80,3,77,-128,449,1;1,1817,2,5685,3,375,20,3,57,27,155,1,62,1,87,1,36,1,80,3,77,-64,449,1;1,1817,2,5745,3,375,20,3,57,26,155,1,62,1,87,1,36,1,80,3,77,-32,449,1;1,1817,2,5805,3,375,20,3,57,25,155,1,62,1,87,1,36,1,80,3,77,-16,449,1;1,1817,2,5865,3,375,20,3,57,24,155,1,62,1,87,1,36,1,80,3,77,-8,449,1;1,1817,2,5925,3,375,20,3,57,23,155,1,62,1,87,1,36,1,80,3,77,-4,449,1;1,1817,2,5985,3,375,20,3,57,22,155,1,62,1,87,1,36,1,80,3,77,-2,449,1;1,1817,2,6045,3,375,20,3,57,21,155,1,62,1,87,1,36,1,80,3,77,-1,449,1;1,1817,2,5445,3,375,20,3,57,31,155,1,62,1,87,1,36,1,80,3,77,-1024,449,1;1,1817,2,5385,3,375,20,3,57,32,155,1,62,1,87,1,36,1,80,3,77,-2048,449,1;1,914,2,5869,3,480,20,3,155,4,6,315,128,0.75,129,0.75,31,MC44;1,914,2,5809,3,480,20,3,155,4,6,315,128,0.75,129,0.75,31,MS42;1,914,2,5749,3,480,20,3,155,4,6,315,128,0.75,129,0.75,31,My4y;1,914,2,5689,3,480,20,3,155,4,6,315,128,0.75,129,0.75,31,Ni40;1,914,2,5633,3,485,20,3,155,4,6,315,128,0.75,129,0.75,31,MTIuOA==;1,914,2,5573,3,485,20,3,155,4,6,315,128,0.75,129,0.75,31,MjUuNg==;1,914,2,5513,3,485,20,3,155,4,6,315,128,0.75,129,0.75,31,NTEuMg==;1,914,2,5929,3,480,20,3,155,4,6,315,128,0.75,129,0.75,31,MC40;1,914,2,5989,3,480,20,3,155,4,6,315,128,0.75,129,0.75,31,MC4y;1,914,2,6049,3,479,20,3,155,4,6,315,128,0.75,129,0.75,31,MC4x;1,914,2,5457.5,3,490,20,3,155,4,6,315,128,0.75,129,0.75,31,MTAyLjQ=;1,914,2,5397.5,3,490,20,3,155,4,6,-45,128,0.75,129,0.75,31,MjA0Ljg=;1,3620,2,5505,3,435,20,3,57,33,155,1,62,1,87,1,36,1,80,3,51,30,476,1,479,1,483,512,480,3,481,3,482,2;1,3620,2,5565,3,435,20,3,57,33,155,1,62,1,87,1,36,1,80,3,51,29,476,1,479,1,483,256,480,3,481,3,482,2;1,3620,2,5625,3,435,20,3,57,33,155,1,62,1,87,1,36,1,80,3,51,28,476,1,479,1,483,128,480,3,481,3,482,2;1,3620,2,5685,3,435,20,3,57,33,155,1,62,1,87,1,36,1,80,3,51,27,476,1,479,1,483,64,480,3,481,3,482,2;1,3620,2,5745,3,435,20,3,57,33,155,1,62,1,87,1,36,1,80,3,51,26,476,1,479,1,483,32,480,3,481,3,482,2;1,3620,2,5805,3,435,20,3,57,33,155,1,62,1,87,1,36,1,80,3,51,25,476,1,479,1,483,16,480,3,481,3,482,2;1,3620,2,5865,3,435,20,3,57,33,155,1,62,1,87,1,36,1,80,3,51,24,476,1,479,1,483,8,480,3,481,3,482,2;1,3620,2,5925,3,435,20,3,57,33,155,1,25,2,24,5,62,1,87,1,36,1,80,3,51,23,476,1,479,1,483,4,480,3,481,3,482,2;1,3620,2,5985,3,435,20,3,57,33,155,1,25,2,24,5,62,1,87,1,36,1,80,3,51,22,476,1,479,1,483,2,480,3,481,3,482,2;1,3620,2,6045,3,435,20,3,57,33,155,1,62,1,87,1,36,1,80,3,51,21,476,1,479,1,483,1,480,3,481,3,482,2;1,3620,2,5445,3,435,20,3,57,33,155,1,62,1,87,1,36,1,80,3,51,31,476,1,479,1,483,1024,480,3,481,3,482,2;1,3620,2,5385,3,435,20,3,57,33,155,1,62,1,87,1,36,1,80,3,51,32,476,1,479,1,483,2048,480,3,481,3,482,2;1,1346,2,5385,3,345,20,3,57,32,155,1,62,1,87,1,36,1,51,10,10,0.5,85,2,68,204.8;1,1346,2,5445,3,345,20,3,57,31,155,1,62,1,87,1,36,1,51,10,10,0.5,85,2,68,102.4;1,1346,2,5505,3,345,20,3,57,30,155,1,62,1,87,1,36,1,51,10,10,0.5,85,2,68,51.2;1,1346,2,5565,3,345,20,3,57,29,155,1,62,1,87,1,36,1,51,10,10,0.5,85,2,68,25.6;1,1346,2,5625,3,345,20,3,57,28,155,1,62,1,87,1,36,1,51,10,10,0.5,85,2,68,12.8;1,1346,2,5685,3,345,20,3,57,27,155,1,62,1,87,1,36,1,51,10,10,0.5,85,2,68,6.4;1,1346,2,5745,3,345,20,3,57,26,155,1,62,1,87,1,36,1,51,10,10,0.5,85,2,68,3.2;1,1346,2,5805,3,345,20,3,57,25,155,1,62,1,87,1,36,1,51,10,10,0.5,85,2,68,1.6;1,1346,2,5865,3,345,20,3,57,24,155,1,62,1,87,1,36,1,51,10,10,0.5,85,2,68,0.8;1,1346,2,5925,3,345,20,3,57,23,155,1,62,1,87,1,36,1,51,10,10,0.5,85,2,68,0.4;1,1346,2,5985,3,345,20,3,57,22,155,1,62,1,87,1,36,1,51,10,10,0.5,85,2,68,0.2;1,1346,2,6045,3,345,20,3,57,21,155,1,62,1,87,1,36,1,51,10,10,0.5,85,2,68,0.1;1,1268,2,5265,3,375,20,3,155,1,11,1,36,1,51,33;1,3619,2,5325,3,435,20,3,57,33,155,1,62,1,87,1,36,1,80,1,476,2,478,1,51,3,479,10,481,1,482,3;1,914,2,5357.5,3,510,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STMgPSBUMSAqIDEwLjAwMA==;
 ```
 
-### Ticks Per Second Loop
+### Ticks per Second Loop
 
 - **Entry Point:** Group 39
 - **Target:** Group 38 (Included)
@@ -3153,7 +3156,7 @@ These are constants that you will have to set before the function is run. Their 
 1,3619,2,7485,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,80,1,95,9,476,1,477,1,478,1,51,8,479,1,481,4,482,3;1,3619,2,7575,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,478,1,51,9,479,101,480,4,481,1,482,3;1,3619,2,7635,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,80,7,95,9,476,1,477,1,478,1,51,2,479,1,481,4,482,3;1,3619,2,7725,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,478,1,51,9,479,51,480,4,481,1,482,3;1,3619,2,7785,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,80,7,95,9,476,1,477,1,478,1,51,3,479,1,481,4,482,3;1,3619,2,7815,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,80,3,95,9,476,1,477,1,478,1,51,7,479,1,480,2,481,3,482,3;1,3619,2,7875,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,478,1,51,9,479,21,480,4,481,1,482,3;1,3619,2,7935,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,80,7,95,9,476,1,477,1,478,1,51,4,479,1,481,4,482,3;1,3619,2,8025,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,478,1,51,9,479,21,480,4,481,1,482,3;1,3619,2,8085,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,80,7,95,9,476,1,477,1,478,1,51,5,479,1,481,4,482,3;1,914,2,7512,3,2029,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STggPSBJMSAvIEk5;1,914,2,7616.5,3,2043.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STkgPSBJOSAvIDEwMS4wMDA=;1,914,2,7662,3,2029,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STIgPSBJNyAvIEk5;1,914,2,7763.5,3,2040.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STkgPSBJOSAvIDUxLjAwMA==;1,914,2,7812,3,2029,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STMgPSBJNyAvIEk5;1,914,2,7913.5,3,2040.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STkgPSBJOSAvIDIxLjAwMA==;1,914,2,7962,3,2029,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STQgPSBJNyAvIEk5;1,914,2,8063.5,3,2040.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STkgPSBJOSAvIDIxLjAwMA==;1,914,2,8112,3,2029,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STUgPSBJNyAvIEk5;1,914,2,8153,3,2040,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STcgPSBJNyAtIEk1ICogSTk=;1,3619,2,8205,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,80,7,476,1,478,1,51,6,479,1,481,4,482,3;1,914,2,8220.5,3,2017.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STYgPSBJNw==;1,914,2,7635,3,1905,20,3,155,4,6,90,128,0.5,129,0.5,31,UmlnaHQgU2hpZnQ=;1,914,2,7665,3,1908,20,3,155,4,6,90,128,0.5,129,0.5,31,UmVtYWluZGVy;1,914,2,7785,3,1905,20,3,155,4,6,90,128,0.5,129,0.5,31,UmlnaHQgU2hpZnQ=;1,914,2,7815,3,1908,20,3,155,4,6,90,128,0.5,129,0.5,31,UmVtYWluZGVy;1,914,2,7935,3,1905,20,3,155,4,6,90,128,0.5,129,0.5,31,UmlnaHQgU2hpZnQ=;1,914,2,7965,3,1908,20,3,155,4,6,90,128,0.5,129,0.5,31,UmVtYWluZGVy;1,914,2,8085,3,1905,20,3,155,4,6,90,128,0.5,129,0.5,31,UmlnaHQgU2hpZnQ=;1,914,2,8115,3,1908,20,3,155,4,6,90,128,0.5,129,0.5,31,UmVtYWluZGVy;1,914,2,7485,3,1905,20,3,155,4,6,90,128,0.5,129,0.5,31,UmlnaHQgU2hpZnQ=;1,914,2,7515,3,1908,20,3,155,4,6,90,128,0.5,129,0.5,31,UmVtYWluZGVy;1,914,2,7650,3,1845,20,3,155,4,128,0.75,129,0.75,31,SGVhbHRo;1,914,2,7800,3,1845,20,3,155,4,128,0.75,129,0.75,31,QXR0YWNr;1,914,2,7950,3,1845,20,3,155,4,128,0.75,129,0.75,31,RGVmLg==;1,914,2,8100,3,1845,20,3,155,4,128,0.75,129,0.75,31,RXZhc2lvbg==;1,914,2,8205,3,1845,20,3,155,4,128,0.75,129,0.75,31,U3BlZWQ=;1,914,2,7500,3,1845,20,3,155,4,128,0.75,129,0.75,31,KEV4Y2Vzcyk=;1,3619,2,7665,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,80,2,95,9,476,1,477,1,478,1,51,7,479,1,480,2,481,3,482,3;1,3619,2,7515,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,80,8,95,9,476,1,477,1,478,1,51,7,479,1,480,2,481,3,482,3;1,3619,2,7965,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,80,4,95,9,476,1,477,1,478,1,51,7,479,1,480,2,481,3,482,3;1,3619,2,8115,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,80,5,95,9,476,1,477,1,478,1,51,7,479,1,480,2,481,3,482,3;1,914,2,8003,3,2040,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STcgPSBJNyAtIEk0ICogSTk=;1,914,2,7853,3,2040,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STcgPSBJNyAtIEkzICogSTk=;1,914,2,7703,3,2040,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STcgPSBJNyAtIEkyICogSTk=;1,914,2,7553,3,2040,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STcgPSBJNyAtIEk4ICogSTk=;1,3619,2,7425,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,80,1,476,1,478,1,51,7,479,1,481,3,482,3;1,914,2,7440.5,3,2017.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STcgPSBJMQ==;1,914,2,8205,3,1905,20,3,155,4,6,90,128,0.5,129,0.5,31,UmlnaHQgU2hpZnQ=;1,3619,2,8685,3,1905,20,3,57,141,155,1,62,1,87,1,36,1,80,2,476,1,478,1,51,1,479,134946,481,1,482,3;1,3619,2,8745,3,1905,20,3,57,141,155,1,62,1,87,1,36,1,80,3,476,1,478,1,51,1,479,2646,480,1,481,1,482,3;1,3619,2,8805,3,1905,20,3,57,141,155,1,62,1,87,1,36,1,80,4,476,1,478,1,51,1,479,126,480,1,481,1,482,3;1,3619,2,8865,3,1905,20,3,57,141,155,1,62,1,87,1,36,1,80,5,476,1,478,1,51,1,479,6,480,1,481,1,482,3;1,3619,2,8925,3,1905,20,3,57,141,155,1,62,1,87,1,36,1,80,6,476,1,478,1,51,1,479,1,480,1,481,1,482,3;1,914,2,8736,3,1993,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STEgPSBJMiAqIDEzNDk0Ni4wMDA=;1,914,2,8791,3,1988,108,31,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STEgPSBJMSArIEkzICogMjY0Ni4=;1,914,2,8848,3,2045,108,31,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,MDAw;1,914,2,8851,3,1988,108,32,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STEgPSBJMSArIEk0ICogMTI2LjA=;1,914,2,8904.5,3,2041.5,108,32,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,MDA=;1,914,2,8911,3,1988,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STEgPSBJMSArIEk1ICogNi4wMDA=;1,914,2,8951,3,1968,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STEgPSBJMSArIEk2;1,3619,2,7365,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,478,1,51,9,479,46,480,1,481,3,482,3;1,3619,2,7335,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,478,1,51,9,479,1.36295e+07,481,3,482,3;1,914,2,7403,3,2040,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STkgPSBJOSArIDQ2LjAwMA==;1,914,2,7381,3,2048,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STkgPSAxMzYyOTUwMC4wMDA=;
 ```
 
-### Multiple Entries, Binary-maxxing
+### Multiple Entries, Binary-Maxxing
 
 - **Entry Point (Decomposition):** Group 142
 - **Entry Point (Recombination):** Group 143

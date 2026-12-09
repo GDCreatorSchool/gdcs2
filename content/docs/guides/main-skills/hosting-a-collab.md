@@ -19,28 +19,29 @@ seo:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - Most collabs fail because of poor management. If you want to make one, it’s crucial for you to manage it properly.
 - Start by having a good reason to host a collab in the first place. Your level idea could be too difficult to make on your own, you could share a vision with like-minded creators, or you might just want to have fun with a friend.
 - After you have your idea defined, divide your collab tasks among each person based on their individual strengths. Then, determine when each person should work by selecting an appropriate workflow.
 - Finally you should allocate resources to each person. Make sure everyone knows which Group IDs, Color Channels, and even Z Layers they should use.
 - With this planning out of the way, the final task is to manage your collab itself. Conduct frequent progress checks with your collab members and show them that you’re passionate about completing the level.
-{{< /callout >}}
+  {{< /callout >}}
 
-** **
+---
 
 Collaborating with others is a common way to make levels, and it has many benefits. You get multiple people working on the level at once, which saves time and makes ambitious ideas become far more feasible.
 
 However, over 90% of collabs fail to get off the ground, and the ones which are released are a small minority. Most collab failures come down to poor management, which you’ll know if you’ve ever tried to collaborate with others. This guide will teach you how to manage your collabs properly and maximize your chances of succeeding.
 
-# 1: Have A Reason To Collab
+# 1: Have a Reason to Collab
 
-*Why must your level be a collab?* This seems like a fairly simple question, but it’s crucial that you can answer it truthfully. If you can’t, you’ll waste lots of effort trying to convince people to join a collab they don’t feel like building for. Or worse yet, you could actually convince people to join, and then waste *their* effort due to your poor planning. An example of this is Fusion Z; the level was suddenly canceled by Manix648, angering many of the collab members and sparking massive drama.
+_Why must your level be a collab?_ This seems like a fairly simple question, but it’s crucial that you can answer it truthfully. If you can’t, you’ll waste lots of effort trying to convince people to join a collab they don’t feel like building for. Or worse yet, you could actually convince people to join, and then waste _their_ effort due to your poor planning. An example of this is Fusion Z; the level was suddenly canceled by Manix648, angering many of the collab members and sparking massive drama.
 
 {{< youtube xpAVk3yrLQM >}}
 
 Before you ask a single person to join your collab, **it's recommended to have a clear idea for why you want to collaborate in the first place**. When advertising to others, you’ll need to explain why their time and effort should be spent on your level instead of anything else in their life. If you want to collab because you “don’t feel like making a full level by yourself”, stop right here. Nobody will work for a host who doesn’t have any motivation to work on their own level.
 
-Here are some good reasons to form a collab. *Don’t use these to justify your collab after the fact*, but use them when you first evaluate your level idea.
+Here are some good reasons to form a collab. _Don’t use these to justify your collab after the fact_, but use them when you first evaluate your level idea.
 
 - Your idea is far too ambitious for your skill level or free time (Ex: Castlemania)
 
@@ -50,7 +51,7 @@ Here are some good reasons to form a collab. *Don’t use these to justify your 
 
 {{< youtube jex-27qWtfI >}}
 
-- You’d like to collaborate with *friends* for fun (Ex: Scrap)
+- You’d like to collaborate with _friends_ for fun (Ex: Scrap)
 
 {{< youtube hGgIevrDFeI >}}
 
@@ -60,7 +61,7 @@ Once you have a thought-out level plan and a reason to collab, feel free to star
 
 One major benefit of collabs is that you don’t have to do things you aren’t good at. If you’re good with decoration but can’t make gameplay well, you can get someone to make gameplay for you instead.
 
-However, **it’s important that you define each person’s role in the level**. Otherwise, multiple people could all work on the same task at once, and someone’s work *will* be wasted as a result. I recommend you organize your level by the required tasks. For example, Ocular Miracle became famous as a high-profile collab that separated tasks between gameplay and deco creators.
+However, **it’s important that you define each person’s role in the level**. Otherwise, multiple people could all work on the same task at once, and someone’s work _will_ be wasted as a result. I recommend you organize your level by the required tasks. For example, Ocular Miracle became famous as a high-profile collab that separated tasks between gameplay and deco creators.
 
 {{< youtube rZkyjo_4brY >}}
 

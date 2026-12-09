@@ -31,7 +31,7 @@ tags:
 
 {{< /callout >}}
 
-- - -
+---
 
 During discussions about creating, it is not uncommon to hear the term “style” get thrown about. Decoration styles are the set of creative decisions you make.
 
@@ -77,7 +77,7 @@ There are also sub-styles to each of these genres, but they are all made of deri
 
 So how do you actually make a style? Ultimately, it is composed of many surface-level decisions you make while creating. Here are the main decisions you can make at your current level of knowledge, provided that you have read all the lessons before this.
 
-* *Tilemapping*: Do I want to stick to the main grid, or make more freeform shapes?
+- _Tilemapping_: Do I want to stick to the main grid, or make more freeform shapes?
 
 **Tilemapped:** Shine (Preview) by Uriun
 
@@ -87,7 +87,7 @@ So how do you actually make a style? Ultimately, it is composed of many surface-
 
 {{< youtube 958ZZJYUOj4 >}}
 
-* *Assets*: Do I use in-game objects as assets, or make my own custom ones? These skills are the ones you learned in the prior deco guides; how to use objects to create custom shapes and fill them in.
+- _Assets_: Do I use in-game objects as assets, or make my own custom ones? These skills are the ones you learned in the prior deco guides; how to use objects to create custom shapes and fill them in.
 
 **Default Assets:** Mastermind by Hinds
 
@@ -97,7 +97,7 @@ So how do you actually make a style? Ultimately, it is composed of many surface-
 
 {{< youtube HsutVGbGxXA >}}
 
-• *Details*: Do I rely more on intricate details and textures, or on visual effects? You'll learn how to make details and animations/visual effects in Deco 1.
+- _Details_: Do I rely more on intricate details and textures, or on visual effects? You'll learn how to make details and animations/visual effects in Deco 1.
 
 **Details:** Old Valley by Vulna
 
@@ -107,7 +107,7 @@ So how do you actually make a style? Ultimately, it is composed of many surface-
 
 {{< youtube rKBRatyipGE >}}
 
-* *Backgrounds*: Do I need a custom background? You'll learn how to make a custom background in Deco 1 as well.
+- _Backgrounds_: Do I need a custom background? You'll learn how to make a custom background in Deco 1 as well.
 
 **Custom Background:** Shards of Siberia by Xender Game
 
@@ -119,7 +119,7 @@ So how do you actually make a style? Ultimately, it is composed of many surface-
 
 # 5: Do Styles Matter?
 
-While this entire guide has been on what style categories exist and how you can start making one for yourself, we strongly advise *against* focusing on styles. While styles arise from limitations, they themselves *are* a limitation and will only hurt your growth as a creator until you’ve mastered it.
+While this entire guide has been on what style categories exist and how you can start making one for yourself, we strongly advise _against_ focusing on styles. While styles arise from limitations, they themselves _are_ a limitation and will only hurt your growth as a creator until you’ve mastered it.
 
 **Treating your style as anything more than a surface-level thing will hurt your ability to take feedback, and it also tends to be short-term thinking.** Like you and your skills, styles grow and change. You do not need to limit yourself to one, nor should you really care at this stage.
 

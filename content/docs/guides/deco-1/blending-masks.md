@@ -19,16 +19,18 @@ tags:
   - Grade 1
   - Visual Effects
 ---
+
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - The Blending feature in the editor allows you to combine the colors of objects by adding their RGB values together.
 - Masking is one of the many applications of this feature.
-{{< /callout >}}
+  {{< /callout >}}
 
 # 1: How Blending Works
 
 Every color is composed of three primary colors: red, green, and blue (RGB). The intensities of these colors depend on their number values, which range from 0 to 255. For example, pure red would have an RGB value of (255, 0, 0), or 255 red, 0 green, and 0 blue.
 
-The process of **additive blending**, or simply **blending** (as it is referred to in Geometry Dash), __takes the RGB values from two colors and adds them together to produce a new color__ with a new set of RGB values. As an example, using additive blending to combine red (255, 0, 0) and blue (0, 0, 255) produces magenta (255, 0, 255).
+The process of **additive blending**, or simply **blending** (as it is referred to in Geometry Dash), **takes the RGB values from two colors and adds them together to produce a new color** with a new set of RGB values. As an example, using additive blending to combine red (255, 0, 0) and blue (0, 0, 255) produces magenta (255, 0, 255).
 
 Since RGB values cannot exceed 255, if a pure red block were to be added onto another red block, the end result would produce pure red.
 
@@ -36,30 +38,31 @@ Although starting with pure RGB values is an important part of blending, there i
 
 {{< img src="https://lh3.googleusercontent.com/d/1mCcqYu6FAj5Cai-wknJ44foGBFH1lHm9" >}}
 
-
 There are some very important facts for this guide which you should know:
+
 - Since black has a zero value for red, green, and blue, a blending color will perfectly show up on black.
 - Since white has full values for red, green, and blue, blending colors will look invisible on white.
 - Adding one color to another when its primary color is maxed out will not add any more of that primary color.
 
 By using Additive Blending, we can unlock many possibilities that you can use in your own level, as we explore many ways to use them.
 
-## How to Actually Turn on Blending
+## How to Actually Turn On Blending
+
 - Go to the colour channel that you want to have blending enabled.
 - Click on it in the bottom right corner, where the settings of the colour channel should appear.
 
 {{< img src="https://lh3.googleusercontent.com/d/1z4hkKhJeIZoJtbuEdz0lWxq4ifT00Bg-" >}}
+
 - Check off "Blending" in the bottom left section of your colour channel settings.
 - If you've done these steps correctly, you should see a white dot on the top left of your colour channel.
-{{< img src="https://lh3.googleusercontent.com/d/1FRrLGa6yfHwFckZtupPKWVlKrZpUG5ZB" >}}
-
-
+  {{< img src="https://lh3.googleusercontent.com/d/1FRrLGa6yfHwFckZtupPKWVlKrZpUG5ZB" >}}
 
 # 2: General Blending Mask
 
 This mask uses blending to produce different colors depending on which color is behind it.
 
 ## Setup
+
 1. Start by making two of the same pattern with different colors. Make the color of the top layer blending, and then stack them. As you can see in the picture below, putting these two colours together using blending will result in magenta, as pure red (255, 0, 0) and pure blue (0, 0, 255,) get "blended" together, which will give us the colour hue of 255, 0, 255. (As shown earlier.)
 
 {{< img src="https://lh3.googleusercontent.com/d/12fLglTECj634AxXvG_5t1pJhdYeJLXSN" >}}
@@ -73,9 +76,12 @@ You should end up with something similar to this.
 {{< img src="https://lh3.googleusercontent.com/d/13QMjY_-H-nOkKuTXs5s1xqlHiHftkAYe" >}}
 
 ## Pros
+
 - Wide range of colors
 - Simple
+
 ## Cons:
+
 - Patterns cannot contain overlapping
 
 ## Examples
@@ -89,6 +95,7 @@ You should end up with something similar to this.
 This mask takes advantage of white’s properties regarding blending colors. Since blending colors look invisible on white, they can help make some interesting block designs and trippy effects.
 
 ## Setup
+
 1. Start by making the background white. This is the most integral aspect of this mask.
 2. Make your block designs. Black and gray are usually preferred, but any color besides white works perfectly fine.
 
@@ -103,10 +110,13 @@ This mask takes advantage of white’s properties regarding blending colors. Sin
 {{< img src="https://lh3.googleusercontent.com/d/1pdLuaucRQ0JlaEehlQaJdvIk9DRspaBr" >}}
 
 ## Pros
+
 - Easy to use
 - Trippy and interesting visuals
 - Large range of colors
+
 ## Cons
+
 - Background color is limited to white without using a non-blending overlay on top of everything
 
 ## Examples
@@ -130,13 +140,15 @@ This mask takes advantage of the properties of red, green, and blue.
 If pure red was added to a color with a full value of red such as yellow, the red will look invisible as `(255, 0, 0)` plus `(255, 255, 0)` equals `(255, 255, 0)`. The same applies for green and blue as well.
 
 ## Setup
+
 1. Create two layers, one of white, and one of black. Make sure the black is on top.
 
 {{< img src="https://lh3.googleusercontent.com/d/1EZ5hKgc1xUAC7_EZudjIPEf9xCglxWcK" >}}
 
 2. Create two designs, using the following guidelines.
- - The first one must be either blending red, blue, or green, and it must be on top.
- - The next design must be between the black and white layers, and its color must *not* use blending.
+
+- The first one must be either blending red, blue, or green, and it must be on top.
+- The next design must be between the black and white layers, and its color must _not_ use blending.
 
 In this example, blending red was used so the hearts were made yellow `(255, 255, 0)`.
 
@@ -155,10 +167,13 @@ Since they still have a full value of red, the red stars still look invisible on
 {{< img src="https://lh3.googleusercontent.com/d/1zQ4wvz-Ax7CIJ02SXrY7HZ_KpeUUQFse" >}}
 
 ## Pros
+
 - Masked designs can overlap with each other
 - More versatility than other masks
 - Large potential
+
 ## Cons
+
 - Tricky to use
 - Colors hard to perfect
 
@@ -181,6 +196,7 @@ Since they still have a full value of red, the red stars still look invisible on
 This mask is similar to the RGB Color mask, but it lets 3 different masks occur at once.
 
 ## Setup
+
 1. Start by making blocks of cyan, yellow, and magenta. You can use [this link](/docs/guides/deco-1/blending-masks/) if you need help making these colors.
 
 {{< img src="https://lh3.googleusercontent.com/d/1sYqIXNJWfl675PUcyPWViDTDPU2MPOhU" >}}
@@ -196,8 +212,11 @@ It's important the blending colors are semi-transparent, because if they were fu
 {{< img src="https://lh3.googleusercontent.com/d/1nEMsSesAVYH-IB5P9esH4irxKgoYwTvH" >}}
 
 ## Pros
+
 - Three mask designs can be used concurrently
+
 ## Cons
+
 - Tricky to use
 - Color schemes are difficult to use (a low opacity color overlay on the blocks is recommended)
 
@@ -206,7 +225,6 @@ It's important the blending colors are semi-transparent, because if they were fu
 - Concept Video by Spu7nix
 
 {{< youtube EyctAc5fsqw >}}
-
 
 **Video:**
 

@@ -21,33 +21,37 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - Area triggers activate based on the distance between a center object and other objects. Think of them like a collision trigger "over time".
 - Every area trigger has a Length, Offset, Target Group, and Center Group option. There are also Area Animate triggers which can edit the existing values of Area Triggers.
 - Each area trigger, like Area Move, has unique options which let you customize their behavior.
 
 {{< /callout >}}
 
-** **
+---
 
 Area triggers affect objects depending on how far they are from a center object. This means the further from the center an object is, the less the object will be affected.
 
-There are 5 different area triggers: Move {{< img src="images/GDEmotes/Triggers/AreaMove.png" class="largeemote" >}}, Rotate {{< img src="images/GDEmotes/Triggers/AreaRotate.png" class="largeemote" >}}, Scale {{< img src="images/GDEmotes/Triggers/AreaScale.png" class="largeemote" >}}, Fade {{< img src="images/GDEmotes/Triggers/AreaFade.png" class="largeemote" >}} and Tint {{< img src="images/GDEmotes/Triggers/AreaTint.png" class="largeemote" >}}. All options in area triggers work in units, where 10 units are equal to 1 block. You can find them after the keyframe object on the first page of the triggers tab.
+There are 5 different area triggers: Move {{< img src="images/gd-emotes/triggers/area-move.png" class="largeemote" >}}, Rotate {{< img src="images/gd-emotes/triggers/area-rotate.png" class="largeemote" >}}, Scale {{< img src="images/gd-emotes/triggers/area-scale.png" class="largeemote" >}}, Fade {{< img src="images/gd-emotes/triggers/area-fade.png" class="largeemote" >}} and Tint {{< img src="images/gd-emotes/triggers/area-tint.png" class="largeemote" >}}. All options in area triggers work in units, where 10 units are equal to 1 block. You can find them after the keyframe object on the first page of the triggers tab.
 
 # 1: Overview
 
 First, let's go over the options that are found in every area trigger.
 
 The first page of all area triggers will have these options:
+
 - **Length**: The distance an object must be from the center object for it to be affected by the area trigger.
 - **Offset**: Will offset the center of the effect on the x axis, without moving the center object itself.
 
 The two options below are not found in Area Fade and Area Tint:
+
 - **Easing**: The easing the objects should have.
 - **Ease Out:** The easing the objects should have when the center moves away from them.
 
 {{< img src="https://lh3.googleusercontent.com/d/1F7DJyUtT3PWwkRbtpIAxUujXeyf8nQVT" >}}
 
 The second page of all area triggers will have these options:
+
 - **TargetGID**: The objects that will visually change when the center is near them. Can have multiple objects in this group.
 - **CenterGID**: The center of the area effect. This object will not visually change and is also a one object group.
 - **OffsetY**: This option works the same as Offset but on the y axis instead.
@@ -71,6 +75,7 @@ The second page of all area triggers will have these options:
 - **EffectID**: This is an ID that is used to reference a specific area trigger when using Area Animate triggers or Area Stop triggers.
 
 ## Proximity Options
+
 These are the 10 buttons found below Deadzone. They control where the area effect gets applied in respect to the center. The arrows indicate what direction the area effect will fade to 0. The dot is the center object for the first two buttons, and the line is the x/y axis of the center object for the remaining buttons.
 Here’s a short description of each button in the order left to right top to bottom:
 
@@ -86,12 +91,14 @@ Here’s a short description of each button in the order left to right top to bo
 10. The inverse of number 9.
 
 ## Special Center Options
+
 These are all the buttons on the right of the second page. They let you choose a center for the area effect without having to place a center object.
 
 - **P1**: Player 1
 - **P2**: player 2
 
 The rest of the options are relative to the camera:
+
 - **C**: Center
 - **BL**: Bottom Left
 - **CL**: Center Left
@@ -149,7 +156,7 @@ Also note that for static objects, if the MoveDist is larger than the Length and
 
 ## Area Stop
 
-The Area Stop trigger {{< img src="images/GDEmotes/Triggers/AreaStop.png" class="largeemote" >}} works exactly the same as the normal {{< img src="images/GDEmotes/Triggers/Stop.png" class="emote" >}} trigger, but it's specific to area triggers and works off of Effect IDs.
+The Area Stop trigger {{< img src="images/gd-emotes/triggers/area-stop.png" class="largeemote" >}} works exactly the same as the normal {{< img src="images/gd-emotes/triggers/stop.png" class="emote" >}} trigger, but it's specific to area triggers and works off of Effect IDs.
 
 ## Area Animate
 
@@ -158,6 +165,7 @@ Area Animate triggers allow you to permanently change the values of one or more 
 Note that NA means no change to that specific option. The trash can icon next to each slider will set that value to NA.
 
 All the options in area animate triggers work exactly the same as in the regular area triggers.
+
 - **Duration**: The time it takes to change all of the area triggers' values.
 - **Easing**: The rate at which the values change.
 - **Use EID(Use Effect ID)**: targets the Effect ID instead of the Group ID.
@@ -169,4 +177,3 @@ Additionally, note that any Area Animate trigger can affect any area trigger. Fo
 For example, Area Scale animate can edit an Area Move trigger’s length but not its scale, as no such option exists in Area Move.
 
 {{< youtube nTlAHzhFxcU >}}
-

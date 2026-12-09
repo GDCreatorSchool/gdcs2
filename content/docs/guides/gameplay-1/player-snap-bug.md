@@ -22,6 +22,7 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - The snap bug is a mechanic created by RobTop to make staircases like the ones from Stereo Madness work indefinitely without the player falling off them.
 - It works when the player interacts with two solid objects one after the another, comparing the positions of the player and the objects themselves.
 - If the player lands further ahead than when they jumped relative to the block position, then the game moves them backwards.
@@ -29,7 +30,7 @@ tags:
 
 {{< /callout >}}
 
-** **
+---
 
 Have you wondered how those fancy dual-separation parts work? Do you want to know how to move the player in any direction horizontally as if you are using 2.2 features in 2.1? Well, this guide will show you the wonderful world of Snap Bugs!
 
@@ -37,7 +38,7 @@ Have you wondered how those fancy dual-separation parts work? Do you want to kno
 
 The **Snap bug** is an obscure mechanic that RobTop implemented for jumping staircases to function properly.
 
-This mechanic __moves the player based on how they land on a platform after jumping or sliding off another one__, tweaking the position of the player by moving it 1 or 2 units forwards or backwards, allowing the player to climb staircases shown below without falling off from them.
+This mechanic **moves the player based on how they land on a platform after jumping or sliding off another one**, tweaking the position of the player by moving it 1 or 2 units forwards or backwards, allowing the player to climb staircases shown below without falling off from them.
 
 {{< img src="https://lh3.googleusercontent.com/d/1P5s0WTkfyun-2HB7ytsGegfw89fvWp03" >}}
 
@@ -66,8 +67,9 @@ There are four common types of snaps: +1 snap, +2 snaps, -1 snap and -2 snaps. T
 4. The game picks 1 snap if the player’s speed is 0.5x, 1x or 4x, or 2 snaps if the player’s speed is above 1x except 4x speed. Let’s store this value in the variable `x_shift`.
 
 5. The game then checks if the previously calculated value of `x_shift` is less than the absolute value (aka positive value) of the difference between `predicted_x` and `old_x`. The difference indicates how far the player's current x position is to the player's old x position before leaving the object relative to the current object the player is touching.
- - If that condition is false, the player's x position is set to `predicted_x`.
- - Else, the game will check again if `predicted_x` is greater than `old_x`. If that's true, then `old_x` will be added to the `predicted_x`. Otherwise, `predicted_x` will become the difference between `old_x` and the previously calculated `x_shift` (no longer being a prediction of the player’s position). Finally, the player's x position is set to `predicted_x` and `old_diff` is updated to have the new player's x position and the new object's x position.
+
+- If that condition is false, the player's x position is set to `predicted_x`.
+- Else, the game will check again if `predicted_x` is greater than `old_x`. If that's true, then `old_x` will be added to the `predicted_x`. Otherwise, `predicted_x` will become the difference between `old_x` and the previously calculated `x_shift` (no longer being a prediction of the player’s position). Finally, the player's x position is set to `predicted_x` and `old_diff` is updated to have the new player's x position and the new object's x position.
 
 The diagram below shows an example of a snap.
 
@@ -84,8 +86,9 @@ This is the simplest snap setup because if `old_x` is past the center of the blo
 {{< img src="https://lh3.googleusercontent.com/d/1kG8rWYcpMMQ4cLQsUn09AohAmwClZ8Xq" >}}
 
 3. Now Copy+Paste this and move it right by one block.
- - If the cube you want to move is in normal gravity, move the blocks down using the smallest arrow in the edit tab.
- - If the cube is upside-down, move the blocks up using the smallest arrow in the edit tab.
+
+- If the cube you want to move is in normal gravity, move the blocks down using the smallest arrow in the edit tab.
+- If the cube is upside-down, move the blocks up using the smallest arrow in the edit tab.
 
 4. Repeat step 3 until you are satisfied. Your setup should look like what is shown below.
 
@@ -106,4 +109,5 @@ The setup is shown below.
 {{< img src="https://lh3.googleusercontent.com/d/1wJZGf03brHXm2Nx9yNxT73O7pf6Gch66" >}}
 
 ## Additional Resources
+
 If you don’t want to bother calculating everything by hand, MateussDev has created a [convenient calculator](https://www.geogebra.org/calculator/nzeyrb27) that calculates snaps like shown above, and has the ability to tweak values very fast.

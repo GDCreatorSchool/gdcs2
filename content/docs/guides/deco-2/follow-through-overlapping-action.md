@@ -18,16 +18,16 @@ tags:
   - Grade 2
   - Animation
 ---
+
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
 
 - Follow Through shows how different parts of an object are affected by inertia.
 - Overlapping Action shows how loosely connected objects move at their own individual speeds to make organic movements.
 - These principles are much more applicable for exaggerating weight on organic objects as opposed to rigid, heavy, and mechanical objects.
 
-
 {{< /callout >}}
 
-- - -
+---
 
 # 1: Follow Through
 
@@ -87,7 +87,7 @@ It shouldn’t be used in objects you want to provide a sense of rigidity with, 
 
 # Sources
 
-* [Parsa Aminian: Follow-Through & Overlapping Action Principles in Animation](https://pixune.com/blog/follow-through-and-overlapping-action/)
-* [Drew Adams: Follow-through and Overlapping Action: The 12 Basic Principles of Animation](https://www.animationmentor.com/blog/follow-through-and-overlapping-action-the-12-basic-principles-of-animation/)
-* [Alan Becker: 5. Follow Through & Overlapping Action - 12 Principles of Animation](https://www.youtube.com/watch?v=4OxphYV8W3E)
-* [New Frame Plus: FOLLOW THROUGH & OVERLAPPING ACTION - The 12 Principles of Animation in Games](https://www.youtube.com/watch?v=rYtrV1lChsA)
+- [Parsa Aminian: Follow-Through & Overlapping Action Principles in Animation](https://pixune.com/blog/follow-through-and-overlapping-action/)
+- [Drew Adams: Follow-through and Overlapping Action: The 12 Basic Principles of Animation](https://www.animationmentor.com/blog/follow-through-and-overlapping-action-the-12-basic-principles-of-animation/)
+- [Alan Becker: 5. Follow Through & Overlapping Action - 12 Principles of Animation](https://www.youtube.com/watch?v=4OxphYV8W3E)
+- [New Frame Plus: FOLLOW THROUGH & OVERLAPPING ACTION - The 12 Principles of Animation in Games](https://www.youtube.com/watch?v=rYtrV1lChsA)

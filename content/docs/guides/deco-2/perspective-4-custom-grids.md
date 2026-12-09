@@ -26,7 +26,7 @@ tags:
 
 {{< /callout >}}
 
-- - -
+---
 
 # 1: Constructing Types of Grids
 
@@ -38,7 +38,7 @@ The **picture plane** is a flat, 2D rectangle that lines are drawn onto, effecti
 
 {{< img src="https://lh3.googleusercontent.com/d/1duv-FANsVKowO4_ETL6fn-bR7nYQ5KZA" >}}
 
-The **Cone of Vision** (abbreviated as “**CoV**”) defines a space on the picture plane where objects can safely be drawn without being unnaturally distorted. Distortions like these can look odd, so it’s best to avoid them by **placing all your forms within this cone**.  If this is not possible, keep your forms minor so they don’t look distorted or out of place. This distortion can be compared to Field of View settings in 3D games; the higher the FOV, the more distortion there is on the sides of the screen, essentially “widening the lens” and placing more objects outside the Cone of Vision. This cone can be made by tilting a line by the station point by a certain amount depending on the number of vanishing points in the drawing, then tilting another line by that same measure in the opposite direction. Later in this guide, you'll learn the Cone of Vision recommended for each type of perspective grid.
+The **Cone of Vision** (abbreviated as “**CoV**”) defines a space on the picture plane where objects can safely be drawn without being unnaturally distorted. Distortions like these can look odd, so it’s best to avoid them by **placing all your forms within this cone**. If this is not possible, keep your forms minor so they don’t look distorted or out of place. This distortion can be compared to Field of View settings in 3D games; the higher the FOV, the more distortion there is on the sides of the screen, essentially “widening the lens” and placing more objects outside the Cone of Vision. This cone can be made by tilting a line by the station point by a certain amount depending on the number of vanishing points in the drawing, then tilting another line by that same measure in the opposite direction. Later in this guide, you'll learn the Cone of Vision recommended for each type of perspective grid.
 
 {{< img src="https://lh3.googleusercontent.com/d/1aUbd20r_YiMfWESsKhsRVTz6hi_GnjU1" >}}
 
@@ -66,7 +66,7 @@ In Geometry Dash, **two-point grids** can be found in still images like transiti
 
 To create a 2-point perspective grid in Geometry Dash, do the following:
 
-1. Establish the essentials such as the picture plane, horizon line, station point, and DVP. Additionally, place a vanishing point to the left *and* right of the DVP, spacing them equally. These will be called the left vanishing point (abbreviated as “LVP”) and the right vanishing point (abbreviated as “RVP”).
+1. Establish the essentials such as the picture plane, horizon line, station point, and DVP. Additionally, place a vanishing point to the left _and_ right of the DVP, spacing them equally. These will be called the left vanishing point (abbreviated as “LVP”) and the right vanishing point (abbreviated as “RVP”).
 2. Place a point somewhere above but near the station point, connecting two lines between it and the LVP and RVP. Note that the horizontal position on which you place this point will change the "angle" of the drawing. If it’s closer to the LVP, the view will face more to the left, and vice versa.
 
 {{< img-grid >}}
@@ -135,5 +135,5 @@ There are cases in which you can use both types of perspective in a single situa
 
 # Sources
 
-* Scott Robertson: How to Draw, Chapter 4
-* [Drawing Perfect Squares in Perspective](https://www.youtube.com/watch?v=h0HrmywKzFk)
+- Scott Robertson: How to Draw, Chapter 4
+- [Drawing Perfect Squares in Perspective](https://www.youtube.com/watch?v=h0HrmywKzFk)

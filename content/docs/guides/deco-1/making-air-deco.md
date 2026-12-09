@@ -17,21 +17,23 @@ tags:
   - Grade 1
   - Deco Skills
 ---
-{{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
-* Air deco helps empty spaces feel less empty. Don’t use it to remove empty spaces, but to fill them up and make the level feel more complete
-* There are four main air deco types: Arrows, Connectors, Particles, and Overlays.
-* Arrows point the player in a direction.
-* Connectors link blocks and other objects to each other.
-* Particles are small objects that fill space.
-* Overlays are full-screen effects that can make empty spaces look more interesting.
-{{< /callout >}}
 
-- - -
+{{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
+- Air deco helps empty spaces feel less empty. Don’t use it to remove empty spaces, but to fill them up and make the level feel more complete
+- There are four main air deco types: Arrows, Connectors, Particles, and Overlays.
+- Arrows point the player in a direction.
+- Connectors link blocks and other objects to each other.
+- Particles are small objects that fill space.
+- Overlays are full-screen effects that can make empty spaces look more interesting.
+  {{< /callout >}}
+
+---
 
 # 1: Do You Need Air Deco?
 
 Before we get started, it’s important to know what air deco is and when you should use it.
-**Air deco** is a **minor decoration type that should make empty spaces look less empty**. *If you want a space to not be empty, fill it with larger shapes and do not use air deco.* You also don’t have to use every type of air deco listed here, although it helps to know how to make all of them.
+**Air deco** is a **minor decoration type that should make empty spaces look less empty**. _If you want a space to not be empty, fill it with larger shapes and do not use air deco._ You also don’t have to use every type of air deco listed here, although it helps to know how to make all of them.
 
 Make sure you don’t use it as a crutch either. Since it’s a minor type of decoration, you shouldn’t dedicate a lot of time to it before everything else is done. Additionally, air deco should be simple; if you want something to be more complex, consider making it a larger object such as a block or part of the background. That way, it can be more appreciated.
 

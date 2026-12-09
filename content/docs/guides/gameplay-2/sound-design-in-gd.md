@@ -27,14 +27,15 @@ seo:
 
 {{< /callout >}}
 
-** **
+---
+
 If you've ever played [Between Worlds](https://www.youtube.com/watch?v=Hg-YzsRDhG8) by xXLOCOXx, you may have noticed how it cleverly uses sound effects to add to the level’s worldbuilding.
 
 {{< youtube Hg-YzsRDhG8>}}
 
 What not a lot of people know is that the song was specially made to accomplish this. This level uses a custom song with various sound effects to incorporate layers of atmosphere into the level, and it does that wonderfully. This isn't the only level to use sound design to its advantage, as there are plenty of other levels that use custom sound effects and songs, such as Apeirophobia by Ph4lip and Anarchy Road by komatic5. But what exactly IS sound design?
 
-Well, to put it simply, **sound design** is __the art of making sounds for any kind of audio and visual media, such as film, music, and in this case, video games__!
+Well, to put it simply, **sound design** is **the art of making sounds for any kind of audio and visual media, such as film, music, and in this case, video games**!
 
 There are two ways of incorporating your own sounds for your GD Level:
 
@@ -78,7 +79,7 @@ Now, whenever you need to play your soundbyte, activate the appropriate song tri
 
 In Geometry Dash 2.2, players now have access to the SFX trigger, which comes with the SFX library. This library comes with over 10,000 sounds to choose from. You'll usually be able to find a soundbite that fits what you want for your level. If for some reason you can't seem to find audio that appropriately fits in your level, consider using sampling.
 
-In audio engineering, disk jockeying (DJing), and music production, **sampling** is __the process of taking audio from another source, and using it in a new audio recording__. These sources can vary from sound effects, music, or any recording from any audio-based media.
+In audio engineering, disk jockeying (DJing), and music production, **sampling** is **the process of taking audio from another source, and using it in a new audio recording**. These sources can vary from sound effects, music, or any recording from any audio-based media.
 
 Geometry Dash has limited options to play around with sound effects, but sometimes it can be enough to change into a new sound.
 

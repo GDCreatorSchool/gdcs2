@@ -18,6 +18,7 @@ tags:
   - Grade 2
   - Light & Color
 ---
+
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
 
 - Using gray colors can create contrast and can also be used to transition between warm colors and cool colors.
@@ -26,16 +27,15 @@ tags:
 - Tints are different shades of the same color. They can help create an atmospheric mood.
 - Accents are small details that are used sparingly and are used to create emphasis. They can help make your creations more memorable.
 
-
 {{< /callout >}}
 
-- - -
+---
 
 # 1: Using Grays
 
 Some think that since grays are dull colors, they are not important. On the contrary, mastering the usage of grays will greatly help with your colors overall. In this section, we investigate how using grays can help achieve appropriate contrast. Note that when we refer to grays, we refer to not just strictly grayscale values, but any desaturated color in general.
 
-## Contrasting with Saturated Colors
+## Contrasting With Saturated Colors
 
 Gray is a dull color - at least compared to its saturated counterparts - yet it is precisely this property that makes them useful in creating a good color composition. Placing vibrant colors next to grays creates a strong contrast that can easily draw someone’s eyes towards it. This is similar to the effect contrast in value gives. Value contrast and saturation contrast are often utilized together for the strongest effect.
 
@@ -47,7 +47,7 @@ When contrasted with another hue effectively, grays can often enhance the effect
 
 {{< img src="https://lh3.googleusercontent.com/d/1dX6kOb04K1JMFuw-enjHjQNEK2TnVxl8" >}}
 
-An example in GD is shown [in this brief ship part](<https://youtu.be/h0-n3qLVQ5k>) by Xender Game. The relatively desaturated blue tones make up most of the color composition, allowing the more saturated red elements to stand out.
+An example in GD is shown [in this brief ship part](https://youtu.be/h0-n3qLVQ5k) by Xender Game. The relatively desaturated blue tones make up most of the color composition, allowing the more saturated red elements to stand out.
 
 ## Grays as a Transitional Color
 
@@ -67,8 +67,8 @@ There are many ways to harmonize grays with other hues. The best way to learn ho
 
 Greens are common in beautiful natural scenes, but they can look hideous when used improperly. Human eyes are the most sensitive to changes in the color green, which is why controlling its hues and saturation is such a precarious task. In this section, we investigate:
 
-* How green hues can be used with other colors for great visual effects.
-* Effective methods to enhance the appearance of green by incorporating accents of reds and purples.
+- How green hues can be used with other colors for great visual effects.
+- Effective methods to enhance the appearance of green by incorporating accents of reds and purples.
 
 In general color design principles, it is a good idea to vary your hues a fair amount. This usually means **taking a normal hue and adding slightly warmer/cooler variations around it**, something often referred to as **hue shifting**. This is especially true when using greens.
 
@@ -112,7 +112,7 @@ An example of tints used in GD is in this part of NEW LIGHT by cometface. This l
 
 # 5: Accents
 
-**Accents** are *bursts of color that are placed for emphasis*. They are used sparingly, and should have high contrast. If used effectively, they can make your color composition pop and aid in visual flow or mood.
+**Accents** are _bursts of color that are placed for emphasis_. They are used sparingly, and should have high contrast. If used effectively, they can make your color composition pop and aid in visual flow or mood.
 
 The character below by Rino Park (@rinotuna on Instagram) has an overall red and white color palette. However, most viewers would be immediately drawn to the starkly contrasting green hair, an accent that adds a lot of depth and intrigue to the character. This makes the character’s design more memorable and interesting.
 
@@ -126,9 +126,8 @@ An example in GD is Magdalene by Lyriaki. This part uses light blue accents to c
 
 {{< youtube QG4uT-s985w >}}
 
-
 # Sources
 
-* James Gurney: *Color and Light*, Pages 79-86
+- James Gurney: _Color and Light_, Pages 79-86
 
 **Video:** {{< youtube P2r4Z5kbx7M >}}

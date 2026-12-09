@@ -12,6 +12,7 @@ seo:
   canonical: ""
   noindex: false
 ---
+
 <div style="text-align: left;">
 {{< callout context="tip" title="Use this page to find the guides you need." icon="outline/info-circle" >}}
 - Guides are organized in **grades**, from beginner to expert.
@@ -49,7 +50,7 @@ Already got some experience? This section will help you learn more about gamepla
   description="Here, you'll learn the fundamentals of making gameplay, like how to choose gamemodes & use gameplay objects, the basics of sync, and different gameplay types."
   image="https://lh3.googleusercontent.com/d/19K3uRWMZqP2XaMelrrg59dQyW5N2-Eo-"
   href="/docs/guides/gameplay-1/using-gamemodes" >}}
-  {{< link-card-img
+{{< link-card-img
   title="Decoration 1"
   description="Here, you'll learn the fundamentals of making decoration, like how to choose objects & make shapes, layering, and different types of decoration and effects."
   image="https://lh3.googleusercontent.com/d/1Z0x-tnuioj6FWiUMgnk7-BLhsqfIOlPJ"
@@ -69,7 +70,7 @@ Here's where you'll hone your skills, learning complex subjects like color theor
   description="Here, you'll learn how to elevate your gameplay with new concepts, such as mechanics, advanced sync, sound design, pacing, and level design."
   image="https://lh3.googleusercontent.com/d/1WkeT84gt5FczjXHXt3dr9UmbXn3c_8kJ"
   href="/docs/guides/gameplay-2/mechanics-1-intro" >}}
-  {{< link-card-img
+{{< link-card-img
   title="Decoration 2"
   description="Here, you'll learn to improve your decoration by specializing in new concepts, such as color theory, perspective, lighting, and animation."
   image="https://lh3.googleusercontent.com/d/19TKxLZJzZCE0MEMHqQYRxqxJ3GrVuG2g"

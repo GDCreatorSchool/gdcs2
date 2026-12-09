@@ -28,21 +28,21 @@ seo:
 
 {{< /callout >}}
 
-- - -
+---
 
 # 1: Basic Color Terms
 
 Colors are commonly represented by three concepts: **Hue, Saturation, and Value**. Let’s get a look at what these concepts mean.
 
-* **Hue** might be described as the “base” color; hue is **independent of how bright or how dark the color is**. A dark crimson red and a bright pale red would be considered the same hue, for example, as they are both red.
-* **Saturation** measures **how pure the color is. The lower the saturation, the “grayer” the color becomes**. When the saturation reaches zero, the color’s hue completely disappears and only gray remains.
-* Value / Brightness is **how light a color is. The darker the value, the closer to black the color gets**.
+- **Hue** might be described as the “base” color; hue is **independent of how bright or how dark the color is**. A dark crimson red and a bright pale red would be considered the same hue, for example, as they are both red.
+- **Saturation** measures **how pure the color is. The lower the saturation, the “grayer” the color becomes**. When the saturation reaches zero, the color’s hue completely disappears and only gray remains.
+- Value / Brightness is **how light a color is. The darker the value, the closer to black the color gets**.
 
-Each of these aspects is demonstrated by the first three sliders in the {{< img src="images/GDEmotes/Buttons/RGB.png" class="emote" >}} color picker.
+Each of these aspects is demonstrated by the first three sliders in the {{< img src="images/gd-emotes/buttons/rgb.png" class="emote" >}} color picker.
 
 {{< img src="https://lh3.googleusercontent.com/d/1YG742b1oRKnLXQm4XN-G0xLccbdYGQ07" >}}
 
-It is common for artists to refer only to hue and saturation when talking about color, while value is considered separately. In similar fashion, this guide will only cover the aspects of color theory related to hue and saturation. If you need to learn about value, visit {{< img src="images/GDEmotes/CustomGuideIcons/IntermediateDeco/light-3-value.png" class="emote" >}} [Light 3](/docs/guides/deco-2/light-3-value/) instead.
+It is common for artists to refer only to hue and saturation when talking about color, while value is considered separately. In similar fashion, this guide will only cover the aspects of color theory related to hue and saturation. If you need to learn about value, visit {{< img src="images/gd-emotes/custom-guide-icons/intermediate-deco/light-3-value.png" class="emote" >}} [Light 3](/docs/guides/deco-2/light-3-value/) instead.
 
 # 2: The Color Wheel
 
@@ -94,7 +94,7 @@ Fortunately, there are a few guidelines you can follow to help decide what color
 
 {{< img src="https://lh3.googleusercontent.com/d/1HHEqyE8IM6l5uk9lvm4Ij4ngegSNOonT" >}}
 
-* Note that in this version of the color wheel, the saturation decreases towards the center of the wheel. This is intentional.
+- Note that in this version of the color wheel, the saturation decreases towards the center of the wheel. This is intentional.
 
 To mix the light and local colors, locate them as points on the color wheel and connect them with a line. The mixed color will likely be somewhere between the points on this line, depending on how intense the light is.
 
@@ -102,7 +102,7 @@ To mix the light and local colors, locate them as points on the color wheel and 
 
 The diagram above shows how you might use this method to determine the color of a blue object under a harsh yellow light (like sunlight). Drawing a line on the color wheel between two colors shows the in-between colors that would form the middle of a gradient. As you can see, when the yellow and blue hues are far apart, the line will approach the middle of the wheel. The midpoint between these points gets closer to the center of the wheel, and therefore less saturated.
 
-* Notice how the candidate colors in this example are not strictly yellow or blue. Rather, there is a shift of hue from the yellow to a more green-like color, and finally to the blues. Also, you should notice that there is a desaturation in color as the hue transitions from one hue to another.
+- Notice how the candidate colors in this example are not strictly yellow or blue. Rather, there is a shift of hue from the yellow to a more green-like color, and finally to the blues. Also, you should notice that there is a desaturation in color as the hue transitions from one hue to another.
 
 The final gradient would look like this, with the brighter areas being directly lit by the light source taking the hues to the left, and the darker areas taking the colors to the right.
 
@@ -110,7 +110,7 @@ The final gradient would look like this, with the brighter areas being directly 
 
 # Sources
 
-* James Gurney: *Color and Light*, Pages 73-78
+- James Gurney: _Color and Light_, Pages 73-78
 
 **Video:**
 

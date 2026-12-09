@@ -25,6 +25,7 @@ As of Update 2.2, this guide is now functionally useless. It will remain for leg
 {{< /callout >}}
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - As we explored in the prior lesson, there is a way to save binary data between attempts by exploiting the game’s Priority Order mechanic.
 - This can be expanded upon to save integer values as well.
 - You'll have to start with the binary save system from the prior lesson, but modified so you can have multiple saves. Then, you'll have to convert the binary values to integers and create a system to reset them as necessary.
@@ -32,17 +33,17 @@ As of Update 2.2, this guide is now functionally useless. It will remain for leg
 
 {{< /callout >}}
 
-** **
+---
 
 In this guide, we’ll be expanding making a system that can store integer numbers instead of simple binary values. To do this, we'll adapt the setup from the previous guide and add a binary converter to it.
 
 # 1: Binary Numbers
 
-When we refer to the base of a counting system, we mean the maximum number of values we can put into a single column of digits. For **binary**, that base is 2, and the __only values that numbers can use are 0 and 1__. Counting in binary would go like 0, 1, 10, 11, 100, 101, 110, 111 and so on. Counting in **decimal**, or __base-10, is what we’re used to; 0, 1, 2, 3, 4, 5, and so on__.
+When we refer to the base of a counting system, we mean the maximum number of values we can put into a single column of digits. For **binary**, that base is 2, and the **only values that numbers can use are 0 and 1**. Counting in binary would go like 0, 1, 10, 11, 100, 101, 110, 111 and so on. Counting in **decimal**, or **base-10, is what we’re used to; 0, 1, 2, 3, 4, 5, and so on**.
 
-## Binary numbers
+## Binary Numbers
 
-Numbers in binary are made of binary digits (bits for short). __Each bit represents a power of 2, starting with 2⁰ (or 1), and this value can increase indefinitely__. You can work out the maximum value you can store in a given number of bits with the formula 2ⁿ - 1, where n is the number of bits you have. With 7 bits, for example, the maximum number you can store is 2⁷ - 1, or 127.
+Numbers in binary are made of binary digits (bits for short). **Each bit represents a power of 2, starting with 2⁰ (or 1), and this value can increase indefinitely**. You can work out the maximum value you can store in a given number of bits with the formula 2ⁿ - 1, where n is the number of bits you have. With 7 bits, for example, the maximum number you can store is 2⁷ - 1, or 127.
 
 {{< img src="https://lh3.googleusercontent.com/d/18Y1qGWPyqCfCA7bJ06gUwtS5VnJTkMkL" >}}
 
@@ -64,7 +65,7 @@ For example, here’s the process of converting the number 22 back into binary:
 
 The setup for the save consists of four modules: the binary saves that save and load the actual binary data, a module to convert the binary values to decimal, a module to reset the saves, and a final module to convert from decimal to binary and save that. They'll need to be in that specific order within the level.
 
-## Binary saves
+## Binary Saves
 
 To save decimal values, you’ll need to have a clear maximum value in mind, because you can’t do it without making binary saves (and you can’t save infinite binary values). Once you choose your maximum value, convert it to binary and keep the number of bits in mind.
 
@@ -72,7 +73,7 @@ To save decimal values, you’ll need to have a clear maximum value in mind, bec
 2. Make both of the Collision triggers Spawn-triggered and assign them to a new Group `A`.
 3. Place down a Spawn trigger at the very start of the level and make it target Group `A`.
 4. Copy-paste the entire system, excluding the new Spawn trigger. Move it at least four grid spaces away on the X-axis (as the Y-axis is irrelevant to the Blocks’ priority order) and use Build Helper to update all the Groups.
-5. Select the Pickup trigger and open the Edit Object menu. There, click the {{< img src="images/GDEmotes/Buttons/+2.png" class="emote" >}} icon next to the Item ID field to target the next free Item ID.
+5. Select the Pickup trigger and open the Edit Object menu. There, click the {{< img src="images/gd-emotes/buttons/plus-2.png" class="emote" >}} icon next to the Item ID field to target the next free Item ID.
 6. Do the same for all of the Collision blocks’ Block ID fields, and update the Collision triggers accordingly.
 7. Repeat steps `4` to `6` until the number of binary saves matches the number of bits for your maximum value.
 
@@ -126,7 +127,7 @@ Finally, we'll convert our decimal value to binary and send it forward to the ne
 5. Duplicate this trigger, set the new trigger’s Move Time to 0.03, and set its Move X value to -40.
 6. Add both Move triggers and the Pickup trigger from step `3` to Group `F`. _These triggers will subtract the bit’s value from the decimal number and set the bit itself to 1_.
 7. Duplicate the triggers from steps `2` to `6` and use Build Helper. Next, ensure that the new Instant Count trigger is placed _at least one grid space to the right of the previous one_.
-8. Set the Instant Count trigger’s Target Count to *one less* than the value of the next bit (63, 31, 15, etc.), and update the Pickup trigger accordingly. You’ll also need to update the Move triggers’ Target Group IDs to match the corresponding block in the next binary save.
+8. Set the Instant Count trigger’s Target Count to _one less_ than the value of the next bit (63, 31, 15, etc.), and update the Pickup trigger accordingly. You’ll also need to update the Move triggers’ Target Group IDs to match the corresponding block in the next binary save.
 9. Repeat step `8` for each binary save.
 
 {{< youtube vd-2DdjE-HA >}}

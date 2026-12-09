@@ -21,15 +21,17 @@ math: true
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - Using vectors and mathematics, we can move points in more ways than what the game typically provides.
 - Follow Triggers can be used to represent the values of vectors, but you can also use Item IDs if you need vectors for other uses.
 
 {{< /callout >}}
 
-** **
+---
+
 # 1: Vectors
 
-In mathematics, a **vector** is defined by __a length and a direction__, but can be seen as an offset of position. A vector can also be expressed using X and Y as coordinates, where X is the horizontal offset and Y the vertical one. This is because a point is similar to a vector. If you take the origin point which has the coordinates (0, 0), you can think of any point as a translation or offset to that point from the origin.
+In mathematics, a **vector** is defined by **a length and a direction**, but can be seen as an offset of position. A vector can also be expressed using X and Y as coordinates, where X is the horizontal offset and Y the vertical one. This is because a point is similar to a vector. If you take the origin point which has the coordinates (0, 0), you can think of any point as a translation or offset to that point from the origin.
 
 {{< img src="https://lh3.googleusercontent.com/d/1T-PU-6CZwtPHR-NAxG9KBnAFt3N7R-YP" >}}
 
@@ -37,7 +39,7 @@ Vectors are also useful as they are the foundation of physics and graphic engine
 
 You can represent points in Geometry Dash with a single object. For simplicity, we will label points with a single letter. As an example, we will use $A$ for the output point.
 
-Since points can move over time, the position of a point, also called its **position vector**, is __the vector that goes from the original position of the object to where it is currently__. For point $A$, we will denote a position vector $\vec{A}$. Vectors can also go from a point to another point. If we want to make a vector that goes from point $A$ to point $B$, we will write it $\overset{\longrightarrow}{AB}$. And we can add an arrow on the top as well in the formulas. Position vectors cover four branches of operations: sum, product, rotation and derivatives.
+Since points can move over time, the position of a point, also called its **position vector**, is **the vector that goes from the original position of the object to where it is currently**. For point $A$, we will denote a position vector $\vec{A}$. Vectors can also go from a point to another point. If we want to make a vector that goes from point $A$ to point $B$, we will write it $\overset{\longrightarrow}{AB}$. And we can add an arrow on the top as well in the formulas. Position vectors cover four branches of operations: sum, product, rotation and derivatives.
 
 # 2: Vector Sums and Products
 
@@ -62,6 +64,7 @@ Adding multiple vectors also lets you place a point at the midpoint of two other
 $$\overset{\rightarrow}{I} = \frac{\overset{\rightarrow}{A} + \overset{\rightarrow}{B}}{2},$$
 
 where $\vec{I}$ is the position vector of the midpoint $I$. To get the midpoint:
+
 - Place an object $I$ in the middle of $A$ and $B$.
 - Place a follow trigger that makes point $I$ follow point $A$ with X and Y mods of 0.5.
 - Repeat step 2 with point $B$.
@@ -140,12 +143,14 @@ To implement this in-game, we will use 3 follow triggers, one of which following
 3. In our formula, point $C$ should be represented by $1 - x - y$. This should give us -2. Place a follow trigger that follows point $C$. Enter -2 for the mods.
 4. To get the system to work, place all points in the same spot. From here, you can freely move $C$, $I$ and $J$, and $A$ will follow.
 
-This process can be repeated as many times as necessary to make points for your frame. If you need further help, here is a desmos animation demonstrating what happens above. [Desmos Animation](<https://www.desmos.com/calculator/5du2xh0xi4>)
+This process can be repeated as many times as necessary to make points for your frame. If you need further help, here is a desmos animation demonstrating what happens above. [Desmos Animation](https://www.desmos.com/calculator/5du2xh0xi4)
 
 {{< youtube 7bbPhhlzCoA >}}
 
 ## Tips
+
 ### Teleport Points to One Spot
+
 You may notice that these setups require all points to be in the same spot to function, but having many points in one spot isn't convenient to work with. We can teleport all points during playtesting to fix this.
 
 1. Give a group to all points. Place another point that all objects will be teleported to.
@@ -154,7 +159,7 @@ You may notice that these setups require all points to be in the same spot to fu
 
 {{< youtube iWtdoz5WfnQ >}}
 
-### Keep Follow Triggers from picking up Movement
+### Keep Follow Triggers From Picking Up Movement
 
 You’ll also notice that when you don’t want the setup to operate for a set time, the points within the frame will move regardless. If you activate the Silent option inside a move trigger, other triggers won't see that movement. This is useful if you want to instantly move certain points without worrying about follow triggers.
 
@@ -162,7 +167,7 @@ You’ll also notice that when you don’t want the setup to operate for a set t
 
 # 3: Derivatives
 
-Vectors evolve over time, meaning they are a function of time. With any function, we can approximate its derivative. The **derivative** of a vector is __another vector that represents how much the original vector changes at a given time__. As an example, moving right creates a position vector that faces right. This means the derivative, or in this case velocity, is a vector pointing right. To calculate this we can use a formula involving a vector $\vec{A}$ at a certain instant $t$ and a short time interval $\Delta t$ after $t$, all divided by $\Delta t$. The derivative vector $\vec{A}'$ will become more accurate the smaller $\Delta t$ is.
+Vectors evolve over time, meaning they are a function of time. With any function, we can approximate its derivative. The **derivative** of a vector is **another vector that represents how much the original vector changes at a given time**. As an example, moving right creates a position vector that faces right. This means the derivative, or in this case velocity, is a vector pointing right. To calculate this we can use a formula involving a vector $\vec{A}$ at a certain instant $t$ and a short time interval $\Delta t$ after $t$, all divided by $\Delta t$. The derivative vector $\vec{A}'$ will become more accurate the smaller $\Delta t$ is.
 
 $$
 \vec{A}'(t) \approx \frac{ \vec{A}(t + \Delta t) -  \vec{A}(t)}{\Delta t}

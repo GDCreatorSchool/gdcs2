@@ -19,6 +19,7 @@ seo:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - The Move Trigger changes the location of objects. You can enter specific coordinates (e.g. move 3 blocks to the right, then 5 up), or use Move To Target to move one object onto another.
 - You can use the Lock to Player X/Y features to copy the player’s movements onto a group, and Lock to Camera X/Y to copy the camera’s movements.
 - The Rotate Trigger rotates objects around a center point. You can use Degrees to determine how many degrees objects will rotate, or Times 360 to determine how many full revolutions they should make.
@@ -26,7 +27,8 @@ seo:
 
 {{< /callout >}}
 
-** **
+---
+
 # 1: Move Trigger
 
 The Move trigger moves objects using their X and Y coordinates. Positive X values move objects to the right, and positive Y values move them up. Negative values do the opposite.
@@ -45,7 +47,7 @@ The “Lock to Player X” and “Lock to Player Y” checkboxes copy the player
 
 {{< youtube RHdvH70ObMw >}}
 
-**Direction Mode** moves an object in the *direction* of another by a certain number of blocks. As with Target Mode, you’ll need two groups and the Center Group moves to the TargetPos Group ID’s position. The “Distance” modifier determines how many blocks to move the Target Group; as before, 10 units equals 1 block unless Small Step is enabled.
+**Direction Mode** moves an object in the _direction_ of another by a certain number of blocks. As with Target Mode, you’ll need two groups and the Center Group moves to the TargetPos Group ID’s position. The “Distance” modifier determines how many blocks to move the Target Group; as before, 10 units equals 1 block unless Small Step is enabled.
 
 {{< youtube YEL9K0tUPSU >}}
 
@@ -92,4 +94,3 @@ Aim Mode also gives you access to a new page with MinX, MaxX, MinY, and MaxY IDs
 Rotate triggers will always stack in Update 2.2, but this used to not be the case. Beforehand, activating a new Rotate trigger with the same groups as an old one would override the first. This option can be configured with the “Allow Multi-Rotation” checkbox in level settings.
 
 {{< youtube Vf9xiH5wY4o >}}
-

@@ -20,6 +20,7 @@ seo:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - Level Settings help you customize how your level will start.
 - Due to the changing landscape of Update 2.2 compared to Update 2.1, legacy options are placed for compatibility with older levels.
 
@@ -27,7 +28,7 @@ seo:
 
 # 1: Level Settings
 
-How would you like your level to start? The **level settings** can help you set it up. You can access this from the {{< img class="emote" src="images/GDEmotes/Buttons/Settings.png" >}} button in the top right corner of the main editor screen. Clicking on it will bring you to this page.
+How would you like your level to start? The **level settings** can help you set it up. You can access this from the {{< img class="emote" src="images/gd-emotes/buttons/settings.png" >}} button in the top right corner of the main editor screen. Clicking on it will bring you to this page.
 
 {{< img src="https://lh3.googleusercontent.com/d/1YBMfoE_jAqBhOEjB5rhqUif89PEWvR3r" >}}
 
@@ -35,7 +36,7 @@ How would you like your level to start? The **level settings** can help you set 
 
 At the top center of the page, you have options to change the color of the Background, Ground, Secondary Ground Color, Ground Line, Middle Ground, Secondary Middle Ground Color, and all color channels (in the more section). The plus symbols next to the labels will bring you back to the main editor screen and allow you to choose a color using a HSV slider.
 
-## BG, G, and MG selectors
+## BG, G, and MG Selectors
 
 To the right of the screen, there are three selectors where you can choose the starting background, ground, and the middle ground of the level. If the MG selector has a cross on it, the middle ground is removed.
 
@@ -62,6 +63,7 @@ Select the starting song for the level from the list of default songs or [use a 
 ## Options
 
 Gives extra options for the level, which includes the following:
+
 - **Mini Mode**: Shrinks the player’s size from the start of the level.
 - **Dual Mode**: Puts the player into dual mode at the start of the level.
 - **2-Player Mode**: Sets the level into 2-player mode, where dual icons are controlled by two different control sets.
@@ -76,7 +78,8 @@ Gives extra options for the level, which includes the following:
 
 # 2. Legacy Options
 
-Within the options menu is another {{< img class="emote" src="images/GDEmotes/Buttons/Settings.png" >}} icon which leads to the legacy options menu. These options make it so that levels before recent updates can work like they did before the update. For 2.2 levels, it’s recommended to leave these options alone.
+Within the options menu is another {{< img class="emote" src="images/gd-emotes/buttons/settings.png" >}} icon which leads to the legacy options menu. These options make it so that levels before recent updates can work like they did before the update. For 2.2 levels, it’s recommended to leave these options alone.
+
 - **Allow Multi-Rotation**: Objects that are being rotated by 2 or more different rotate triggers will rotate properly.
 
 {{< youtube WXTGlvQTBRg >}}

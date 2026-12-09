@@ -20,19 +20,20 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - Using loops is a great way to accurately and repeatedly use a set of triggers.
 - The most common type of loop is a spawn loop, with many different variations of this loop.
 - Every loop is best suited for a different application, and each has pros and cons.
 
 {{< /callout >}}
 
-** **
+---
 
 # 1: Spawn Loop
 
 A spawn loop is the most well-known and common loop. It uses a sequence of spawn triggers that activate other spawn triggers.
 
-The setup consists of three main parts: the activator, the steppers, and the looper. The **activator** is the __spawn trigger that initially activates the loop__. The **steppers** are the __spawn triggers that activate the next “steps” or sets of triggers in the loop__. The **looper** __reactivates the first set in the loop so that the loop can repeat__. If the loop only contains one set of triggers that activates itself, that set acts as both the stepper and the looper.
+The setup consists of three main parts: the activator, the steppers, and the looper. The **activator** is the **spawn trigger that initially activates the loop**. The **steppers** are the **spawn triggers that activate the next “steps” or sets of triggers in the loop**. The **looper** **reactivates the first set in the loop so that the loop can repeat**. If the loop only contains one set of triggers that activates itself, that set acts as both the stepper and the looper.
 
 {{< img src="https://lh3.googleusercontent.com/d/1tE4WH1JBi8gy1HdeXRUOEzr7zpM1sNNp" >}}
 
@@ -71,11 +72,13 @@ To stop a spawn loop, simply add a group to the spawn triggers in the loop and s
 ## Pros and Cons
 
 **Pros:**
-+ Can have as many steps in the loop as you want.
-+ Easy to have precise timings between steps.
-+ In-game button so the loop is easier to make.
+
+- Can have as many steps in the loop as you want.
+- Easy to have precise timings between steps.
+- In-game button so the loop is easier to make.
 
 **Cons:**
+
 - Can break from lag.
 - Create Loop can be finicky to use, especially if your setup uses multiple types of IDs.
 
@@ -83,7 +86,7 @@ To stop a spawn loop, simply add a group to the spawn triggers in the loop and s
 
 This loop is similar to the regular spawn loop, except it makes use of the “Spawn Ordered” setting. Since spawn ordered spawns the triggers based on their editor position, extra spawn triggers aren’t needed for the steppers.
 
-This saves both groups and time, with a drawback being accuracy. The looper also needs to have spawn ordered enabled to keep the loop going, which means the delay timer won’t work. This also means the loop *must* be activated with a spawn trigger.
+This saves both groups and time, with a drawback being accuracy. The looper also needs to have spawn ordered enabled to keep the loop going, which means the delay timer won’t work. This also means the loop _must_ be activated with a spawn trigger.
 
 {{< img src="https://lh3.googleusercontent.com/d/17SrVANy69xlq-klK2dIh1ee7ObXb4sri" >}}
 
@@ -105,10 +108,12 @@ To stop the loop, toggle off the group of the loop using a toggle trigger. To re
 ## Pros and Cons
 
 **Pros:**
-+ Easy to set up.
-+ Uses fewer groups.
+
+- Easy to set up.
+- Uses fewer groups.
 
 **Cons:**
+
 - Hard to have precise timings.
 - Can only be started with a spawn trigger.
 
@@ -121,6 +126,7 @@ This loop uses the spawn remap feature to remap the groups within the steppers. 
 The above example uses spawn ordered to activate the loop, but any other looping method can work as long as the looper uses a spawn trigger with spawn remap. Keep this in mind throughout the explanation.
 
 The loop works by having the looper triggers remap two kinds of values:
+
 1. The groups the steppers are activating.
 2. The groups that activate the next looper.
 
@@ -169,9 +175,11 @@ Use the method for breaking and resetting the loop for whichever loop you used f
 ## Pros and Cons
 
 **Pros:**
-+ Can be useful in remap setups.
+
+- Can be useful in remap setups.
 
 **Cons:**
+
 - Extremely complicated loop.
 
 # 4: Collision Loop
@@ -207,9 +215,11 @@ There are multiple ways to break a collision loop. One way to have it break and 
 ## Pros and Cons
 
 **Pros:**
-+ Extremely flexible loop.
+
+- Extremely flexible loop.
 
 **Cons:**
+
 - Uses a lot of Group and Collision IDs.
 - Can be difficult to get the timing correct.
 
@@ -217,7 +227,7 @@ There are multiple ways to break a collision loop. One way to have it break and 
 
 2.2 changed how a lot of physics calculations have been done. Instead of relying on FPS to update things, it now uses a Ticks Per Second (TPS) system to run these checks. The game runs on 240 TPS, meaning things like physics and collisions are checked 240 times per second. These checks also include collisions between collision blocks, so we can use this to make a loop every time a collision is registered in the game.
 
-For this loop, we take two touching collision blocks and one of them toggle off once a collision is detected. Then a separate collision trigger will toggle it back on the next tick once it notices the two *aren’t* touching. This will create a loop that will trigger every 1/240th of a second.
+For this loop, we take two touching collision blocks and one of them toggle off once a collision is detected. Then a separate collision trigger will toggle it back on the next tick once it notices the two _aren’t_ touching. This will create a loop that will trigger every 1/240th of a second.
 
 ## Setup
 
@@ -238,9 +248,11 @@ To break the loop, move either collision block away so the two blocks don’t co
 ## Pros and Cons
 
 **Pros:**
-+ Quick and consistent loop.
+
+- Quick and consistent loop.
 
 **Cons:**
+
 - Not easy to set any other delays.
 
 # 6: Time Event Loop
@@ -282,17 +294,19 @@ To stop the loop, use the time control trigger to stop the timer. To restart it,
 ## Pros and Cons
 
 **Pros:**
-+ Visible timer to visualize timings.
-+ Can modify the time speed.
-+ Can have the loop unaffected by timewarps.
+
+- Visible timer to visualize timings.
+- Can modify the time speed.
+- Can have the loop unaffected by timewarps.
 
 **Cons:**
+
 - Minor loss of timing accuracy.
 - Steppers have to be placed a certain way.
 
 # 7: While Loop
 
-A while loop runs a loop *while* a condition is being met. The condition can be related to Item ID values, collision states, or any other trackable value. When the condition is not met, the loop stops. The condition is checked by using a trigger that can check the state of a value (i.e. instant count, instant collision, item comp, etc.)
+A while loop runs a loop _while_ a condition is being met. The condition can be related to Item ID values, collision states, or any other trackable value. When the condition is not met, the loop stops. The condition is checked by using a trigger that can check the state of a value (i.e. instant count, instant collision, item comp, etc.)
 
 {{< img src="https://lh3.googleusercontent.com/d/1_7EOh2hyWe8UOtk47IDvHIuJO951QpUS" >}}
 
@@ -312,15 +326,17 @@ Use the method for breaking and resetting the loop for whichever condition or lo
 ## Pros and Cons
 
 **Pros:**
-+ Built-in way to break the loop.
-+ Can use different types of loops.
+
+- Built-in way to break the loop.
+- Can use different types of loops.
 
 **Cons:**
+
 - Can be a little complicated to set up.
 
 # 8: For Loop
 
-The for loop will repeat a loop *for* a specified amount of times. A for loop is similar to the while loop in that it checks for a condition as it loops, the difference being that this condition is acted on by the loop itself. Typically, an item counter is used to count down from a number input to zero. The loop will automatically subtract from this counter each time it executes.
+The for loop will repeat a loop _for_ a specified amount of times. A for loop is similar to the while loop in that it checks for a condition as it loops, the difference being that this condition is acted on by the loop itself. Typically, an item counter is used to count down from a number input to zero. The loop will automatically subtract from this counter each time it executes.
 
 {{< youtube N86ItDvd3yQ >}}
 
@@ -340,10 +356,12 @@ Use the method for breaking and resetting the loop for whichever condition or lo
 ## Pros and Cons
 
 **Pros:**
-+ Built-in way to break the loop.
-+ Can use different kinds of loops.
-+ Easy to loop for a specific number of times.
+
+- Built-in way to break the loop.
+- Can use different kinds of loops.
+- Easy to loop for a specific number of times.
 
 **Cons:**
+
 - Slightly complicated setup.
 - Have to specify the loop amount before activation.

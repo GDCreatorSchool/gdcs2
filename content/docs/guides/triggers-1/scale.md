@@ -20,6 +20,7 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - The scale trigger changes the size of objects set from their individual centers or center point.
 - You can multiply or divide an object’s size
 - Changing only one of the axis in ScaleX/Y allows you to squash or stretch objects.
@@ -27,13 +28,14 @@ tags:
 
 {{< /callout >}}
 
-** **
+---
+
 # 1: Features
 
 {{< img src="https://lh3.googleusercontent.com/d/1g8vB3toUYUxIGd-5Q4Zlclt1s_p238zG" >}}
 
 - Target Group ID: The ID for the objects you want to change the scale of.
-- Center Group ID: *Similar to the rotate trigger’s center group ID*, this is a one-object group. It’s a center that objects should scale from. If you leave this box empty, all objects will use their own Centers.
+- Center Group ID: _Similar to the rotate trigger’s center group ID_, this is a one-object group. It’s a center that objects should scale from. If you leave this box empty, all objects will use their own Centers.
 
 {{< youtube QkSnhullVa8 >}}
 
@@ -51,7 +53,7 @@ Let’s say you have a block that’s scaled up 3 times. Normally, you can’t r
 
 {{< youtube O5Cmug6DBf0 >}}
 
-- Relative Rotation: By enabling this option, all assigned objects will remember where their X and Y axis were, but what does this mean exactly? Normally, when you scale an object, it stretches in the X or Y axis *(horizontally or vertically)*. However, that doesn’t take into account their rotation, which can give you different scaling results when you play. Enabling this option ensures that the end results scale consistently.
+- Relative Rotation: By enabling this option, all assigned objects will remember where their X and Y axis were, but what does this mean exactly? Normally, when you scale an object, it stretches in the X or Y axis _(horizontally or vertically)_. However, that doesn’t take into account their rotation, which can give you different scaling results when you play. Enabling this option ensures that the end results scale consistently.
 
 In the example below, I used 2 x scale on the X axis and rotated the blocks by 45 degrees.
 
@@ -62,8 +64,9 @@ In the example below, I used 2 x scale on the X axis and rotated the blocks by 4
 {{< youtube F18Miz9mc_w >}}
 
 Similar to the move and rotate triggers, you can apply easings, and make it activate on touch-triggered / spawn-triggered.
+
 ## Pre 2.2 Scaling
+
 Before 2.2, scaling was achieved by using plenty of groups and follow triggers, which was unoptimized. JamAttack made a video in which he discussed and explained this method.
 
 {{< youtube FzVIs43rNUs >}}
-

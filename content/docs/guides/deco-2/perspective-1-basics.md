@@ -18,6 +18,7 @@ tags:
   - Grade 2
   - Perspective
 ---
+
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
 
 - Forms are 3D objects bound by 2D shapes. These shapes make it easier to understand how the 3D form projects onto a flat 2D screen.
@@ -26,10 +27,9 @@ tags:
 - The horizon line is the boundary between the sky and the ground.
 - A vanishing point is where a set of lines parallel to each other converge.
 
-
 {{< /callout >}}
 
-- - -
+---
 
 # 1: Form
 
@@ -81,7 +81,7 @@ Note that vanishing points need not strictly be on the horizon line, although th
 
 You may have heard of one, two, and three point perspectives, where there are one, two, or three vanishing points in space respectively. This is a suitable framework for understanding the basics, but is technically incomplete. You can have an unlimited number of vanishing points depending on how you rotate forms.
 
-*If a vanishing point is infinitely far away all lines that converge at it will look parallel*. You can see this in the vanishing point example above, where the parallel vertical lines of the cube indicate that a vanishing point is infinitely far above you.
+_If a vanishing point is infinitely far away all lines that converge at it will look parallel_. You can see this in the vanishing point example above, where the parallel vertical lines of the cube indicate that a vanishing point is infinitely far above you.
 
 If you recall the example from earlier with the three differently oriented cubes, the first cube looks like a square because two of the vanishing points are infinitely far away. The second cube looks like two trapezoids because one vanishing point is infinitely far away, and the third cube looks like a full box because none of the vanishing points are infinitely far away.
 
@@ -97,4 +97,4 @@ The example below shows how rotated forms look in 2-point perspective. Rotating 
 
 # Sources
 
-* [Drawabox Part 1, Lesson 1](https://drawabox.com/lesson/1/6/123pointperspective)
+- [Drawabox Part 1, Lesson 1](https://drawabox.com/lesson/1/6/123pointperspective)

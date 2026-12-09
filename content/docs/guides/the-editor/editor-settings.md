@@ -26,16 +26,17 @@ With update 2.209, a lot of changes were made to the editor. This guide on its c
 {{< /callout >}}
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - You can customize your editor experience using the Editor Settings button, on the main menu.
 - If you’re playing on a PC, you can use keybinds to speed up the building process.
 
 {{< /callout >}}
 
-** **
+---
 
 # 1: Editor Settings
 
-Meanwhile, the **editor settings** can be accessed on the main editor screen by pressing the “Esc” button or by clicking the {{< img class="emote" src="images/GDEmotes/Buttons/Pause.png" >}} pause button in the top right corner. They contain a slew of features that change how the editor looks, followed by some quality of life features.
+Meanwhile, the **editor settings** can be accessed on the main editor screen by pressing the “Esc” button or by clicking the {{< img class="emote" src="images/gd-emotes/buttons/pause.png" >}} pause button in the top right corner. They contain a slew of features that change how the editor looks, followed by some quality of life features.
 
 {{< img src="https://lh3.googleusercontent.com/d/13VOHpks5xqZxgyVU-6uJnt8KSz9ardki" >}}
 
@@ -88,7 +89,8 @@ These settings are on the right side of the editor, to the right of buttons like
 
 ## Extra Settings
 
-These settings can be found by clicking the {{< img class="emote" src="images/GDEmotes/Buttons/Settings.png" >}} in the top right of the pause menu of the editor.
+These settings can be found by clicking the {{< img class="emote" src="images/gd-emotes/buttons/settings.png" >}} in the top right of the pause menu of the editor.
+
 - **Draw Trigger Boxes**: Shows the hitboxes for triggers with the “Touch Triggered” setting enabled.
 - **Playtest No UI**: Hides most of the editor UI while playtesting.
 - **Playtest Music**: Plays the level music while playtesting.
@@ -116,12 +118,13 @@ These settings can be found by clicking the {{< img class="emote" src="images/GD
 - **Increase Undo/Redo**: Increases the cap from using the Undo and Redo buttons from 200 to 1000.
 - **Playtest Smooth Fix**: Enables smooth fix for editor playtesting.
 - **Increase Scale**: Increases the scale range of the scale feature from 0.5-2 to 0.25-4.
- - **Disable Paste State Groups**: Doesn’t paste the group IDs onto an object when using ”Paste State”.
+- **Disable Paste State Groups**: Doesn’t paste the group IDs onto an object when using ”Paste State”.
 - **Small Warp Buttons**: Decreases the size of the warp buttons on an object when using the warp feature in the Edit Tab.
 
-## Keybinds [PC-exclusive]
+## Keybinds [PC-Exclusive]
 
 **Keybinds** allow you to input certain key combinations to perform actions in the editor. As of Update 2.205, none of these can be binded to different keys. They can be found in the pause menu of the editor or the main options menu of the game. Most are self explanatory, but these keybinds need more explaining.
+
 - **Lock/Unlock Preview**: Locks the visuals of the editor preview to a specific point in the editor.
 
 {{< youtube mftxAmNIlLQ >}}

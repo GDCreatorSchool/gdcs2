@@ -17,21 +17,22 @@ tags:
   - Grade 3
   - Design Theory
 ---
+
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
 
-* Decoration is made of multiple components, such as shape and color.
-* These components are the building blocks of any decoration, so it's important to know what they are and how to use them.
+- Decoration is made of multiple components, such as shape and color.
+- These components are the building blocks of any decoration, so it's important to know what they are and how to use them.
 
 {{< /callout >}}
 
 {{< callout context="danger" title="This is an advanced guide." icon="outline/alert-octagon" >}}
 
-* If you're newer to creating, it is *highly recommended* that you learn what's in the Beginner and Intermediate guides first.
-* Of course, we can't stop you from reading ahead, but you may struggle to apply the concepts in these guides while also learning to create.
+- If you're newer to creating, it is _highly recommended_ that you learn what's in the Beginner and Intermediate guides first.
+- Of course, we can't stop you from reading ahead, but you may struggle to apply the concepts in these guides while also learning to create.
 
 {{< /callout >}}
 
-** **
+---
 
 # 1: Deco Elements
 
@@ -40,13 +41,13 @@ The components of deco are as follows.
 
 {{< img src="https://lh3.googleusercontent.com/d/18NvvQDtD_iwfAEFr2fc4V0uVAN1jwF91" >}}
 
-* **Color:** The hue and saturation you give an object. This is one of the most clear ways to distinguish objects, since human eyes can distinguish a broad range of hues. Without color, you don't have any of the other design elements, since there's no way to distinguish them.
-* **Value:** The brightness/darkness an object has. While this is technically part of color, human eyes are especially sensitive to value. This makes mastering value a crucial part of decoration.
-* **Line:** A connection between two points in space. Lines can have varying thickness and be implied (for instance, ellipses like these make a line .........). Lines can be straight or curved, and are usually distinguished by using color and/or value.
-* **Shape:** The 2-dimensional area an object has. Shapes are usually distinguished with one of the three elements above (color, value, or lines). There are many types of shapes, and alongside color they're one of the main ways to distinguish objects.
-* **Form:** The 3-dimensional area an object has. Since we're working with a 2D game, this is usually an illusion of depth. You can make objects appear to be 3D using perspective, overlapping objects, and color tricks.
-* **Space:** The area between and inside shapes. This can be positive space, such as the space taken up by objects, or negative space which is between objects. Both types of space are important to consider, especially for visual effects and transitions.
-* **Texture:** The material an object has or appears to have. Since we're not working with real objects, this is also implied like form. You can make objects appear to have texture by using lighting and colors.
+- **Color:** The hue and saturation you give an object. This is one of the most clear ways to distinguish objects, since human eyes can distinguish a broad range of hues. Without color, you don't have any of the other design elements, since there's no way to distinguish them.
+- **Value:** The brightness/darkness an object has. While this is technically part of color, human eyes are especially sensitive to value. This makes mastering value a crucial part of decoration.
+- **Line:** A connection between two points in space. Lines can have varying thickness and be implied (for instance, ellipses like these make a line .........). Lines can be straight or curved, and are usually distinguished by using color and/or value.
+- **Shape:** The 2-dimensional area an object has. Shapes are usually distinguished with one of the three elements above (color, value, or lines). There are many types of shapes, and alongside color they're one of the main ways to distinguish objects.
+- **Form:** The 3-dimensional area an object has. Since we're working with a 2D game, this is usually an illusion of depth. You can make objects appear to be 3D using perspective, overlapping objects, and color tricks.
+- **Space:** The area between and inside shapes. This can be positive space, such as the space taken up by objects, or negative space which is between objects. Both types of space are important to consider, especially for visual effects and transitions.
+- **Texture:** The material an object has or appears to have. Since we're not working with real objects, this is also implied like form. You can make objects appear to have texture by using lighting and colors.
 
 # 2: Applying Deco Elements
 
@@ -62,24 +63,24 @@ The artpiece by Rutger Van de Steeg shows an example of contrast at work.
 
 {{< img src="https://cdnb.artstation.com/p/assets/images/images/094/136/337/large/rutger-van-de-steeg-merryxmasfromrutger205notext.jpg?1765886856" >}}
 
-* The tree's **colors** stand out from its surroundings. While most of the art uses blue and less saturated colors, the tree uses greens, yellows, and reds that stand out.
-* While most of the art is dark, the tree and the ground around it have **brighter values**. The snow near the tree is noticeably brighter for instance, making it feel like there's a spotlight on the tree.
-* The **lines** here aren't incredibly explicit, but they still exist. Anywhere that there's a border between shapes, there's technically a line. There are also plenty of lines on the cliff face which help give the rocks details.
-* While the **shapes** of the rocks are mostly jagged and angular, the tree uses flowing curves as its shape. This helps it stand out against the environment.
-* The lighting helps communicate the **forms** of the tree and environment. The light only hits certain parts of the tree, providing the illusion that light is being blocked in some parts as 3D objects would do.
-* The **texture** of the tree leaves and bark differs from that of the snow and rocks.
+- The tree's **colors** stand out from its surroundings. While most of the art uses blue and less saturated colors, the tree uses greens, yellows, and reds that stand out.
+- While most of the art is dark, the tree and the ground around it have **brighter values**. The snow near the tree is noticeably brighter for instance, making it feel like there's a spotlight on the tree.
+- The **lines** here aren't incredibly explicit, but they still exist. Anywhere that there's a border between shapes, there's technically a line. There are also plenty of lines on the cliff face which help give the rocks details.
+- While the **shapes** of the rocks are mostly jagged and angular, the tree uses flowing curves as its shape. This helps it stand out against the environment.
+- The lighting helps communicate the **forms** of the tree and environment. The light only hits certain parts of the tree, providing the illusion that light is being blocked in some parts as 3D objects would do.
+- The **texture** of the tree leaves and bark differs from that of the snow and rocks.
 
 Knowing how to use contrast effectively can help you make decoration as good as the image above. However, using contrast effectively requires a bit more nuance. This will be described in later guides.
 
 ## Variety
 
-This is *similar* to contrast, but covers a different aspect. Variety is **how diverse** your deco is, in terms of the elements you're using. For instance, a pure black and white image has low variety, but high contrast; a gradient from black to gray has lower contrast, but far more variety.
+This is _similar_ to contrast, but covers a different aspect. Variety is **how diverse** your deco is, in terms of the elements you're using. For instance, a pure black and white image has low variety, but high contrast; a gradient from black to gray has lower contrast, but far more variety.
 
 {{< img src="https://lh3.googleusercontent.com/d/1zgr2iWcY0pkqDSUohGClBecXXLD6Z_DD" >}}
 
-Like contrast, variety helps make your deco more interesting. However, its role is often to **make contrast feel more natural**. You can't have high contrast in *every* area of your deco, as that becomes overwhelming or looks deep-fried. Adding more variety will help to make your contrast less harsh, which is helpful when you need lots of contrast without making everything chaotic.
+Like contrast, variety helps make your deco more interesting. However, its role is often to **make contrast feel more natural**. You can't have high contrast in _every_ area of your deco, as that becomes overwhelming or looks deep-fried. Adding more variety will help to make your contrast less harsh, which is helpful when you need lots of contrast without making everything chaotic.
 
-This art by Baptiste Boutié shows exactly what I mean. There is fairly high contrast in a few places, such as how the mech and person use dark colors while being placed against bright clouds. However, it doesn't feel overwhelming because they aren't *entirely* dark colors; there are enough midtones scattered throughout to make the transition from light to dark feel more natural.
+This art by Baptiste Boutié shows exactly what I mean. There is fairly high contrast in a few places, such as how the mech and person use dark colors while being placed against bright clouds. However, it doesn't feel overwhelming because they aren't _entirely_ dark colors; there are enough midtones scattered throughout to make the transition from light to dark feel more natural.
 
 {{< img src="https://cdna.artstation.com/p/assets/images/images/084/969/724/large/baptiste-boutie-monarch.jpg?1739642081" >}}
 
@@ -101,21 +102,21 @@ Since visual weight is based on the elements of deco, each one provides a way to
 
 `(Each of these needs an image example)`
 
-* **Value:** The most important way to increase visual weight. Value contrast is the one method that lets you completely maximize contrast (for instance, pure black on pure white). Brighter objects, such as lights, tend to have more visual weight (though this depends on how bright the surroundings are).
-* **Proximity:** This is derived from space and form, and is basically how "close" an object feels to you. Objects that feel closer will have more visual weight. Similarly, objects packed closer together will have more visual weight than if they're far apart.
-* **Color:** Different colors have more visual weight, which is tied to their local value. For instance, red feels heaviest while yellow feels lightest, and warm colors tend to stand out more than cool ones. Additionally, saturated colors will stand out more.
-* **Shape:** Objects with regular shapes, like polygons, will have more weight than ones with irregular shapes. This is likely due to them being easier to recognize as actual objects, in the same way that real words convey more meaning than "afokenof" or "hhhgjhg".
-* **Direction:** This is also derived from shape. Objects that appear vertical will stand out more than horizontal ones. Diagonal objects have the most weight, and as such they're used the most for dynamic deco.
-* **Edges/Lines:** Objects with thicker lines will appear to have more weight than objects with thinner lines. This is a side effect of proximity as thick lines are often used to convey objects being closer.
-* **Proportion:** Larger parts of objects carry more visual weight than smaller parts.
-* **Texture:** Objects with textures will have more visual weight than flat objects without any texture. This is also the least impactful way to increase visual weight.
+- **Value:** The most important way to increase visual weight. Value contrast is the one method that lets you completely maximize contrast (for instance, pure black on pure white). Brighter objects, such as lights, tend to have more visual weight (though this depends on how bright the surroundings are).
+- **Proximity:** This is derived from space and form, and is basically how "close" an object feels to you. Objects that feel closer will have more visual weight. Similarly, objects packed closer together will have more visual weight than if they're far apart.
+- **Color:** Different colors have more visual weight, which is tied to their local value. For instance, red feels heaviest while yellow feels lightest, and warm colors tend to stand out more than cool ones. Additionally, saturated colors will stand out more.
+- **Shape:** Objects with regular shapes, like polygons, will have more weight than ones with irregular shapes. This is likely due to them being easier to recognize as actual objects, in the same way that real words convey more meaning than "afokenof" or "hhhgjhg".
+- **Direction:** This is also derived from shape. Objects that appear vertical will stand out more than horizontal ones. Diagonal objects have the most weight, and as such they're used the most for dynamic deco.
+- **Edges/Lines:** Objects with thicker lines will appear to have more weight than objects with thinner lines. This is a side effect of proximity as thick lines are often used to convey objects being closer.
+- **Proportion:** Larger parts of objects carry more visual weight than smaller parts.
+- **Texture:** Objects with textures will have more visual weight than flat objects without any texture. This is also the least impactful way to increase visual weight.
 
 # 3: Design Language
 
-The final important topic for this guide is **design language**. This is how you use design elements, contrast, variety, and visual weight to create a unique visual style for your deco. Design language is a very, *very* complex topic though, so it's recommended to read through the other guides and gaining experience before you prioritize it.
+The final important topic for this guide is **design language**. This is how you use design elements, contrast, variety, and visual weight to create a unique visual style for your deco. Design language is a very, _very_ complex topic though, so it's recommended to read through the other guides and gaining experience before you prioritize it.
 
 While this is a very intricate topic, it helps to know some basic things about it. Here are some things to consider when developing a design language or style.
 
-* **Psychology:** Human psychology has many pre-existing tricks you can use for design language. These will be explained far more in later guides, but concepts like shape design and color choices are rooted in human psychology.
-* **Culture:** *Who* you're designing for matters as much as *what* you're making. For instance, the colors used for mourning vary greatly across the globe (black in countries like the United States compared to white in China). Similarly, making levels for Geometry Dash players means they’ll carry knowledge from other levels into your own, such as being able to identify gameplay objects by their design elements. This cultural backdrop can help provide inspiration for your design language.
-* **Consistency:** Repeating certain shapes, colors, or other design elements can help create patterns. These patterns help others know what to expect and how they should respond to parts of your work. For instance, spikes in Geometry Dash are *triangles*, which is a clear example of design language. When you see a triangle, you'll likely assume it is a spike, and respond by avoiding it.
+- **Psychology:** Human psychology has many pre-existing tricks you can use for design language. These will be explained far more in later guides, but concepts like shape design and color choices are rooted in human psychology.
+- **Culture:** _Who_ you're designing for matters as much as _what_ you're making. For instance, the colors used for mourning vary greatly across the globe (black in countries like the United States compared to white in China). Similarly, making levels for Geometry Dash players means they’ll carry knowledge from other levels into your own, such as being able to identify gameplay objects by their design elements. This cultural backdrop can help provide inspiration for your design language.
+- **Consistency:** Repeating certain shapes, colors, or other design elements can help create patterns. These patterns help others know what to expect and how they should respond to parts of your work. For instance, spikes in Geometry Dash are _triangles_, which is a clear example of design language. When you see a triangle, you'll likely assume it is a spike, and respond by avoiding it.

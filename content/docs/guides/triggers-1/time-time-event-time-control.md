@@ -20,13 +20,14 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - The Time trigger turns counter labels into timers, useful for Platformer levels.
 - The Time Event trigger activates groups when specific times are reached.
 - The Time Control trigger activates or deactivates a timer.
 
 {{< /callout >}}
 
-** **
+---
 
 Before 2.2, timers were made using spawn loops. This process has been made much simpler in 2.2 with the addition of the Time, Time Event and Time Control triggers, which are useful for Platformer levels.
 
@@ -34,7 +35,7 @@ Note that for the following triggers to work, a counter label object is required
 
 # 1: Time
 
-The **Time** trigger {{< img src="images/GDEmotes/Triggers/Timer.png" class="emote">}} looks like a white clock and is used to turn an item ID into a timer as well as specify any additional settings.
+The **Time** trigger {{< img src="images/gd-emotes/triggers/timer.png" class="emote">}} looks like a white clock and is used to turn an item ID into a timer as well as specify any additional settings.
 
 - **Item ID:** The Item ID of the counter label you want to serve as a timer.
 - **StartTime**: The time the timer starts at.

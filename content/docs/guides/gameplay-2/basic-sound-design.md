@@ -27,7 +27,7 @@ seo:
 
 {{< /callout >}}
 
-** **
+---
 
 Now that we understand how to upload our own sounds to Geometry Dash, it’s time to actually create these sounds. The most common way to make sounds is through a program called a Digital Audio Workstation, or DAW for short. A **DAW** is a **device used for creating audio files such as soundtracks or audio editing**. Any program that supports .vst or .vst3 plugins will be sufficient, with some examples being Ableton Live, Reaper, and Bitwig, but for this guide FL Studio will be our DAW of choice. Using the “Vital” plugin is recommended as it is free to use and covers all the content provided in this section.
 
@@ -84,8 +84,10 @@ Finally, we have the **triangle**. This is one of the least used basic shapes of
 {{< img src="https://lh3.googleusercontent.com/d/1nolfazrJpOf9hz2JjzSGPXNxLmZ7cqZa" >}}
 
 It is also worth noting that every sound is made up of sine waves. This also includes the 3 other basic shapes shown above.
+
 ## Unison
-Only one waveform playing sounds pretty empty. Lets use unison to create more space. **Unison** allows the user to __layer in multiple sounds on the same pitch to create a thicker sound.__ In Vital, we can easily do this next to the wavetable.
+
+Only one waveform playing sounds pretty empty. Lets use unison to create more space. **Unison** allows the user to **layer in multiple sounds on the same pitch to create a thicker sound.** In Vital, we can easily do this next to the wavetable.
 
 {{< img src="https://lh3.googleusercontent.com/d/14v76l3eYf9abH0T6Sp7Hikz1lvjRYXpt" >}}
 
@@ -95,7 +97,7 @@ Detuning allows voices to separate from each other, creating off-pitch voices th
 
 # 3: Layering Synthesis
 
-Now that we understand some basic waveshapes, it's time to use these shapes to make more complex ones using Additive Synthesis and Subtractive Synthesis. **Additive Synthesis** is __a technique involving combining many sine waves with different frequencies into one shape.__ Ideally, this can be accomplished using other shapes since we have another oscillator. Doing this gives you access to many new shapes that you can experiment with.
+Now that we understand some basic waveshapes, it's time to use these shapes to make more complex ones using Additive Synthesis and Subtractive Synthesis. **Additive Synthesis** is **a technique involving combining many sine waves with different frequencies into one shape.** Ideally, this can be accomplished using other shapes since we have another oscillator. Doing this gives you access to many new shapes that you can experiment with.
 
 In this clip below, different combined sine waves are demonstrated in an oscilloscope.
 
@@ -109,7 +111,7 @@ The example below showcases taking away the high end of a frequency with an osci
 
 # 4: Noise / Samplers
 
-**Samplers**, or SMP for short, is __a playback mode for your synth to add texture to the sound.__ The most common forms of SMP are different forms of white noise.
+**Samplers**, or SMP for short, is **a playback mode for your synth to add texture to the sound.** The most common forms of SMP are different forms of white noise.
 
 White noise usually covers the high end frequencies of sound, and are generally made to fill out more space. A good analogy to this is cooking something with salt. You obviously want to add salt to bring in more flavors to your food, and it works the same way in sound design.
 
@@ -122,4 +124,3 @@ The example below demonstrates a saw wave and white noise to make a clicky sub-b
 Another example demonstrates white noise to create a riser and downlifter by moving the EQ. (LFO is normally used to automate this, but this will be covered in a more advanced lesson.)
 
 {{< youtube Ie3ekzFDiDA >}}
-

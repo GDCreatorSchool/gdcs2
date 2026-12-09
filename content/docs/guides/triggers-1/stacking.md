@@ -27,7 +27,7 @@ Check the [Stacking Properties](/docs/guides/triggers-2/stacking-properties/) gu
 
 {{< /callout >}}
 
-** **
+---
 
 # 1: No Stacking
 
@@ -46,7 +46,7 @@ Certain types of triggers can override the effects of other active triggers.
 
 - **Color Triggers**
 
- If a color trigger is activated while another is also active, the trigger that is activated last will override the previous one.
+If a color trigger is activated while another is also active, the trigger that is activated last will override the previous one.
 
 {{< youtube GeMjRHI9VfQ >}}
 

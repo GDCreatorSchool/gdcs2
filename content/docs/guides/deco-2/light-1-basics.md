@@ -20,13 +20,15 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - Light and Shadow are an important way to make your deco more convincing. They’re two sides of the same coin; shadows are created in the absence of light.
 - Hard Light occurs when light rays are parallel to each other, creating sharp shadows. Soft Light occurs when light rays scatter in many directions, making softer shadows.
 - You can use properties like Occlusion, Reflected Light, and Light Falloff to make your rendering look more realistic.
 
 {{< /callout >}}
 
-** **
+---
+
 # 1: Basics
 
 Light and shadows are something that you see everyday in your daily life. Light comes from things that emit light, such as the sun, candles, lamps, and your computer screen. Shadows are the result of light hitting an object.
@@ -89,7 +91,6 @@ Another example is this sphere shown below. The light bounces off of the ground 
 
 {{< img src="https://lh3.googleusercontent.com/d/1pfl5iVsOKiKedivoQS7Y2IvOHfDmaxto" >}}
 
-
 # Sources
 
-- Scott Robertson: *How to Render*, Pages 17-26
+- Scott Robertson: _How to Render_, Pages 17-26

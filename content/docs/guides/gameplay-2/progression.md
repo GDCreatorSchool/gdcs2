@@ -20,13 +20,14 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - To keep the player interested in a level, it should progress over the long-run. For gameplay, this means varying the difficulty and intensity throughout the level.
 - Good levels toe the line between boredom and anxiety when dealing with difficulty and intensity. This keeps players in the flow state over a longer time.
 - Using easier to grasp gimmicks in the beginning of a level and then adding complexity later on gives the player a sense of control.
 
 {{< /callout >}}
 
-** **
+---
 
 # 1: Macro Flow
 
@@ -38,7 +39,7 @@ In short, keeping the player interested means giving the player new obstacles. T
 
 The main factors you use to develop muscle memory are more long-term than the specific clicks in a level. Rather, they’re based on the level’s difficulty and how intense it is. You’ll want to make the level’s difficulty and intensity change over time as a result; keeping them constant will bore the player very quickly.
 
-# 2: Adapting To the Player
+# 2: Adapting to the Player
 
 While keeping the player focused seems like a highly abstract concept, progression and macro flow can be achieved using difficulty and intensity. When used correctly, difficulty and intensity can add depth to gameplay.
 
@@ -56,13 +57,13 @@ While this level is simply too difficult to be enjoyable at all:
 
 Both of these concepts can add value to a level, but only if used correctly. The next few lessons will go over the specifics of working with macro flow under those contexts. However, there’s still a general mindset you can use to develop anything that has to do with progression.
 
-The diagram below shows the general idea behind progression, or *change*. If a level remains the same in difficulty throughout its duration, the player will have a tougher time paying attention, because nothing is challenging the player. On the other hand, if a level becomes too difficult, the player will have a bad time with the level, focusing on the frustration of failure, rather than the level’s intended experience. You want something in between these extremes, which gives you a range you can work with as shown below.
+The diagram below shows the general idea behind progression, or _change_. If a level remains the same in difficulty throughout its duration, the player will have a tougher time paying attention, because nothing is challenging the player. On the other hand, if a level becomes too difficult, the player will have a bad time with the level, focusing on the frustration of failure, rather than the level’s intended experience. You want something in between these extremes, which gives you a range you can work with as shown below.
 
 {{< img src="https://lh3.googleusercontent.com/d/1n_jkeQ7GgPs5BVS3dpELBL9qmezz85KG" >}}
 
 As player skill increases, so can the difficulty. Good levels should be able to challenge the player, but not enough to make the player give up.
 
-*This means you need to do a bit of planning before you start making your level.* Planning can involve a target difficulty and a general audience for the level. Using a chart to plan out your level’s difficulty and intensity on a part-by-part basis can be extremely beneficial. You can also use this when playtesting to match these factors to your level plans, but make sure to keep the amount of change in mind. Too much change can lead to a disorienting feel to the level.
+_This means you need to do a bit of planning before you start making your level._ Planning can involve a target difficulty and a general audience for the level. Using a chart to plan out your level’s difficulty and intensity on a part-by-part basis can be extremely beneficial. You can also use this when playtesting to match these factors to your level plans, but make sure to keep the amount of change in mind. Too much change can lead to a disorienting feel to the level.
 
 # 3: Applying Progression
 
@@ -85,4 +86,3 @@ If you’re working with a song that remains calm throughout, your level should 
 {{< youtube KXTyr7ybFC4 >}}
 
 Following this process forces players to use their prior knowledge to pass new parts of your level. It also encourages them to notice changes to its difficulty and intensity, which creates a feeling of progress. That’s the entire essence of progression; to ensure that the player feels that they’re taking meaningful steps forward as they play, and using that to make your level interesting over the long run.
-

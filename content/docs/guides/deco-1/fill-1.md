@@ -22,13 +22,14 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - There are several different types of assets which you can use to fill shapes, including but not limited to lines and rectangles, circles and curves, and specific assets.
 - It’s very important to plan out your colors so you can color the shapes you've filled in.
-{{< /callout >}}
+  {{< /callout >}}
 
-** **
+---
 
-# 1: Good Objects For Filling Shapes
+# 1: Good Objects for Filling Shapes
 
 To start, we’ll go over how you can consolidate both making shapes and picking colors into one smooth step. This saves time as you don’t have to use lineart, unless it’s a stylistic choice or for a more complex structure. Similarly, it saves objects which’ll help your level run better.
 
@@ -106,7 +107,7 @@ Here's how to fill in a shape using pre-existing objects:
 
 {{< /img-grid >}}
 
-2. Fill in the rest of the space using large objects. You may have to use {{< img src="images/GDEmotes/Buttons/FreeMove.png" class="emote" >}} Free Move, {{< img src="images/GDEmotes/Buttons/RotateButton.png" class="emote" >}} Rotate, and {{< img src="images/GDEmotes/Buttons/ScaleButton.png" class="emote" >}} Scale, especially when filling in small spaces.
+2. Fill in the rest of the space using large objects. You may have to use {{< img src="images/gd-emotes/buttons/free-move.png" class="emote" >}} Free Move, {{< img src="images/gd-emotes/buttons/rotate-button.png" class="emote" >}} Rotate, and {{< img src="images/gd-emotes/buttons/scale-button.png" class="emote" >}} Scale, especially when filling in small spaces.
 
 Make sure not to limit yourself to a single object when filling up space. Some objects will be more efficient at filling in your shape.
 
@@ -124,9 +125,10 @@ You’ll be able to skip some of these steps when working with simple shapes. Ho
 
 For example, the circular part of this structure uses just one object to fill it, but the spikes on the right use every step to get the tight corner fully filled.
 
-# 3: Tips For Filling Shapes
+# 3: Tips for Filling Shapes
 
 In this section, we’ll cover some important principles you should bear in mind when using colors.
+
 - **Plan out your colors** and where exactly you'll use them _before you start building_. This will make your decoration process more streamlined.
 
 {{< img src="https://lh3.googleusercontent.com/d/16JDztituJdSptJs-nJUpi5eNvmidqbtU" >}}
@@ -138,4 +140,3 @@ In this section, we’ll cover some important principles you should bear in mind
 - **Save smaller color changes and low-opacity objects for last.** This will help ensure that you don’t overload your blocks or make them messy.
 
 {{< img src="https://lh3.googleusercontent.com/d/1rp8eE0jnHGCJg5rJHZgzgEyN9DnG3CL1" >}}
-

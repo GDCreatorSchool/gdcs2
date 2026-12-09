@@ -29,31 +29,35 @@ tags:
 
 {{< /callout >}}
 
-** **
+---
 
 # 1: Limitations
 
 ## The Definition of Limitations
-As you’ve seen from the first paragraph, **limitations** are a vital part of gameplay. Limitations are exactly what you think they are: things that prevent you from doing other things. In the case of game design, limitations are __things that stop the player’s progress__, kind of like an obstacle. You can use limitations to make the player think about the solution to a problem, or work around it. You have to set boundaries that the player can’t get past easily, so it requires thought on the player’s part to make a strategy revolving around that limitation.
+
+As you’ve seen from the first paragraph, **limitations** are a vital part of gameplay. Limitations are exactly what you think they are: things that prevent you from doing other things. In the case of game design, limitations are **things that stop the player’s progress**, kind of like an obstacle. You can use limitations to make the player think about the solution to a problem, or work around it. You have to set boundaries that the player can’t get past easily, so it requires thought on the player’s part to make a strategy revolving around that limitation.
 
 But why is this even useful? Take a look at the image below. As you can see, the green square has to get to the upper ledge. Letting the green square fly would remove any thought behind the action, but having the player think about their options and see what they can do to get to the upper ledge creates an engaging strategic experience.
 
 {{< img src="https://lh3.googleusercontent.com/d/1TZf_5PSwO3Y7fNHWtflSdjKZgGY4eeuL" >}}
 
 ## Limitations Within Mechanics
+
 But how do you create limits for your mechanics anyway? The easiest is to have clear boundaries for your mechanics. A dash can only go a specific distance, an attack can only do a specific amount of damage, a mechanic can only do a specific thing.
 
 This doesn’t mean everything is set and you can’t have changes, it only means you have to control your mechanic and make sure the players can’t break your game. Allowing players to break your game does have some strategic possibilities, but generally mechanics should only do what they are meant to.
 
 Let's go over an example of this real quick: Tears of the Kingdom. A problem with TotK is that, with the Ultrahand ability, you can create ANYTHING. Flying machines, killing machines, anything you can name, you can make. The problem with this is that when there are platforming sequences or puzzles that require a strategy to complete, you can quickly create a flying machine and bypass the whole thing. This doesn’t mean the Ultrahand ability is bad and that TotK is bad, in fact TotK came up with a genius solution! However, giving the player too much freedom ruins 3 out of 4 of the main dungeons in TotK, as well as the exploration aspect for a lot of people.
 
-*(a hoverbike in TotK, which allows you to fly anywhere with ease, made out of only 3 objects.)*
+_(a hoverbike in TotK, which allows you to fly anywhere with ease, made out of only 3 objects.)_
 
 {{< img src="https://lh3.googleusercontent.com/d/11svvwXJeHM04BjghMUwkDdcKysq8HBSp" >}}
 
 Now hold your horses, this doesn’t mean that freedom is absolutely horrible and you should restrict your player whenever possible, because if you use freedom right it can create incredible strategies and experiences. The main takeaway is that creating limitations matters, and you should always set boundaries on your mechanics.
+
 ## Lock & Key
-The reason why you’re learning about limitations is because of the **lock & key** concept. This concept is pretty simple: __you need to perform an action to progress, like getting a key to open a lock__. When designing your mechanic, you should always think about how it can either be a lock or a key. Now, how do I create locks and keys within my gameplay? Having a literal key is always a good option; it shows the player the solution while also forcing the player to find a path to the key. In most circumstances you’ll be able to have the player backtrack through the path, using old gameplay in a different context as well.
+
+The reason why you’re learning about limitations is because of the **lock & key** concept. This concept is pretty simple: **you need to perform an action to progress, like getting a key to open a lock**. When designing your mechanic, you should always think about how it can either be a lock or a key. Now, how do I create locks and keys within my gameplay? Having a literal key is always a good option; it shows the player the solution while also forcing the player to find a path to the key. In most circumstances you’ll be able to have the player backtrack through the path, using old gameplay in a different context as well.
 
 However, having 7 different keys per room would be overbearing and hard to incorporate into other mechanics related to level design. That’s why it’s always good to mix lock & key into your mechanics themselves. Doing this is extremely simple: just make action A required to progress. If action A is a dash, then make dashing required to beat the room; if action A is a strong attack, then make the attack required to defeat the enemy.
 
@@ -61,7 +65,7 @@ Here’s an example from my level, meow map nya. The gap at the end of the segme
 
 {{< youtube ydf25gTuPzo >}}
 
-This isn’t what makes the concept of locks & keys within mechanics special, they’re special because of a concept I call a **lock & key chain**. Lock & key chains are a __chain of keys, which open up more keys, which open up even more keys, until you finally reach the final lock__. The way you create a chain is by having action A cause action B. If you have action A cause action B and then you make action B vital to progressing, the player will have to find a way to do action A. What you did is simulate a lock and key chain with your mechanics. It may be obvious, but chains involve much more strategy and thinking than a single key, and with well-designed mechanics you can apply them seamlessly. I’ve hidden a small lock & key chain in the video example from earlier: you need to be on the left of the red hook hitbox, so you need to hook from the right first.
+This isn’t what makes the concept of locks & keys within mechanics special, they’re special because of a concept I call a **lock & key chain**. Lock & key chains are a **chain of keys, which open up more keys, which open up even more keys, until you finally reach the final lock**. The way you create a chain is by having action A cause action B. If you have action A cause action B and then you make action B vital to progressing, the player will have to find a way to do action A. What you did is simulate a lock and key chain with your mechanics. It may be obvious, but chains involve much more strategy and thinking than a single key, and with well-designed mechanics you can apply them seamlessly. I’ve hidden a small lock & key chain in the video example from earlier: you need to be on the left of the red hook hitbox, so you need to hook from the right first.
 
 In this video, we have a green swing which brings the player 180° around the center of the green swing. Let’s dissect this and see all the locks & keys.
 
@@ -82,7 +86,7 @@ Now that you’ve learned how limitations work, let’s go over how you can appl
 
 ## Applying Limitations to Strategy
 
-To put it simply, a **strategy** is __a self-derived process made to fulfill a goal__. When solving a puzzle, you start at the solution and find the way backwards. Lock & key chains allow the creator to make a puzzle that works backwards seamlessly. However, even if you have a “critical path” through the room, you still need to make the critical path interesting and detailed enough that it makes the player feel smart. For example, let’s take a look at this collectible section in my level.
+To put it simply, a **strategy** is **a self-derived process made to fulfill a goal**. When solving a puzzle, you start at the solution and find the way backwards. Lock & key chains allow the creator to make a puzzle that works backwards seamlessly. However, even if you have a “critical path” through the room, you still need to make the critical path interesting and detailed enough that it makes the player feel smart. For example, let’s take a look at this collectible section in my level.
 
 {{< img src="https://lh3.googleusercontent.com/d/1kGE5y_v4HAZmkZ7FtP2L-0WgOGt0i8Xp" >}}
 
@@ -138,7 +142,7 @@ However, something like this won’t work in every game. In League of Legends, e
 
 ## Strategic Freedom
 
-I’ve been saving this topic until now, so here it is. **Strategic freedom** is when __the player is basically unbounded in what they can do__. This goes against the presence of limitations and basically everything I’ve been talking about, but hear me out. If you give the player lots of freedom, they’ll have to think about how to use that freedom to maximize their success. If you look at various sandbox communities, you can see players constantly optimizing different things. In Minecraft, people make more compact and fast redstone contraptions; in TotK, people make cooler and more efficient machines; even in an RPG like Xenoblade Chronicles 3, people make stronger builds and team compositions.
+I’ve been saving this topic until now, so here it is. **Strategic freedom** is when **the player is basically unbounded in what they can do**. This goes against the presence of limitations and basically everything I’ve been talking about, but hear me out. If you give the player lots of freedom, they’ll have to think about how to use that freedom to maximize their success. If you look at various sandbox communities, you can see players constantly optimizing different things. In Minecraft, people make more compact and fast redstone contraptions; in TotK, people make cooler and more efficient machines; even in an RPG like Xenoblade Chronicles 3, people make stronger builds and team compositions.
 
 The good thing about this idea is that it is entirely player-driven. The community is the one creating the strategic gameplay. What this also means is that there is **no right or wrong answer**, so every approach to something will be different. The player will have to think and create their own approach to a problem, and making the player think is a great indicator of strategic gameplay. Alongside this, strategic freedom also promotes replayability and an interlinked community, as it’s a community effort to constantly play the game and find better strategies.
 
@@ -148,7 +152,7 @@ Along the topic of XC3, let’s look at how its main combat mechanic, the class 
 
 There’s another great way to create strategic freedom, though it’s pretty different from the other techniques. **Rather than making an extremely complex system, you could make a simple system that has a lot of options when combined**, like a sandbox system. TotK is like this; you have simple Zonai devices that you can combine in different ways. This is how Minecraft and Chess do it too. In Minecraft, you have somewhat simple components like redstone dust or the repeater, but the way you combine them allows you to use them in almost any way. In chess, you only have 6 unique pieces, yet almost every game is different. Because this technique works best in sandbox or multiplayer games, it won’t clash with limitations or balancing (which is why TotK doesn’t work as well).
 
-Speedrunning is another good way to have your player find strategies for different things, but the difference is *how* you promote the strategy. Celeste Minimum Grabs% is a speedrun category where you have to minimize grabs in Celeste, and it takes about 118 hours standing still to optimize it. It’s a cool speedrun category but the game mechanics aren’t necessarily built around this. Speedrunning Celeste in general is more interesting because the game naturally has you find cooler movement tech to go faster. Great Hopper% in Hollow Knight is a speedrun where you have to kill a Great Hopper enemy. The reason why this speedrun relates to strategic freedom better is because it forces the player to find a way to skip to a late-game area, using all their resources in a unique way.
+Speedrunning is another good way to have your player find strategies for different things, but the difference is _how_ you promote the strategy. Celeste Minimum Grabs% is a speedrun category where you have to minimize grabs in Celeste, and it takes about 118 hours standing still to optimize it. It’s a cool speedrun category but the game mechanics aren’t necessarily built around this. Speedrunning Celeste in general is more interesting because the game naturally has you find cooler movement tech to go faster. Great Hopper% in Hollow Knight is a speedrun where you have to kill a Great Hopper enemy. The reason why this speedrun relates to strategic freedom better is because it forces the player to find a way to skip to a late-game area, using all their resources in a unique way.
 
 ## Balancing Freedom & Limits
 
@@ -156,22 +160,22 @@ You may have spotted the fact that both freedom and limits counteract each other
 
 As always, we’ll start with an example, this time bringing up XC3 again. Not every class is part of the main story; you need to know where to get them and when to get them. Some classes are of higher value than others due to the arts and skills, because of the different types of roles (attackers, healers, defenders). Unlike casual players, good players know exactly where and when to get a class, who to put it on and for how long, and early-game optimization strategies in general. However, there’s an extra benefit this system has, because skilled players will have to plan out their classes in accordance to the actual game. It’d be stupid to build up for a specific setup when you’ll only be able to use the setup by chapter 6, making your character extremely underpowered during chapter 4, as they don’t have the correct team balance. Not only is it unrealistic for casual players to hyperoptimize and break the game while going through the story, but it introduces a new realm of difficulty for good returning players.
 
-*(class menu in XC3, as you can see a some of the classes are locked while some are unlocked)*
+_(class menu in XC3, as you can see a some of the classes are locked while some are unlocked)_
 
 {{< img src="https://lh3.googleusercontent.com/d/1crjZZywRJPRraC3-Qp-rtToivb8RXgBB" >}}
 
 Now let’s look at what you’ve all been waiting for, TotK. How come something like strategic freedom works with XC3 but not TotK? This is because breaking the game is so easy that even a beginning player could do it right after leaving the tutorial area. With XC3, not only is it difficult to rank up every relevant class to get a specific setup, you can’t access most of those classes while playing through the game. With TotK, there are 3 things that matter to making machines: effectiveness (how well it does its job), cost (how many materials + battery it uses), and how cool it looks. However, not only can you instantly create the best flying machine with a single google search, it only costs 3 materials (which is barely anything, and it uses very little battery), and it flies better than any other flying machine. This makes optimizing and creating cooler transportation machines much less useful, and they basically only function as eye candy (omg look i made a flying mech!).
 
-Now that we’ve seen the issues with TotK, let’s consider how it could be better. At the beginning of the guide, I mentioned how TotK had a brilliant solution for this whole debacle in the Lightning Temple. The way the temples work is by having you navigate through a big dungeon with your partner, using their abilities to activate terminals and get to the dungeon boss. The problem is that in 3 out of the 4 dungeons, you can simply just *fly around* and get to the terminals without any trouble at all. Your partner is able to magically teleport to wherever you are, but the Lightning Temple removes this ability. You need to find a way to create a path for your partner to move through, meaning you actually need to solve the puzzles. Not only does this solve the problem, it also lets the player survey the entire dungeon by flying around, while forcing them to return and actually experience the temple.
+Now that we’ve seen the issues with TotK, let’s consider how it could be better. At the beginning of the guide, I mentioned how TotK had a brilliant solution for this whole debacle in the Lightning Temple. The way the temples work is by having you navigate through a big dungeon with your partner, using their abilities to activate terminals and get to the dungeon boss. The problem is that in 3 out of the 4 dungeons, you can simply just _fly around_ and get to the terminals without any trouble at all. Your partner is able to magically teleport to wherever you are, but the Lightning Temple removes this ability. You need to find a way to create a path for your partner to move through, meaning you actually need to solve the puzzles. Not only does this solve the problem, it also lets the player survey the entire dungeon by flying around, while forcing them to return and actually experience the temple.
 
 This doesn’t solve the exploration aspect though, because you can still just fly to wherever you want out in Hyrule. With some shenanigans, locking Control Sticks and Rockets from the player until they pass a certain point in the story would somewhat fix this, because they’ll only get access to easy flying machines after they’ve explored the rest of the world. This won’t solve the problem of the player launching out of the Skyview Towers and just gliding to their destination (because the limits currently in place can easily be circumvented), but that’s not easily fixed without rewriting a major aspect of either the Skyview Towers or gliding. Overall, since TotK did not implement its limitations properly, the game is able to be broken in many unintended and unfun ways.
 
-*(This entire temple is based around using minecarts for navigation, but it gets completely negated by flying machines and your partner being able to magically teleport.)*
+_(This entire temple is based around using minecarts for navigation, but it gets completely negated by flying machines and your partner being able to magically teleport.)_
 
 {{< img src="https://lh3.googleusercontent.com/d/1vjnacB3eSlZq0ehV2f9PrzXPSzLsy4r3" >}}
 
 # Sources
-- [Reddit - How do you guys think the devs feel about this?](<https://www.reddit.com/r/tearsofthekingdom/comments/14z0g1q/how_do_you_guys_think_the_devs_feel_about_this/>)
-- [Xenoblade Wiki - Class](<https://xenoblade.fandom.com/wiki/Class_(XC3)>)
-- [BeardBear - Fire Temple Guide](<https://www.youtube.com/watch?v=mz0lwVi6ioY>)
 
+- [Reddit - How do you guys think the devs feel about this?](https://www.reddit.com/r/tearsofthekingdom/comments/14z0g1q/how_do_you_guys_think_the_devs_feel_about_this/)
+- [Xenoblade Wiki - Class](<https://xenoblade.fandom.com/wiki/Class_(XC3)>)
+- [BeardBear - Fire Temple Guide](https://www.youtube.com/watch?v=mz0lwVi6ioY)

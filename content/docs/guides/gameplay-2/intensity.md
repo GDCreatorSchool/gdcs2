@@ -20,17 +20,18 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - Intensity is the strength of your emotions or tensions during something.
 - You can make a level intense through more rapid movements, good pacing, and an effective song.
 - Intensity is best "felt" instead of met with specific criteria, so it's best to get playtesting and keep it within a proper context.
 
 {{< /callout >}}
 
-** **
+---
 
-# 1: What is Intensity?
+# 1: What Is Intensity?
 
-**Intensity** is defined as __strong emotions or tension within something__. Intensity can be a fairly abstract concept and it may be hard to describe, but usually this is often seen in a level's visuals or gameplay. Intense levels have a strong tone and high energy.
+**Intensity** is defined as **strong emotions or tension within something**. Intensity can be a fairly abstract concept and it may be hard to describe, but usually this is often seen in a level's visuals or gameplay. Intense levels have a strong tone and high energy.
 
 Overall, the best practice is to "feel" the intensity, rather than meet a certain criteria to create it. This is achieved best with feedback from others.
 
@@ -38,7 +39,7 @@ Intensity is a good device for worldbuilding, progressing some plot in a level, 
 
 Intense levels can also be more memorable to the player. With emotional and intense gameplay, it can definitely make an impression. Intense levels are also more engaging, making a better experience and leaving the player satisfied with completing the level.
 
-# 2: How could you make a level intense?
+# 2: How Could You Make a Level Intense?
 
 - **Movement:** Movement gives levels life, which ties to a level's energy. Having moving elements on screen helps to achieve this, but icon movements are beneficial as well. Having the player move spots instead of limiting gameplay to one part adds more character to a level. Sudden movements to elements will add intensity too. Using a mini portal helps with these movements, since most modes have more vertical speed this way, adding a chaotic feel. In contrast, the mini cube and robot's smaller jump height can be used in calmer gameplay. Movement isn't completely effective while standalone, but is useful when combined with other elements like speed.
 
@@ -67,4 +68,3 @@ Nhelv by SirGuillester, Notlsa, and Dienid constantly switches between intense a
 {{< youtube O5Oug4mthTU >}}
 
 {{< youtube WmqyZP4VP00 >}}
-

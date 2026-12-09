@@ -21,13 +21,14 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - Planes are needed to divide or multiply forms; they are 2D shapes that are located in a 3D space.
 - Mirroring planes in perspective helps you with creating symmetry in your object’s forms.
 - For mirroring curves, there are 4 techniques to comb over, most of which rely upon transfer points; depending on your vision, some techniques will be more valid than another.
 
 {{< /callout >}}
 
-** **
+---
 
 At this point, you should be comfortable with basic perspective uses. However, once you make something more complex than just basic shapes, it becomes crucial to know how to speed up your workflow.
 
@@ -41,7 +42,7 @@ This guide will assume that you’re working with 2-point perspective, as it mak
 
 # 1: Basic Plane Operations
 
-A **plane** is a __flat, 2D rectangle positioned in a 3D space__. Planes are useful for making complex forms because you can create any shape inside a plane, position the plane in 3D space, then create that shape in perspective. It's an incredibly useful tactic which is used to draw all sorts of complex objects, from cars and airplanes to bridges and buildings. You’ll learn more about this process in the next few guides, but for now let’s start with manipulating rectangular planes.
+A **plane** is a **flat, 2D rectangle positioned in a 3D space**. Planes are useful for making complex forms because you can create any shape inside a plane, position the plane in 3D space, then create that shape in perspective. It's an incredibly useful tactic which is used to draw all sorts of complex objects, from cars and airplanes to bridges and buildings. You’ll learn more about this process in the next few guides, but for now let’s start with manipulating rectangular planes.
 
 Cutting forms into pieces is an important operation that’ll save you a lot of time when making constructions. Similarly, multiplying the same plane multiple times in perspective is very useful. Both of these operations work by cutting planes apart.
 
@@ -65,7 +66,7 @@ To multiply a rectangle, do the following:
 
 {{< youtube 0oeWehyCzjw >}}
 
-## Dividing Planes into Odd-Numbered Segments
+## Dividing Planes Into Odd-Numbered Segments
 
 Multiplying planes an odd number of times is pretty easy; you can just repeat the same multiplication technique multiple times. However, dividing a plane into odd-numbered segments can be much trickier. This technique helps with that process.
 
@@ -80,7 +81,7 @@ Multiplying planes an odd number of times is pretty easy; you can just repeat th
 
 Mirroring planes is an operation with a lot of uses. If you’re trying to make something symmetrical in perspective, it is crucial to use mirroring. Furthermore, the techniques for mirroring objects are very versatile, allowing you to mirror things in basically any way you can think of.
 
-## Mirroring Planes across a Parallel Line in the Same Plane
+## Mirroring Planes Across a Parallel Line in the Same Plane
 
 1. Draw your rectangle, along with the mirror plane which you’ll be using. Follow step 1 of dividing a rectangle and create the diagonal lines.
 2. Extend a line from the center of your rectangle to the midpoint plane.
@@ -91,7 +92,7 @@ Mirroring planes is an operation with a lot of uses. If you’re trying to make 
 
 This works vertically as well, as you can expect. Think of that scenario in the same way as rotating the original constructions shown in the video.
 
-## Mirroring Planes across an Offset Plane
+## Mirroring Planes Across an Offset Plane
 
 Here, the plane you’re mirroring across is parallel to your rectangle, instead of being on the same height as it.
 
@@ -125,7 +126,7 @@ Here your mirror plane is tilted at an angle, but your rectangle is also rotated
 
 # 3: Mirroring Curves
 
-The final discussion for this guide is how to mirror curves. This is the final major thing you’d need to understand, and is incredibly useful for making the most complex shapes. You may be able to get away with copy-pasting a curve and using the {{< img src="images/GDEmotes/Buttons/Flip.png" class="emote" >}} Flip and {{< img src="images/GDEmotes/Buttons/Warp.png" class="emote" >}} Warp options to make it in perspective (although you’d have to freehand the lines again so they keep the same thickness), but it’s important to understand WHAT makes a construction like this work as it’s the basis for more advanced perspective in the next guide.
+The final discussion for this guide is how to mirror curves. This is the final major thing you’d need to understand, and is incredibly useful for making the most complex shapes. You may be able to get away with copy-pasting a curve and using the {{< img src="images/gd-emotes/buttons/flip.png" class="emote" >}} Flip and {{< img src="images/gd-emotes/buttons/warp.png" class="emote" >}} Warp options to make it in perspective (although you’d have to freehand the lines again so they keep the same thickness), but it’s important to understand WHAT makes a construction like this work as it’s the basis for more advanced perspective in the next guide.
 
 ## Basics of Mirroring Curves (Main Techniques)
 
@@ -144,6 +145,7 @@ To start, define the plane for your 2D curve. Multiply this plane using the rect
 Any of these techniques can be mixed and matched to transfer points across planes. I recommend you choose the techniques which help you efficiently copy points without using too much effort for that scenario. You don’t need to use every technique here, but it’s useful to know all of them to use as necessary.
 
 ## Mirroring Curves Tilted on One Axis
+
 This lets you mirror curves when they’re placed on tilted planes, just like the types of planes you should've learned to mirror earlier.
 
 1. Define your tilted surface and draw a curve on it. The curves in the example connect to the corners, but that’s not necessary; what matters is that your curve fits snugly inside the plane.
@@ -155,11 +157,13 @@ This lets you mirror curves when they’re placed on tilted planes, just like th
 {{< youtube XfCeMYnbMCo >}}
 
 ## Mirroring 3D Curves
-A 3D curve/2-Curve is created by making a 2D curve with a horizontal plane, a second 2D curve with a vertical plane, and extending essential points of these curves outwards until they intersect. You can then create a new curve this way, which is useful for very complex forms like those you’ll see in [Perspective 5]().
+
+A 3D curve/2-Curve is created by making a 2D curve with a horizontal plane, a second 2D curve with a vertical plane, and extending essential points of these curves outwards until they intersect. You can then create a new curve this way, which is useful for very complex forms like those you’ll see in [Perspective 5](<>).
 
 {{< youtube eX5l5DMBhek >}}
 
 Once you’ve built a 3D curve, follow these instructions to mirror it across a plane.
+
 1. Mirror the starting point of your curve by creating a rectangle between the start of your 3D curve, your horizontal curve, and your vertical curve. Duplicate this rectangle to mirror this point.
 2. Repeat this process for the other points on the curve. I recommend mirroring more points when you start out, so you can be more confident in the construction.
 3. Connect the points together and make your mirrored curve. Then, use the bottom corners of your mirrored rectangles to mirror the horizontal curve as well.
@@ -167,4 +171,5 @@ Once you’ve built a 3D curve, follow these instructions to mirror it across a 
 {{< youtube 8KJHMrK-9zg >}}
 
 # Sources
+
 - Scott Robertson: How to Draw, Chapters 3 & 5

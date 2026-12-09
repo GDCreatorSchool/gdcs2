@@ -20,17 +20,18 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - Gameplay loops are essential for keeping players interested in your gameplay.
 - A good gameplay loop should be easy to understand, expandable over time, and reward the player.
 - Skill Chains are effective for implementing gameplay loops into your level.
 
 {{< /callout >}}
 
-** **
+---
 
-# 1: What are Gameplay Loops?
+# 1: What Are Gameplay Loops?
 
-Let's define what exactly a **Gameplay Loop** is: __the core actions the player repeats throughout the gameplay.__ They represent the “core” of your gameplay and keep the player driving toward the end goal. Additionally, gameplay loops tell the player something new about your level.
+Let's define what exactly a **Gameplay Loop** is: **the core actions the player repeats throughout the gameplay.** They represent the “core” of your gameplay and keep the player driving toward the end goal. Additionally, gameplay loops tell the player something new about your level.
 
 Gameplay loops can occur at any stage of gameplay. Basic loops include controls, determining actions and their outcomes in the gameplay - like moving, jumping, and clicking orbs - which are small gameplay loops.
 
@@ -38,7 +39,7 @@ For example, Geometry Dash involves a gameplay loop of playing a level, dying, a
 
 **Larger gameplay loops build upon the smaller ones to work.** You may use your abilities to move and jump from one platform to another, which represents a loop. Moreover, you can determine which platforms are best to jump towards to get a coin or beat a level, which is an overarching goal.
 
-*This is important to consider because a bad gameplay loop will immediately take the player out of your level*. If you’re making a custom mechanic but the controls are subpar, players will leave quickly. If you’re using existing mechanics in an unintuitive way, people will struggle and give up. If you don’t give the player a real reason to keep moving forward, they will stop and go to something more engaging.
+_This is important to consider because a bad gameplay loop will immediately take the player out of your level_. If you’re making a custom mechanic but the controls are subpar, players will leave quickly. If you’re using existing mechanics in an unintuitive way, people will struggle and give up. If you don’t give the player a real reason to keep moving forward, they will stop and go to something more engaging.
 
 Here are two examples of Geometry Dash levels that use custom mechanics for a gameplay loop. One of them does a good job at it, while the other doesn’t.
 
@@ -74,7 +75,7 @@ This loop is simple; I can describe it in two sentences. It’s expandable; beca
 
 # 3: Implementing Loops
 
-After creating a gameplay loop you’ll need to use it inside your level. *Since gameplay loops rely on mechanics, you must map out how each mechanic will tie into your loop.*
+After creating a gameplay loop you’ll need to use it inside your level. _Since gameplay loops rely on mechanics, you must map out how each mechanic will tie into your loop._
 
 **Skill Chains** are a useful tool to improve your gameplay loops. As all gameplay loops should teach something to the player, you must start with a goal for that loop. In Rain World, the platforming gameplay loop aims to equip players to handle enemies and hazards, while providing the means to complete the game.
 
@@ -84,9 +85,10 @@ In either case, there’s a few steps you can take to produce a set of gameplay 
 
 - Define your main level idea, being as specific as possible.
 - Quantify the skills you want the player to learn through your gameplay, and use those to define some core mechanics.
-- Create a *prototype* game loop that combines the main mechanics and can be expanded upon.
+- Create a _prototype_ game loop that combines the main mechanics and can be expanded upon.
 - Get playtesters to your gameplay and use their feedback to improve and refine your game loop.
 
 # Sources
-- [GameAnalytics: How to Perfect your Game's Core Loop](<https://gameanalytics.com/blog/how-to-perfect-your-games-core-loop/amp/>)
-- [Daniel Cook: Loops and Arcs](<https://lostgarden.home.blog/2012/04/30/loops-and-arcs/>)
+
+- [GameAnalytics: How to Perfect your Game's Core Loop](https://gameanalytics.com/blog/how-to-perfect-your-games-core-loop/amp/)
+- [Daniel Cook: Loops and Arcs](https://lostgarden.home.blog/2012/04/30/loops-and-arcs/)

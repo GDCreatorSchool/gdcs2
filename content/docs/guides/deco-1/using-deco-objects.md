@@ -17,14 +17,16 @@ seo:
   canonical: ""
   noindex: false
 ---
+
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
-* All decoration is made with shapes, and all shapes are made from objects. You can use a variety of methods to create your own custom shapes and curves, which usually comes down to choosing objects and dissecting them to make shapes.
-* Shapes are also colored, which can be done by setting new color channels for your objects. You can also use Blending and Opacity to use colors in more interesting ways.
-{{< /callout >}}
 
-- - -
+- All decoration is made with shapes, and all shapes are made from objects. You can use a variety of methods to create your own custom shapes and curves, which usually comes down to choosing objects and dissecting them to make shapes.
+- Shapes are also colored, which can be done by setting new color channels for your objects. You can also use Blending and Opacity to use colors in more interesting ways.
+  {{< /callout >}}
 
-# 1: Choosing Objects By Shape
+---
+
+# 1: Choosing Objects by Shape
 
 As a new decorator, you might wonder how to choose objects. Should you look at an object’s texture? Its size? Color? While those are good to consider, they’re largely unimportant.
 
@@ -40,7 +42,7 @@ If color or texture were the primary factor, then the Apple logo wouldn’t be r
 
 Shapes help us recognize objects as useful, harmful, or dangerous; you can tell that a button is meant to be poked, while a knife is not. You can tell that a cube should go in a square hole because their shapes match, and you can recognize a cube instantly because it’s one of the simplest shapes out there. All objects are made of simple shapes, so if you can recognize the shapes that make up an object, you can create anything in general.
 
-So to answer the question of “How do I choose proper objects?”: you choose objects by their shape. If you imagine objects as strictly their shapes, decoration becomes a puzzle where you put the right shapes together to create something. Not only that, but your hundreds of puzzle pieces can be {{< img src="images/GDEmotes/Buttons/RotateButton.png" class="emote" >}} rotated, {{< img src="images/GDEmotes/Buttons/Warp.png" class="emote" >}} warped, and {{< img src="images/GDEmotes/Triggers/Color.png" class="emote" >}} recolored to fit your vision of the final piece. There are also tons of ways to fill in the puzzle, so you can experiment and mess around as much as you wish. This is the most fundamental part of decoration, and it’s the core of what you’ll be doing from here on.
+So to answer the question of “How do I choose proper objects?”: you choose objects by their shape. If you imagine objects as strictly their shapes, decoration becomes a puzzle where you put the right shapes together to create something. Not only that, but your hundreds of puzzle pieces can be {{< img src="images/gd-emotes/buttons/rotate-button.png" class="emote" >}} rotated, {{< img src="images/gd-emotes/buttons/warp.png" class="emote" >}} warped, and {{< img src="images/gd-emotes/triggers/color.png" class="emote" >}} recolored to fit your vision of the final piece. There are also tons of ways to fill in the puzzle, so you can experiment and mess around as much as you wish. This is the most fundamental part of decoration, and it’s the core of what you’ll be doing from here on.
 
 ## Choosing Basic Shapes
 
@@ -54,7 +56,7 @@ Start with the most basic shape an object can take on, and choose an object whic
 
 {{< img src="https://lh3.googleusercontent.com/d/19UU1-jmQGf1U4NyscTJPz1dgSkYYxZbO" >}}
 
-Some objects will have more complex shapes that require some more fiddling to create. An apple isn’t just a circle; it has two “ovals” on the top, and usually becomes more of a triangle or trapezoid at the bottom. You can use the transformations in the Edit tab - especially {{< img src="images/GDEmotes/Buttons/ScaleButton.png" class="emote" >}} scaling and {{< img src="images/GDEmotes/Buttons/Warp.png" class="emote" >}} warping - to make these more complex shapes. For a trapezoid you could use 3D lines, and for ovals you could stretch out circles.
+Some objects will have more complex shapes that require some more fiddling to create. An apple isn’t just a circle; it has two “ovals” on the top, and usually becomes more of a triangle or trapezoid at the bottom. You can use the transformations in the Edit tab - especially {{< img src="images/gd-emotes/buttons/scale-button.png" class="emote" >}} scaling and {{< img src="images/gd-emotes/buttons/warp.png" class="emote" >}} warping - to make these more complex shapes. For a trapezoid you could use 3D lines, and for ovals you could stretch out circles.
 
 {{< img src="https://lh3.googleusercontent.com/d/1MM-S9NYQTaSmdoBcUrgMf3p-1VsWLSfb" >}}
 
@@ -124,7 +126,7 @@ You don’t need your shapes to be entirely geometric or entirely organic. Combi
 
 # 3: Setting Object Colors
 
-While shapes are crucial to recognizing objects, {{< img src="images/GDEmotes/Triggers/Color.png" class="emote" >}} colors are also very important as well. I’m sure you can recognize something like the **golden** arches of McDonalds, the **blue** tint of the sky, or the **green** of grass. While you can recognize things with different colors (because of their shapes!) you can tell that something is off; for example, green fire and red water indicate that something has been tampered with to produce that color.
+While shapes are crucial to recognizing objects, {{< img src="images/gd-emotes/triggers/color.png" class="emote" >}} colors are also very important as well. I’m sure you can recognize something like the **golden** arches of McDonalds, the **blue** tint of the sky, or the **green** of grass. While you can recognize things with different colors (because of their shapes!) you can tell that something is off; for example, green fire and red water indicate that something has been tampered with to produce that color.
 
 In Geometry Dash, object colors are the same. As you can expect, you start by dissecting the simplest aspects of a shape’s color: how bright it is, the strength of the color, and its hue. You can then emulate these colors in GD by setting a color channel to have that color, then assigning it to your shape. Repeat this process with every shape in your decoration and you will have yourself a good set of colors.
 
@@ -142,7 +144,7 @@ The process for making a texture should be familiar by now; identify the materia
 
 There are two main ways to stack objects; using Blending and using Opacity. Objects generally will not show underneath other objects without one of these being present.
 
-## Stacking with Blending
+## Stacking With Blending
 
 Blending (or Additive Blending) combines colors together when they’re placed on top of each other. On a technical level it adds the colors together, so blending on black is invisible and blending objects don’t show up on white.
 
@@ -162,9 +164,9 @@ When using blending objects on top of non-blending objects, make sure the non-bl
 
 {{< img src="https://lh3.googleusercontent.com/d/1uIYX3mpoQNzDHi02hqdV3E1JuyWZGkU8" >}}
 
-## Stacking with Opacity
+## Stacking With Opacity
 
-{{< img src="images/GDEmotes/Triggers/Alpha.png" class="emote" >}} Opacity makes objects transparent or see-through. This is useful when you want to lower the visibility of an object, such as a gradient or something with blending colors. It is also useful with objects that have complex shapes, like animated objects and some objects from the particle tab.
+{{< img src="images/gd-emotes/triggers/alpha.png" class="emote" >}} Opacity makes objects transparent or see-through. This is useful when you want to lower the visibility of an object, such as a gradient or something with blending colors. It is also useful with objects that have complex shapes, like animated objects and some objects from the particle tab.
 
 {{< img src="https://lh3.googleusercontent.com/d/1guo7zHxbA25uaT4eUk-in6jmZ4SAgDUS" >}}
 

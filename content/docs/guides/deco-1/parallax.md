@@ -18,6 +18,7 @@ tags:
   - Grade 1
   - Visual Effects
 ---
+
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
 
 - Objects further away from the reference point move faster and vice-versa.
@@ -25,10 +26,9 @@ tags:
 - For a more natural tone, create more parallax layers, but make sure they move correctly.
 - You can set up three types of parallax: normal parallax, deceleration, and spinning around a point.
 
-
 {{< /callout >}}
 
-- - -
+---
 
 # 1: Parallax Basics
 
@@ -70,9 +70,9 @@ This illusion also helps creators to make ambiguous movement in their levels, bu
 
 # 4: Implementing Parallax
 
-__Follow triggers__ let your parallax adjust automatically with the camera’s speed. Once your level is complete you can use the player’s speed to manually adjust the parallax values, which is more optimized for actual gameplay but requires more work for you.
+**Follow triggers** let your parallax adjust automatically with the camera’s speed. Once your level is complete you can use the player’s speed to manually adjust the parallax values, which is more optimized for actual gameplay but requires more work for you.
 
-In GD 2.2, you can use “__Lock to Camera X__” and “__Lock to Camera Y__” with a modifier less than 1 instead of the follow trigger setup. This is useful in comparison to "Lock to *Player* X/Y" because the parallax will automatically adjust to any custom camera movements that occur, rather than looking strange due to the parallax only following the player's constant movement. Some actions, like slowing down the player’s movement relative to everything, will require you to use additional follow triggers.
+In GD 2.2, you can use “**Lock to Camera X**” and “**Lock to Camera Y**” with a modifier less than 1 instead of the follow trigger setup. This is useful in comparison to "Lock to _Player_ X/Y" because the parallax will automatically adjust to any custom camera movements that occur, rather than looking strange due to the parallax only following the player's constant movement. Some actions, like slowing down the player’s movement relative to everything, will require you to use additional follow triggers.
 
 Sometimes you’ll see parallax where some of the moving objects just look out of place. This is due to how many layers there are. The more parallax layers you have, the more context you’ll give your parallax and the more natural it’ll look.
 
@@ -105,9 +105,9 @@ Similarly, if you have objects that are moving freely, have multiple of them on 
 1. Take an object which you’ll use as your reference point. In 2.1, lock it to Player X and use the Camera Simulation mechanism to lock it to Camera Y; in 2.2, lock it to Camera X and Y. Relative to the camera, this object will not move.
 2. Use follow triggers and X/Y mods to copy its movements.
 
-* An X/Y mod between 0 and 1 will make a background movement
-* A negative multiplier will signify foreground movement
-* A multiplier greater than 1 will move those objects backwards (only use this for rotations around a point).
-* In 2.2, you can tweak the multipliers in “Lock to Camera X” and “Lock to Camera Y” to this extent.
+- An X/Y mod between 0 and 1 will make a background movement
+- A negative multiplier will signify foreground movement
+- A multiplier greater than 1 will move those objects backwards (only use this for rotations around a point).
+- In 2.2, you can tweak the multipliers in “Lock to Camera X” and “Lock to Camera Y” to this extent.
 
 3. Create your background and foreground, assigning these layers to the respective parallax groups.

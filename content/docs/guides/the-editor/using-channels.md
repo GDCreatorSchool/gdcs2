@@ -27,13 +27,13 @@ With update 2.209, a lot of changes were made to the editor. This guide on its c
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
 
-* Trigger Order is an important mechanic used to make your gameplay go in order when working with arrow triggers, speed changes, and more.
-* Trigger Channels are used in order to make sure your triggers activate correctly if you’re using arrow triggers.
-* Trigger Tracing ...
+- Trigger Order is an important mechanic used to make your gameplay go in order when working with arrow triggers, speed changes, and more.
+- Trigger Channels are used in order to make sure your triggers activate correctly if you’re using arrow triggers.
+- Trigger Tracing ...
 
 {{< /callout >}}
 
-- - -
+---
 
 # 1: Trigger Channels
 
@@ -43,7 +43,7 @@ With update 2.209, a lot of changes were made to the editor. This guide on its c
 
 **Trigger order** **allows for gameplay objects to activate in the correct order**. These objects include anything that affects the green music line when you play the song in the editor, such as arrow triggers and speed changes. It’s important to use trigger order rather than applying “Touch Trigger” to everything because the triggers no longer rely on where the player touches the trigger’s hitbox, which might make your gameplay out of sync.
 
-When selecting a trigger and clicking on {{< img src="images/GDEmotes/Triggers/Arrow.png" class="emote" >}} Edit Group, a menu appears. We only need to pay attention to the two counters below the Z layer buttons.
+When selecting a trigger and clicking on {{< img src="images/gd-emotes/triggers/arrow.png" class="emote" >}} Edit Group, a menu appears. We only need to pay attention to the two counters below the Z layer buttons.
 
 {{< img src="https://lh3.googleusercontent.com/d/1RZ3ho1phswAgN7KSBZYFjIIuBpS4XTZ8" >}}
 
@@ -63,11 +63,11 @@ Using trigger order on arrow triggers only works if you enable “Change Channel
 
 ## Trigger Channels
 
-Using the menu above in the {{< img src="images/GDEmotes/Triggers/Arrow.png" class="emote" >}} arrow trigger, you can change the target channel of the level. The level constantly runs on a certain channel, and triggers will only be able to activate *if their channel matches the current channel*.
+Using the menu above in the {{< img src="images/gd-emotes/triggers/arrow.png" class="emote" >}} arrow trigger, you can change the target channel of the level. The level constantly runs on a certain channel, and triggers will only be able to activate _if their channel matches the current channel_.
 
 To change the level’s channel, open the menu of the arrow trigger, enable “Change Channel,” and select your channel using the counter that appears below.
 
-You can set the channel of triggers with the “CH” counter in the {{< img src="images/GDEmotes/Buttons/EditGroup.png" class="emote" >}} Edit Group menu, next to the “ORD” counter. If you ever wonder why your triggers aren’t activating, check to make sure they’re on the correct channel. *Only arrow triggers can change the level’s channel*, not reverse triggers or reversed orbs.
+You can set the channel of triggers with the “CH” counter in the {{< img src="images/gd-emotes/buttons/edit-group.png" class="emote" >}} Edit Group menu, next to the “ORD” counter. If you ever wonder why your triggers aren’t activating, check to make sure they’re on the correct channel. _Only arrow triggers can change the level’s channel_, not reverse triggers or reversed orbs.
 
 {{< youtube OZnDpqJ8T0M >}}
 

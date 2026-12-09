@@ -22,6 +22,7 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - The Scroll Speed Bug (SSB) is a bug in the game that is unfixable.
 - It is related to floating point numbers (floats) being inaccurate, especially at very high values.
 - SSB can cause certain effects like:
@@ -32,13 +33,13 @@ tags:
 
 {{< /callout >}}
 
-** **
+---
 
 # 1: Basic Info
 
 If you have ever worked with a calculator, you may notice that doing arithmetic on numbers with many decimal places is inaccurate. For example, on Desmos, 2.222222222222 + 3.333333333333 will give you 5.55555555556, no matter how long you make the numbers. This is due to a little thing called floating point precision loss.
 
-Floating point numbers are a subset of real numbers, allowing you to represent values with decimal places. On x86 (the version Robtop made GD in), floats are 4 bytes (or 32 bits), being in the IEEE 754-1985 binary32 format. This means you have 1 bit for the sign, 8 bits for the exponent (the floating part of the floating point), and 23 bits for the base value, also known as the mantissa (read more about this [here](<https://en.wikipedia.org/wiki/IEEE_754-1985>)).
+Floating point numbers are a subset of real numbers, allowing you to represent values with decimal places. On x86 (the version Robtop made GD in), floats are 4 bytes (or 32 bits), being in the IEEE 754-1985 binary32 format. This means you have 1 bit for the sign, 8 bits for the exponent (the floating part of the floating point), and 23 bits for the base value, also known as the mantissa (read more about this [here](https://en.wikipedia.org/wiki/IEEE_754-1985)).
 
 {{< img src="https://lh3.googleusercontent.com/d/1_Z1cfHyU9vdRAVYXCpESbzi9hAQ4KrqM" >}}
 
@@ -54,7 +55,7 @@ This is caused by the fact floats are represented in the form `mantissa * 2 ^ ex
 
 {{< img src="https://lh3.googleusercontent.com/d/1hTzENqsSmgF4ayCqTpdMIftU3lZYHS8L" >}}
 
-# 3: How is this related to GD?
+# 3: How Is This Related to GD?
 
 There are a few ways to represent a player's position relative to the world that avoid precision errors. One option is to recenter the world origin as the player moves around (which works best for single-player games). Another is to break up the world into multiple maps, not allowing the player to reach a position that would cause these inaccuracies in the first place. Geometry Dash does none of these.
 
@@ -78,15 +79,15 @@ This is the cause of the Scroll Speed Bug: a combination of floats only being ab
 
 # 4: Can I Avoid the Scroll Speed Bug?
 
-The only way you can avoid the Scroll Speed Bug is to never encounter it in the first place. There isn’t really another way to avoid it. You can slow it down by using more data, - such as double precision floats, which are 64-bit - but you will have the same problems as 32-bit floats. You can also use arbitrary precision floats, but this means you move the math out of hardware and into software, which is orders of magnitude slower (read more about this [here](<https://en.wikipedia.org/wiki/Floating-point_error_mitigation>)).
+The only way you can avoid the Scroll Speed Bug is to never encounter it in the first place. There isn’t really another way to avoid it. You can slow it down by using more data, - such as double precision floats, which are 64-bit - but you will have the same problems as 32-bit floats. You can also use arbitrary precision floats, but this means you move the math out of hardware and into software, which is orders of magnitude slower (read more about this [here](https://en.wikipedia.org/wiki/Floating-point_error_mitigation)).
 
 Even if there was a technique which completely removed this effect, it would be modding the game, effectively cutting out most of the players that might play your levels.
 
 Instead, just make sure your 25957.9 FPS level doesn't go past 131072 units. This can be verified using this website: <https://godbolt.org/z/eMe1Yf8ee>.
 
-# 5: The Consequences Of The Scroll Speed Bug
+# 5: The Consequences of the Scroll Speed Bug
 
-From Yang’s text above, we now know that the **Scroll Speed Bug (SSB)** is just __floating numbers being weird and imprecise__, causing the player or nearby objects to move at different speeds, seemingly changing randomly to be slower or faster than usual, display differently and collide differently.
+From Yang’s text above, we now know that the **Scroll Speed Bug (SSB)** is just **floating numbers being weird and imprecise**, causing the player or nearby objects to move at different speeds, seemingly changing randomly to be slower or faster than usual, display differently and collide differently.
 
 A very extreme example of this is Unknown Processing by MagicTabLordGD, where the player is placed at the X-pos limit of 60fps and via a move trigger, the entirety of Blast Processing moves towards the player. In Unknown Processing, we see how crazy the game behaves at such large distances. The quads which render the textures of the game are no longer quads due to their position being calculated incorrectly because of floating point imprecision. The wave is also moving only up and down since the x position of the player doesn’t change, locking it in place.
 
@@ -95,6 +96,7 @@ A very extreme example of this is Unknown Processing by MagicTabLordGD, where th
 A more practical example is this showcase of [Blast Processing at 75000 FPS](https://youtu.be/rw5l_NNI-Ic).
 
 Here, you can see the effects you will most likely encounter:
+
 - Increase in speed: SSB can sometimes increase the speed of the player, allowing them to jump farther than expected. [Here’s an example.](https://youtu.be/2NFb2StSFN4)
 - Slowing down: Same as the above, but you instead slow down on the speed that you are on, causing you to jump in awkward trajectories
 - Wave wonkiness: This is just 2 effects on the wave, which is shown below.

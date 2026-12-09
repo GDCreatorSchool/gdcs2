@@ -22,18 +22,19 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - There are two types of gradients: **Exterior** and **Interior**.
 - Exterior gradients fade away into nothing, while Interior gradients transition to another color.
 - To make gradients, you can use preset objects like “Glow”, or use low-opacity offset copies of objects. Both techniques have their pros and cons.
-{{< /callout >}}
+  {{< /callout >}}
 
-** **
+---
 
 # 1: Types of Gradients
 
 There are two main types of gradients we’ll talk about in this lesson: Exterior Gradients and Interior Gradients.
 
-**Exterior Gradients** __transition from one color to nothing at all__, such as when found on the outside of a block. The most common examples of this are blending, but non-blending examples exist and have their place to be used.
+**Exterior Gradients transition from one color to nothing at all**, such as when found on the outside of a block. The most common examples of this are blending, but non-blending examples exist and have their place to be used.
 
 Some examples of these are in `Deadlocked` by `Robtop` and `Culuc`'s part in `Edge of Destiny`.
 
@@ -45,7 +46,7 @@ Some examples of these are in `Deadlocked` by `Robtop` and `Culuc`'s part in `Ed
 
 {{< /img-grid >}}
 
-**Interior Gradients** __transition from one color into a new one__. There are three main types of these.
+**Interior Gradients transition from one color into a new one**. There are three main types of these.
 
 - **Non-blending to Non-blending:** These are the easiest to do; making them just requires some neat color/opacity tricks. They are the best for more complex shapes, which have a lot of overlap inside them.
 
@@ -72,6 +73,7 @@ Some examples of these are `Woom`'s part in `Koenigstein` (inside the blocks), a
 # 2: Making Gradients
 
 Here, we'll explain how to actually make gradients.
+
 ## Commonly Used Objects
 
 Geometry Dash has pre-existing gradients in the editor, known as “glow”: These are often the most common objects; they have many uses from large full-screen gradients to outlining complex shapes and can greatly influence a level’s appearance if used right.
@@ -112,7 +114,7 @@ If you select the objects you’re using and make copies of them, you can move t
 
 {{< /img-grid >}}
 
-# 3: Tips For Using Gradients
+# 3: Tips for Using Gradients
 
 Be intentional with when you use gradients. If you use too many, you’ll make your work become blurry, hazy, or worse. Only use them in the most impactful areas.
 

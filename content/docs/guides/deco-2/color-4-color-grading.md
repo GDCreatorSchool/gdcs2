@@ -20,36 +20,40 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - There are numerous ideas regarding color grading, like gradual transitions between colors when there are changes of scenes. However, that is up to the creator to ideate themselves, and seeing what they can come up with.
 - The next time you want to set an atmosphere for your level, always ask yourself if the colors are playing their role.
 
 {{< /callout >}}
 
-** **
+---
 
+## Crucial Techniques You Should Note Before Digging Into Color Grading
 
-## Crucial Techniques You Should Note before Digging into Color Grading
-- **Color Balance** __focuses more on adjusting the intensity of colors__ to achieve a desired effect, or ensure that colors in the image appear natural and realistic. This is done by manually adjusting the Red, Green and Blue values, or by using Histograms and Curves. Histograms let you directly modify the tonal distribution of an image by adjusting sliders for highlights, midtones and shadows, while Curves let you adjust the alpha and lightness channel, often as a post-process filter to heighten the mood by adjusting the overall color, by moving parts of the curve.
-- **Color Correction** __focuses on adjusting colors__ in order for the final product to look as accurate and visually pleasing as possible. This is done by adjusting the exposure, saturation, contrast and hue.
-- **Color Curves** are a powerful tool to aid in the above methods, __allowing more precise control over tonal ranges and color channels__. This is done by shifting parts of the curve to change the brightness (by moving it up or down), or contrast (with an S-shaped curve).
-- **White Balance** also assists in balance and correction, __adjusting the colors for objects that appear white in person to also appear white in the photo__, for a natural appearance. This is usually done by altering the intensities of RGB channels to neutralize the color cast.
-- **Saturation Control** __involves adjusting the intensity or purity of colors in an image__. Just like how the Saturation slider in Geometry Dash’s HSV color menu works, more saturation means more vividness, while less saturation means more muted.
+- **Color Balance** **focuses more on adjusting the intensity of colors** to achieve a desired effect, or ensure that colors in the image appear natural and realistic. This is done by manually adjusting the Red, Green and Blue values, or by using Histograms and Curves. Histograms let you directly modify the tonal distribution of an image by adjusting sliders for highlights, midtones and shadows, while Curves let you adjust the alpha and lightness channel, often as a post-process filter to heighten the mood by adjusting the overall color, by moving parts of the curve.
+- **Color Correction** **focuses on adjusting colors** in order for the final product to look as accurate and visually pleasing as possible. This is done by adjusting the exposure, saturation, contrast and hue.
+- **Color Curves** are a powerful tool to aid in the above methods, **allowing more precise control over tonal ranges and color channels**. This is done by shifting parts of the curve to change the brightness (by moving it up or down), or contrast (with an S-shaped curve).
+- **White Balance** also assists in balance and correction, **adjusting the colors for objects that appear white in person to also appear white in the photo**, for a natural appearance. This is usually done by altering the intensities of RGB channels to neutralize the color cast.
+- **Saturation Control** **involves adjusting the intensity or purity of colors in an image**. Just like how the Saturation slider in Geometry Dash’s HSV color menu works, more saturation means more vividness, while less saturation means more muted.
 
 Some useful triggers for this include Edit Color (for saturation, brightness and tints), pulses with HSV settings (to control each aspect more finely than Edit Color), and the Grayscale shader (with a value below 1.00). The Edit Color trigger will be covered again later in this guide.
 
-## What is Color Grading?
-**Color grading** __is about creating a color tone for your level, to create a mood with the chosen color palette__. Instead of simply making the level appear more “realistic,” color grading conveys visual tone.
+## What Is Color Grading?
 
-*But how do you incorporate this into your levels?*
+**Color grading** **is about creating a color tone for your level, to create a mood with the chosen color palette**. Instead of simply making the level appear more “realistic,” color grading conveys visual tone.
+
+_But how do you incorporate this into your levels?_
 
 # 1: Setting the Atmosphere
 
-A level’s **“atmosphere”** can be defined as __how the player feels when playing the level__. Do you want your player to be intimidated or adventurous? Should they be energized or relaxed? There are many aspects to creating an atmosphere, and color palettes are no exception.
+A level’s **“atmosphere”** can be defined as **how the player feels when playing the level**. Do you want your player to be intimidated or adventurous? Should they be energized or relaxed? There are many aspects to creating an atmosphere, and color palettes are no exception.
 
 ## Choosing Your Theme
-By choosing your theme, you are easily able to choose what feelings you want to express through colors. For instance, a **horror** level may use a __dark, desaturated__ color palette for an ominous atmosphere, while a more **energetic** level will use __bright and vibrant__ colors.
+
+By choosing your theme, you are easily able to choose what feelings you want to express through colors. For instance, a **horror** level may use a **dark, desaturated** color palette for an ominous atmosphere, while a more **energetic** level will use **bright and vibrant** colors.
 
 Here are common colors and the feelings often associated with them:
+
 - Red - Death, Anger, Power, Warning (Stop Sign)
 - Orange - Freedom, Warmth, Joy, Playful, Caution (Traffic Cones)
 - Yellow - Fun, Happy, Energy (the Sun)
@@ -69,6 +73,7 @@ APEIROPHOBIA by Ph4lip focuses on a very ominous and threatening mood, using dar
 {{< youtube p-BUROO_-z0 >}}
 
 ## Finding Your Color Palette
+
 The most effective way to do this is by creating the decoration using its normal colors, then altering them later to match the mood you want to convey, through trial and error. You can also browse reference images based on your theme, and examine the color palettes that they use, utilizing them when making your level.
 
 The first part in Postbluane, created by Deovise, invokes a very calm, yet adventurous mood by utilizing blue tints and contrasting green colors.
@@ -94,27 +99,30 @@ Now that you’ve gotten your color palette, how can you make it work from a des
 # 2. Creating Visual Harmony
 
 ## Proportional Color Usage
-You should use colors in proportion to maintain visual balance. **Dominant colors** should take up __most__ of the visual space, while **accent colors** should be used __sparingly__ to highlight important areas, or add visual interest.
+
+You should use colors in proportion to maintain visual balance. **Dominant colors** should take up **most** of the visual space, while **accent colors** should be used **sparingly** to highlight important areas, or add visual interest.
 
 ## Pulses
+
 Pulses are generally used to show intensity. However, when sticking to a theme, it’s best not to make them stand out too much, as it will eventually ruin the mood of the level. This includes aspects like brightness and hue.
 
-**Hue:** __This is defined as a color or shade.__ For a level intended to feel hot, you would stick to a warm color scheme (Red - Yellow), hence avoiding pulses with cool colors (Green - Purple). Keep your pulses within the range of warm colors.
+**Hue:** **This is defined as a color or shade.** For a level intended to feel hot, you would stick to a warm color scheme (Red - Yellow), hence avoiding pulses with cool colors (Green - Purple). Keep your pulses within the range of warm colors.
 
-**Brightness:** __This is defined as the amount of luminance a color of shade has.__ For a dark level, your pulses would need to be fairly dark as well, but light enough such that they are visible to the naked eye.
+**Brightness:** **This is defined as the amount of luminance a color of shade has.** For a dark level, your pulses would need to be fairly dark as well, but light enough such that they are visible to the naked eye.
 
 An example of mine shows strong pulses that don’t necessarily disrupt the mood of the level. To stick to a cold atmosphere, I stuck with pulses around the blue range, to allow the cold mood to maintain itself throughout the level.
 
 {{< youtube Njg8nLXN4-M >}}
 
 ## Tools of the Trade: Edit Color Trigger
+
 When you open the **Edit Color** shader trigger, you will be greeted with this menu.
 
 {{< img src="https://lh3.googleusercontent.com/d/1NPELig6bZgiHzCXV7zm3pJrvX1Y_i9eE" >}}
 
-The top row (CR, CG, CB) affects the tints of each corresponding color (Red, Green, Blue). A value of 1.00 implies no tint. A value **greater than 1.00** __strengthens__ the tint of the color, while a value **lower than 1.00** __uses up the colour__ more instead.
+The top row (CR, CG, CB) affects the tints of each corresponding color (Red, Green, Blue). A value of 1.00 implies no tint. A value **greater than 1.00** **strengthens** the tint of the color, while a value **lower than 1.00** **uses up the colour** more instead.
 
-The bottom row (BR, BG, BB) act as brightness sliders, similar to the one in the HSV menu. A value of 0.00 adds no brightness. A value **greater than 0.00** __brightens__ the color, while a value **lower than 0.00** __darkens__ it, removing the color.
+The bottom row (BR, BG, BB) act as brightness sliders, similar to the one in the HSV menu. A value of 0.00 adds no brightness. A value **greater than 0.00** **brightens** the color, while a value **lower than 0.00** **darkens** it, removing the color.
 
 Here’s an example on using the Edit Color trigger to alter color schemes, using my level And Ever as the subject.
 
@@ -138,14 +146,12 @@ Though still not the best, this definitely looks a lot more reasonable than the 
 
 While this trigger focuses more on color correction, it is still effective as it allows you to alter the colors to the atmosphere in a more concise way, instead of having to manually edit every color channel. You can also stack 2 of these triggers (one with a new setting, and another with the original setting that’s offset to the right) to create a pulse effect.
 
-
-
 # Sources
-- [Adobe: What is color grading and how do I use it?](<https://www.adobe.com/creativecloud/photography/hub/guides/what-is-color-grading-in-photography.html>)
-- [Film Supply: Understanding the Basics of Cinematic Color Grading](<https://www.filmsupply.com/articles/cinematic-color-grading/>)
-- [London Image Institute: Color Psychology: How Do Colors Affect Mood & Emotions?](<https://londonimageinstitute.com/how-to-empower-yourself-with-color-psychology/>)
+
+- [Adobe: What is color grading and how do I use it?](https://www.adobe.com/creativecloud/photography/hub/guides/what-is-color-grading-in-photography.html)
+- [Film Supply: Understanding the Basics of Cinematic Color Grading](https://www.filmsupply.com/articles/cinematic-color-grading/)
+- [London Image Institute: Color Psychology: How Do Colors Affect Mood & Emotions?](https://londonimageinstitute.com/how-to-empower-yourself-with-color-psychology/)
 
 **Video:**
 
 {{< youtube id=P2r4Z5kbx7M start=1116 >}}
-

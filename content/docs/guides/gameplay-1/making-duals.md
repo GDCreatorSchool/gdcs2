@@ -20,43 +20,41 @@ tags:
   - Grade 1
   - Types of Gameplay
 ---
-{{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
 
+{{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
 
 - The Dual gamemode lets you play as two icons at the same time.
 - There are three types of duals: symmetrical, asymmetrical and 2-player duals.
 - Duals allow for more interesting gameplay, as you have a lot of room for customization, experimentation and mix ups.
 - You can use different gimmicks to spice up your dual gameplay.
 
-
-
 {{< /callout >}}
 
-- - -
+---
 
 # 1: How Duals Work
 
-Duals function much the same as single gamemode play. The moment you enter the dual portal, *two icons will appear, and both icons will react when you click*. By default, each icon’s gravity is the inverse of the other; that is, one icon has normal gravity while the other one has inverted gravity. Also, when one icon changes its gravity, the other will automatically do as well. This gravity dependency can be changed, but that will be discussed in a later section.
+Duals function much the same as single gamemode play. The moment you enter the dual portal, _two icons will appear, and both icons will react when you click_. By default, each icon’s gravity is the inverse of the other; that is, one icon has normal gravity while the other one has inverted gravity. Also, when one icon changes its gravity, the other will automatically do as well. This gravity dependency can be changed, but that will be discussed in a later section.
 
-Now, the two icons don’t need to be on the same gamemode necessarily, *each one can be a different gamemode as well!* This is where the real fun starts when building duals. This also means that each icon can now have its own independent gravity. For example, you could have a ship and cube dual where both icons can have the same gravity, but you could also have two cubes in a dual where they have opposite gravity of each other. Do note however that only cube and wave still share their gravity because Robtop somehow coded it that way. All other gamemode combinations will have independent gravity.
+Now, the two icons don’t need to be on the same gamemode necessarily, _each one can be a different gamemode as well!_ This is where the real fun starts when building duals. This also means that each icon can now have its own independent gravity. For example, you could have a ship and cube dual where both icons can have the same gravity, but you could also have two cubes in a dual where they have opposite gravity of each other. Do note however that only cube and wave still share their gravity because Robtop somehow coded it that way. All other gamemode combinations will have independent gravity.
 
 # 2: Dual Types
 
 ## Symmetrical Duals
 
-**Symmetrical duals** refers to *dual gameplay where both icons follow the same path and are the same gamemode*, meaning that the bottom icon and top icon mirror each other’s movements. An example of this can be seen at 28-43% in Verdant Landscape by Nisha. This is the easiest form of dual gameplay to build, as most of the time you only need to create gameplay for one icon and then copy paste this gameplay for the other one.
+**Symmetrical duals** refers to _dual gameplay where both icons follow the same path and are the same gamemode_, meaning that the bottom icon and top icon mirror each other’s movements. An example of this can be seen at 28-43% in Verdant Landscape by Nisha. This is the easiest form of dual gameplay to build, as most of the time you only need to create gameplay for one icon and then copy paste this gameplay for the other one.
 
 {{< youtube dSbox0NKuXs >}}
 
 ## Asymmetrical Duals
 
-**Asymmetrical duals** refers to *dual gameplay where each icon follows its own path*. You can make this either where both icons are the same gamemode or different ones. It is easier and more common to use different gamemodes, because that way there is more versatility in what you can do. An example of this can be seen at 34-43% in Diligence by Davphla and more. You can see the icons are sometimes different gamemodes and sometimes the same, but follow different paths.
+**Asymmetrical duals** refers to _dual gameplay where each icon follows its own path_. You can make this either where both icons are the same gamemode or different ones. It is easier and more common to use different gamemodes, because that way there is more versatility in what you can do. An example of this can be seen at 34-43% in Diligence by Davphla and more. You can see the icons are sometimes different gamemodes and sometimes the same, but follow different paths.
 
 {{< youtube OyWM-uXuuqU >}}
 
 ## 2 Player Gameplay
 
-**2-player mode** is a configuration you can enable in your level settings that *allows each dual icon to be controlled independently of each other*. Also, with this setting enabled, the icons will always have independent gravity, no matter the gamemode the icons are in.
+**2-player mode** is a configuration you can enable in your level settings that _allows each dual icon to be controlled independently of each other_. Also, with this setting enabled, the icons will always have independent gravity, no matter the gamemode the icons are in.
 
 The 2-player mode is mostly used for minigames that require multiple inputs, especially in 2.1. For instance, levels like Floating Outskirts by YoReid, Area Tracer by GDvesuvius, and Geo Kart by Incidius utilize this mechanic.
 You can also use 2 player controls in a more conventional way and make (a)symmetrical duals if you don't fancy yourself a trigger person. An example of a level like this is Codependence by TCTeam, where each icon is controlled individually.
@@ -95,9 +93,9 @@ By default, the dual gamemode is 9 blocks tall. This distance can vary depending
 {{< img src="https://lh3.googleusercontent.com/d/1a3-3QjjQIIuj3tCCMqRhfaxJDS3zVZBN" >}}
 {{< /img-grid >}}
 
-Now, having such little space can be restricting, which is why you can use the camera zoom trigger to expand these borders as much as you want. Portals also have this very cool feature called **Free Mode** found in the Edit Object menu. If you enable this option, *the dual borders get completely removed*, allowing you to build duals with no mind to any border restrictions you would have encountered.
+Now, having such little space can be restricting, which is why you can use the camera zoom trigger to expand these borders as much as you want. Portals also have this very cool feature called **Free Mode** found in the Edit Object menu. If you enable this option, _the dual borders get completely removed_, allowing you to build duals with no mind to any border restrictions you would have encountered.
 
-Note that if you enabled Free Mode on a dual portal, *you also need to do this for every gamemode change within the dual as well*, otherwise the borders will come back again. Also note that when using Free Mode, the camera will always follow player 1. If you want the camera to follow player 2, you will need to use an Advanced Follow trigger to lock an object to player 2, and then use a static camera trigger set to follow that object.
+Note that if you enabled Free Mode on a dual portal, _you also need to do this for every gamemode change within the dual as well_, otherwise the borders will come back again. Also note that when using Free Mode, the camera will always follow player 1. If you want the camera to follow player 2, you will need to use an Advanced Follow trigger to lock an object to player 2, and then use a static camera trigger set to follow that object.
 
 # 5: Offset Duals
 
@@ -119,20 +117,20 @@ As you can see in the example below, the focus starts off on the bottom icon so 
 
 With the introduction of the Options trigger, Gravity trigger, Teleport trigger and Arrow trigger, you are able to do stuff with duals that weren’t previously possible. You can for instance:
 
-* Give each icon independant gravity even if they are in the same gamemode.
-* Disable one or both of the player’s controls.
-* Make one player go in reverse.
-* Change the fall gravity of an icon.
+- Give each icon independant gravity even if they are in the same gamemode.
+- Disable one or both of the player’s controls.
+- Make one player go in reverse.
+- Change the fall gravity of an icon.
 
 At first these gimmicks may not seem useful, but once you start experimenting you will see how helpful they are for creating advanced duals.
 
 ## Control Gimmicks
 
-Starting off with **Unlink Dual Gravity** on the second page of the Options trigger, this does exactly as it says. *Each icon has its own gravity irrespective of if they’re the same gamemode or not*. This is a small change but opens up the possibility for more gameplay using the same icon.
+Starting off with **Unlink Dual Gravity** on the second page of the Options trigger, this does exactly as it says. _Each icon has its own gravity irrespective of if they’re the same gamemode or not_. This is a small change but opens up the possibility for more gameplay using the same icon.
 
 {{< youtube 4a6x_D-hAVI >}}
 
-Next is **Disable Controls P1/P2** on the first page. These two options do as they say and *disable the controls for either icon*. When used wisely, this opens up enormous potential for gimmick duals. For example, you could disable the controls of one icon and use it only for sync purposes. You could also switch between two icons such that if one falls off the screen, the other enters; disabling the controls gives you precise control over transitions between the icons.
+Next is **Disable Controls P1/P2** on the first page. These two options do as they say and _disable the controls for either icon_. When used wisely, this opens up enormous potential for gimmick duals. For example, you could disable the controls of one icon and use it only for sync purposes. You could also switch between two icons such that if one falls off the screen, the other enters; disabling the controls gives you precise control over transitions between the icons.
 
 {{< youtube Hy9n8oZDgcA >}}
 
@@ -146,7 +144,7 @@ Let’s discuss **gravity** first. You can give player 1 and player 2 different 
 
 {{< youtube id="NbnEufSbrVU" start="15" >}}
 
-To make one icon go in **reverse** in respect to the other one, the icon needs to hit a Reverse pad or orb; *anything else will affect both players*. It is recommended to reverse player 2, as the camera is by default tied to player 1. If you reverse player 1 you will end up with pretty goofy camera behavior, unless that is your intention in the first place.
+To make one icon go in **reverse** in respect to the other one, the icon needs to hit a Reverse pad or orb; _anything else will affect both players_. It is recommended to reverse player 2, as the camera is by default tied to player 1. If you reverse player 1 you will end up with pretty goofy camera behavior, unless that is your intention in the first place.
 
 {{< youtube AEaebmRqd1w >}}
 
