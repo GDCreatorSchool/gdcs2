@@ -38,67 +38,6 @@
   transform: scale(1.02);
 }
 
-//Image stuff
-
-div.pad-img>img {
-  padding: 0.5rem;
-}
-
-img {
-  max-width: 100%;
-  height: auto;
-  display: block;
-  margin-bottom: 1rem;
-}
-
-img.emote {
-  display: inline;
-  width: 1.55rem;
-  height: auto;
-  margin-bottom: 0.15rem;
-}
-
-img.smallemote {
-  display: inline;
-  height: 1.35rem;
-  width: auto;
-  margin-left: 2px;
-  margin-bottom: 0.15rem;
-}
-
-img.largeemote {
-  display: inline;
-  width: 2.15rem;
-  height: auto;
-  margin-bottom: 0.1rem;
-}
-
-img.headingemote {
-  display: inline-flex;
-  height: 4rem;
-  width: auto;
-  vertical-align: middle;
-  margin-bottom: 0rem;
-}
-
-//Header emotes
-
-h2 img.headingemote {
-  height: 3rem;
-}
-
-.latest-guide-item h2 img.headingemote {
-  height: 3rem;
-  vertical-align: sub;
-  margin: -3rem auto 0 auto;
-  transform: translateY(0.5rem);
-}
-
-h4 img.headingemote {
-  height: 2rem;
-  transform: translateY(-0.05rem);
-}
-
 .new-badge {
   display: none;
 }
@@ -140,28 +79,6 @@ table th {
   white-space: nowrap;
 }
 
-// DocSearch
-
-.DocSearch-Container {
-  z-index: 2000 !important;
-}
-
-.DocSearch-Hit-icon {
-  display: flex;
-  align-items: center;
-}
-
-.DocSearch-Hits mark {
-  padding: 0;
-}
-
-@media (max-width: 768px) {
-  .DocSearch-Modal {
-    position: fixed !important;
-  }
-}
-
-
 .keyword {
   color: #ff7b72;
   font-weight: bold;
@@ -171,53 +88,7 @@ table th {
   color: #79c0ff;
 }
 
-// Image zoom
-
-.image-zoom-scrim {
-  position: fixed;
-  inset: 0;
-  z-index: 15000;
-  background: oklch(13.835% 0.01559 284.174 / 0.60);
-  backdrop-filter: blur(8px);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.image-zoom-img {
-  max-width: 60%;
-  max-height: 60%;
-  object-fit: contain;
-  cursor: zoom-in;
-  transition: transform 0.45s linear(0, 0.076, 0.237, 0.415, 0.579, 0.713, 0.815, 0.888, 0.938, 0.969, 0.989, 0.999, 1.004, 1.006, 1.006, 1.005, 1.004, 1.003, 1.002, 1.001, 1);
-}
-
-.image-zoom-open {
-  overflow: hidden;
-}
-
-@media (max-width: 768px) {
-  .image-zoom-img {
-    max-width: 100%;
-    max-height: 100%;
-  }
-}
-
-.image-zoom-img.zoomed {
-  transform: scale(2);
-  cursor: zoom-out;
-}
-
-.zoomed {
-  transform: scale(2);
-  cursor: zoom-out;
-}
-
-img[data-full] {
-  cursor: zoom-in;
-}
-
-//Green-colored callout
+// Green-colored callout
 
 .callout.callout-success {
     border-color: var(--sl-color-green);
