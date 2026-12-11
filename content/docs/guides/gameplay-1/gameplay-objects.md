@@ -98,9 +98,13 @@ You can even type in negative numbers to create opposite effects.
 {{< img src="https://lh3.googleusercontent.com/d/1hddrBpJ5quHLlZNSwpmm3qU_qXuSL9xI" >}}
 
 - Toggle Orbs activate a group ID. Depending on how you set this orb’s Edit Special, it can act as a Toggle trigger or Spawn trigger. The [Touch trigger](/docs/guides/triggers-1/touch/) guide further explains their features.
-- Teleport Orb: This orb’s UI customizes how the player can teleport throughout the level. This is especially useful for platformer levels. This UI is identical to the teleport trigger’s setup menu which is covered in [this guide.](<>) (added in 2.2)
+- Teleport Orb: This orb’s UI customizes how the player can teleport throughout the level. This is especially useful for platformer levels. This UI is identical to the [teleport trigger’s setup menu](/docs/guides/triggers-1/gravity-teleport-timewarp/#2-teleport-trigger).
 
-> Note: If you check the Edit Group’s Extra Menu, orbs and pads have the Reverse option, which is explained in the [Editing Objects](/docs/guides/the-editor/editing-objects/) guide.
+{{< callout context="note" title="Note" icon="outline/clipboard-text" >}}
+
+If you check the Edit Group’s Extra Menu, orbs and pads have the Reverse option, which is explained in the [Editing Objects](/docs/guides/the-editor/editing-objects/) guide.
+
+{{< /callout >}}
 
 # 2: Portals
 

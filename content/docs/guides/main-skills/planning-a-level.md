@@ -56,7 +56,7 @@ I know I've made this point countless times, but I cannot stress it nearly enoug
 
 ## Organizing Ideas
 
-Once you have your main idea and secondary ideas laid down, it's a good time to route out how your journey will look. Like a roadmap, you need to organize how you're going to get from point A to point B. Usually this involves stating your main idea, describing your level's individual parts, and allocating crucial resources. You can also use this[ template](https://docs.google.com/document/d/1C3riyc5PC7NWFCG7BfPZUXhLyw7Sdbk02dRZGYTY1CE/edit) as a starting point for your plans.
+Once you have your main idea and secondary ideas laid down, it's a good time to route out how your journey will look. Like a roadmap, you need to organize how you're going to get from point A to point B. Usually this involves stating your main idea, describing your level's individual parts, and allocating crucial resources. You can also use this [template](https://docs.google.com/document/d/1C3riyc5PC7NWFCG7BfPZUXhLyw7Sdbk02dRZGYTY1CE/edit) as a starting point for your plans.
 
 I'll be using the level plan for Anarchy Road as an example for the rest of this guide. You can follow along with the plan through [this link](https://docs.google.com/document/d/1bxYeK9KZs5r-JRxg7nrlhH47UG8k7FjD5DHfCW1wh7g/edit#heading=h.hcwwdm2asck).
 The first section of the document shows my _main idea_ and the _part breakdown_ with each set of secondary ideas. To summarize, here's the content of both:
@@ -87,7 +87,7 @@ Levels can be as short as 10 seconds or as long as 3 minutes or more. As a resul
 
 The **Tradeoff Triangle** is a good representation of how tradeoffs work. With it, you can either have:
 
-- **High quality, well optimized** levels which take **years **to finish
+- **High quality, well optimized** levels which take **years** to finish
 - **High quality** levels which are **finished quickly**, but are **poorly optimized**
 - **Well optimized** levels which are **finished quickly**, but have **poor quality**
 

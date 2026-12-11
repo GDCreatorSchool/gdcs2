@@ -39,7 +39,7 @@ tags:
 
 If you have ever worked with a calculator, you may notice that doing arithmetic on numbers with many decimal places is inaccurate. For example, on Desmos, 2.222222222222 + 3.333333333333 will give you 5.55555555556, no matter how long you make the numbers. This is due to a little thing called floating point precision loss.
 
-Floating point numbers are a subset of real numbers, allowing you to represent values with decimal places. On x86 (the version Robtop made GD in), floats are 4 bytes (or 32 bits), being in the IEEE 754-1985 binary32 format. This means you have 1 bit for the sign, 8 bits for the exponent (the floating part of the floating point), and 23 bits for the base value, also known as the mantissa (read more about this [here](https://en.wikipedia.org/wiki/IEEE_754-1985)).
+Floating point numbers are a subset of real numbers, allowing you to represent values with decimal places. On x86 (the version Robtop made GD in), floats are 4 bytes (or 32 bits), being in the IEEE 754-1985 binary32 format. This means you have 1 bit for the sign, 8 bits for the exponent (the floating part of the floating point), and 23 bits for the base value, also known as the mantissa ([read more](https://en.wikipedia.org/wiki/IEEE_754-1985)).
 
 {{< img src="https://lh3.googleusercontent.com/d/1_Z1cfHyU9vdRAVYXCpESbzi9hAQ4KrqM" >}}
 
@@ -79,7 +79,7 @@ This is the cause of the Scroll Speed Bug: a combination of floats only being ab
 
 # 4: Can I Avoid the Scroll Speed Bug?
 
-The only way you can avoid the Scroll Speed Bug is to never encounter it in the first place. There isn’t really another way to avoid it. You can slow it down by using more data, - such as double precision floats, which are 64-bit - but you will have the same problems as 32-bit floats. You can also use arbitrary precision floats, but this means you move the math out of hardware and into software, which is orders of magnitude slower (read more about this [here](https://en.wikipedia.org/wiki/Floating-point_error_mitigation)).
+The only way you can avoid the Scroll Speed Bug is to never encounter it in the first place. There isn’t really another way to avoid it. You can slow it down by using more data, - such as double precision floats, which are 64-bit - but you will have the same problems as 32-bit floats. You can also use arbitrary precision floats, but this means you move the math out of hardware and into software, which is orders of magnitude slower ([read more](https://en.wikipedia.org/wiki/Floating-point_error_mitigation)).
 
 Even if there was a technique which completely removed this effect, it would be modding the game, effectively cutting out most of the players that might play your levels.
 

@@ -92,10 +92,13 @@ body {
 */
 
 // 9. Custom styles
+@import "common/images";
 @import "common/custom";
 @import "common/banner";
 @import "common/logo";
+@import "common/badges";
+@import "common/callouts";
 
 // 10. DocSearch
-@import "common/variables-docsearch";
 @import "@docsearch/css/dist/modal";
+@import "common/docsearch";

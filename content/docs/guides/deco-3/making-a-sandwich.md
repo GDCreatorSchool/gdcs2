@@ -14,6 +14,8 @@ weight: 110001
 math: false
 ---
 
+<!-- markdownlint-disable -->
+
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
 
 - A sandwich has bread, and some other foods

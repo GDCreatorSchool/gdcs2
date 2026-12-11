@@ -92,7 +92,7 @@ From the previous example, every time we want to compute the average between two
 
 Now that we understand what functions are and their advantages, how can we make functions with Geometry Dash’s trigger system? The clear answer is by using **Spawn triggers**. In GD, Spawn triggers behave like functions, where everything the Spawn trigger activates correspond to the instructions of the function. In 2.2, it's now possible to give inputs to these functions via spawn remapping, so we can now create general-purpose setups with remappable IDs in mind, and then use them with any set of inputs.
 
-{{< callout context="tip" title="Throughout this guide, ***we'll use a pseudocode language to describe trigger logic***. " icon="outline/clipboard-text" >}}
+{{< callout context="tip" title="Throughout this guide, _**we'll use a pseudocode language to describe trigger logic**_. " icon="outline/clipboard-text" >}}
 
 {{< /callout >}}
 

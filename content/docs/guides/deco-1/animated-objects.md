@@ -73,6 +73,6 @@ Animate On Trigger disables the animation on the object. It will only activate w
 Only If Active only enables animations on objects that are on-screen when the Animate Trigger activates them.
 
 {{< youtube esqQRUkUarM >}}
-Finally, the monster animated objects at the start of the tab can be controlled using an Animate Trigger. These have special animation IDs, which are described in more depth [here](/docs/guides/triggers-1/animate/).
+Finally, the monster animated objects at the start of the tab can be controlled using an Animate Trigger. These have special animation IDs, which are described in more depth in the [Animate guide](/docs/guides/triggers-1/animate/).
 
 {{< youtube aXbKUHydcZg >}}

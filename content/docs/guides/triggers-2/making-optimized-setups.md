@@ -94,7 +94,7 @@ $$
 
 We can build this using the following algorithm:
 
-```
+```txt
 Objects:
   X: Real variable // already set
   Exp, U: Float variables set to 1

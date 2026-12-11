@@ -79,7 +79,7 @@ Keyframes are also more viable and easier to use than the standard move/rotate t
 - Then, we can give the object that is going to be animated a Group ID, and give the keyframes a separate group id.
 - We can place a Keyframe Trigger, and edit it so that the Animation ID is the same group ID as the Keyframes, and the target ID is the block we are trying to move.
 
-![](https://lh3.googleusercontent.com/d/1-zCDJu_wl0jjjKR61XAqV-vJ9PNa1xKG)
+{{< img src="https://lh3.googleusercontent.com/d/1-zCDJu_wl0jjjKR61XAqV-vJ9PNa1xKG" >}}
 
 - Now, you can change the keyframe settings and add more, if you need.
 
@@ -87,7 +87,7 @@ Keyframes are also more viable and easier to use than the standard move/rotate t
 
 This is my finished product, feel free to try to make your own!
 
-## Important Things to Note:
+## Important Things to Note
 
 - You can rotate the keyframes itself to rotate the object that is being animated. This applies to scaling too.
 - You can make your animation curved if you have more than 3 keyframes in your animation, which will make it so that the keyframes can move more smoothly and freely, rather than just moving in a straight line.

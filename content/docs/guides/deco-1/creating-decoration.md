@@ -53,30 +53,30 @@ An example of clear block designs is in the level Royal Roost Ruins by Glubfuber
 {{< youtube id="BmDUemwIJ-I" end=26 >}}
 
 - Sometimes, other gameplay objects will be decorated too, such as spikes and orbs. Here, the spikes have some glow added to make them look more interesting.
-- You can read more about block designs [here](/docs/guides/deco-1/making-blocks/).
+- You can read more about block designs in the [Making Blocks guide](/docs/guides/deco-1/making-blocks/).
 
 The mountains behind the blocks in Royal Roost Ruins are part of the **Background**. These _fill up space behind the blocks_ so the decoration can look more interesting.
 
 - It's important for your background to "feel" different from your block designs. This way, players won't be confused about what's a gameplay object and what is not.
 - **Foregrounds** also exist to _fill up space in front of blocks_. They aren't as common, but some levels make use of them. Here, some trees and rocks are intentionally darkened and used as foreground.
-- You can read more about backgrounds [here](/docs/guides/deco-1/making-backgrounds/).
+- You can read more about backgrounds in the [Making Backgrounds guide](/docs/guides/deco-1/making-backgrounds/).
 
 The arrows in the level are a form of **Air Deco**. While backgrounds fill space behind blocks and foregrounds fill space in front of them, air deco _fills space on the same layer as blocks_.
 
 - Air deco comes in many forms. Particles are one such form, but creators often use arrows, connectors between blocks, and other decoration for the same purpose.
-- You can find info on air deco [here](/docs/guides/deco-1/making-air-deco/).
+- You can find info on air deco in the [Making Air Deco guide](/docs/guides/deco-1/making-air-deco/).
 
 When watching a video of this level, there are many parts of the deco that move, change shape, or change color. These are **Animations**, which _make levels feel alive_ instead of static.
 
 - Animation is a very common thing in decoration, since there are plenty of ways to go about it.
 - Most animation techniques will use [animated objects](/docs/guides/deco-1/animated-objects/), or [triggers](/docs/guides/triggers-1/trigger-intro/) to work.
-- You can find info on animations [here](/docs/guides/deco-1/making-animations/).
+- You can find info on animations in the [Making Animations guide](/docs/guides/deco-1/making-animations/).
 
 Some levels use animations with optical illusions to make neat decorations that wouldn't be possible otherwise. These are **Visual Effects**, and they often create crazy visuals because of their nature.
 
 - Visual effects require a lot of technical knowledge. You must know how editor features like Z layers, blending, and opacity work innately.
 - These effects often make use of triggers and the game's rendering quirks as well.
-- You can find info on visual effects [here](/docs/guides/deco-1/making-effects/).
+- You can find info on visual effects in the [Making Effects](/docs/guides/deco-1/making-effects/).
 
 ## Deco Styles
 

@@ -80,7 +80,7 @@ You should end up with something similar to this.
 - Wide range of colors
 - Simple
 
-## Cons:
+## Cons
 
 - Patterns cannot contain overlapping
 

@@ -173,7 +173,7 @@ Depending on the settings of the advanced follow triggers being stacked, **they 
 
 There may be situations where the trigger won’t change the current speed. For instance, if the target group isn't within range of _maxRange_ of the Follow group. In those cases, the trigger skips its transformation for that frame, letting the others resume normally.
 
-{{< callout context="caution" title="Caution: Even if an Advanced Follow trigger doesn't have any parameters, it will *still* modify the object's velocity." icon="outline/info-circle" >}}
+{{< callout context="caution" title="Caution: Even if an Advanced Follow trigger doesn't have any parameters, it will _still_ modify the object's velocity." icon="outline/info-circle" >}}
 {{< /callout >}}
 
 This can be seen in the following video, where triggering an "empty" Advanced Follow makes the object move at twice the speed, but if we limit the trigger effect under a certain range, then the trigger will truly do nothing until it gets to the active range.

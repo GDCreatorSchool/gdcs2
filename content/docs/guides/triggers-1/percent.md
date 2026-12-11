@@ -59,13 +59,13 @@ This percentage only changes if the player dies when their Attempt % is higher t
 
 {{< img src="https://lh3.googleusercontent.com/d/1jXI3ixsaqMm5GP8iNx-q3fPjI5AcF0-G" >}}
 
-### Percent
+## Percent
 
 Use the slider or type a number in the textbox to set the **Attempt %** to the desired value. Only integers between 0 and 99 are allowed.
 
 Attempt % will only change if the value in the Percent Trigger is **higher** than it.
 
-### Input
+## Input
 
 Check this box to change the Percent textbox into an **ItemID textbox**. When the trigger is activated, the Attempt % will be equal to the value of the specified ItemID.
 
@@ -77,13 +77,13 @@ The Percent trigger does not accept ItemIDs that are timers.
 
 {{< youtube 6HV67qbYf5g >}}
 
-### Add
+## Add
 
 If checked, this trigger’s Percent value will be **added** to the current Attempt % instead of overriding it.
 
 {{< youtube P1Af4qq4u_U >}}
 
-### Target ItemID
+## Target ItemID
 
 When activated, the trigger **copies** the value of the Attempt % to the target ItemID.
 

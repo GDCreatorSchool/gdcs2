@@ -1,8 +1,8 @@
-const fs = require("fs");
-const path = require("path");
-const yaml = require("js-yaml");
+const fs = require('fs');
+const path = require('path');
+const yaml = require('js-yaml');
 
-const rewriteContributors = require("./contributors.js");
+const rewriteContributors = require('./contributors.js');
 
 /**
  * @typedef {object} Frontmatter
@@ -22,12 +22,12 @@ const rewriteContributors = require("./contributors.js");
  * @returns {{frontmatter: Frontmatter, body: string} | null} Parsed page or null if no frontmatter exists.
  */
 function extractFrontmatter(text) {
-  const match = text.match(/^\s*---\r?\n([\s\S]*?)\r?\n---/);
-  if (!match) return null;
-  const frontmatter = yaml.load(match[1]);
-  const body = text.slice(match[0].length);
+    const match = text.match(/^\s*---\r?\n([\s\S]*?)\r?\n---/);
+    if (!match) return null;
+    const frontmatter = yaml.load(match[1]);
+    const body = text.slice(match[0].length);
 
-  return {frontmatter, body};
+    return { frontmatter, body };
 }
 
 /**
@@ -36,15 +36,15 @@ function extractFrontmatter(text) {
  * @returns {string} YAML frontmatter including delimiters.
  */
 function serializeFrontmatter(frontmatter) {
-  return (
-    "---\n" +
-    yaml.dump(frontmatter, {
-      lineWidth: -1,
-      quotingType: '"',
-      forceQuotes: false,
-    }) +
-    "---"
-  );
+    return (
+        '---\n' +
+        yaml.dump(frontmatter, {
+            lineWidth: -1,
+            quotingType: '"',
+            forceQuotes: false
+        }) +
+        '---'
+    );
 }
 
 // -------------------------------------------- TRANSFORMATION PIPELINES --------------------------------------------
@@ -54,9 +54,7 @@ function serializeFrontmatter(frontmatter) {
  * Each function receives a frontmatter object and must return a modified frontmatter.
  * @type {Array<(frontmatter: Frontmatter) => Frontmatter>}
  */
-const frontmatterTransforms = [
-  rewriteContributors,
-];
+const frontmatterTransforms = [rewriteContributors];
 
 /**
  * List of transformations applied to Markdown bodies.
@@ -64,7 +62,7 @@ const frontmatterTransforms = [
  * @type {Array<(body: string, frontmatter: Frontmatter) => string>}
  */
 const bodyTransforms = [
-  (body) => body // placeholder transform until future transforms are added
+    (body) => body // placeholder transform until future transforms are added
 ];
 
 /**
@@ -73,13 +71,13 @@ const bodyTransforms = [
  * @returns {string} Serialized YAML frontmatter including delimiters.
  */
 function applyFrontmatterTransforms(frontmatter) {
-  let current = frontmatter;
+    let current = frontmatter;
 
-  for (const transform of frontmatterTransforms) {
-    current = transform(current);
-  };
+    for (const transform of frontmatterTransforms) {
+        current = transform(current);
+    }
 
-  return serializeFrontmatter(current);
+    return serializeFrontmatter(current);
 }
 
 /**
@@ -89,13 +87,13 @@ function applyFrontmatterTransforms(frontmatter) {
  * @returns {string} Transformed Markdown body.
  */
 function applyBodyTransforms(body, frontmatter) {
-  let current = body;
+    let current = body;
 
-  for (const transform of bodyTransforms) {
-    current = transform(current, frontmatter);
-  };
+    for (const transform of bodyTransforms) {
+        current = transform(current, frontmatter);
+    }
 
-  return current;
+    return current;
 }
 
 // -------------------------------------------- PROCESS SPECIFIED CONTENT FOLDER --------------------------------------------
@@ -109,26 +107,26 @@ function applyBodyTransforms(body, frontmatter) {
  * @param {string} dir Directory to process.
  */
 function processDir(dir) {
-  for (const entry of fs.readdirSync(dir, {withFileTypes: true})) {
-    const filePath = path.join(dir, entry.name);
+    for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+        const filePath = path.join(dir, entry.name);
 
-    if (entry.isDirectory()) {
-      processDir(filePath);
-      continue;
+        if (entry.isDirectory()) {
+            processDir(filePath);
+            continue;
+        }
+
+        if (!filePath.endsWith('.md')) continue;
+
+        const text = fs.readFileSync(filePath, 'utf8');
+        const page = extractFrontmatter(text);
+
+        if (!page) continue;
+
+        const newFrontmatter = applyFrontmatterTransforms(page.frontmatter);
+        const newBody = applyBodyTransforms(page.body);
+
+        fs.writeFileSync(filePath, newFrontmatter + newBody);
     }
-
-    if (!filePath.endsWith(".md")) continue;
-
-    const text = fs.readFileSync(filePath, "utf8");
-    const page = extractFrontmatter(text);
-
-    if (!page) continue;
-
-    const newFrontmatter = applyFrontmatterTransforms(page.frontmatter);
-    const newBody = applyBodyTransforms(page.body);
-
-    fs.writeFileSync(filePath, newFrontmatter + newBody);
-  };
 }
 
 /* ---------- prebuild pipeline ---------- */
@@ -145,35 +143,35 @@ function processDir(dir) {
  * @param {boolean} [options.clean=false] Whether to remove dst before copying.
  */
 function processContent(src, dst, options = {}) {
-  if (dst === src) {
-    throw new Error("Source and destination directories must be different.");
-  };
+    if (dst === src) {
+        throw new Error('Source and destination directories must be different.');
+    }
 
-  const {clean = false} = options;
+    const { clean = false } = options;
 
-  let targetDir = src;
+    let targetDir = src;
 
-  if (dst) {
-    if (clean && dst !== src) {
-      fs.rmSync(dst, {recursive: true, force: true});
-    };
+    if (dst) {
+        if (clean && dst !== src) {
+            fs.rmSync(dst, { recursive: true, force: true });
+        }
 
-    if (!fs.existsSync(dst)) {
-      fs.cpSync(src, dst, {recursive: true});
-    };
+        if (!fs.existsSync(dst)) {
+            fs.cpSync(src, dst, { recursive: true });
+        }
 
-    targetDir = dst;
-  };
+        targetDir = dst;
+    }
 
-  processDir(targetDir);
+    processDir(targetDir);
 
-  console.log(`\n${targetDir} folder processed successfully.`);
+    console.log(`\n${targetDir} folder processed successfully.`);
 }
 
-const CONTENT_SRC = "content";
-const CONTENT_DST = "content-test";
+const CONTENT_SRC = 'content';
+const CONTENT_DST = 'content-test';
 const TEST_OPTIONS = {
-  clean: false,
+    clean: false
 };
 
 // MARK THIS AS TRUE WHILE TESTING NEW SCRIPTS
@@ -181,7 +179,7 @@ const TEST_OPTIONS = {
 const USE_TEST = false;
 
 if (USE_TEST) {
-  processContent(CONTENT_SRC, CONTENT_DST, TEST_OPTIONS);
+    processContent(CONTENT_SRC, CONTENT_DST, TEST_OPTIONS);
 } else {
-  processContent(CONTENT_SRC);
-};
+    processContent(CONTENT_SRC);
+}
