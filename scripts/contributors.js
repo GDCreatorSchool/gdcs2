@@ -1,9 +1,9 @@
-const fs = require("fs");
-const yaml = require("js-yaml");
+const fs = require('fs');
+const yaml = require('js-yaml');
 
-const CONTRIBUTORS_FILE = "data/contributors.yaml";
+const CONTRIBUTORS_FILE = 'data/contributors.yaml';
 // const CONTRIBUTORS_FILE_SAVE = "data/contributors_test.yaml";
-const CONTRIBUTORS_FILE_SAVE = "data/contributors.yaml";
+const CONTRIBUTORS_FILE_SAVE = 'data/contributors.yaml';
 
 /**
  * @typedef {object} Frontmatter
@@ -39,9 +39,9 @@ const CONTRIBUTORS_FILE_SAVE = "data/contributors.yaml";
  * @returns {string} Sanitized username safe for URLs and folders.
  */
 function sanitize(username) {
-  return username
-    .replace(/^[._\-]+|[._\-]+$/g, "")  // remove initial and final non alphanumeric symbols
-    .replace(/[^A-Za-z0-9_.-]+/g, "-"); // replaces non-url safe characters with hyphens
+    return username
+        .replace(/^[._\-]+|[._\-]+$/g, '') // remove initial and final non alphanumeric symbols
+        .replace(/[^A-Za-z0-9_.-]+/g, '-'); // replaces non-url safe characters with hyphens
 }
 
 /**
@@ -49,10 +49,10 @@ function sanitize(username) {
  * @param {Array<Contributor>} contributors - List of contributor objects.
  */
 function computeSafeUsernames(contributors) {
-  for (const contributor of contributors) {
-    const safeUsername = sanitize(contributor.username);
-    contributor.safeUsername = safeUsername;
-  };
+    for (const contributor of contributors) {
+        const safeUsername = sanitize(contributor.username);
+        contributor.safeUsername = safeUsername;
+    }
 }
 
 /**
@@ -60,8 +60,8 @@ function computeSafeUsernames(contributors) {
  * @param {Array<Contributor>} contributors - Contributor objects to save.
  */
 function saveContributors(contributors) {
-  let output = yaml.dump(contributors).replace(/\n-/g, "\n\n-");
-  fs.writeFileSync(CONTRIBUTORS_FILE_SAVE, output);
+    let output = yaml.dump(contributors).replace(/\n-/g, '\n\n-');
+    fs.writeFileSync(CONTRIBUTORS_FILE_SAVE, output);
 }
 
 /**
@@ -71,28 +71,28 @@ function saveContributors(contributors) {
  * @returns {ContributorLUT} Contributor lookup table.
  */
 function buildContributorLUT(contributors) {
-  const contributorLUT = {};
+    const contributorLUT = {};
 
-  for (const contributor of contributors) {
-    const safeUsername = contributor.safeUsername;
+    for (const contributor of contributors) {
+        const safeUsername = contributor.safeUsername;
 
-    contributorLUT[contributor.username] = {
-      safeUsername: safeUsername,
-      type: "username",
-    };
-    contributorLUT[contributor.safeUsername] = {
-      safeUsername: safeUsername,
-      type: "safeUsername",
-    };
-    if (contributor.preferredName) {
-      contributorLUT[contributor.preferredName] = {
-        safeUsername,
-        type: "preferredName",
-      };
-    };
-  };
+        contributorLUT[contributor.username] = {
+            safeUsername: safeUsername,
+            type: 'username'
+        };
+        contributorLUT[contributor.safeUsername] = {
+            safeUsername: safeUsername,
+            type: 'safeUsername'
+        };
+        if (contributor.preferredName) {
+            contributorLUT[contributor.preferredName] = {
+                safeUsername,
+                type: 'preferredName'
+            };
+        }
+    }
 
-  return contributorLUT;
+    return contributorLUT;
 }
 
 // -------------------------------------------- REWRITE FRONTMATTER --------------------------------------------
@@ -106,24 +106,22 @@ function buildContributorLUT(contributors) {
  * @returns {Array<string>} Normalized list of safe usernames.
  */
 function rewriteUserList(list, contributorLUT, changesReport, guide) {
-  return list.map(username => {
-    const contributor = contributorLUT[username];
+    return list.map((username) => {
+        const contributor = contributorLUT[username];
 
-    if (!contributor) {
-      unknownContributorError(username, guide)
-    };
+        if (!contributor) {
+            unknownContributorError(username, guide);
+        }
 
-    if (contributor.safeUsername === username) {
-      return username;
-    };
+        if (contributor.safeUsername === username) {
+            return username;
+        }
 
-    const reason = (contributor.type === "preferredName") ?
-      "Preferred name was used instead of username." :
-      "URL and folder safety.";
+        const reason = contributor.type === 'preferredName' ? 'Preferred name was used instead of username.' : 'URL and folder safety.';
 
-    changesReport.add(`${username} -> ${contributor.safeUsername} (${reason})`);
-    return contributor.safeUsername;
-  });
+        changesReport.add(`${username} -> ${contributor.safeUsername} (${reason})`);
+        return contributor.safeUsername;
+    });
 }
 
 /**
@@ -132,31 +130,31 @@ function rewriteUserList(list, contributorLUT, changesReport, guide) {
  * @returns {(frontmatter: Frontmatter) => Frontmatter} Function that rewrites contributor fields in the frontmatter.
  */
 function contributorRewriter(contributorLUT) {
-  /**
-   * Rewrites contributor-related fields inside a frontmatter object.
-   * @param {Frontmatter} frontmatter - Frontmatter object parsed from a guide.
-   * @returns {Frontmatter} Mutated frontmatter
-   */
-  return function rewriteContributors(frontmatter) {
-    const changesReport = new Set();
-    const guide = frontmatter.title;
+    /**
+     * Rewrites contributor-related fields inside a frontmatter object.
+     * @param {Frontmatter} frontmatter - Frontmatter object parsed from a guide.
+     * @returns {Frontmatter} Mutated frontmatter
+     */
+    return function rewriteContributors(frontmatter) {
+        const changesReport = new Set();
+        const guide = frontmatter.title;
 
-    for (const field of ["contributors", "authors"]) {
-      if (frontmatter[field]) {
-        frontmatter[field] = rewriteUserList(frontmatter[field], contributorLUT, changesReport, guide);
-      };
+        for (const field of ['contributors', 'authors']) {
+            if (frontmatter[field]) {
+                frontmatter[field] = rewriteUserList(frontmatter[field], contributorLUT, changesReport, guide);
+            }
+        }
+
+        reportNameChanges(changesReport);
+        return frontmatter;
     };
-
-    reportNameChanges(changesReport);
-    return frontmatter;
-  }
 }
 
 // -------------------------------------------- MESSAGE HANDLING --------------------------------------------
 
-const red = "\x1b[31m";
-const yellow = "\x1b[33m";
-const reset = "\x1b[0m";
+const red = '\x1b[31m';
+const yellow = '\x1b[33m';
+const reset = '\x1b[0m';
 
 /**
  * Prints an error message when an unknown contributor is found and terminates the process.
@@ -164,18 +162,9 @@ const reset = "\x1b[0m";
  * @param {string} guide - Title of the guide where the error occurred.
  */
 function unknownContributorError(username, guide) {
-  const errorMessage = (
-    red +
-    "Error: Unknown contributor\n" +
-    `Guide: ${guide}\n` +
-    `Unknown username found in frontmatter: ${username}\n\n` + reset +
-    "This username was not found in data/contributors.yaml. Please do one of the following:\n" +
-    `1. If the contributor is someone who has contributed before, ${yellow}write the username in the frontmatter correctly${reset}\n` +
-    `2. Otherwise, ${yellow}add the contributor to data/contributors.yaml${reset}` +
-    reset + "\n"
-  );
-  console.error(errorMessage);
-  process.exit(1);
+    const errorMessage = red + 'Error: Unknown contributor\n' + `Guide: ${guide}\n` + `Unknown username found in frontmatter: ${username}\n\n` + reset + 'This username was not found in data/contributors.yaml. Please do one of the following:\n' + `1. If the contributor is someone who has contributed before, ${yellow}write the username in the frontmatter correctly${reset}\n` + `2. Otherwise, ${yellow}add the contributor to data/contributors.yaml${reset}` + reset + '\n';
+    console.error(errorMessage);
+    process.exit(1);
 }
 
 /**
@@ -183,12 +172,12 @@ function unknownContributorError(username, guide) {
  * @param {Set<string>} changesReport - Set containing username change descriptions.
  */
 function reportNameChanges(changesReport) {
-  if (changesReport.size > 0) {
-    console.warn(`${yellow}Warning${reset}: the following username will be changed:`);
-    for (const change of changesReport) {
-      console.log(`${yellow}${change}${reset}`);
-    };
-  };
+    if (changesReport.size > 0) {
+        console.warn(`${yellow}Warning${reset}: the following username will be changed:`);
+        for (const change of changesReport) {
+            console.log(`${yellow}${change}${reset}`);
+        }
+    }
 }
 
 // -------------------------------------------- INITIALIZATION --------------------------------------------
@@ -204,12 +193,12 @@ function reportNameChanges(changesReport) {
  * @returns {ContributorLUT} Contributor lookup table.
  */
 function initContributorLUT() {
-  const contributors = yaml.load(fs.readFileSync(CONTRIBUTORS_FILE, "utf8"));
+    const contributors = yaml.load(fs.readFileSync(CONTRIBUTORS_FILE, 'utf8'));
 
-  computeSafeUsernames(contributors);
-  saveContributors(contributors);
+    computeSafeUsernames(contributors);
+    saveContributors(contributors);
 
-  return buildContributorLUT(contributors);
+    return buildContributorLUT(contributors);
 }
 
 const contributorLUT = initContributorLUT();

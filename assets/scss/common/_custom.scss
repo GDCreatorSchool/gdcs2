@@ -1,134 +1,85 @@
 // Put your custom SCSS code here
 
 [data-bs-theme="light"] {
-  --bs-body-bg: #fff;
-  --bs-body-color: #212529;
-  --bs-secondary-bg: #f8f9fa;
+    --bs-body-bg: #fff;
+    --bs-body-color: #212529;
+    --bs-secondary-bg: #f8f9fa;
 }
 
 [data-bs-theme="dark"] {
-  --bs-bg: #0f27a0;
+    --bs-bg: #0f27a0;
 }
 
 [data-bs-theme="dark"] .logo-text {
-  color: var(--bs-heading-color);
+    color: var(--bs-heading-color);
 }
 
 .callout-empty {
-  border-left-color: #444444;
+    border-left-color: #444444;
 }
 
 .edit-page {
-  margin-top: 0rem;
+    margin-top: 0rem;
 }
 
 .hover-scale {
-  transition: transform 0.2s;
+    transition: transform 0.2s;
 }
 
 .hover-scale:hover {
-  transform: scale(1.05);
+    transform: scale(1.05);
 }
 
 .hover-scale-sm {
-  transition: transform 0.2s;
+    transition: transform 0.2s;
 }
 
 .hover-scale-sm:hover {
-  transform: scale(1.02);
+    transform: scale(1.02);
 }
 
 .justify-content-inherit {
-  text-align: inherit;
-  justify-content: inherit;
+    text-align: inherit;
+    justify-content: inherit;
 }
 
 .audio-card audio {
-  max-width: 100%;
+    max-width: 100%;
 }
 
 table {
-  width: 100%;
-  margin-top: 1rem;
-  margin-bottom: 2rem;
+    width: 100%;
+    margin-top: 1rem;
+    margin-bottom: 2rem;
 }
 
 table td,
 table th {
-  padding: 8px 16px;
-  border: 1px solid #eee;
+    padding: 8px 16px;
+    border: 1px solid #eee;
 }
 
 .tag-container {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
 }
 
 .tag-pill {
-  display: inline-block;
-  padding: 5px 12px 4px 8px;
-  border-radius: 999px;
-  font-size: 0.85rem;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+    display: inline-block;
+    padding: 5px 12px 4px 8px;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
 }
 
 .keyword {
-  color: #ff7b72;
-  font-weight: bold;
+    color: #ff7b72;
+    font-weight: bold;
 }
 
 .function {
-  color: #79c0ff;
-}
-
-// Green-colored callout
-
-.callout.callout-success {
-    border-color: var(--sl-color-green);
-    background-color: var(--sl-color-green-high);
-
-    .callout-icon,
-    .callout-title,
-    .callout-body a {
-        color: var(--sl-color-green-low);
-    }
-
-    .callout-body,
-    .callout-body a:hover,
-    .callout-body a:active {
-        color: var(--sl-color-white);
-    }
-
-    /*
-  code:not(:where(.not-content *)) {
-    background: tint-color($yellow, 80%);
-  }
-  */
-}
-
-@include color-mode(dark) {
-      .callout.callout-success {
-        border-color: var(--sl-color-green);
-        background-color: var(--sl-color-green-low);
-
-        .callout-icon,
-        .callout-title,
-        .callout-body a {
-            color: var(--sl-color-green-high);
-        }
-
-        .callout-body,
-        .callout-body a:hover,
-        .callout-body a:active {
-            color: var(--sl-color-white);
-        }
-
-        code:not(:where(.not-content *)) {
-            // background: shade-color($yellow, 75%);
-            color: var(--ec-codeFg);
-        }
-    }
+    color: #79c0ff;
 }

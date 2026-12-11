@@ -1,30 +1,30 @@
 // Put your custom SCSS variables here
 .lightdark {
-  background: var(--bs-primary);
-  color: var(--bs-white);
+    background: var(--bs-primary);
+    color: var(--bs-white);
 }
 
 [data-bs-theme="dark"] .lightdark {
-  background: #b3c7ff; // I couldn't find the native darkmode color variable
-  color: var(--bs-black);
+    background: #b3c7ff; // I couldn't find the native darkmode color variable
+    color: var(--bs-black);
 }
 
 .tag-lightdark {
-  background: var(--bs-white);
-  color: var(--bs-primary);
-  border: 1px solid #dadde9;
+    background: var(--bs-white);
+    color: var(--bs-primary);
+    border: 1px solid #dadde9;
 }
 
 [data-bs-theme="dark"] .tag-lightdark {
-  background: #1e1f24;
-  color: #b3c7ff;
-  border: 1px solid #2c2d31;
+    background: #1e1f24;
+    color: #b3c7ff;
+    border: 1px solid #2c2d31;
 }
 
 $container-max-widths: (
-  sm: 540px,
-  md: 720px,
-  lg: 900px,
-  xl: 1140px,
-  xxl: 1520px
+    sm: 540px,
+    md: 720px,
+    lg: 900px,
+    xl: 1140px,
+    xxl: 1520px
 );
