@@ -44,13 +44,13 @@ The number in the middle of the arrow corresponds to the amount an object will m
 
 - Triple arrow: **5** grid spaces
 - Double arrow: **1** grid space (WASD)
-- <span style="color: #FF1493"> Pink arrow: Default is **1 grid space**, but can be changed if button is **double-clicked**
+- <span style="color: #FF1493">Pink arrow</span>: Default is **1 grid space**, but can be changed if button is **double-clicked**
 - Large arrow split in two: **1/2** of a grid space
 - Medium-sized arrow split in two: **1/4** of a grid space
 - Small arrow split in two: **1/8** of a grid space
-- <span style="color: #D3AF37"> Large yellow arrow: **1/15th** of a grid space (Shift + WASD)
-- <span style="color: #D3AF37"> Medium-sized yellow arrow: **1/60th** of a grid space
-- <span style="color: #D3AF37"> Small yellow arrow: **1/300th** of a grid space
+- <span style="color: #D3AF37">Large yellow arrow</span>: **1/15th** of a grid space (Shift + WASD)
+- <span style="color: #D3AF37">Medium-sized yellow arrow</span>: **1/60th** of a grid space
+- <span style="color: #D3AF37">Small yellow arrow</span>: **1/300th** of a grid space
 
 As for the legacy edit menu, the one that came before update 2.209 (which can be toggled on in the settings), the arrow icon on each of the buttons depends on how much they move objects:
 

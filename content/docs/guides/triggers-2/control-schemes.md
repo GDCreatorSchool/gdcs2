@@ -314,7 +314,7 @@ Sometimes, the default controls may be unintuitive to some players. While mobile
 
 ## Custom Keybinds System
 
-We’ll use the cursor system discussed in [the previous section](<>) as the middle man between the input detection (Touch, Event Trigger...) and the action; the input detection acts on the cursor Collision Block which interacts with buttons that are tied to your actions.
+We’ll use the cursor system discussed in the previous section as the middle man between the input detection (Touch, Event Trigger...) and the action; the input detection acts on the cursor Collision Block which interacts with buttons that are tied to your actions.
 
 Now, you can add a room or menu at the start of your level where the player can change their keybinds:
 

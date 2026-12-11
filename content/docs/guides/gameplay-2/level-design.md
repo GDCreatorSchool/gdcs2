@@ -117,7 +117,7 @@ For example, you can directly tell the player that there is a goal and a reward.
 
 Going back to the previous Rubik’s cube example, we can see that it also satisfies these criteria as well. The goal is shown to the player right after they pick it up for the first time; they see the cube in its solved state and then start to fiddle around with it. After some time, they scramble the cube completely, and try to solve it to return it to its original state. They might also notice how the cube slowly starts to resemble its solved state, showing their progress over time.
 
-## Central Mechanic & Critical Path.
+## Central Mechanic & Critical Path
 
 The **Central Mechanic** in a room is the main one used within that room. This helps the player learn that mechanic, and it also helps make the room feel less tedious and more cohesive. To implement a central mechanic, choose one of the mechanics in your level, and make that the main focus of that room.
 

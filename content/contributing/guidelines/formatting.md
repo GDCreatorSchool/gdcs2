@@ -33,7 +33,7 @@ Every page starts with a **frontmatter** section. It defines metadata such as th
 
 To do this, modify the frontmatter for your page. Every page starts with a frontmatter which is inside `---` triple dash areas. Here's an example from the [Making Optimized Setups](/docs/guides/triggers-2/making-optimized-setups) guide:
 
-```
+```yaml
 ---
 title: "Making Optimized Setups"
 weight: 6150
@@ -179,7 +179,7 @@ To create _inline_ code blocks, surround your text in backticks (`). This is use
 
 You can also create _fenced_ code blocks, using three or more backticks to surround the text. These are used for displaying multi-line code segments with precise formatting. For example, the text
 
-````
+````txt
 ```
 const message = "Hello, World!";
 console.log(message);
@@ -188,14 +188,14 @@ console.log(message);
 
 will be displayed as follows.
 
-```
+```txt
 const message = "Hello, World!";
 console.log(message);
 ```
 
 To enable syntax highlighting, add a language identifier (like `js`, `cpp`, or `json`) after the first set of backticks. This way, the text
 
-````
+````txt
 ```js
 const message = "Hello, World!";
 console.log(message);
@@ -221,7 +221,7 @@ The line `> This is a quote.` gets rendered as:
 **Multiline quote**<br>
 The block
 
-```
+```txt
 > This is a multiline quote
 >
 > that continues here
@@ -252,7 +252,7 @@ For internal links, use the folder/file path shown on the website URL, not the G
 
 Tables are created using vertical bars (`|`) to separate columns, and hyphens (`-`) to define the header row. Each row must have the same number of columns. Here's an example of a simple table:
 
-```
+```txt
 | Header 1 | Header 2 |
 |----------|----------|
 | Cell 1 | Cell 2 |
@@ -274,7 +274,7 @@ You can align text within columns by adding colons (:) to the separator row:
 
 For instance, the following table:
 
-```
+```txt
 | Left | Center | Right |
 | :--- | :----: | ---: |
 | Text | Text | Text |
@@ -306,7 +306,7 @@ Use shortcodes whenever you need to embed media (such as images, videos, or audi
 
 ## Images
 
-We typically use Google Drive for guide images. In fact, you can find the full list of images [here](https://drive.google.com/drive/folders/1K5_PvefU8SsakcN2kDn-xiTEA-Pbl5Np). However, Google Drive is famously fussy when it comes to linking images from it.
+We typically use Google Drive for guide images. In fact, you can find the full list of images [on this Google Drive folder](https://drive.google.com/drive/folders/1K5_PvefU8SsakcN2kDn-xiTEA-Pbl5Np). However, Google Drive is famously fussy when it comes to linking images from it.
 
 To ensure your images show up properly and don't error out when building, follow these steps:
 
@@ -319,7 +319,7 @@ To ensure your images show up properly and don't error out when building, follow
 
 You can quickly place multiple images in the same row using the `{{</* img-grid */>}}` shortcode, which works like an HTML tag. To use it, place the opening tag `{{</* img-grid */>}}`, place your image shortcodes, and then close it with `{{</* /img-grid */>}}`. Here's an example:
 
-```
+```txt
 {{</* img-grid */>}}
 
 {{</* img src="https://lh3.googleusercontent.com/d/1jAuoVuM2sHe_0HHCuywijgCy8mpEyNVM" */>}}
@@ -343,7 +343,7 @@ The images will render as follows.
 
 Some guides make use of certain emojis, such as {{< img src="images/gd-emotes/triggers/move.png" class="emote" >}} triggers and {{< img src="images/gd-emotes/buttons/edit-special.png" class="emote" >}} editor buttons.
 
-You can find a list of all emojis [here](https://github.com/GDCreatorSchool/gdcs2/tree/main/assets/images/gd-emotes). If you need to add more emojis, this is also where you add them.
+You can find a list of all emojis [on GitHub](https://github.com/GDCreatorSchool/gdcs2/tree/main/assets/images/gd-emotes). If you need to add more emojis, this is also where you add them.
 
 When inserting an emoji, use the `{{</* img */>}}` shortcode. For instance, `{{</* img src="images/gd-emotes/icons/clock.png" class="emote" */>}}` displays as the {{< img src="images/gd-emotes/icons/clock.png" class="emote" >}} emoji. Use the `class="emote"` part to ensure emotes show as the right size.
 
@@ -388,7 +388,7 @@ Guide summaries / TLDRs, such as the one shown below, should use callouts to mak
 
 Here is the shortcode used for the callout above.
 
-```
+```txt
 {{</* callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" */>}}
 
   - Click and drag in the editor to move around.
@@ -399,7 +399,7 @@ Here is the shortcode used for the callout above.
 
 A few things to note:
 
-- Callouts come in different types, known as "contexts". The example above uses the note context, but others exist, such as **tip**, **caution**, and **danger**. A full list of callout types can be found [here](https://getdoks.org/docs/basics/shortcodes/).
+- Callouts come in different types, known as "contexts". The example above uses the note context, but others exist, such as **tip**, **caution**, and **danger**. [Here you can find the full list of callout types](https://getdoks.org/docs/basics/shortcodes/).
 - There are two shortcodes here: the `{{</* callout */>}}` one starts the callout, and the `{{</* /callout */>}}` one ends it. You must include both for a callout, otherwise the page will not work properly.
 - Keep callout content concise. They are meant to emphasize key points, not replace the main text.
 

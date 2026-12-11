@@ -55,7 +55,7 @@ Enabling **Dynamic Mode** on either Target or Direction Mode will constantly upd
 
 {{< youtube eI80epaQxoU >}}
 
-**Easings** change how much your objects accelerate as they move. Some easings also have an **Easing Rate** option which changes how much they accelerate over time; an Easing Rate of 1 is linear, while a rate of 3 would be cubic. You can view a graph of all easings [here](https://www.desmos.com/calculator/xt4ddwuihh).
+**Easings** change how much your objects accelerate as they move. Some easings also have an **Easing Rate** option which changes how much they accelerate over time; an Easing Rate of 1 is linear, while a rate of 3 would be cubic. You can view a graph of all easings in this [Desmos visualization](https://www.desmos.com/calculator/xt4ddwuihh).
 
 **Silent** changes how the player interacts with moving blocks in platformer mode. Normally, the player will move alongside blocks that move instantly; however, the Silent checkbox means the player can’t stick and will retain the same position as before.
 

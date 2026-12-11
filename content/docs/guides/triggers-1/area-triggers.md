@@ -134,7 +134,7 @@ Also note that for static objects, if the MoveDist is larger than the Length and
 
 ## Area Scale
 
-- **ScaleX/Y:** The size the objects should scale to. This is different to the scale trigger as the values in the scale trigger are multipliers and in Area Scale they will *set *the scale of objects.
+- **ScaleX/Y:** The size the objects should scale to. This is different to the scale trigger as the values in the scale trigger are multipliers and in Area Scale they will _set_ the scale of objects.
 
 {{< youtube skUPcm8lN7Y >}}
 

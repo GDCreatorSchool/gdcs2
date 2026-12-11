@@ -93,7 +93,7 @@ Think about it; are these white striped rectangles on a black background? Or is 
 
 It was just a black structure on a white striped background. Congratulations if you were able to see through the illusion beforehand!
 
-![](https://lh3.googleusercontent.com/d/1vvT7S2vRlL7Uubl_3T8DTajDpmz7g4q5)
+{{< img src="https://lh3.googleusercontent.com/d/1vvT7S2vRlL7Uubl_3T8DTajDpmz7g4q5" >}}
 
 Most GD levels apply this concept by filling in their “background” with a color and leaving the structures open, then putting a moving effect underneath the “background” to create a trippy effect.
 

@@ -52,13 +52,13 @@ Here's an example of how this looks in action.
 
 This mask can make colors look a bit pale, so make sure your background colors and details compensate for that.
 
-## Pros:
+## Pros
 
 - Insane range of colors
 - Very versatile, can allow for multiple masks
 - Widely increasing in popularity
 
-## Cons:
+## Cons
 
 - Background colors may look a bit faded
 - Masked patterns cannot feature any overlapping

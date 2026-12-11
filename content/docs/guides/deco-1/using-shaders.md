@@ -70,7 +70,7 @@ It is important to realize that shaders do not change the actual gameplay; they 
 
 # 2: How to Use Shaders
 
-Learning what the different shader triggers do and can be found in Screen Filters in the Basic Triggers Section. We have a full guide on how to use and set up each shader trigger. If you don't know how to use one of them, you can read the guide [here](/docs/guides/triggers-1/screen-filters/).
+Learning what the different shader triggers do and can be found in Screen Filters in the Basic Triggers Section. We have a full guide on how to use and set up each shader trigger. If you don't know how to use one of them, you can read the [Screen Filters guide](/docs/guides/triggers-1/screen-filters/).
 
 We won't go too in-depth as we already have a guide on how to use them, but here's how it works.
 
@@ -143,7 +143,7 @@ But you may have noticed that the colours look "washed out," or desaturated. Thi
 
 Color Boosting will be very beneficial for the next example and the example before. There are actually 2 kinds of Color Boosters, Saturation Boosters and Contrast Boosters. By using a Sepia, Grayscale, or Edit Color Shader, you can boost the saturation and color of any object on a z layer by pushing their values over 1. It's most useful when you feel like an object is washed out, or when other shader effects unintentionally lower the saturation of an object.
 
-#### Contrast Boosters
+### Contrast Boosters
 
 Contrast Boosters are created from edit colour shaders, where you just simply multiply the RGB values of an object. **They are mainly used for reverting the effect of objects being washed out**. For example, the 3 images below show the before and after of using an edit colour contrast booster, combined with the motion blur opacity mask.
 

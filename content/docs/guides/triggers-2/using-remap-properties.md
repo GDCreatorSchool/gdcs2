@@ -34,7 +34,7 @@ contributors:
 
 ## Abstraction
 
-Spawn remapping applies to every type of ID, not just groups. ItemIDs, Color Channels, BlockIDs, and so on, can all be remapped. As of Update 2.208, the are a few exceptions to this, which you can check [here](https://uhdanke.github.io/gd_docs/bugs/spawn_triggers#triggers-that-are-not-remappable-or-not-fully-remappable).
+Spawn remapping applies to every type of ID, not just groups. ItemIDs, Color Channels, BlockIDs, and so on, can all be remapped. As of Update 2.208, the are a few exceptions to this, which you can check in [HDanke's docs](https://uhdanke.github.io/gd_docs/bugs/spawn_triggers#triggers-that-are-not-remappable-or-not-fully-remappable).
 
 However for this to work, each ID type must have a unique OriginalID when remapping. In the example below, I could use Color Channel 1, Group 2, and BlockID 3, but not both Color Channel 1 and BlockID 1.
 

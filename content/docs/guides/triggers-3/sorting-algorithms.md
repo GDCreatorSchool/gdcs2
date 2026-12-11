@@ -4,10 +4,10 @@ authors:
   - v1ewsh0t
 title: Sorting Algorithms
 seo:
-    title: Sorting Algorithms for Geometry Dash
-    description: Learn how sorting algorithms work and how they can organize data in advanced Geometry Dash trigger systems.
-    canonical: ""
-    noindex: false
+  title: Sorting Algorithms for Geometry Dash
+  description: Learn how sorting algorithms work and how they can organize data in advanced Geometry Dash trigger systems.
+  canonical: ""
+  noindex: false
 weight: 9110
 date: 2026-07-21T00:00:00.000Z
 contributors:
@@ -30,9 +30,9 @@ math: true
 
 # 1: Introduction
 
-### What is a sorting algorithm?
+## What is a sorting algorithm?
 
-A sorting algorithm is a **function** that takes in a **list/array** and **sorts** the items inside numerically from least to greatest/greatest to least. 
+A sorting algorithm is a **function** that takes in a **list/array** and **sorts** the items inside numerically from least to greatest/greatest to least.
 
 Sorting algorithms are incredibly useful when dealing with **large amounts of data** that have a certain priority to the items inside. For example, in 3D engines, triangles are drawn from **farthest to closest** from the camera, or viceversa. If the triangles were left unsorted, triangles farther away can render on top of triangles closer to the camera, which would mess up the final image. To combat this, engines will **sort the triangles based off of their Z position**, sorting from least to greatest. Other uses include **pathfinding/AI**, where nodes need to be sorted by their **priority** in what's commonly called an **"open list" or "frontier"** to determine where to move next.
 
@@ -42,7 +42,7 @@ Sorting algorithms are also used in many applications that deal with parsing thr
 
 {{< callout context="caution" title="Caution:" icon="outline/info-circle" >}}
 
-  This guide uses **Python** for its code. I highly suggest learning the [syntax](https://docs.python.org/3/library/index.html) before continuing this guide if you don't already know.
+This guide uses **Python** for its code. I highly suggest learning the [syntax](https://docs.python.org/3/library/index.html) before continuing this guide if you don't already know.
 
 {{< /callout >}}
 
@@ -60,9 +60,9 @@ Bubble Sort is useful for when the **data set is minimal** as larger arrays **si
 
 The time complexity is listed below:
 
-* Best: $O(n)$.
-* Average: $O(n^2)$.
-* Worst: $O(n^2)$.
+- Best: $O(n)$.
+- Average: $O(n^2)$.
+- Worst: $O(n^2)$.
 
 ### Implementation
 
@@ -98,9 +98,9 @@ Like Bubble Sort, Selection Sort is useful for small data sets as computational 
 
 The time complexity is listed below:
 
-* Best: $O(n^2)$.
-* Average: $O(n^2)$.
-* Worst: $O(n^2)$.
+- Best: $O(n^2)$.
+- Average: $O(n^2)$.
+- Worst: $O(n^2)$.
 
 ### Implementation
 
@@ -130,9 +130,9 @@ Merge Sort is a very popular sorting algorithm due to its efficiency and stabili
 
 Merge Sort works by **splitting** the array into **smaller arrays**, dividing the arrays in half until it can no longer be divided. It then **sorts each subarray** in pairs using the Merge Sort algorithm and **merges** the subarrays, repeating the process until the array is fully sorted. There are two implementations of the Merge Sort algorithm, the **Top Down** approach and the **Bottom Up** approach, the Bottom Up approach being the one we are implementing here.
 
-#### Bottom-Up Approach
+### Bottom-Up Approach
 
-We begin with our array of values. `[0,8,6,4,9,3,4,2]` We are going to imagine that each individual item in this array is its **own subarray** `[[0],[8],[6],[4],[9],[3],[4],[2]]` We are now going to take each adjacent pair of subarrays and sort them, **merging** the subarrays one layer.  `[[0,8],[4,6],[3,9],[2,4]]`
+We begin with our array of values. `[0,8,6,4,9,3,4,2]` We are going to imagine that each individual item in this array is its **own subarray** `[[0],[8],[6],[4],[9],[3],[4],[2]]` We are now going to take each adjacent pair of subarrays and sort them, **merging** the subarrays one layer. `[[0,8],[4,6],[3,9],[2,4]]`
 
 {{< img src="https://lh3.googleusercontent.com/d/1jJ1Glpwv4OerTidS0z98OITy1ldGaD6B" >}}
 
@@ -154,7 +154,7 @@ Because of its **efficiency**, merge sort is a **very popular algorithm**, often
 
 The time complexity is listed below:
 
-* Overall: $O(n \log n)$.
+- Overall: $O(n \log n)$.
 
 ### Implementation
 
@@ -209,8 +209,8 @@ Because of its **simplicity, efficiency, and stability**, it is commonly used in
 
 The time complexity is listed below:
 
-* Overall: $O(n + k)$.
-* $k$: range of key.
+- Overall: $O(n + k)$.
+- $k$: range of key.
 
 ### Implementation
 
@@ -242,14 +242,14 @@ def Counting_Sort(Array):
 
 ## Algorithm 5: Radix Sort
 
-**Radix Sort** is a non-comparative, stable sorting algorithm that sorts values by their **Significant Digits**, going from the *Most Significant Digit* to the *Least Significant Digit*. To sort the individual digits, Radix Sort relies on a secondary, *Stable sorting algorthim*, commonly using **Counting Sort** as said algorithm.
+**Radix Sort** is a non-comparative, stable sorting algorithm that sorts values by their **Significant Digits**, going from the _Most Significant Digit_ to the _Least Significant Digit_. To sort the individual digits, Radix Sort relies on a secondary, _Stable sorting algorthim_, commonly using **Counting Sort** as said algorithm.
 
 **Radix Sort** is most commonly used for sorting **large integer-based datasets** including string based sets.
 
 The time complexity is listed below:
 
-* Overall: $O(d\cdot(n + b))$.
-* $d$ is the # of digits in the largest element and $b$ is the base # system.
+- Overall: $O(d\cdot(n + b))$.
+- $d$ is the # of digits in the largest element and $b$ is the base # system.
 
 ### Implementation
 
@@ -288,4 +288,4 @@ def Radix_Sort(Array):
 
 # Sources
 
-- [Sorting GIFs](<https://visualgo.net/en/sorting>)
+- [Sorting GIFs](https://visualgo.net/en/sorting)
