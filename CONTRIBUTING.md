@@ -1,4 +1,4 @@
-**Contributing guidelines made by @ImagineIQ**
+# Contributing guidelines made by @ImagineIQ
 
 This is an abridged guide to contributing to the website's repository. If you want a full guide, you should visit the [discord server](https://discord.gg/gdlevels).
 
