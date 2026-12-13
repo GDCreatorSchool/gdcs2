@@ -3,9 +3,52 @@ draft: true
 title: Making Click Patterns
 weight: 4145
 date: 2026-12-13
-description: The two main aspects that make up gameplay are structuring and
-  click patterns. Click patterns are the series of inputs the player makes in
-  order to play through the level’s structures. In order to make good gameplay,
-  it’s important to consider how you arrange your clicks.
+description: Click patterns are the series of inputs the player makes in order
+  to play the level. For this reason, it's important to think about how you
+  create them.
 ---
-hi
+{{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
+- Effective click patterns should feel like they flow naturally without feeling inconsistent or overly repetitive.
+- It’s a good idea to ensure your click patterns are fun. However, a click pattern can still be good if it feels natural, even if it isn't necessarily fun.
+- Switching between short clicks and longer clicks can help build variety and help keep the player engaged. Meanwhile, consecutive holds without room to rest can make those clicks feel tiring to perform.
+- Rest between clicks plays a big role when it comes to the energy of a level. Sections with more breathing room can make the player feel more tense, while sections with less breathing room can make the player feel more engaged.
+
+{{< /callout >}}
+
+---
+
+The two main aspects that make up gameplay are structuring and click patterns. Click patterns are the series of inputs the player makes in order to play through the level’s structures. In order to make good gameplay it’s important to consider how you arrange your clicks.
+
+# 1: What makes a click pattern good or bad?
+
+Click patterns should feel natural to the player. Abrupt and unnecessary changes in the pattern of clicks, such as sudden changes in clicks per second (CPS), may make your gameplay feel inconsistent and unnatural. However, this may be acceptable if your song is also unpredictable. If your song has a consistent rhythm, though, this may be something you want to avoid.
+
+In the same way unpredictable click patterns can feel inconsistent, overly repetitive click patterns may make your gameplay feel uninteresting. Using variation in clicks the right way helps keep the player engaged and in turn may make your gameplay more fun.
+
+# 2: Making click patterns
+
+## Choosing where to place clicks
+
+A good first step toward building gameplay is to check for any sort of sync you can implement. Creators use sync as a foundation for creating their gameplay, as it may help the click pattern feel less unpredictable and more intuitive. Try and check how each input flows into one another. If you feel the frequency of inputs does not match the intensity of the song, you can add more inputs if it feels empty. Likewise, you can remove inputs if a section feels too demanding. 
+
+In addition, try not to switch between different elements of a song you’re syncing your clicks to, unless there’s a clear intention behind it. Changes in an already established click pattern may feel jarring. There are exceptions to this, though those will be covered in more advanced guides.
+
+You don’t necessarily need perfect sync to make click patterns fun. As you’re building, play through what you already have and try to feel where the next click would naturally happen. When you build to your own intuition you may find yourself already adding more clicks in more energetic sections or naturally adding variety. If it feels natural to you, it has a better chance at feeling natural to others. This may also help you when it feels harder or more unnatural to sync.
+
+## Duration of clicks and comfort
+
+Switching between short clicks and holds can help make your click pattern feel less flat. Depending on the space between clicks, a hold may fill in awkward pauses. However, when longer clicks are consecutive, it may feel more tiring to perform, as there's less room to release and rest. If you have a hold, consider adding a short click after. It’s especially important to consider when it comes to parts with higher CPS, as the player already has a lot to perform.
+
+Many people dislike the gameplay of **RESONATE** by bpi, specifically because of gameplay choices like **dash orbs into other orbs**. Making sure your click patterns aren't awkward like this will make your gameplay more fun overall.
+
+{{< youtube id="uIM5SQRF9jY" start="56" >}}
+
+## Using spacing to create dynamics 
+
+An important thing to keep in mind when considering your click patterns is how you utilize breathing room to complement your gameplay. Parts with faster clicks may make the player more focused on their inputs, making them more engaged with less room for them to think. Conversely, parts with more room between inputs give the player more time to anticipate their next input, which can create tension. Creators use spacing to add dynamics to their level or more tailored to a specific skillset.
+
+**Future Funk**'s ending, for example, starts out with clicks that are spaced out to make the final three clicks more intense.
+
+{{< youtube id="LUORMA2NvmM" start="171" >}}
+
