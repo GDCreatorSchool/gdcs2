@@ -1,8 +1,8 @@
 ---
-draft: true
+draft: false
 authors:
   - .sookio
-title: Click Patterns
+title: Making Click Patterns
 weight: 4145
 date: 2026-12-13
 description: Click patterns are the series of inputs the player makes in order
@@ -31,7 +31,7 @@ Click patterns should feel **natural** to the player. Abrupt and unnecessary cha
 
 In the same way unpredictable click patterns can feel inconsistent, **overly repetitive** click patterns may make your gameplay feel uninteresting. Using variation effectively helps keep the player engaged and, in turn, usually makes your gameplay feel more fun.
 
-# 2: Making Click Patterns
+# 2: Click Patterns in Practice
 
 ## Choosing Where to Place Clicks
 
