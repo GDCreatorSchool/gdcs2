@@ -464,16 +464,16 @@
   username: silvow.
   preferredName: Silvow
   usePreferred: true
-  safeUsername: silvow
+  safeUsername: silvow.
+  
+- ID: '760059227145895946'
+  username: .sookio
+  preferredName: kiki
+  usePreferred: true
+  safeUsername: .sookio
 
 - ID: '873526099475312690'
   username: tildeman123
   preferredName: Tilde
   usePreferred: true
   safeUsername: tildeman123
-
-- ID: '760059227145895946'
-  username: .sookio
-  preferredName: kiki
-  usePreferred: true
-  safeUsername: .sookio
