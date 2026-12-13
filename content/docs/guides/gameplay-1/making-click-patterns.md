@@ -1,17 +1,23 @@
 ---
 draft: false
-authors:
-  - .sookio
 title: Making Click Patterns
+seo:
+  title: How to Make Click Patterns in Geometry Dash
+  description: Learn how to create click patterns in Geometry Dash gameplay that feel fun and natural to play.
+  canonical: ""
+  noindex: false
 weight: 4145
 date: 2026-12-13
-description: Click patterns are the series of inputs the player makes in order
-  to play the level. For this reason, it's important to think about how you
-  create them.
+description: Click patterns are the series of inputs the player makes in order to play the level. For this reason, it's important to think about how you create them.
+authors:
+  - .sookio
+contributors:
+  - azgamezyt
 tags:
   - Grade 1
   - Types of Gameplay
 ---
+
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
 
 - Effective click patterns should feel like they flow naturally without feeling inconsistent or overly repetitive.
