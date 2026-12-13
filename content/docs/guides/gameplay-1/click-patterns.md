@@ -6,6 +6,9 @@ date: 2026-12-13
 description: Click patterns are the series of inputs the player makes in order
   to play the level. For this reason, it's important to think about how you
   create them.
+tags:
+  - Grade 1
+  - Types of Gameplay
 ---
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
 
