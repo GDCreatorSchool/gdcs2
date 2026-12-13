@@ -1,7 +1,7 @@
 ---
 draft: true
 title: Making Click Patterns
-weight: 4175
+weight: 4145
 date: 2026-12-13
 description: The two main aspects that make up gameplay are structuring and
   click patterns. Click patterns are the series of inputs the player makes in
