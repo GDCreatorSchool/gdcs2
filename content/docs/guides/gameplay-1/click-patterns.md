@@ -1,5 +1,7 @@
 ---
 draft: true
+author:
+  - .sookio
 title: Click Patterns
 weight: 4145
 date: 2026-12-13
