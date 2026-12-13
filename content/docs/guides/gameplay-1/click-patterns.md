@@ -43,7 +43,7 @@ You don’t necessarily need perfect sync to make click patterns fun. As you’r
 
 Switching between short clicks and holds can help make your click pattern feel less flat. Depending on the space between clicks, a hold may fill in awkward pauses. However, when longer clicks are consecutive, it may feel more tiring to perform, as there's less room to release and rest. If you have a hold, consider adding a short click after. It’s especially important to consider when it comes to parts with higher CPS, as the player already has a lot to perform.
 
-Many people dislike the gameplay of **RESONATE** by bpi, specifically because of gameplay choices like **dash orbs into other orbs**. Making sure your click patterns aren't awkward like this will make your gameplay more fun overall.
+Many people dislike the gameplay of **RESONATE** by bpi, specifically because of gameplay choices like **dash orbs into other orbs** (e.g. 0:56). Making sure your click patterns aren't awkward like this will make your gameplay more fun overall.
 
 {{< youtube id="uIM5SQRF9jY" start="56" >}}
 
