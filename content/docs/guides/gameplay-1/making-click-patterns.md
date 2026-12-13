@@ -44,9 +44,9 @@ Many people dislike the gameplay of **RESONATE** by bpi, specifically because of
 
 {{< youtube id="uIM5SQRF9jY" start="56" >}}
 
-## Using spacing to create dynamics 
+## Using Spacing to Create Dynamics 
 
-An important thing to keep in mind when considering your click patterns is how you utilize breathing room to complement your gameplay. Parts with faster clicks may make the player more focused on their inputs, making them more engaged with less room for them to think. Conversely, parts with more room between inputs give the player more time to anticipate their next input, which can create tension. Creators use spacing to add dynamics to their level or more tailored to a specific skillset.
+An important thing to keep in mind when considering your click patterns is how you utilize **breathing room** to complement your gameplay. Parts with faster clicks may make the player more focused on their inputs, making them more engaged with less room for them to think. Conversely, parts with more room between inputs give the player more time to anticipate their next input, which can create tension. Creators use spacing to add dynamics to their level or more tailored to a specific skillset.
 
 **Future Funk**'s ending, for example, starts out with clicks that are spaced out to make the final three clicks more intense.
 
