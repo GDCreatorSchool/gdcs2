@@ -10,7 +10,7 @@ weight: 4145
 date: 2026-12-13
 description: Click patterns are the series of inputs the player makes in order to play the level. For this reason, it's important to think about how you create them.
 authors:
-  - sookio
+  - .sookio
 contributors:
   - azgamezyt
 tags:
