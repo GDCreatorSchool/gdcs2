@@ -7,11 +7,12 @@ seo:
   canonical: ""
   noindex: false
 weight: 4145
-date: 2026-12-13
+date: 2026-12-13T00:00:00.000Z
 description: Click patterns are the series of inputs the player makes in order to play the level. For this reason, it's important to think about how you create them.
 authors:
-  - .sookio
+  - sookio
 contributors:
+  - sookio
   - azgamezyt
 tags:
   - Grade 1
@@ -41,7 +42,7 @@ In the same way unpredictable click patterns can feel inconsistent, **overly rep
 
 ## Choosing Where to Place Clicks
 
-A good first step toward building gameplay is to check for any sort of **sync** you can implement. Creators use sync as a foundation for creating their gameplay, as it may help the click pattern feel less unpredictable and more intuitive. Try and check how each input flows into one another. If you feel the frequency of inputs does not match the intensity of the song, you can add more inputs if it feels empty. Likewise, you can remove inputs if a section feels too demanding. 
+A good first step toward building gameplay is to check for any sort of **sync** you can implement. Creators use sync as a foundation for creating their gameplay, as it may help the click pattern feel less unpredictable and more intuitive. Try and check how each input flows into one another. If you feel the frequency of inputs does not match the intensity of the song, you can add more inputs if it feels empty. Likewise, you can remove inputs if a section feels too demanding.
 
 In addition, try not to switch between different elements of a song you’re syncing your clicks to unless there’s a clear intention behind it. Changes in an already established click pattern may feel **jarring** if you're not doing it at a major structural change in the song. There are exceptions to this, though those will be covered in more advanced guides.
 
@@ -55,11 +56,10 @@ Many people dislike the gameplay of **RESONATE** by bpi, specifically because of
 
 {{< youtube id="uIM5SQRF9jY" start="56" >}}
 
-## Using Spacing to Create Dynamics 
+## Using Spacing to Create Dynamics
 
 An important thing to keep in mind when considering your click patterns is how you utilize **breathing room** to complement your gameplay. Parts with faster clicks may make the player more focused on their inputs, making them more engaged with less room for them to think. Conversely, parts with more room between inputs give the player more time to anticipate their next input, which can create tension. Creators use spacing to add dynamics to their level or more tailored to a specific skillset.
 
 **Future Funk**'s ending, for example, starts out with clicks that are spaced out to make the final three clicks more intense.
 
 {{< youtube id="LUORMA2NvmM" start="171" >}}
-
