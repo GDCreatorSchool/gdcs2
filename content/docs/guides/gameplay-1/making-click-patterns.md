@@ -1,6 +1,6 @@
 ---
 draft: false
-title: Making-Click-Patterns Making Click Patterns
+title: Making-Click-Patterns.png Making Click Patterns
 seo:
   title: How to Make Click Patterns in Geometry Dash
   description: Learn how to create click patterns in Geometry Dash gameplay that feel fun and natural to play.
