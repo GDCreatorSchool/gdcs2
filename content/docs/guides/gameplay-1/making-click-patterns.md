@@ -79,7 +79,7 @@ You’ll notice that the parts mentioned above have their own respective click p
 
 LightPotatoDev purposely does not implement a consistent click pattern at the drop (0:44) to reflect the chaos of the song at that part.
 
-{{< youtube id=“SihO6sIVCAY” >}}
+{{< youtube id="SihO6sIVCAY" >}}
 
 **NIGHTFALL** by Sander Team has inconsistent click patterns, despite the rather repetitive song.
 
@@ -89,7 +89,7 @@ Another inconsistency is at 1:01, where the established click pattern was broken
 
 There are other inconsistencies, but they won’t be listed here. As a challenge, try to find some inconsistent click patterns on your own!
 
-{{< youtube id=“L-A1jC-O77Q” start=“17” >}}
+{{< youtube id="L-A1jC-O77Q" start="17" >}}
 
 
 
