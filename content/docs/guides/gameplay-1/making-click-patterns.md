@@ -8,6 +8,7 @@ date: 2026-12-13T00:00:00.000Z
 contributors:
   - sookio
   - azgamezyt
+  - sethlai
 description: Click patterns are the series of inputs the player makes in order
   to play the level. For this reason, it's important to think about how you
   create them.
