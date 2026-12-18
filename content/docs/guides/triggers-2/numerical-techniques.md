@@ -47,9 +47,7 @@ Additionally, there will be further reading materials sprinkled throughout this 
 
 # Motivation
 
-If you’ve tried out game making, you might be familiar with a few fancy operations. Maybe you’ve used sine or cosine for directional movement, or perhaps you might have heard of the normal distribution for random values.
-
-In any case, these aren’t normally values that you can calculate by hand, but rather something you put in a scientific calculator during your math exam. That said, how they arrive at those results might still be a mystery to you.
+If you’ve tried out game making, you might be familiar with a few fancy operations. Maybe you’ve used sine or cosine for directional movement, or perhaps you might have heard of the normal distribution for random values. In any case, these aren’t normally values that you can calculate by hand, but rather something you put in a scientific calculator during your math exam. That said, how they arrive at those results might still be a mystery to you.
 
 Even if you don’t know what functions are or how to use them, this guide can help you get a basic understanding of various number tricks you can implement in Geometry Dash.
 
@@ -59,45 +57,17 @@ Hello! I’m Kelly, your favorite soybean drone! I talk a lot, so don’t mind m
 
 {{< /callout >}}
 
-# 0. A Gentle Introduction Into Variables
+# 0. A Gentle Introduction Into Variables & Functions
 
-{{< callout context="success" title="1. Variable" title="1. Variable" icon="outline/movie" >}}
+## Your First Variable
 
-Place down a counter…
+{{< youtube VHkBpwVvd7A >}}
 
-Go to “Edit Special”, then set “ItemID” to 1.
+If you managed to successfully reproduce this, congratulations! You have made what’s known as a **variable**. The details of it are not important for now, but this allows you to have numbers in your level.
 
-It should now show up as `C:1`.
+Well… sort of. The keen in you might be yelling at me: “This is the 0️⃣ object, you can only make more 0️⃣s from this!”. You’re valid to say that, as we haven’t added anything to this number. Let’s put something in there! Let's start by increasing the counter with a Pickup trigger.
 
-Now, when you press ▶️, the object will change to `0`.
-
-{{< /callout >}}
-
-If you managed to successfully reproduce this, congratulations! You have made what’s known as a **variable**.
-
-The details of it are not important for now, but this allows you to have numbers in your level.
-
-Well… sort of. The keen in you might be yelling at me: “This is the 0️⃣ object, you can only make more 0️⃣s from this!”.
-
-You’re valid to say that, as we haven’t added anything to this number. Let’s put something in there.
-
-{{< callout context="success" title="1. Variable" title="2. Changing Variable" icon="outline/movie" >}}
-
-Place down a pickup trigger where you can reach.
-
-Go to “Edit Object”, then set “ItemID” to 1.
-
-Set the “Count” to 4.
-
-Don’t forget to enable Touch Trigger and Multi Trigger!
-
-When you press ▶️, the object will start at `0` as normal.
-
-However, when you touch the pickup trigger, the number will change to `4`!
-
-Touch it again, it increases to `8`.
-
-{{< /callout >}}
+{{< youtube DZqZ6du2r48 >}}
 
 This is one way to change the number, and it works! You can keep playing around with this simple mechanic, who knows, maybe you can get as high as `100`!
 
@@ -107,49 +77,23 @@ You may already know this, but how do we subtract? What do the other checkboxes 
 
 {{< /callout >}}
 
-Our first variable is fun to play around, maybe you’ve already found out its biggest and smallest value, and everything interesting in between.
+Our first variable is fun to play around, maybe you’ve already found out its biggest and smallest value, and everything interesting in between. Eventually, it too got bored of itself, and oftentimes we can’t just use one number for everything. This is where you’ll want a second number. Two numbers, double the fun!
 
-Eventually, it too got bored of itself, and oftentimes we can’t just use one number for everything. This is where you’ll want a second number. Two numbers, double the fun!
+{{< youtube 81s7Mpp-8bc >}}
 
-{{< callout context="success" title="1. Variable" title="3. Two Variables" icon="outline/movie" >}}
+You might have noticed that the number doesn’t change when you hit the pickup trigger. You have just made your second variable! Just like before, you can place another Pickup trigger and set ItemID to 2, so when you touch it only that number will change while the other one stays the same.
 
-Place down a counter…
+{{< youtube VLqJwS8JtWM >}}
 
-Go to “Edit Special”, then set “ItemID” to 2.
-
-It should now show up as `C:2`.
-
-Now, when you press ▶️, the object will change to `0`.
-
-{{< /callout >}}
-
-You might have noticed that the number doesn’t change when you hit the pickup trigger. You have just made your second variable!
-
-{{< callout context="success" title="1. Variable" title="4. Separate Variable Values" icon="outline/movie" >}}
-
-Copy and paste that pickup trigger to a separate location.
-
-Go to “Edit Object”, then set “ItemID” to 2.
-
-When you press ▶️, the new counter will start at `0` as normal.
-
-When you touch the pickup trigger, only that number will change to `4`!
-
-The other number stays the same!
-
-{{< /callout >}}
-
-You can, of course, call them by their ItemID. Variable 1, variable 2, variable 68, so on and so forth. But what if you want to describe what they actually do? This is where names come in.
+You can, of course, call them by their ItemID. Variable 1, variable 2, variable 68, so on and so forth. But what if you want to describe what they actually do? _This is where names come in._
 
 {{< callout context="tip" title="Further Reading" icon="outline/book" >}}
 
-The main ID names we'll be using throughout this guide are Group ID Names, Item ID Names and Timer ID Names. These will be indicated in the examples as needed.
+The main ID names we'll be using throughout this guide are **Group ID Names, Item ID Names and Timer ID Names**. These will be indicated in the examples as needed.
 
-For more information, refer to the [Using IDs](/docs/guides/the-editor/using-ids/) guide. You are not required to name your variables the same as the guide, but try to name them something memorable.
+For more information, refer to the [Using IDs](/docs/guides/the-editor/using-ids/) guide. You are not required to name your variables the same as the guide, but try to name them something memorable so you and other people can easily understand what they do.
 
 {{< /callout >}}
-
-# 1. Functions
 
 ## Your First Function
 
@@ -167,37 +111,19 @@ Kelly holding a spawn trigger, with arrows chaining across item edit triggers
 
 {{< /callout >}}
 
-The answer is the humble Spawn Trigger. Recall from the previous guides, the spawn trigger runs triggers left to right. This means you can order triggers by the order they run onto a horizontal sequence.
+The answer is the humble Spawn Trigger. If you recall from [previous guides](docs/guides/triggers-2/spawn-order/), the spawn trigger runs triggers left to right. This means you can order triggers by the order they run onto a horizontal sequence.
 
-I will take the quick example of doubling and then subtracting 1. This is broken down into two steps, multiplying by 2 and then adding -1. Example: 2 × 2 = 4, 4 - 1 = 3; quick math. Let’s see the triggers in action:
+I will take the quick example of doubling and then subtracting 1. This is broken down into two steps, multiplying by 2 and then adding -1. For instance: 2 × 2 = 4, 4 - 1 = 3; quick math. Let’s see the triggers in action:
 
-{{< callout context="success" title="1. Variable" title="5. Function" icon="outline/movie" >}}
-
-Place down two Pickup triggers side by side.
-
-Set both to ItemID 1. This will bind them to the first counter.
-
-Set the left one 2 and enable multiply. This tells the game to double the number.
-
-Set the right one to -1.
-
-Both triggers should be spawn trigger and multi trigger.
-
-Select both, then go to Edit Group and assign group 1.
-
-When a spawn trigger is activated…
-
-Both pickup triggers will activate in order.
-
-{{< /callout >}}
+{{< youtube oxGQdIuAe-k >}}
 
 Congratulations, you have just made your first function in the game!
 
 ## Making It Proper
 
-The attentive among you might have noticed that I’m modifying the input and might be yelling at me for creating so-called “side effects.” In real life, functions do not produce an output by writing on top of the input. This is why I instructed you to make two variables rather than one, such that the second one can serve as our function’s output.
+The attentive among you might have noticed that I’m modifying the input and might be yelling at me for creating so-called “side effects”. Functions that directly modify the input are called **in-place** functions, and if you're not careful it can lead to unexpected behavior. We can use the **out-of-place** approach instead, which makes a copy of the input and changes that, and avoids side effects in the original variable. This is why I instructed you to make two variables rather than one, such that the second one can serve as our function’s output.
 
-Let’s revisit our workflow and improve on it a bit.
+Let’s revisit our workflow and improve on it a bit. This is what we'll do now:
 
 1. Copy input to output
 2. Multiply output by 2
@@ -211,47 +137,17 @@ You can find more information about this trigger in [Item Edit, Comp, & Pers](/d
 
 {{< /callout >}}
 
-Observe closely.
+Observe closely. Our input will be Variable 1, or `I1`, and our output will be Variable 2, or `I2`. The Item Edit trigger will do `I2 = I1 · 2.000`, copying the multiplied value of `I1` into `I2`.
 
-{{< callout context="success" title="1. Variable" title="6. Proper Function" icon="outline/movie" >}}
+{{< youtube mHS8zvTUTNY >}}
 
-Place down an item edit trigger.
+With this, you now have a proper function. The output is now one less than double the input, and the input stays intact, matching up with how out-of-place functions work.
 
-Set ItemID1 to 1 and enable Item. Our input is Variable 1, or `I1`.
+# 1. Understanding Integer & Float Numbers
 
-Set Target ItemID to 2 and enable Item. Our output is Variable 2, or `I2`.
+The Item Edit trigger has quite a lot of buttons, and I mean it! This is because Geometry Dash offers multiple **kinds** of numbers. The main two we'll be looking at for this guide are **ItemIDs** (for whole numbers) and **TimerIDs** (for decimals).
 
-Set Mod to `2.000`. We are multiplying the input by 2.
-
-Don’t forget to enable Spawn Trigger and Multi Trigger!
-
-Grant this object group 3.
-
-Now, whenever group 3 is activated, the output `I2` becomes the input `I1`, doubled.
-
-`I2 = I1 · 2.000` This frame shows you what operation is being done.
-
-Place down another item edit trigger.
-
-Set Target ItemID to 2 and enable Item.
-
-Set the first operation button to `-`.
-
-This will subtract the Mod (`1.000`) from the output `I2`.
-
-_Spawn + Multi + Group 3_
-
-`I2 = I2 - 1.000` From now on, only this section is shown for this trigger.
-
-{{< /callout >}}
-
-With this, you now have a proper function, the output is now one less than double the input, and the input stays intact, matching up with how actual functions work.
-
-## Understanding Integer & Float Numbers
-
-The item edit trigger has quite a lot of buttons, and I mean it! This is because Geometry Dash offers multiple **kinds** of numbers. The main two we'll be looking at for this guide are **ItemIDs** (for whole numbers) and **TimerIDs** (for decimals)
-
-### TL;DR - Numbers in Geometry Dash
+## TL;DR - Numbers in Geometry Dash
 
 I have sorted the main properties of each kind of ID on a table, as well as some triggers that interact with them.
 
@@ -270,11 +166,11 @@ You are not required to understand how numbers are stored in Geometry Dash to fo
 
 {{< /callout >}}
 
-### Whole Numbers (a.k.a.) Integers
+## Whole Numbers (a.k.a.) Integers
 
-The letter `I` here stands for "Item," or a number to count items, this is typically done with **whole numbers**.
+The letter `I` here stands for "Item", or a number to count items, this is typically done with **whole numbers**.
 
-In theory, numbers can extend out and up to infinity, and some games do make use of really large numbers. However, most computer programs only need to work with numbers within a certain range. This is where we see the distinction between 32-bit and 64-bit values come into play.
+In theory, numbers can extend out and up to infinity, and some games do make use of really large numbers. However, **most computer programs only need to work with numbers within a certain range**. This is where we see the distinction between 32-bit and 64-bit values come into play.
 
 When looking at numbers, you can see the individual digits that compose them, as well as how much they contribute. For example, the hundreds digit shows how much of a multiple of 100 is needed for this number.
 
@@ -284,9 +180,9 @@ Kelly in front of a row of 0, 100, 200, …, 900
 
 {{< /callout >}}
 
-Let's take our example: 158. It has three digits, 1 hundred, 5 tens and 8 ones. From a mathematical perspective:
+Let's take an example: 158. It has three digits, 1 hundred, 5 tens and 8 ones. From a mathematical perspective:
 
-$$ 158 = 100 + 50 + 8 $$
+$$ 158 = 100 + 50 + 8. $$
 
 {{< callout context="note" icon="outline/photo" >}}
 
@@ -294,9 +190,9 @@ Kelly tapping digits 1, 5 and 8.
 
 {{< /callout >}}
 
-Computers do indeed store numbers in a very similar fashion. That said you'll probably know that under the hood they never work with decimal values directly, but in "bits and bytes" or "binary."
+Computers do indeed store numbers in a very similar fashion. That said you'll probably know that under the hood they never work with decimal values directly, but in "bits and bytes" or "binary".
 
-I know the idea of bits might sound scary at first, but one of the special things about it is how simple it really is. Each bit is presented as a yes-no choice: chicken or egg, live wire or neutral wire, to add 64 or not to, zero or one, that’s it.
+I know the idea of bits might sound scary at first, but one of the special things about it is how simple it really is. **Each bit is presented as a yes-no choice:** chicken or egg, live wire or neutral wire, to add 64 or not to, zero or one, that’s it.
 
 {{< callout context="note" icon="outline/photo" >}}
 
@@ -306,19 +202,19 @@ To peanut or not to peanut (Kelly in peanut shape)
 
 To illustrate an example, let’s take our 158 again and run it through my curated set of yes-no questions:
 
-1. Is 158… larger than or equal to 256? No! ❎
-2. Is 158… larger than or equal to 128? Yes! ✅ 158 - 128 = 30
-3. Is 30… larger than or equal to 64? No! ❎
-4. Is 30… larger than or equal to 32? No! ❎
-5. Is 30… larger than or equal to 16? Yes! ✅ 30 - 16 = 14
-6. Is 14… larger than or equal to 8? Yes! ✅ 14 - 8 = 6
-7. Is 6… larger than or equal to 4? Yes! ✅ 6 - 4 = 2
-8. Is 2… larger than or equal to 2? Yes! ✅ 2 - 2 = 0
-9. Is 0… larger than or equal to 1? No! ❎
+1. Is 158… larger than or equal to 256? No! {{< img src="images/gd-emotes/icons/x.png" class="smallemote">}}
+2. Is 158… larger than or equal to 128? Yes! {{< img src="images/gd-emotes/icons/checkmark.png" class="smallemote">}} 158 - 128 = 30
+3. Is 30… larger than or equal to 64? No! {{< img src="images/gd-emotes/icons/x.png" class="smallemote">}}
+4. Is 30… larger than or equal to 32? No! {{< img src="images/gd-emotes/icons/x.png" class="smallemote">}}
+5. Is 30… larger than or equal to 16? Yes! {{< img src="images/gd-emotes/icons/checkmark.png" class="smallemote">}} 30 - 16 = 14
+6. Is 14… larger than or equal to 8? Yes! {{< img src="images/gd-emotes/icons/checkmark.png" class="smallemote">}} 14 - 8 = 6
+7. Is 6… larger than or equal to 4? Yes! {{< img src="images/gd-emotes/icons/checkmark.png" class="smallemote">}} 6 - 4 = 2
+8. Is 2… larger than or equal to 2? Yes! {{< img src="images/gd-emotes/icons/checkmark.png" class="smallemote">}} 2 - 2 = 0
+9. Is 0… larger than or equal to 1? No! {{< img src="images/gd-emotes/icons/x.png" class="smallemote">}}
 
-This is interesting in a few ways. Each question is always double the one after it, 32 is 16 twice, 128 is 64 twice, so on and so forth. However, you can start trying out the numbers immediately after it: 159, 160, etc. What you’ll see is that they all eventually reach 0 in some way or another, meaning that if you add up all the values to the “Yes!” responses, you get back to the original number.
+This is interesting in a few ways. Notice The value in each question is twice that of the next one: 256 is 128 twice, 128 is 64 twice, so on and so forth. However, you can start trying out the numbers immediately after 158: 159, 160, etc. What you’ll see is that they all eventually reach 0 in some way or another, meaning that if you add up all the values to the “Yes!” responses, you get back to the original number.
 
-$$ 158 = 128 + 16 + 8 + 4 + 2 $$
+$$ 158 = 128 + 16 + 8 + 4 + 2. $$
 
 The “yes-no” responses act as digits for the number’s binary representation. In this case, we can write down 158 in binary as `010011110`.
 
@@ -332,15 +228,15 @@ It’s like a Rorschach test for numbers! Don’t you think?
 
 All numbers below 500 can be broken down into a sum with only these 9 numbers, and they either appear once (Yes) or not at all (No). This is what's known as a **9-bit number**.
 
-As stated earlier, a computer generally deals with 32 or 64 bits, meaning they have 32 or 64 of these yes-no questions, and they have very long strings of `0`s and `1`s!
+As stated earlier, a computer generally deals with 32 or 64 bits, meaning they have 32 or 64 of these yes-no questions, and they have very long strings of `0`s and `1`s! For example, the number 387420489 in binary looks like this:
 
-$$ 387420489_{10} = 00010111000101111001000101001001_2 $$
+$$ 387420489_{10} = 00010111000101111001000101001001_2. $$
 
 The maximum that a 32 bit number can hold is the number $1$, doubled 32 times, which amounts to $4,294,967,296$ (a huge number!), but since computers also need to store the number $0$, the actual cap is bumped down to $4,294,967,295$.
 
 Additionally, they might also need to store negative numbers in equal capacity, so the leading bit is typically reserved for a different yes-no question:
 
-> Is this number negative?
+> _Is this number negative?_
 
 The idea is that if the answer is no (meaning that it's a positive number), nothing happens. If the answer is yes (negative), then the actual number is **subtracted by** $\mathbf{4,294,967,296}$, ensuring that it stays negative. This is what's known as the **sign bit**.
 
@@ -350,24 +246,24 @@ This clamps our range of numbers between $-2,147,483,648$ and $2,147,483,647$, a
 
 I'll spare you most of the details of 64-bit values, since
 
-- They aren't needed for the vast majority of setups
+- They aren't needed for the vast majority of setups.
 - They lack out of the box implementaions, so you'll have to implement one yourself.
 
 As they have double the bits, two item counters can do the trick. And similar to how 32-bit numbers operate, they have a hard range that goes from $-9,223,372,036,854,775,808$ to $9,223,372,036,854,775,807$.
 
 {{< /callout >}}
 
-### Decimals and Floating-Point Values
+## Decimals and Floating-Point Values
 
 Whole numbers have one bit for the sign (the sign bit) and 31 for everything else... great. The problem comes when you try to put a decimal point somewhere.
 
-If you put it right in the middle:
+If you put it right in the middle, you get this:
 
-$$ 0001011100010111.1001000101001001_2 $$
+$$ 0001011100010111.1001000101001001_2. $$
 
 Now, the first 16 bits become part of the whole number, while the latter 16 are used for the fraction. This binary representation corresponds with:
 
-$$ \frac {387420489} {65536} = 5911\frac {37193} {65536} = 5911.5675201416015625 $$
+$$ \frac {387420489} {65536} = 5911\frac {37193} {65536} = 5911.5675201416015625. $$
 
 By doing this, you introduce two new problems:
 
@@ -381,9 +277,7 @@ By doing this, you introduce two new problems:
 
 {{< /callout >}}
 
-Don't get me wrong, there are valid uses for this kind of decimal point placement, perhaps you need position calculations to be consistent even at large distances, or maybe you want to simplify operations.
-
-That said, most of the time, this clean 50/50 decimal split is not needed. You might prefer going between -256 and 256 with more precision, or reach the tens of millions with less.
+Don't get me wrong, there are valid uses for this kind of decimal point placement, perhaps you need position calculations to be consistent even at large distances, or maybe you want to simplify operations. That said, most of the time, this clean 50/50 decimal split is not needed. You might prefer going between -256 and 256 with more precision, or reach the tens of millions with less.
 
 {{< callout context="note" icon="outline/photo" >}}
 
@@ -401,7 +295,7 @@ This is where you let computers memorize the decimal point for you: sacrifice 8 
 
 {{< /callout >}}
 
-This means a floating point technically consists of two numbers, one to locate the decimal point, and the other to represent the raw number.
+This means **a floating point technically consists of two numbers**, one to locate the decimal point, and the other to represent the raw number.
 
 There are 24 bits in the mantissa, which means we can expect about 6 to 7 significant digits of precision. This is more than enough for what we need... hopefully... I think.
 
@@ -416,9 +310,9 @@ Let's look at how to represent $\frac {503586} {262144} (\approx 1.92)$ in this 
 1. $503586_{10} = 1111010111100100010_2$.
 2. The number currently only has 19 bits, we can bump it up to 24 by doubling the number 5 times, or multiplying by $32$.
 
-$$ 503586_{10} \times 32_{10} = 16114752_{10} $$
+$$ 503586_{10} \times 32_{10} = 16114752_{10}, $$
 
-$$ 16114752_{10} = 111101011110010001000000_2 $$
+$$ 16114752_{10} = 111101011110010001000000_2. $$
 
 3. We can omit the leading `1`, our mantissa becomes `11101011110010001000000`.
 4. The denominator must be equivalently multiplied by 32, $262144 \times 32 = 8388608$.
@@ -426,17 +320,17 @@ $$ 16114752_{10} = 111101011110010001000000_2 $$
 6. The decimal point always evens out at $127$, since we're halving the mantissa 23 times, the exclssed exponent is $127_{10} - 23_{10} = 104_{10}$.
 7. $104_{10} = 1101000_{2}$. Our exponent is `01101000`.
 8. The sign bit is `0` since the number is positive.
-9. Combining it all into a single representation
+9. Combining it all into a single representation:
 
-`0 01101000 11101011110010001000000`
+   `0 01101000 11101011110010001000000`.
 
 This is how Geometry Dash internally stores the number as a TimerID.
 
 {{< /callout >}}
 
-Numbers lose precision as they get bigger in magnitude, TimerIDs like all other floats can only theoretically store second-accurate time up to `16,777,216.00` before it starts "skipping" (or counting by twos).
+It's important to note that numbers lose precision as they get bigger in magnitude. TimerIDs like all other floats can only theoretically store second-accurate time up to `16,777,216.00` before it starts "skipping" (or counting by twos).
 
-The Item Edit trigger sets a soft limit for what timer values it can output, between `-9,999,999.00` and `9,999,999.00`. You may want to consider storing the exponent on a separate ItemID variable to avoid reaching the cap.
+Additionally, the Item Edit trigger sets a soft limit for what timer values it can output, between `-9,999,999.00` and `9,999,999.00`. You may want to consider storing the exponent on a separate ItemID variable to avoid reaching the cap.
 
 {{< callout context="note" icon="outline/photo" >}}
 
