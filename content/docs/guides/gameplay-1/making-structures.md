@@ -1,22 +1,28 @@
 ---
 draft: false
-title: Making Structures
-seo:
-  title: How to Build Better Gameplay Structures in Geometry Dash
-  description: Learn how structuring affects readability, gameplay & decoration, and how to take advantage of it in order to build clearer Geometry Dash levels.
-  canonical: ""
-  noindex: false
-weight: 4180
-date: 2023-07-12T00:00:00.000Z
-description: Have you ever seen players complain about readability in a level? While a big part of unreadability stems from the decoration and gameplay itself, bad structuring can also make the level seem more messy and hence, unreadable. In this guide, we'll explore the reasons why good structuring can elevate a level's quality.
 authors:
   - komatic5
+title: Making Structures
+weight: 4180
+date: 2023-07-12T00:00:00.000Z
 contributors:
   - etherail
   - komatic5
+description: Have you ever seen players complain about readability in a level?
+  While a big part of unreadability stems from the decoration and gameplay
+  itself, bad structuring can also make the level seem more messy and hence,
+  unreadable. In this guide, we'll explore the reasons why good structuring can
+  elevate a level's quality.
 tags:
   - Grade 1
   - Types of Gameplay
+seo:
+  title: How to Build Better Gameplay Structures in Geometry Dash
+  description: Learn how structuring affects readability, gameplay & decoration,
+    and how to take advantage of it in order to build clearer Geometry Dash
+    levels.
+  canonical: ""
+  noindex: false
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
@@ -56,7 +62,7 @@ You can fix this by adding hazards to show that the player will die if they donâ
 
 Structures are also very good for preventing skips in gameplay. This is quite obvious; the sides of blocks simply kill players who try to cheese segments. Youâ€™ll have to do playtesting to identify where skips are in your level, then you can modify your structure shapes and add hazards accordingly.
 
-{{< img src="https://lh3.googleusercontent.com/d/11Pp3ksdMEG7mseYXOCfhYOBmpKxwTlns" >}}
+{{< youtube FyYm4E3DHF0 >}}
 
 If all else fails, put a wall of spikes at the floor and ceiling of your level. You can also put this contraption in your level to stop people from using Noclip.
 
