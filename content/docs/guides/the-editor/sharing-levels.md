@@ -1,18 +1,19 @@
 ---
 draft: false
-title: Sharing Levels
-weight: 1060
-date: 2023-03-20T00:00:00.000Z
-description: Whether you are sending your level for feedback, star rate, collabs, or as a gift for someone, it is handy to know how to upload your level. In this guide, we’ll explain how you can share levels.
 authors:
   - sparktwee
+title: Sharing Levels
+weight: 1090
+date: 2023-03-20T00:00:00.000Z
 contributors:
   - komatic5
   - sparktwee
   - lagwerious
+  - poryii
+description: Whether you are sending your level for feedback, star rate, collabs, or as a gift for someone, it is handy to know how to upload your level. In this guide, we’ll explain how you can share levels.
 tags:
   - Grade 0
-  - The Editor
+  - Basic Editor
 seo:
   title: How to Upload a Geometry Dash Level
   description: An explanation of every feature you can use when uploading a GD level.
@@ -21,14 +22,15 @@ seo:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - When you’re on the main level page, you can use the rightmost button to upload your level.
 - The level name and description can be set on this main page. Once you complete this, you must verify your level and all its coins.
 - You can set your level so everyone can view it, or only people with the level ID. You can also request a difficulty for the level.
-- Levels that were copied from other levels have a C tag, while high-object levels have a red Plus tag.
+- Levels that were copied from other levels have a C tag, (Copy Tag) while high-object levels have a red Plus tag. (High Objects Tab)
 
 {{< /callout >}}
 
-** **
+---
 
 # 1: The Main Page
 
@@ -36,7 +38,7 @@ When you first create a new level, or exit from the editor, you will be directed
 
 Notice the three big buttons at the center. From left to right, the tools button leads you to the editor, the yellow play button puts you in the level, and the red curvy arrow button is the upload button that will allow you to share your level.
 
-{{< img src="https://lh3.googleusercontent.com/d/1P3Ljtx9_CrtxT6amGPs8IeJK8KW0G3JI" >}}
+{{< img src="https://lh3.googleusercontent.com/d/1H8jWXFRV1C-KJhfNTCw9Ynq8PwoXI0ju" >}}
 
 # 2: Level Name and Description
 
@@ -48,7 +50,7 @@ Leaving the level name empty will give you its default name "Unnamed". For Descr
 
 Once that is settled, delete any start pos triggers, and verify your level. If you have user coins, you’ll need to collect them too before uploading your level.
 
-{{< img src="https://lh3.googleusercontent.com/d/1BGtQTyejX5or7TQkoWUaOUqz5rb0mrem" >}}
+{{< img src="https://lh3.googleusercontent.com/d/1tkGkY6aP_0gGu1cktiNgNbyHmg_fBMH0" >}}
 
 # 3: Public vs Unlisted
 
@@ -56,7 +58,7 @@ Once you press the red upload button, it will lead you to another checkbox to co
 
 You can request stars to help players know what difficulty to expect.
 
-{{< img src="https://lh3.googleusercontent.com/d/1AUzk1zx1pgzYIe_wUHqa4xddEYnuZj7V" >}}
+{{< img src="https://lh3.googleusercontent.com/d/1spZRo1-dSV657U0dV5IEnKmB7HjIncLh" >}}
 
 On the top right, you can see a gear which leads you to the other three elements.
 
@@ -64,29 +66,54 @@ If you choose to allow copy, the uploaded level will have a folder button allowi
 
 Ticking Requires Password will lock the level by a passcode-protected keypad. If players can type the right code in the keypad, they can copy the level. (Though from personal experience, I have bypassed some of them by completing practice mode.)
 
+{{< callout context="note" title="In 2.2 all levels are free to copy, so the Allow Copy and Requires Password options have been removed." icon="outline/info-circle" >}}
+{{< /callout >}}
+
 If you choose to upload your level as “Unlisted”, you’ll only allow your GD Friends to play the level, as long as you also give them the level ID. This is how creators can collab with each other and merge their parts.
 
-{{< img src="https://lh3.googleusercontent.com/d/19QA-zcQbgkWj1BClzlP_CLxgQq0tLda5" >}}
+{{< img src="https://lh3.googleusercontent.com/d/10HmKmmKuh2VQlvKVUBehv7UWnARcCbF3" >}}
 
 If you successfully upload your level, you will receive the official level ID that you can use to find it in the search bar (before that, the ID would show “NA”). Public levels will also be accessible through https://gdbrowser.com, while unlisted levels are not.
 
-# 4: Copied Level and Red Plus stickers
+# 4: Copied Level and Red Plus Stickers
 
-You might have noticed that some levels have the {{< img src="images/GDEmotes/Icons/CopiedLevel.png" class="emote">}} Copied Level and {{< img src="images/GDEmotes/Icons/RedPlus.png" class="emote">}} Red Plus sticker placed on the right of the level name.
-You might have noticed that some levels have the {{< img src="images/GDEmotes/Icons/CopiedLevel.png" class="emote">}} and {{< img src="images/GDEmotes/Icons/RedPlus.png" class="emote">}} sticker placed on the right of the level name.
+You might have noticed that some levels have the {{< img src="images/gd-emotes/icons/copied-level.png" class="emote">}} Copied Level and {{< img src="images/gd-emotes/icons/red-plus.png" class="emote">}} Red Plus sticker placed on the right of the level name.
+You might have noticed that some levels have the {{< img src="images/gd-emotes/icons/copied-level.png" class="emote">}} and {{< img src="images/gd-emotes/icons/red-plus.png" class="emote">}} sticker placed on the right of the level name.
 
-If a level has a {{< img src="images/GDEmotes/Icons/CopiedLevel.png" class="emote">}} sticker, it means it was originally copied from an existing level in the server. The original ID will also be displayed alongside the new copied ID. Many would assume that a level with {{< img src="images/GDEmotes/Icons/CopiedLevel.png" class="emote">}} means it is stolen. And you’d be correct sometimes, but other times it's used for collabs. In order to merge collab parts together, creators will need to share the level as unlisted and copying these parts will give you that {{< img src="images/GDEmotes/Icons/CopiedLevel.png" class="emote">}} sticker too.
+If a level has a {{< img src="images/gd-emotes/icons/copied-level.png" class="emote">}} sticker, it means it was originally copied from an existing level in the server. The original ID will also be displayed alongside the new copied ID. Many would assume that a level with {{< img src="images/gd-emotes/icons/copied-level.png" class="emote">}} means it is stolen. And you’d be correct sometimes, but other times it's used for collabs. In order to merge collab parts together, creators will need to share the level as unlisted and copying these parts will give you that {{< img src="images/gd-emotes/icons/copied-level.png" class="emote">}} sticker too.
 
-The {{< img src="images/GDEmotes/Icons/RedPlus.png" class="emote">}} sticker deals with Object count. If your level has more than 40,000 objects, this sticker will show up. Many levels have very high object counts for a variety of reasons. They range from poor optimization to visual details to effects.
+The {{< img src="images/gd-emotes/icons/red-plus.png" class="emote">}} sticker deals with Object count. If your level has more than 40,000 objects, this sticker will show up. Many levels have very high object counts for a variety of reasons. They range from poor optimization to visual details to effects.
 
-# 5: Misc. Features
+# 5: Exporting
 
-{{< img src="images/GDEmotes/Icons/x.png" class="emote">}} The red X deletes your level from existence. This cannot be undone.
+In the new 2.209 update, RobTop decided to add a feature similar to the Geode mod GDShare, which was a mod that allowed users to share levels as .gmd files, prior to the 2.209 update. It does the same thing, except the buttons are in different locations. There are several benefits to this, like sharing levels without having to unlist them every time for a collab, or even making backups for your level in case you delete it accidentally.
 
-The {{< img src="images/GDEmotes/Buttons/HelpButton.png" class="emote">}} button directs you to the outdated GD Guide that inspired GDCS to exist and surpass it.
+Once you press the Pause button in the top right corner of the editor (or press esc) there will be a button called "Export." Press that button and a popup will appear, asking you where you would like to export the level to.
 
-{{< img src="images/GDEmotes/Buttons/Files.png" class="emote">}} The File button lets you duplicate your level. This is perfect for backups.
-{{< img src="images/GDEmotes/Buttons/MoveToTop.png" class="emote">}} The white up arrow places the level you're making to the top of your created levels list.
+{{< img-grid >}}
+
+{{< img src="https://lh3.googleusercontent.com/d/18VXhFBSSWqg_2Nt3D1sMCtvedMww2HhJ" >}}
+
+{{< img src="https://lh3.googleusercontent.com/d/1NwtPf8X_AnJQCOulOd-ItQzOS3wYU7Z8" >}}
+{{< /img-grid >}}
+
+Then, it will save the level as a .gdlvl file. You can share this with anyone you want, through any external apps such as Discord.
+
+{{< img src="https://lh3.googleusercontent.com/d/1K_DibJq7QkxJqpycAaogqB6GYU3UxLLi" >}}
+
+Once the recipient downloads the .gdlvl file, they can simply upload the file on the bottom left of the Create menu.
+
+{{< img src="https://lh3.googleusercontent.com/d/1X64sHqhr94m9vMSgK4YQWBKGtrCLV7LW" >}}
+
+# 6: Misc. Features
+
+The {{< img src="images/gd-emotes/icons/x.png" class="emote">}} red X deletes your level from existence. This cannot be undone.
+
+The {{< img src="images/gd-emotes/buttons/help-button.png" class="emote">}} button directs you to the outdated GD Guide that inspired GDCS to exist and surpass it.
+
+The {{< img src="images/gd-emotes/buttons/files.png" class="emote" >}} File button lets you duplicate your level. This is perfect for backups.
+
+The {{< img src="images/gd-emotes/buttons/move-to-top.png" class="emote">}} white up arrow places the level you're making to the top of your created levels list.
 
 On the left, you'll see a lone folder staying away from the crowd on the right. If you want to categorize your levels and organize them into previews, collab parts, fully uploaded levels, experiments, or whatever category you wish, this folder will be your best friend.
 

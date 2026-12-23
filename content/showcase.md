@@ -7,10 +7,11 @@ toc: false
 type: hub
 seo:
   title: Creator Showcase
-  description: ""
+  description: Explore levels made by Geometry Dash Creator School users.
   canonical: ""
   noindex: false
 ---
+
 <div style="text-align: left;">
 {{< callout context="tip" title="This page shows levels made by our users. Feel free to check them out!" icon="outline/info-circle" >}}
 {{< /callout >}}

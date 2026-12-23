@@ -20,13 +20,14 @@ seo:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - Inspiration is a type of creative drive to do things. It's often useful to get ideas for your levels.
 - Once you've decided on an idea for your level, you can find inspiration from other levels, the internet, talking to people, and real life.
 - Be sure to save your inspiration sources. When using your inspiration, make sure you have enough sources to make something that's more original.
 - Finally, take care of yourself and be patient. Inspiration isn't always going to be an instantaneous process.
-{{< /callout >}}
+  {{< /callout >}}
 
-** **
+---
 
 **Inspiration** is a type of creative drive to do something. While it can help you with motivation, inspiration is not the same thing. Instead, it’s merely a catalyst that’ll help to realize your ideas.
 
@@ -36,7 +37,7 @@ Before looking for inspiration, it’s important to establish what you want to a
 
 Figure out how you want your level to look/play, and have an idea of what you want to convey from your level. Once you have this in mind, you can search for inspiration in places that most likely have what you want.
 
-If you’re struggling to make a level idea, the inspiration process can be helpful for that *to an extent*. Note however, that the more nebulous and broad your goals are, the less useful any particular inspiration will be.
+If you’re struggling to make a level idea, the inspiration process can be helpful for that _to an extent_. Note however, that the more nebulous and broad your goals are, the less useful any particular inspiration will be.
 
 # 2: Finding Inspiration
 
@@ -100,8 +101,8 @@ Be patient. Inspiration isn't guaranteed to be instantaneous. It really can come
 
 # Sources
 
-- [Best Sources of Inspiration for an Artist](<https://fineartshippers.com/best-sources-of-inspiration-for-an-artist/>)
-- [What is Inspiration and Why is it so Important?](<https://www.wework.com/ideas/professional-development/creativity-culture/what-is-inspiration-and-why-is-it-so-important>)
+- [Best Sources of Inspiration for an Artist](https://fineartshippers.com/best-sources-of-inspiration-for-an-artist/)
+- [What is Inspiration and Why is it so Important?](https://www.wework.com/ideas/professional-development/creativity-culture/what-is-inspiration-and-why-is-it-so-important)
 
 **Video:**
 {{< youtube s8DIK6qT8TM >}}

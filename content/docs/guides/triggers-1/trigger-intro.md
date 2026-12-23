@@ -20,13 +20,15 @@ seo:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - Triggers are objects that change the properties of other objects.
 - Some triggers take a certain time to work, known as Duration. Most use Groups, which tell them what objects to target. Some even use special IDs besides groups too.
 - To use triggers, decide which one you want, then place it down and set it up. Playtest to make sure the effect works as you expected.
 
 {{< /callout >}}
 
-** **
+---
+
 # 1: What Are Triggers?
 
 Triggers are objects that can change the properties of other objects. You can use triggers to make objects change colors, move around, rotate, and so on. In the editor, triggers are just colored circles with a tag and a number on them. However, when you’re playing a level, they are invisible.
@@ -47,11 +49,11 @@ People have even made entire games inside of GD; some examples include Geometry 
 
 As you may expect, some triggers are easier to use than others. However, we can categorize them based on what features they have.
 
-One of these features is duration; some triggers work instantly, while others may work over a period of time. __The time a trigger takes to work__ is known as its **duration**. You can see how long a trigger’s duration is by going to Editor Settings and enabling Duration Lines.
+One of these features is duration; some triggers work instantly, while others may work over a period of time. **The time a trigger takes to work** is known as its **duration**. You can see how long a trigger’s duration is by going to Editor Settings and enabling Duration Lines.
 
-Another one is groups. **Groups** allow you to __specify what objects a trigger should target__, and are a part of almost every trigger. We’ll discuss them more in a few lessons.
+Another one is groups. **Groups** allow you to **specify what objects a trigger should target**, and are a part of almost every trigger. We’ll discuss them more in a few lessons.
 
-And yet another one is **Special IDs**. Alongside groups, __some triggers need separate IDs to function properly__. For example, Collision triggers require a group and two Collision Blocks to function. This’ll be covered in later lessons.
+And yet another one is **Special IDs**. Alongside groups, **some triggers need separate IDs to function properly**. For example, Collision triggers require a group and two Collision Blocks to function. This’ll be covered in later lessons.
 
 # 3: How to Use Triggers
 

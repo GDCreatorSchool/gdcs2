@@ -20,17 +20,19 @@ seo:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - Shapes are more dynamic when you avoid making them even - for instance, dividing them perfectly in half.
 - Eliminating evenness in your work can help make your decoration more dynamic and natural.
 
 {{< /callout >}}
 
 {{< callout context="danger" title="This is an advanced guide." icon="outline/alert-octagon" >}}
-- If you're newer to creating, it is *highly recommended* that you learn what's in the Beginner and Intermediate guides first.
-- Of course, we can't stop you from reading ahead, but you may struggle to apply the concepts in these guides while also learning to create.
-{{< /callout >}}
 
-** **
+- If you're newer to creating, it is _highly recommended_ that you learn what's in the Beginner and Intermediate guides first.
+- Of course, we can't stop you from reading ahead, but you may struggle to apply the concepts in these guides while also learning to create.
+  {{< /callout >}}
+
+---
 
 # 1: What Is Evenness?
 
@@ -46,26 +48,26 @@ Additionally, **evenness makes it hard to "read" your deco**. With the squares i
 Basically, **avoid perfectly dividing things in two**, and **make sure you have clear contrast**.
 {{< /callout >}}
 
-While it's effectively impossible to remove *all* evenness from your deco, reducing it as much as possible will greatly help your design skills.
+While it's effectively impossible to remove _all_ evenness from your deco, reducing it as much as possible will greatly help your design skills.
 
 ## Where Evenness Occurs
 
 Evenness can occur with any design element. Here are some examples of it occurring.
 
 - **Lines:** Lines with the same length are even. This also applies to the lines that make up shapes, such as in the image above.
-{{< img src="https://lh3.googleusercontent.com/d/1TlmfJ56lPJNgQl52XtjITs1YQopgkQVo">}}
+  {{< img src="https://lh3.googleusercontent.com/d/1TlmfJ56lPJNgQl52XtjITs1YQopgkQVo">}}
 
 - **Curves:** Curves with clear symmetry are typically even. This is a clear example of evenness making deco less dynamic, as the curves on the right side direct the eye much more effectively.
-{{< img src="https://lh3.googleusercontent.com/d/1BoPOTNK5FaWWgld5RVMpICX_qpkXpUVn">}}
+  {{< img src="https://lh3.googleusercontent.com/d/1BoPOTNK5FaWWgld5RVMpICX_qpkXpUVn">}}
 
 - **Angles:** Shapes with the same interior angles inside them are even. This occurs frequently for good reason in manmade designs (e.g., squares & rectangles) but is much harder to find in nature.
-{{< img src="https://lh3.googleusercontent.com/d/1WYEc-dD7m5A1ZcNOv7XGEkrD9A_sG2cu">}}
+  {{< img src="https://lh3.googleusercontent.com/d/1WYEc-dD7m5A1ZcNOv7XGEkrD9A_sG2cu">}}
 
 - **Size:** Shapes with the same size are even. The example above shows this pretty clearly. However, this can also apply to shapes that look completely different but take up the same area.
 
-- **Color:** Colors that take up the same *total area on screen* are even. This is similar to the size example, but the colors don't have to be directly next to each other for this to happen.
+- **Color:** Colors that take up the same _total area on screen_ are even. This is similar to the size example, but the colors don't have to be directly next to each other for this to happen.
   - This also applies to components of color, such as value and saturation.
-{{< img src="https://lh3.googleusercontent.com/d/1gk7D9EAe0kOU53Fmergrt6UrIp4pqmw8">}}
+    {{< img src="https://lh3.googleusercontent.com/d/1gk7D9EAe0kOU53Fmergrt6UrIp4pqmw8">}}
 
 - **Detail:** Objects with the same level of detail are even. This also applies detailing methods such as rendering and texturing.
 
@@ -75,13 +77,13 @@ There are many common ways for evenness to unintentionally sneak itself into you
 
 {{< img src="https://lh3.googleusercontent.com/d/1kU-0C38miHVeJdXHDH_PH5vUdCvBgpXm">}}
 
-** **
+---
 
 ### Issue 1: Sandwiching
 
 This occurs when you have **many even details in one area**.
 
-Usually, sandwiching is a result of bad detail grouping, meaning your details are evenly spread out. This is why the [Making Blocks](/docs/guides/deco-1/making-blocks/#3-making-details) guide recommends placing most details at the *edges* and *corners* of blocks; it helps group details better and avoid sandwiching.
+Usually, sandwiching is a result of bad detail grouping, meaning your details are evenly spread out. This is why the [Making Blocks](/docs/guides/deco-1/making-blocks/#3-making-details) guide recommends placing most details at the _edges_ and _corners_ of blocks; it helps group details better and avoid sandwiching.
 
 Sandwiching is very noticeable on the wrecked car model in the image above. The red lines represent areas with the same length, while the purple areas have similar sizes.
 
@@ -109,7 +111,7 @@ This section goes over how to spot evenness in your work, ways to fix it, and so
 
 While avoiding evenness is important, it's not the end of the world if you have some in your work. Additionally, the way you try to fix it can lead to more problems down the line if you aren't careful.
 
-As such, it's important to tackle these techniques in order, and learn them *after* you already have the skills to comfortably decorate.
+As such, it's important to tackle these techniques in order, and learn them _after_ you already have the skills to comfortably decorate.
 
 ## Spotting Evenness
 
@@ -147,24 +149,28 @@ This solution is the simplest: simply move, rotate, and scale objects to remove 
 For instance, in the original image at the start of this guide, I scaled one square up on its Y axis and scaled the other down, which removed the evenness.
 
 **Pros:**
+
 - Simple and easy to do.
 - Very effective and versatile; can be used in many situations.
 
 **Cons:**
+
 - Can be very limited in certain situations - for instance, it's hard to move objects around when they affect gameplay.
 - May not actually fix the underlying evenness; in the worst scenarios, it's basically useless.
 
 {{< /tab >}}
 {{< tab "Simplify" >}}
 
-As mentioned before, evenness can get worse the more complex your deco is. As such, removing details and shapes you don't *really* need can help fix (or simplify) the issue.
+As mentioned before, evenness can get worse the more complex your deco is. As such, removing details and shapes you don't _really_ need can help fix (or simplify) the issue.
 
 In general, it's important to eliminate evenness before you add complexity to your deco. That way, you'll avoid having to do this step.
 
 **Pros:**
+
 - Reduces the problem scope: instead of fixing 50 evenness problems, you only have to deal with 10.
 
 **Cons:**
+
 - Very limited when every detail is essential (gameplay objects, for instance).
 - Can lead to other problems if your underlying design is boring: removing details could make your deco look worse.
 
@@ -176,37 +182,41 @@ Evenness matters more when it's noticeable, which will be explained in the Hiera
 For instance, evenness can occur frequently inside textures or static, but it doesn't matter as much because you're not combing through a texture to find every even pixel.
 
 **Pros:**
+
 - Very easy to do.
 - Most people won't notice unless they're trained to spot evenness.
 
 **Cons:**
-- Most limited option, as removing contrast can cause major problems in your deco. I suggest only doing this on the least important details, and *not* on things like gameplay objects.
+
+- Most limited option, as removing contrast can cause major problems in your deco. I suggest only doing this on the least important details, and _not_ on things like gameplay objects.
 - Less effective with larger objects that are harder to hide.
 - Masking the issue doesn't remove it fully.
 
 {{< /tab >}}
 {{< tab "Increase Complexity (risky)" >}}
 
-Sometimes, adding *more* detail can fix an evenness issue. For instance, subdividing an object (and making sure the division isn't even) can help fix some evenness issues.
+Sometimes, adding _more_ detail can fix an evenness issue. For instance, subdividing an object (and making sure the division isn't even) can help fix some evenness issues.
 
 However as mentioned before, evenness can also get worse the more complex your deco is. That's what makes this method so risky; it can be like spamming objects on your deco to try and make it look "better", but only making it look worse.
 
 **Pros:**
+
 - Relatively easy, especially when starting to decorate an object.
 - Most people won't notice unless they're trained to spot evenness.
 
 **Cons:**
+
 - Insanely risky; can backfire and introduce more evenness.
 - Time-consuming as adding more detail takes a lot of time and resources.
 
 {{< /tab >}}
 {{< /tabs >}}
 
-** **
+---
 
 ## Ignoring Evenness
 
-There are a few instances where you should actually *ignore* evenness in your work, or introduce it intentionally. It takes experience and skill to know when to ignore it, but some scenarios are listed below.
+There are a few instances where you should actually _ignore_ evenness in your work, or introduce it intentionally. It takes experience and skill to know when to ignore it, but some scenarios are listed below.
 
 ### Exception 1: Repetition
 
@@ -214,13 +224,13 @@ While it's important to have dynamic deco, having "too much" can become way too 
 
 For instance, if you have thirty different types of spikes in your level, it becomes much harder to process since many different pieces of deco serve the same function. It's more effective to use only two or three spike designs in a part, so there isn't as much to process.
 
-The image below does just this. The spikes and saws are reused through the part. Additionally, the design in the top left features some clear repetition. Not only does this save time (since I can just use {{< img src="images/GDEmotes/Buttons/Copy+Paste.png" class="emote">}}), but it also prevents the deco from getting too chaotic.
+The image below does just this. The spikes and saws are reused through the part. Additionally, the design in the top left features some clear repetition. Not only does this save time (since I can just use {{< img src="images/gd-emotes/buttons/copy-plus-paste.png" class="emote">}}), but it also prevents the deco from getting too chaotic.
 
 {{< img src="https://lh3.googleusercontent.com/d/1W1Ee3u4pvLvGVRkB9EcSna_moi2Zqw_p">}}
 
 ### Exception 2: Echoing
 
-Echoing is similar to repetition, but not exactly the same. While repetition is repeating the *exact same* element or detail, echoing is **repeating the same idea** in your work. Just like repetition, this helps make your deco more unified, though it is more advanced as it allows room for more variety and complexity.
+Echoing is similar to repetition, but not exactly the same. While repetition is repeating the _exact same_ element or detail, echoing is **repeating the same idea** in your work. Just like repetition, this helps make your deco more unified, though it is more advanced as it allows room for more variety and complexity.
 
 An example of echoing is this art by Sin jong hun. The ruins, buildings, and even the environment reuse the idea of concentric circles. While this idea appears in very different contexts (such as manmade structures and nature), the general idea is reused multiple times.
 
@@ -236,7 +246,7 @@ Directionality is basically **how objects "point" in a direction**.
 
 For instance, a circle doesn't "point" in a direction because it doesn't have any points. However, a triangle (e.g., an arrow symbol ➡️) shows direction.
 
-While this is *incredibly* useful for shape design and composition, as you'll see in later guides, it's also important to have some "rest areas" where your eyes aren't constantly being moved around. This way, you aren't constantly overwhelming viewers.
+While this is _incredibly_ useful for shape design and composition, as you'll see in later guides, it's also important to have some "rest areas" where your eyes aren't constantly being moved around. This way, you aren't constantly overwhelming viewers.
 
 Here's another example by Sin jong hun. While there are many shapes that convey direction in this art, there are also many rest areas.
 
@@ -248,7 +258,7 @@ Here's a breakdown of some rest points, which are marked in green.
 
 ### Exception 4: Rhythm
 
-Rhythm is similar to directionality, but more general; you **lead the viewer's eye around** by creating *patterns* in your work. Intuitively, this requires some sort of repetition or echoing.
+Rhythm is similar to directionality, but more general; you **lead the viewer's eye around** by creating _patterns_ in your work. Intuitively, this requires some sort of repetition or echoing.
 
 Here's an example by Zhu Weiwei. The rocks in the foreground and background are arranged to lead your eye through the scene. They all share similar shapes, lighting, color, and texture, which helps make this more effective.
 
@@ -272,7 +282,7 @@ Symmetry can be seen frequently with objects such as entrances and doorways, but
 
 Let's say you're dividing an object into two parts. As we've discussed, you'll likely want to avoid a perfect 50:50 split (or ratio) between the parts. But **is there a “best” ratio to divide your object with?** This question is one I'll "answer" here.
 
-In reality, there is no "best" ratio as it depends on what you want. Obviously, a 50:50 ratio is even, meaning both parts will look the same. However, depending on the circumstances you may not want a ratio like 90:10 as it makes one object *far* too small.
+In reality, there is no "best" ratio as it depends on what you want. Obviously, a 50:50 ratio is even, meaning both parts will look the same. However, depending on the circumstances you may not want a ratio like 90:10 as it makes one object _far_ too small.
 
 However, there is a decent ratio you can use in a variety of circumstances: **70:30**.
 

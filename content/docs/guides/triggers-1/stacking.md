@@ -14,6 +14,12 @@ tags:
   - Trigger Concepts
 ---
 
+{{< callout context="caution" title="This guide is outdated" icon="outline/alert-triangle" >}}
+
+Check the [Stacking Properties](/docs/guides/triggers-2/stacking-properties/) guide for the full version.
+
+{{< /callout >}}
+
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
 
 - Trigger stacking is how different triggers with overlapping durations combine their effects together.
@@ -21,7 +27,7 @@ tags:
 
 {{< /callout >}}
 
-** **
+---
 
 # 1: No Stacking
 
@@ -40,7 +46,7 @@ Certain types of triggers can override the effects of other active triggers.
 
 - **Color Triggers**
 
- If a color trigger is activated while another is also active, the trigger that is activated last will override the previous one.
+If a color trigger is activated while another is also active, the trigger that is activated last will override the previous one.
 
 {{< youtube GeMjRHI9VfQ >}}
 

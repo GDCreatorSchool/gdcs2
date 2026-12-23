@@ -18,6 +18,7 @@ seo:
   canonical: ""
   noindex: false
 ---
+
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
 
 - Before starting, clarify the layout’s purpose and mood. Decide if it’s meant to be standalone or decorated, and identify the style you want to achieve.
@@ -25,10 +26,9 @@ seo:
 - Your gameplay decisions should fit with the song’s current pace and mood. Use gameplay motifs, speed changes, and carefully set up transitions in order to enhance the overall gameplay experience and enjoyability.
 - Self-review and peer feedback can improve the layout’s playability and visuals. Be flexible when considering feedback and remember to trust your vision.
 
-
 {{< /callout >}}
 
-- - -
+---
 
 Gameplay is pretty self-explanatory: **it's what the player plays when they engage with the level**, I'm sure this is a shocker.
 
@@ -40,7 +40,7 @@ It is important to note that this guide should be taken as a pointer in the righ
 
 ## Know What You Want
 
-This is the question every creator should ask themselves before even picking a song. *What is my vision?*
+This is the question every creator should ask themselves before even picking a song. _What is my vision?_
 
 Do you want to make a layout that stands on its own? Or do you want it to be decorated?
 Do you want it to be mechanically impressive? Do you want it to be super fun to play? Do you want it to be super unique? Or do you want it to be a good all-rounder? These are some of the questions you should be asking yourself before making a layout.
@@ -59,10 +59,10 @@ Section your song into predrop, and drop, maybe even a post-drop. Decide your la
 
 I will section my song into the following:
 
-* 0:22 - 0:44 - Predrop
-* 0:44 - 1:17 - “Soft” Drop
-* *Song cut*
-* 3:31 - 4:15 “Hard” Drop
+- 0:22 - 0:44 - Predrop
+- 0:44 - 1:17 - “Soft” Drop
+- _Song cut_
+- 3:31 - 4:15 “Hard” Drop
   Total runtime: 1 minute 31 seconds (standard layout).
 
 # 2: Building
@@ -99,7 +99,7 @@ I also sometimes use a teleportal to teleport the player off the ground, but I w
 **Base Gameplay**<br>
 So now we really start to get into the meat and potatoes of layout creation.
 
-Gamemode decisions are really important here, *since this part of the song features very short, sort of retro sounds, these are most suitable to represent with small, spontaneous jumps*. I find the most fitting gamemode for this would be a mini-cube, although a mini-ufo would also work, I find that this is most suited to **grounded** gameplay, meaning **gameplay that takes place on the actual ground of the level as opposed to just floating blocks**.
+Gamemode decisions are really important here, _since this part of the song features very short, sort of retro sounds, these are most suitable to represent with small, spontaneous jumps_. I find the most fitting gamemode for this would be a mini-cube, although a mini-ufo would also work, I find that this is most suited to **grounded** gameplay, meaning **gameplay that takes place on the actual ground of the level as opposed to just floating blocks**.
 
 Also, try to incorporate **gameplay motifs**, **which are gameplay elements that repeat with the repetition of the song**. Although, don’t mistake this with lazily copy-pasting gameplay elements, still have some variation between repetition of aspects, this gives the layout a more consistent feel, while the slight variations keep it from feeling lazy.
 
@@ -108,7 +108,7 @@ Another thing to think about is how every movement leads into the next. If you w
 The last thing to consider is speed changes. Speed is something that is super useful, but if used wrong can absolutely ruin your layout. I usually split speed changes into four general, but not comprehensive, categories:
 
 **Short Incremental**<br>
-These speed changes are usually used for conveying small, brief changes in speed in a song, usually changing *1 step* (for example, 1x -> 2x speed would count as one step) for a brief moment then going back. These are very useful for giving your layout a sense of *momentum*.
+These speed changes are usually used for conveying small, brief changes in speed in a song, usually changing _1 step_ (for example, 1x -> 2x speed would count as one step) for a brief moment then going back. These are very useful for giving your layout a sense of _momentum_.
 
 {{< img src="https://lh3.googleusercontent.com/d/1NC7roO_Zvy7d4fpzdhbl_iw_vGHXiCYc" >}}
 
@@ -116,7 +116,7 @@ These speed changes are usually used for conveying small, brief changes in speed
 These speed changes are usually used for conveying small, but extended changes in a song’s speed. Again, usually changing 1 step, but not reverting to the original speed. This can be used to give a sense of “speeding up” without the huge impact that comes from going from 2x to 4x, for example.
 
 **Short Burst**<br>
-These speed changes are used for conveying big drum kicks, snares, or other sounds of the sort. These usually change 2 or more steps briefly, then change back. Short bursts are nice for giving your clicks a satisfying **impact**. That is, *a large movement relative to the movements around, usually to emphasize a specific note or sound*. This can also be achieved with vertical movement, such as a steep slope movement or moving block.
+These speed changes are used for conveying big drum kicks, snares, or other sounds of the sort. These usually change 2 or more steps briefly, then change back. Short bursts are nice for giving your clicks a satisfying **impact**. That is, _a large movement relative to the movements around, usually to emphasize a specific note or sound_. This can also be achieved with vertical movement, such as a steep slope movement or moving block.
 
 {{< img src="https://lh3.googleusercontent.com/d/1vQBgpL3Yc-4qxFHrsZXoX9qfO9uCYAjK" >}}
 
@@ -157,7 +157,7 @@ If you have people that are able to play your level/able to give accurate feedba
 
 # 4: Conclusion
 
-That last statement above is how this entire guide should be taken. I find that these procedures, tips and tricks work for *me*, however they may not work for *you*. This guide is to be taken as a suggestion, to widen your options and knowledge of things that you *could* do, not things that you *have* to do.
+That last statement above is how this entire guide should be taken. I find that these procedures, tips and tricks work for _me_, however they may not work for _you_. This guide is to be taken as a suggestion, to widen your options and knowledge of things that you _could_ do, not things that you _have_ to do.
 
 Gameplay is about having fun, visualizing what you have in your head, and putting it into a creation only you can fully appreciate.
 

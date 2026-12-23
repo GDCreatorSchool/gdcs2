@@ -1,6 +1,11 @@
 ---
 draft: false
 title: Polishing
+seo:
+  title: How to Polish Geometry Dash Decoration
+  description: Learn how to polish Geometry Dash levels by refining details & fixing visual issues.
+  canonical: ""
+  noindex: false
 weight: 5126
 date: 2023-03-10T00:00:00.000Z
 description: Once you've finished making shapes for your decoration, it's time to make them look more presentable. This guide will help you to polish your decoration and make it look more professional.
@@ -15,29 +20,31 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - Polishing your level allows you to fix visual errors in your decoration.
 - You’ll want to look out for both visual bugs and messy decoration when polishing.
 - Playtesting and getting help from others will help you to avoid many visual errors.
-{{< /callout >}}
+  {{< /callout >}}
 
-** **
+---
 
 # 1: Types of Polishing
 
-**Polishing** is the __process of finalizing a level's decoration.__ After you’ve transferred your ideas to your level, you’ll often find that the level looks rough visually. This step is where you iron out these visual errors and make your level look more presentable.
+**Polishing** is the **process of finalizing a level's decoration.** After you’ve transferred your ideas to your level, you’ll often find that the level looks rough visually. This step is where you iron out these visual errors and make your level look more presentable.
 
 You’ll want to look out for two main issues when polishing: visual bugs and messy decoration. Visual bugs are decorations and/or artifacts that are not intended to be in the level. Messy decoration clashes with other objects, making the level look disorganized. This distinction allows you to focus on what needs polishing, rather than adding unnecessary polish to already good-looking decoration.
 
-Note that in the following sections, we include lists of examples. *These lists are not exhaustive!* They should be used as a jumping-off point, from which you can identify other discrepancies you want to polish too.
+Note that in the following sections, we include lists of examples. _These lists are not exhaustive!_ They should be used as a jumping-off point, from which you can identify other discrepancies you want to polish too.
 
 # 2: Fixing Visual Bugs
 
 Visual bugs are pretty much inevitable, no matter how much time you spend polishing. You will always spot visual bugs, even after you upload a level. Minimizing distracting visual bugs, however, is possible. Replaying your level with different setups, getting other people to playtest, and asking for feedback will allow you to spot the bugs that you would otherwise gloss over.
 
 It also helps to know where visual bugs usually crop up. The following is a list of some common ones.
+
 ## Layering Issues
 
-Perhaps the most common visual bug that exists, layering bugs occur when objects that should be on *top* of other objects are below instead.. You’ll want to look out for blending objects in particular, because they'll always render below non-blending objects on the same Z layer.
+Perhaps the most common visual bug that exists, layering bugs occur when objects that should be on _top_ of other objects are below instead.. You’ll want to look out for blending objects in particular, because they'll always render below non-blending objects on the same Z layer.
 
 One such example is in Hypersonic by Viprin and more, as shown below - the glow on top of the 3DL is above the player, but the rest of the decoration is below.
 
@@ -74,6 +81,7 @@ The image below is an example of this, where the curve is clearly misaligned, bu
 When you combine your ideas, you’ll find that they don’t always fit together. They clash and look disorganized, or that the level generally feels messy. You’ll want to polish and clean up your decoration, so that it fulfills how you intend it to look. Finding a good balance between a polished look and a varied look is based on your taste, so there is no one-size-fits-all method to merge decoration.
 
 When decoration does clash, there are some usual suspects. The following is a list of some of them:
+
 ## High Detail, Low Contrast
 
 When you have a lot of detailed objects but not a lot of color contrast, you'll often get messiness. This makes things appear very cluttered, which only does more harm than good.

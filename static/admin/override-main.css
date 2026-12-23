@@ -1,31 +1,29 @@
 :root {
-  --sl-color-white: hsl(224, 10%, 10%) !important;
-  --sl-color-gray-1: hsl(224, 14%, 16%) !important;
-  --sl-color-gray-6: hsl(224, 20%, 94%) !important;
-  --sl-color-gray-7: hsl(224, 19%, 97%) !important;
-  --sl-color-black: hsl(0, 0%, 100%) !important;
-  --sl-color-bg-inline-code: hsl(224, 20%, 94%) !important;
-  --sl-color-text: #1a1a1a !important;
+    --sl-color-white: hsl(224, 10%, 10%) !important;
+    --sl-color-gray-1: hsl(224, 14%, 16%) !important;
+    --sl-color-gray-6: hsl(224, 20%, 94%) !important;
+    --sl-color-gray-7: hsl(224, 19%, 97%) !important;
+    --sl-color-black: hsl(0, 0%, 100%) !important;
+    --sl-color-bg-inline-code: hsl(224, 20%, 94%) !important;
+    --sl-color-text: #1a1a1a !important;
 
-  /* bootstrap fallback */
-  --bs-gray-100: #f3f4f6;
-  --bs-gray-300: #d1d5db;
-
+    /* bootstrap fallback */
+    --bs-gray-100: #f3f4f6;
+    --bs-gray-300: #d1d5db;
 }
 
 pre {
-  background: var(--sl-color-gray-6) !important;
-  padding: 12px;
-  border-radius: 6px;
+    background: var(--sl-color-gray-6) !important;
+    padding: 12px;
+    border-radius: 6px;
 }
 
 code {
-  background-color: var(--sl-color-gray-6) !important;
-  color: #1a1a1a !important;
-  padding: 3px;
-  border-radius: 3px;
+    background-color: var(--sl-color-gray-6) !important;
+    color: #1a1a1a !important;
+    padding: 3px;
+    border-radius: 3px;
 }
-
 
 /* Note: emote css is manually copied from assets/scss/..., might introduce differences later on
 if the main files at assets are modified, but it doesn't matter that much */

@@ -10,7 +10,7 @@ if (!fs.existsSync(targetDir)) {
 }
 
 const files = fs.readdirSync(publicDir);
-const mainCSS = files.find(f => f.startsWith('main.') && f.endsWith('.css'));
+const mainCSS = files.find((f) => f.startsWith('main.') && f.endsWith('.css'));
 
 if (mainCSS) {
     const src = path.join(publicDir, mainCSS);

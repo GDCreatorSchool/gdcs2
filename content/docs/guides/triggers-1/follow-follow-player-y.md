@@ -1,6 +1,11 @@
 ---
 draft: false
 title: Follow & Follow Player Y
+seo:
+  title: How to Use Follow Triggers in Geometry Dash
+  description: Learn how Follow and Follow Player Y triggers move objects relative to other objects or the player in Geometry Dash levels.
+  canonical: ""
+  noindex: false
 weight: 3090
 date: 2024-01-08T00:00:00.000Z
 description: The Follow & Follow Player Y triggers let you copy movements from a group or the player onto another group. This guide explains how to use both.
@@ -14,12 +19,14 @@ tags:
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
 - The Follow Trigger copies one object’s movements to a group. You can use X/Y mod to multiply the X and Y movements accordingly.
 - The Follow Player Y trigger sets objects’ Y positions to the player’s. You can change the speed of the objects, or how much delay they have when copying the player’s movements.
 
 {{< /callout >}}
 
-** **
+---
+
 # 1: Follow Trigger
 
 The Follow trigger copies one object’s movements to another set of objects. The Center group must be a One-Object group or a Parent Group, as usual.
@@ -62,4 +69,3 @@ You’ll notice that when multiple objects are involved in the trigger, they’l
 {{< youtube hJhbc8x7-oU >}}
 
 Follow Player Y triggers stack normally, just like Move triggers do. You don't need to do anything additional to get them to stack.
-

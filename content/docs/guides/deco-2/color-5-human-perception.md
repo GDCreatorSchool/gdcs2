@@ -1,6 +1,11 @@
 ---
 draft: false
 title: Color 5 (Human Perception)
+seo:
+  title: How Human Color Perception Affects Geometry Dash Decoration
+  description: Learn how people process and perceive color and how you can apply that knowledge.
+  canonical: ""
+  noindex: false
 date: 2024-05-31T00:00:00.000Z
 weight: 8050
 description: This guide is all about how we process and perceive colors. This content is optional for understanding more about colors, but it does contain interesting information which you can still apply sooner or later.
@@ -13,15 +18,15 @@ tags:
   - Grade 2
   - Light & Color
 ---
+
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
 
 - Our eyes contain rods and cones which let us perceive color. Color blindness occurs when a cone malfunctions.
 - Color relativity changes our perception of color based on the surrounding colors. This can lead to many unique visual illusions. As a result, there are also ‘impossible’ colors which exist only in our perceptions and not in reality.
 
-
 {{< /callout >}}
 
-- - -
+---
 
 # 1: The Human Eye
 
@@ -31,7 +36,7 @@ Before diving into color blindness and tetrachromacy, let’s talk about how the
 
 This is a diagram of an eyeball and how it takes in the visual information of an object.
 
-The areas of interest here are the *retina* and the *pupil*. The pupil is responsible for the amount of light entering the eye. It shrinks in brightly lit areas to stop the eye from being overwhelmed, and it enlarges in dimly lit areas to take in more light and information.
+The areas of interest here are the _retina_ and the _pupil_. The pupil is responsible for the amount of light entering the eye. It shrinks in brightly lit areas to stop the eye from being overwhelmed, and it enlarges in dimly lit areas to take in more light and information.
 
 The retina contains rods and cones which are the primary photoreceptor cells. The rods are located in the outer edges of the retina to allow more light to reach them, hence functioning better in low light areas. Rods only perceive the brightness of light, which is why it's sometimes difficult to differentiate between hues.
 
@@ -95,7 +100,7 @@ Pause this video when it's on the red and green circles, and stare at the black 
 
 {{< img src="https://lh3.googleusercontent.com/d/1y1jn0ZrpcZTnW3UxiBddXgNMgkI5XE_r" >}}
 
-When staring at the green circle for a while, the following orange circle will appear to be more saturated. When staring at the red circle, the orange circle that appears afterwards will look brighter than the more saturated circle. *This is because successive contrast uses the complementary color of the initial color.*
+When staring at the green circle for a while, the following orange circle will appear to be more saturated. When staring at the red circle, the orange circle that appears afterwards will look brighter than the more saturated circle. _This is because successive contrast uses the complementary color of the initial color._
 
 Green appears to be brighter than red, and it also happens to be its complement. This is why the orange circle seems more saturated after staring at the green circle.
 
@@ -121,8 +126,6 @@ If you stare at the green circle and then look at the white square, the resultin
 
 If you stare at the cyan circle for long enough and then look at the orange square and the after-image it produces is a color known as hyperbolic orange.
 **Hyperbolic colors** are those that are **more saturated than the purest of those colors.**
-
-
 
 **Video:**
 

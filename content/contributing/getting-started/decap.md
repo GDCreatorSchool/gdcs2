@@ -12,12 +12,16 @@ contributors:
 description: Decap CMS is a Git-based content management system. It provides a web interface that lets you edit files in the repository without working directly with Git. Here we'll cover how to use it in order to make contributing easier for everyone.
 tags:
   - Contributing
+seo:
+  title: How to Use Decap CMS for Geometry Dash Creator School
+  description: Learn how to use Decap CMS to edit Geometry Dash Creator School content through a web interface without working directly with Git.
+  canonical: ""
+  noindex: false
 ---
+
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
 
-
-* How to use [Decap CMS](https://decapcms.org/) to make changes to the site.
-
+- How to use [Decap CMS](https://decapcms.org/) to make changes to the site.
 
 {{< /callout >}}
 

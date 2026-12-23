@@ -19,6 +19,7 @@ seo:
   canonical: ""
   noindex: false
 ---
+
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
 
 - Attention is when someone else is noticing your work; its power tends to be more obvious in large numbers.
@@ -29,9 +30,9 @@ seo:
 
 {{< /callout >}}
 
-- - -
+---
 
-# 1: It Starts with Attention
+# 1: It Starts With Attention
 
 Let's start by discussing what an audience watching or playing your level really is: **attention**. **If your level is being noticed by another person, they are giving you their attention**. The more attention something receives, the more powerful its influence is. We can think of it this way: on a highway, the headlights of one car are just dots in the distance. When you're in a traffic jam, however, the light pools together with greater and greater intensity, becoming blinding. Similarly, attention snowballs, with popular levels becoming increasingly popular over time.
 
@@ -39,29 +40,29 @@ Even you reading this guide counts as you giving your attention to the ideas tha
 
 On average, most of your audience tend to be practical, skeptical, and risk-averse when presented with new ideas, fresh perspectives, or new creators with zero reputation, which lines up with E.M. Rogers’ Diffusion of Innovations Theory (1962). If you immediately go after these players and give them a call to action, for example, to share or play a level, they’ll be more hesitant to do so. Their main thought process typically goes like this:
 
-* Who are you?
-* How are you someone that I should consider important?
-* Ah, you’re new; why should I trust you?
-* How will your ideas, perspectives, or levels benefit me?
-* Am I going to have fun playing this?
+- Who are you?
+- How are you someone that I should consider important?
+- Ah, you’re new; why should I trust you?
+- How will your ideas, perspectives, or levels benefit me?
+- Am I going to have fun playing this?
 
 Keep in mind that attention is also scarce. With one day consisting of 24 hours, I hope you’ve spent 8 of these hours sleeping. That leaves 16 disposable hours where your mind can wander and explore and focus on whatever the world has to offer. Watch a movie? Read a book? Listen to a podcast? Play games? Scroll through another Instagram post? Chat in Discord? Regardless of the medium, others will be just as stingy and careful with their limited attention as you are with yours.
 
-**The general response after something has garnered attention** is what we know as **reception**. Positive reception tends to garner critical acclaim and praise like that given to the entries in the [GD Awards](<https://youtu.be/Gu40YPKrd_I>) and the [GD10 anniversary video](https://youtu.be/mWi_zuXBECw) while negative reception tends to lead to infamy such as map packs, content farming, and hate tracks. While others' attention is beyond your control, that doesn't mean you can’t influence it to an extent. This influence lies in how you set up your level's marketing mix.
+**The general response after something has garnered attention** is what we know as **reception**. Positive reception tends to garner critical acclaim and praise like that given to the entries in the [GD Awards](https://youtu.be/Gu40YPKrd_I) and the [GD10 anniversary video](https://youtu.be/mWi_zuXBECw) while negative reception tends to lead to infamy such as map packs, content farming, and hate tracks. While others' attention is beyond your control, that doesn't mean you can’t influence it to an extent. This influence lies in how you set up your level's marketing mix.
 
 # 2: Your Level’s Marketing Mix
 
 Your level is a digital good; it’s an experience that you give to other players like a little arcade game. The kind of experience that you want to give the player consists of these four elements: product, promotion, price, and place. Get your elements in order, and the players and viewers will follow.
 
-## Product - What are You Providing That is of Value?
+## Product - What Are You Providing That Is of Value?
 
 This boils down to the level you want to make. What kind of experience do you want to share? Do you want a generic classic level that eases players to the game? Or do you want to build demon levels that challenge their skills? Maybe you have a story or message that you’d like to express. Maybe you want to create a level based on a concept or idea that has never been explored within the game before. Are you building an entry to submit for a creator contest or build jam? Or are you building a level dedicated to someone as a gift or memento? Or do you just want to practice your craft and hone your creating skill?
 
-I can blabber about what you might want out of your level all day, but the point is that *you get to decide the type of value that you want to share from your level*.
+I can blabber about what you might want out of your level all day, but the point is that _you get to decide the type of value that you want to share from your level_.
 
 At the end of the day, you are the one building the level, seeking feedback, playtesting for quality control, establishing its selling point, [creating those details](/docs/guides/deco-1/creating-details/), and polishing them.
 
-While you get to decide the level’s value, you can’t decide other players’ values. As a result, your level can’t please everyone, *so target accordingly*. Is this level made for a specific player or group of players? Or is it for yourself?
+While you get to decide the level’s value, you can’t decide other players’ values. As a result, your level can’t please everyone, _so target accordingly_. Is this level made for a specific player or group of players? Or is it for yourself?
 
 You might say,
 
@@ -73,7 +74,7 @@ For that target market of players, what sort of **selling point** can your level
 
 Also, while it’s ideal to build a high-quality and aesthetically pleasing product, you’ll see later that it’s not the only factor in a level’s reception.
 
-## Promotion - Who else Knows That Your Level Exists?
+## Promotion - Who Else Knows That Your Level Exists?
 
 Promotion comes in two categories depending on when you upload the level: pre-promotion and post-promotion.
 
@@ -83,11 +84,11 @@ This usually comes in the form of [previews](https://youtu.be/xuyFDEJjmMQ), [tra
 
 Meanwhile, **post-promotion** is when **you promote a level that is already uploaded publicly**.
 
-This comes in the form of [full showcases](https://youtu.be/Dlclr2FAEwM), [creator commentaries](https://youtu.be/Bm28Y1ZOpLk), and [retrospectives](https://youtu.be/ZXDsODvWEic). If you're a beginner and just starting, your main focus is to practice building and get used to the editor. This means you're better off using post-promotion than pre-promotion to avoid disappointing the hype you've set up and relieve yourself of public pressure to finish your level. *The last thing you want to show to an audience is desperation*.
+This comes in the form of [full showcases](https://youtu.be/Dlclr2FAEwM), [creator commentaries](https://youtu.be/Bm28Y1ZOpLk), and [retrospectives](https://youtu.be/ZXDsODvWEic). If you're a beginner and just starting, your main focus is to practice building and get used to the editor. This means you're better off using post-promotion than pre-promotion to avoid disappointing the hype you've set up and relieve yourself of public pressure to finish your level. _The last thing you want to show to an audience is desperation_.
 
 With that said, sometimes you don’t need to promote at all and let the level be found naturally.
 
-## Price - How Costly will Playing the Level be?
+## Price - How Costly Will Playing the Level Be?
 
 Financially, this comes in the form of buying the game. More importantly however, this comes in the form of the amount of effort required to complete the level. This difficulty can range from auto to extreme demons. You may need only to watch, or you may have to be very skilled at playing the game.
 
@@ -95,7 +96,7 @@ Alongside difficulty, the level’s length, which shows how much time it will ta
 
 However, going back to the target market and their preferences, enjoyability becomes another factor to consider, as players rarely want to spend hours upon hours on levels that they don’t enjoy, even if they force themselves to.
 
-## Place - How is the Level Distributed?
+## Place - How Is the Level Distributed?
 
 This last element is probably the least talked about when it comes to a level’s reception: How is the level distributed and spread around the community? This can happen in the forms of Nexus and Viprin uploads, level request streams, and mod discord servers to submit IDs. In other words, like job hunting, be relentless in this area. This is especially true for creators who wish to get their first creator points.
 
@@ -105,36 +106,36 @@ The game itself also contains its own distribution channels that affects a level
 
 {{< img src="https://lh3.googleusercontent.com/d/1GdjfeloaUvXEdaQs3MCMompi4zM31LbW" >}}
 
-* **Downloads Tab:** Levels get sorted in descending order from most downloaded to least downloaded. This does not affect the reception of new levels.
-* **Likes Tab:** Levels get sorted from the most liked levels to the most disliked levels. Similarly to the downloads tab, this does not affect new levels.
-* **Sent Tab:** When a moderator decides to send a level, it will be placed in the sent tab showing levels from most recently sent by a mod to least recently sent. After distributing your level to mods, this can be a relatively good way to gain exposure.
-* **Trending Tab:** Acts similarly to the Downloads Tab, but only sorts the most downloaded levels within a 7 day timeframe. To that effect, levels that are found there are less than a week old. This is therefore the most promising avenue for new levels.
-* **Recent Tab:** Sorts levels by ID. Every single unrated and rated level can be found in this tab.
-* **Magic Tab:** This tab includes levels that fulfill certain editor requirements like object count and length. Although historically used to filter out rate-worthy levels, with the moderation system this is mostly obsolete. However, I personally go here to find underrated hidden gems.
-* **Awarded Tab:** If Robtop decides to officially rate a level, it will be shown here. This tab provides insights to the trends that move within the rating system.
-* **Followed Tab:** If you decide to follow a creator by pressing the heart button at the bottom left corner of the player’s profile, their level uploads will be shown here.
-* **Dailies:** A daily level endorsed by Robtop with difficulty between 2 and 9 stars. Once a new daily level gets added, the previous one gets vaulted into the safe where all the previous daily levels are archived. This is an excellent way to get a quality level to as many players as possible, but this can also come with severe criticism for any shortcomings.
-* **Weeklies:** Provides one demon level per week. Difficulty ranges between Easy to Medium demon, but there are a few exceptions such as [Bloodbath](https://youtu.be/twTw4fjT0ik) & [Congregation](https://youtu.be/fAjYmeY11sY). Once a new weekly demon gets added, the previous one gets vaulted into the safe where all the previous weekly demons are archived. This has similar effects to the daily level.
-* **Map Packs:** These levels need to be beaten in order to collect secret coins and achievements.
-* **Gauntlets:** These levels need to be beaten to collect gauntlet-specific chests.
+- **Downloads Tab:** Levels get sorted in descending order from most downloaded to least downloaded. This does not affect the reception of new levels.
+- **Likes Tab:** Levels get sorted from the most liked levels to the most disliked levels. Similarly to the downloads tab, this does not affect new levels.
+- **Sent Tab:** When a moderator decides to send a level, it will be placed in the sent tab showing levels from most recently sent by a mod to least recently sent. After distributing your level to mods, this can be a relatively good way to gain exposure.
+- **Trending Tab:** Acts similarly to the Downloads Tab, but only sorts the most downloaded levels within a 7 day timeframe. To that effect, levels that are found there are less than a week old. This is therefore the most promising avenue for new levels.
+- **Recent Tab:** Sorts levels by ID. Every single unrated and rated level can be found in this tab.
+- **Magic Tab:** This tab includes levels that fulfill certain editor requirements like object count and length. Although historically used to filter out rate-worthy levels, with the moderation system this is mostly obsolete. However, I personally go here to find underrated hidden gems.
+- **Awarded Tab:** If Robtop decides to officially rate a level, it will be shown here. This tab provides insights to the trends that move within the rating system.
+- **Followed Tab:** If you decide to follow a creator by pressing the heart button at the bottom left corner of the player’s profile, their level uploads will be shown here.
+- **Dailies:** A daily level endorsed by Robtop with difficulty between 2 and 9 stars. Once a new daily level gets added, the previous one gets vaulted into the safe where all the previous daily levels are archived. This is an excellent way to get a quality level to as many players as possible, but this can also come with severe criticism for any shortcomings.
+- **Weeklies:** Provides one demon level per week. Difficulty ranges between Easy to Medium demon, but there are a few exceptions such as [Bloodbath](https://youtu.be/twTw4fjT0ik) & [Congregation](https://youtu.be/fAjYmeY11sY). Once a new weekly demon gets added, the previous one gets vaulted into the safe where all the previous weekly demons are archived. This has similar effects to the daily level.
+- **Map Packs:** These levels need to be beaten in order to collect secret coins and achievements.
+- **Gauntlets:** These levels need to be beaten to collect gauntlet-specific chests.
 
 ## Extra Elements for Services
 
 Levels by themselves can be classified as a good, but the act of creating levels themselves counts as a service; teaching also counts as a service. For that we need to add three more elements into the mix: People, Processes, and Physical evidence.
 
-* **People:** Who creates the level? What are their skill sets and skill gaps?
+- **People:** Who creates the level? What are their skill sets and skill gaps?
 
 For solo levels, this is you, the creator. It can also include playtesters, advisors, mentors, supporters, and feedback providers for your level.
 
 For collab levels, there is the host who is responsible for the level’s direction and the creators who build and execute the level.
 
-* **Processes:** How are these levels created?
+- **Processes:** How are these levels created?
 
 Some creators wing it and build however they wish, and some others follow a creating process which was shown in the first few main skills guides.
 
 Another layer to this is the mentality when you build levels. Is there any pressure involved? Are you obligated and forced to build? Or is this out of your own volition?
 
-* **Physical Evidence:** How do your customers interact with you?
+- **Physical Evidence:** How do your customers interact with you?
 
 This concerns the level’s branding and context surrounding it. If players know you as a creator who steals other creators’ works, that has a huge effect on the customers who have that impression of you. Even if that creator releases an outstandingly high quality level, that context corrupts the product quality.
 
@@ -144,15 +145,15 @@ Going back to the intro paragraph, what’s the common thread behind all these l
 
 Connecting this with the marketing mix, how you build your level (product) and difficulty (price) influence performance, while how you advertise (promotion) and distribute your level (place) influences expectations.
 
-* **IF Performance > Expectations**
+- **IF Performance > Expectations**
 
 These levels are the massively successful and unique entries in Geometry Dash history, absolutely blowing the community's expectations out of the water. Regardless of your opinions about Tidal Wave, you cannot deny that its deviation from the hell theme to a more blue and yellow beach setting gives it a strong selling point as a unique top 1 extreme demon level, making it much more memorable than many other top 1 levels.
 
-* **IF Performance = Expectations**
+- **IF Performance = Expectations**
 
 These levels are considered average, basic, and specifically within the community, generic. Most rated levels fall under this category. This doesn’t mean they are bad or good, but it makes them forgettable. In the upcoming details guide in Deco 1, it will explain how aesthetic details can be used as a selling point, and these levels tend to lack that selling point.
 
-* **IF Performance < Expectations**
+- **IF Performance < Expectations**
 
 If performance is below set expectations, that results in a letdown. Let’s see two interesting issues that creators tend to face when it comes to balancing expectations with reality:
 
@@ -160,7 +161,7 @@ If performance is below set expectations, that results in a letdown. Let’s see
 
 > LET ME TELL YOU ABOUT MY UPCOMING TOP 1 MASTERPIECE THAT IS GUARANTEED TO HAVE A MYTHIC RATING BECAUSE I AM GOING TO MAKE THE BEST LEVEL IN EXISTENCE. YOU ALL WILL BOW DOWN TO ME BECAUSE UNDER 40K OBJECTS, I AM GONNA BLOW… YOUR… MIND!
 >
-> I WILL PERSONALLY VERIFY THIS LEVEL ON MOBILE, AND ON STREAM. IT WILL BE A LEGENDARY MASTERPIECE OF A STREAM WHERE THOUSANDS OF VIEWERS WILL SHOW UP TO SEE HISTORY BEING MADE. IF YOU LIKE WHAT YOU’RE READING, SHOW YOUR APPRECIATION BY SUBSCRIBING TO MY CHANNEL, *OR ELSE…*
+> I WILL PERSONALLY VERIFY THIS LEVEL ON MOBILE, AND ON STREAM. IT WILL BE A LEGENDARY MASTERPIECE OF A STREAM WHERE THOUSANDS OF VIEWERS WILL SHOW UP TO SEE HISTORY BEING MADE. IF YOU LIKE WHAT YOU’RE READING, SHOW YOUR APPRECIATION BY SUBSCRIBING TO MY CHANNEL, _OR ELSE…_
 
 {{< gif src="https://lh3.googleusercontent.com/d/1Bir-UUgOvCroe1oqcpvBCtUz3-pYXsoN" >}}
 
@@ -170,7 +171,7 @@ One notable example is [Emerald Realm](https://www.youtube.com/watch?v=MCXTkGU30
 
 > “Hold It! White Space also had that same behavior where a Viprin showcase was made before the level itself came out months later and yet that did not die out.”
 
-That’s true! However, keep in mind that White Space is a *solo level made by one creator*, while Emerald Realm is a *collab with multiple creators*. As collabs have more resources on their hands than solo levels, the community’s expectations are much higher. Because of the overhype and subsequent disappointment caused by Viprin’s showcase, Emerald Realm’s performance was not enough to give the community interest in seeing the level finished. Going back to the [collab guide](/docs/guides/main-skills/hosting-a-collab/), one individual part cannot carry the entire level on its own.
+That’s true! However, keep in mind that White Space is a _solo level made by one creator_, while Emerald Realm is a _collab with multiple creators_. As collabs have more resources on their hands than solo levels, the community’s expectations are much higher. Because of the overhype and subsequent disappointment caused by Viprin’s showcase, Emerald Realm’s performance was not enough to give the community interest in seeing the level finished. Going back to the [collab guide](/docs/guides/main-skills/hosting-a-collab/), one individual part cannot carry the entire level on its own.
 
 Here’s another notable example of overhype: Update 2.2. Of course, the hype for the first update to the game in seven years can never really go away, but the more Robtop delayed the update, the more the hype decreased, being replaced with frustration instead. This frustration was also enhanced when Robtop failed to follow through with his pre-promoted “31st October, 2023” deadline inside the GD10 anniversary video.
 
@@ -208,8 +209,8 @@ Voxi also noted that:
 
 2. **Promotion:** Eyewitness reports, and Voxi’s activity in the official GD server would suggest that most of iSpy’s development was built in secrecy; however, there were 2 exceptions:
 
-* They sought feedback in the official GD discord server’s #creators channel.
-* They showcased iSpy’s preview on Twitter one week before the official showcase.
+- They sought feedback in the official GD discord server’s #creators channel.
+- They showcased iSpy’s preview on Twitter one week before the official showcase.
 
 3. **Price:** The difficulty of iSpy is easy demon. However, most of the difficulty is due to the visually epileptic effects that disorient the player rather than relying on timings. Remove the effects and playing only the layout will show that its pure difficulty is much lower, which technically makes it a difficulty misclassification that works to its advantage. As a result, iSpy became an accessible entry demon for players.
 4. **Place:** Now this is where it gets interesting. Recall that when this level was released, Tiktok was still in its blooming stages. The flashiness and intensity of the level fit the popular style of short form content. As noted from Flub’s analysis, a regular showcase of iSpy garnered 2.4 million views in Tiktok without any edits made to the showcase whatsoever.
@@ -238,7 +239,7 @@ July 20th, 2024 marked the release of a level that was fitting for the summer se
 
 While this guide so far has discussed the different tools that a creator has to influence community reception, I would like to dedicate this section to give a heads up on the disadvantages of garnering high reception and critical acclaim.
 
-For starters, if your level becomes massively received, you may receive attention… *too much attention*. In regards to the new Legendary and Mythic ratings, once one of your levels receive that type of rate, there will come those who will vehemently disagree with its placement:
+For starters, if your level becomes massively received, you may receive attention… _too much attention_. In regards to the new Legendary and Mythic ratings, once one of your levels receive that type of rate, there will come those who will vehemently disagree with its placement:
 
 > “HOW DARE THIS TRASH RECEIVE THE LEGENDARY RATE?!”
 > There may also be those who love your levels so much that they overly obsess over you and want you to teach them so that they can become famous just like you… and this diverse cast of audiences that you’re going to meet can get intimidating.
@@ -259,8 +260,8 @@ With all of this said thus far, I’d like to conclude with three points:
 
 # Sources
 
-* [The Economics of Getting Attention](https://explorewhatworks.com/economics-getting-paying-attention/)
-* [Diffusion of Innovations Theory](https://sphweb.bumc.bu.edu/otlt/mph-modules/sb/behavioralchangetheories/behavioralchangetheories4.html)
-* [Marketing Mix](https://squareup.com/au/en/the-bottom-line/reaching-customers/how-to-use-7ps-of-marketing)
-* [What Happened to Easy Geometry Dash Levels?](https://www.youtube.com/watch?v=OrEeeVzs67w)
-* [How does a Steam game get the OVERWHELMINGLY NEGATIVE rating?](https://youtu.be/afsRCBhLVZc)
+- [The Economics of Getting Attention](https://explorewhatworks.com/economics-getting-paying-attention/)
+- [Diffusion of Innovations Theory](https://sphweb.bumc.bu.edu/otlt/mph-modules/sb/behavioralchangetheories/behavioralchangetheories4.html)
+- [Marketing Mix](https://squareup.com/au/en/the-bottom-line/reaching-customers/how-to-use-7ps-of-marketing)
+- [What Happened to Easy Geometry Dash Levels?](https://www.youtube.com/watch?v=OrEeeVzs67w)
+- [How does a Steam game get the OVERWHELMINGLY NEGATIVE rating?](https://youtu.be/afsRCBhLVZc)

@@ -28,18 +28,19 @@ seo:
 
 {{< /callout >}}
 
-** **
+---
 
 # 1: Basics of Graph Theory
 
 The vast majority of pathfinding algorithms use **graphs**. These are abstract objects made of two things; a set of **nodes**, and a set of **links/edges** which each link two nodes together.
 
 You can think of a graph as drawing a bunch of points (nodes) on paper, and then drawing lines between some of them. This also means that a node can exist without being linked to other nodes, but a link must go from one node to another. Nodes that have an edge between them are called **neighbors**.
+
 ## Types of Graphs
 
 **Oriented/Non-oriented**
 
-A graph is **oriented** if the links are represented as __one-way arrows__. This means that with a link from node $n$ to node $m$, you can go from $n$ to $m$, but not the other way around, unless a link from $m$ to $n$ also exists. For example, you can go from 1 to 3 in the graph below, but not from 3 to 1.
+A graph is **oriented** if the links are represented as **one-way arrows**. This means that with a link from node $n$ to node $m$, you can go from $n$ to $m$, but not the other way around, unless a link from $m$ to $n$ also exists. For example, you can go from 1 to 3 in the graph below, but not from 3 to 1.
 
 {{< img src="https://lh3.googleusercontent.com/d/1uyQgeT7lkbH62cO6ExxOH_g769PD1Jl_" >}}
 
@@ -61,7 +62,6 @@ A **multigraph** lets you have multiple links between two nodes, and nodes that 
 
 {{< img src="https://lh3.googleusercontent.com/d/1Ib-Q7IS8EWx6ms_M2RZeCV9iZBVXbjuu" >}}
 
-
 **Connected Graphs**
 
 We say a graph is connected if you can reach any node from any other node through a set of edges. Basically, if you can draw the whole graph without picking up your pencil, it’s connected.
@@ -70,19 +70,16 @@ For example, the graph on the left is connected, but the graph on the right is n
 
 {{< img src="https://lh3.googleusercontent.com/d/12PIuJArgyZRCrEgmQ-_Gui9hu2DkdzEm" >}}
 
-
 ## Uses for Graphs
+
 Graphs are very important, as they're a very general tool used to represent a lot of things, but mostly network and relations based situations.
 For example, you can use an oriented graph to represent a city, where intersections/points of interest are nodes, and roads are links, depending on if you can cross them or not, with the weight representing the length of the road.
 
-
 {{< img src="https://lh3.googleusercontent.com/d/18sCCIU9Hd2_seN11J8NTqlb-cIpKHh3k" >}}
-
 
 You can also use graphs to simplify a maze for AI to traverse, where a node would represent an intersection or dead end.
 
 {{< img src="https://lh3.googleusercontent.com/d/1yZoqV5t1WDx8kJrl2CQ1h3UsyJV1qt__" >}}
-
 
 Networks of interactions are also uses of graphs. For example, you could draw nodes to represent people in a school, and edges to represent which people are friends with each other. Additionally, you can consider flowcharts (such as the ones you use to make algorithms) as a sort of graph.
 
@@ -130,7 +127,7 @@ A few of these algorithms will use data structures presented in the Data Structu
 
 We will also want to sometimes attach extra data to go with the node, like knowing its predecessor to reconstruct a path at the end, so you may need to adapt your data structure accordingly.
 
-## Exploration algorithms (Whole graph)
+## Exploration Algorithms (Whole Graph)
 
 **DFS (easy)**
 
@@ -218,7 +215,7 @@ The time complexity of this algorithm is still `O(graph.nb_nodes() + graph.nb_ed
 
 This algorithm is useful to find the minimum number of nodes you must traverse to go from one node to another. However, if you just want to know if the node’s reachable or not, DFS is usually a better option since queues can be slower than stacks in GD.
 
-## Pathfinding algorithms (Pairs of nodes)
+## Pathfinding Algorithms (Pairs of Nodes)
 
 **Dijkstra (medium)**
 
@@ -293,8 +290,6 @@ fn A*(g: Graph, start: Node, end: Node) {
 
 The time complexity is `O(graph.nb_nodes())`, though this is the case where no path has been found. Usually, it will take far fewer steps to discover a path, depending on the structure of your graph.
 
-
 # Sources
 
 [Example images taken from these slides (French)](https://docs.google.com/presentation/d/1eaGNyOmGUu7jj1dTxL_lqAdgGQcTkyovo-qQouRYWrw/edit?slide=id.g2de964e2c24_3_5#slide=id.g2de964e2c24_3_5).
-

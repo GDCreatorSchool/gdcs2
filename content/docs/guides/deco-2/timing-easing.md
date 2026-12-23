@@ -3,6 +3,11 @@ draft: false
 authors:
   - sparktwee
 title: Animation 1 (Timing & Easing)
+seo:
+  title: How to Use Timing and Easing in Geometry Dash
+  description: Learn how to use the Timing and Easing animation principle to give organic movements to animations for your Geometry Dash levels.
+  canonical: ""
+  noindex: false
 weight: 8108
 date: 2025-11-15T00:00:00.000Z
 contributors:
@@ -14,6 +19,7 @@ tags:
   - Grade 2
   - Animation
 ---
+
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
 
 - Timing measures movement in terms of frames: slow moving objects have more frames in between while fast moving objects have less frames.
@@ -22,14 +28,13 @@ tags:
 - Easing explains how these frames are spaced out. Due to how objects tend to accelerate and decelerate when they move, it also can be translated in animation: Slow In, Slow Out.
 - Within the context of Geometry Dash, some triggers are equipped with their own easings that you can choose; some of which will have more versatile use cases than others.
 
-
 {{< /callout >}}
 
-- - -
+---
 
 # 1: Timing
 
-While time is measured in seconds, animation is measured in **frames**, *which are single images captured at a particular point in time*. Timing shows how many frames are required to complete a specific action. Assuming the creator is using the same framerate, more frames between poses create slower actions, while less frames between poses seem faster. Knowing when to use slow or fast timings will give you a strong foundation to animate.
+While time is measured in seconds, animation is measured in **frames**, _which are single images captured at a particular point in time_. Timing shows how many frames are required to complete a specific action. Assuming the creator is using the same framerate, more frames between poses create slower actions, while less frames between poses seem faster. Knowing when to use slow or fast timings will give you a strong foundation to animate.
 
 {{< img src="https://lh3.googleusercontent.com/d/1QmuaIRG4iFh1emuYhbtKnXo_qCVHaqIk" >}}
 
@@ -85,7 +90,11 @@ Use the video below to visualize each easing option in Geometry Dash.
 
 {{< youtube pPfMCqZe360 >}}
 
-You have the freedom to use easings to communicate how an object moves and behaves. Even more, you can stack those easings to create more complex movements. For instance, by stacking Sine In and Sine Out easings, you can create curvy movements, [as shown here.](https://www.gdcreatorschool.com/docs/guides/triggers-1/stacking/#3-combined-effects)
+You have the freedom to use easings to communicate how an object moves and behaves. Even more, you can stack those easings to create more complex movements. For instance, by stacking Sine In and Sine Out easings, you can create curvy movements, [as shown here.](/docs/guides/triggers-1/stacking/#3-combined-effects)
+
+Additionally, easing rates (available in Ease and Elastic easings) can give you more freedom with your movements. An easing rate less than 1.00 with Ease In Out will move an object quickly at first, slow down in the middle, and move quickly near the end of its movement. Easing rates 1.00, 2.00, 3.00, 4.00, and 5.00 represent linear (sine), quadratic, cubic, quart, and quint easings respectively, which are represented visually below. You'll notice that these easings get progressively faster in the middle of the movement. Additionally, if you look closely, Elastic In Out has a very subtle "rubber band" movement, where it oscillates around the origin, shoots towards the target, and oscillates around that before coming to a complete stop. The more you lower the easing rate, the more apparent this effect becomes.
+
+{{< img src="https://lh3.googleusercontent.com/d/1YMNNsk9B9IZEQJI1wjmz7oK-n4pqZujU" >}}
 
 # 3. Examples
 
@@ -113,7 +122,7 @@ As you can see, Squidward clearly looks happy and relaxed, as he plops into the 
 
 {{< gif src="https://media1.tenor.com/m/8UmntBwQJSsAAAAd/spongebob-spongebob-squarepants.gif" >}}
 
-Or even here, where  Squidward is annoyed and quickly packs up his lawn chair. If it had a smooth, slow ease, it would probably look like he was gently packing up everything, looking happy and calm. If it didn't have any real timing at all, the movement would look robotic, like an emotionless task being completed. Because it starts slow and Squidward rushes back to his house, it tells us he is doing that out of pure spite and annoyance.
+Or even here, where Squidward is annoyed and quickly packs up his lawn chair. If it had a smooth, slow ease, it would probably look like he was gently packing up everything, looking happy and calm. If it didn't have any real timing at all, the movement would look robotic, like an emotionless task being completed. Because it starts slow and Squidward rushes back to his house, it tells us he is doing that out of pure spite and annoyance.
 
 ## Example 4: Jiequan
 
