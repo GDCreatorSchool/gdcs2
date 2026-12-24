@@ -16,6 +16,8 @@ description: Transitions let you smoothly change the decoration in your level. G
 tags:
   - Grade 2
   - Animation
+aliases:
+  - /docs/guides/deco-2/animation-5-transitions/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

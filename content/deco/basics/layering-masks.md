@@ -17,6 +17,8 @@ contributors:
 tags:
   - Grade 1
   - Visual Effects
+aliases:
+  - /docs/guides/deco-1/layering-masks/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

@@ -17,6 +17,8 @@ description: Combat is an extremely nuanced topic with lots of important concept
 tags:
   - Grade 2
   - Game Design
+aliases:
+  - /docs/guides/gameplay-2/game-design-3-combat-design/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

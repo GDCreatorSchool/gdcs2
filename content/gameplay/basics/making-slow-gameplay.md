@@ -17,6 +17,8 @@ description: Slow-paced gameplay can be incredibly interesting and thoughtful, h
 tags:
   - Grade 1
   - Types of Gameplay
+aliases:
+  - /docs/guides/gameplay-1/making-slow-gameplay/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

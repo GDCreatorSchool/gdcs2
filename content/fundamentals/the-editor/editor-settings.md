@@ -17,6 +17,8 @@ seo:
   description: Part 4 of how to use Geometry Dash's level editor, going over how to customize your editor's settings and layout, level settings, and keybinds.
   canonical: ""
   noindex: false
+aliases:
+  - /docs/guides/the-editor/editor-settings/
 ---
 
 {{< callout context="danger" title="This guide is outdated" icon="outline/info-circle" >}}

@@ -17,6 +17,8 @@ seo:
   description: A short explanation of static objects, such as blocks, spikes, and slopes.
   canonical: ""
   noindex: false
+aliases:
+  - /docs/guides/the-editor/static-objects/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

@@ -17,6 +17,8 @@ seo:
   description: Learn how to account for player input, margin of error, punishment, bugs, and transitions when creating fair Geometry Dash gameplay.
   canonical: ""
   noindex: false
+aliases:
+  - /docs/guides/gameplay-1/making-consistent-gameplay/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

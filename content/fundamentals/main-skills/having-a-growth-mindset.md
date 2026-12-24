@@ -20,6 +20,8 @@ seo:
   description: Learn how a growth mindset can help you handle mistakes, stay motivated, and improve your Geometry Dash creating skills.
   canonical: ""
   noindex: false
+aliases:
+  - /docs/guides/main-skills/having-a-growth-mindset/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

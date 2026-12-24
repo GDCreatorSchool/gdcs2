@@ -17,6 +17,8 @@ contributors:
 tags:
   - Grade 2
   - Legacy Setups
+aliases:
+  - /docs/guides/triggers-2/camera-simulation-2.1/
 ---
 
 {{< callout context="caution" title="Outdated Guide" icon="outline/info-circle" >}}

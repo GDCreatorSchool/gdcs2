@@ -18,6 +18,8 @@ math: false
 contributors:
   - komatic5
   - illusion2
+aliases:
+  - /docs/guides/gameplay-1/using-gamemodes/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

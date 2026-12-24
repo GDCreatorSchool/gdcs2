@@ -17,6 +17,8 @@ description: Shadow constructions are a crucial part of understanding light. Aft
 tags:
   - Grade 2
   - Light & Color
+aliases:
+  - /docs/guides/deco-2/light-2-making-shadows/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

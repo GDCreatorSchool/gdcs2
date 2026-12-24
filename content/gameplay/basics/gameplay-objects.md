@@ -18,6 +18,8 @@ description: It can be argued that Geometry Dash stood out from its inspiration,
 tags:
   - Grade 1
   - Gameplay Basics
+aliases:
+  - /docs/guides/gameplay-1/gameplay-objects/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

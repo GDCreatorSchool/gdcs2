@@ -17,6 +17,8 @@ description: This guide explains what feedback is, why it's necessary, and how i
 tags:
   - Grade 2
   - Mechanics
+aliases:
+  - /docs/guides/gameplay-2/mechanics-3-feedback/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

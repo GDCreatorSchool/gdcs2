@@ -17,6 +17,8 @@ contributors:
 tags:
   - Grade 2
   - Perspective
+aliases:
+  - /docs/guides/deco-2/perspective-1-basics/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

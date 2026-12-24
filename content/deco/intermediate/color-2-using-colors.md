@@ -17,6 +17,8 @@ description: In this guide, we’ll explore colors further in depth. This guide 
 tags:
   - Grade 2
   - Light & Color
+aliases:
+  - /docs/guides/deco-2/color-2-using-colors/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

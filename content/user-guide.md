@@ -11,6 +11,10 @@ seo:
   description: Browse every Geometry Dash Creator School guide, ordered from beginner (grade 0), intermediate (grade 1), advanced (grade 2) and expert (grade 3) difficulty.
   canonical: ""
   noindex: false
+aliases:
+  - /docs/user-guide/
+  - /docs/
+  - /docs/guides/
 ---
 
 <div style="text-align: left;">

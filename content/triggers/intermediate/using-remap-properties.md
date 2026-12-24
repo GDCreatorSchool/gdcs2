@@ -18,6 +18,8 @@ math: true
 contributors:
   - komatic5
   - theibra
+aliases:
+  - /docs/guides/triggers-2/using-remap-properties/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

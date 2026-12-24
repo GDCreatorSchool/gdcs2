@@ -19,6 +19,8 @@ description: Animations are often a complex and tedious part of creating levels,
 tags:
   - Grade 1
   - Deco Skills
+aliases:
+  - /docs/guides/deco-1/making-animations/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

@@ -17,6 +17,8 @@ seo:
   description: A complete guide to creating custom controls for a Geometry Dash level.
   canonical: ""
   noindex: false
+aliases:
+  - /docs/guides/triggers-2/control-schemes/
 ---
 
 {{< callout context="caution" title="Incomplete guide" icon="outline/info-circle" >}}

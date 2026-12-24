@@ -16,6 +16,8 @@ seo:
   description: Learn how to choose and use decoration objects in Geometry Dash to build detailed, readable, and interesting levels.
   canonical: ""
   noindex: false
+aliases:
+  - /docs/guides/deco-1/using-deco-objects/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

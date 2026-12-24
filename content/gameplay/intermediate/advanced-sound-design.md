@@ -17,6 +17,8 @@ seo:
   description: Learn advanced sound design techniques for creating richer, more expressive, and more immersive Geometry Dash levels.
   canonical: ""
   noindex: false
+aliases:
+  - /docs/guides/gameplay-2/sound-design-4-advanced-sounds/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

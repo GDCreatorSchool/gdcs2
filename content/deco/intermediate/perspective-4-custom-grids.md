@@ -16,6 +16,8 @@ description: Equipped with the perspective tools from the previous guides, you a
 tags:
   - Grade 2
   - Perspective
+aliases:
+  - /docs/guides/deco-2/perspective-4-custom-grids/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

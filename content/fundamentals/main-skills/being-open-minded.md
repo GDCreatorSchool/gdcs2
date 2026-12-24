@@ -17,6 +17,8 @@ seo:
   description: Learn how to evaluate your work objectively, accept criticism, and stay open-minded while creating Geometry Dash levels.
   canonical: ""
   noindex: false
+aliases:
+  - /docs/guides/main-skills/being-open-minded/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

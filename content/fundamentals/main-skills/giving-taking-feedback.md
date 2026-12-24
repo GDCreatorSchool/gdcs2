@@ -17,6 +17,8 @@ seo:
   description: Learn how to give constructive feedback, explain your reasoning, and respond to feedback on Geometry Dash levels.
   canonical: ""
   noindex: false
+aliases:
+  - /docs/guides/main-skills/giving-taking-feedback/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

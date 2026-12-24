@@ -12,4 +12,6 @@ seo:
   description: Learn to make Geometry Dash gameplay and layouts with guides on sync, playtesting, and object use.
   canonical: ""
   noindex: false
+aliases:
+  - /docs/guides/gameplay-1/
 ---

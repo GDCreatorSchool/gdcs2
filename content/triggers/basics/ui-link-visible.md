@@ -18,6 +18,8 @@ description: This guide explains how the UI and the Link Visible triggers work. 
 tags:
   - Grade 1
   - Effect Triggers
+aliases:
+  - /docs/guides/triggers-1/ui-link-visible/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

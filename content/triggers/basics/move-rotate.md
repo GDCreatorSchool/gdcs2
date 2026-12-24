@@ -16,6 +16,8 @@ seo:
   description: Explains the Move and Rotate triggers in Geometry Dash.
   canonical: ""
   noindex: false
+aliases:
+  - /docs/guides/triggers-1/move-rotate/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

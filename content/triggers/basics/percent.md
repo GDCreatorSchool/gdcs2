@@ -17,6 +17,8 @@ seo:
   description: Learn how to change the percent bar on platformer levels in Geometry Dash.
   canonical: ""
   noindex: false
+aliases:
+  - /docs/guides/triggers-1/percent/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

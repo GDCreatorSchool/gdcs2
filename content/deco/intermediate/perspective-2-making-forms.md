@@ -19,6 +19,8 @@ description: Once you know basic perspective concepts like vanishing points and 
 tags:
   - Grade 2
   - Perspective
+aliases:
+  - /docs/guides/deco-2/perspective-2-making-forms/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

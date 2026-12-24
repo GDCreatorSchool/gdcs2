@@ -18,6 +18,8 @@ tags:
   - Grade 2
   - Trigger Setups
 math: true
+aliases:
+  - /docs/guides/triggers-2/making-vectors/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

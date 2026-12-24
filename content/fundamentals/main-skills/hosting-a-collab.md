@@ -16,6 +16,8 @@ seo:
   description: Learn how to plan, organize, and manage a Geometry Dash collab so creators can work together and finish the level.
   canonical: ""
   noindex: false
+aliases:
+  - /docs/guides/main-skills/hosting-a-collab/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

@@ -20,6 +20,8 @@ tags:
   - Grade 2
   - Mechanics
 desccription: This guide explains different kinds of choices (obvious, uninformed, and interested), how you can promote further strategy with tradeoffs, and the concept of Risk vs Reward.
+aliases:
+  - /docs/guides/gameplay-2/mechanics-4-decision-making/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

@@ -19,6 +19,8 @@ contributors:
 tags:
   - Grade 1
   - Types of Gameplay
+aliases:
+  - /docs/guides/gameplay-1/making-fast-gameplay/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

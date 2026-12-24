@@ -17,6 +17,8 @@ description: Logic gates receive truth values and output a single truth value, m
 tags:
   - Grade 2
   - Trigger Setups
+aliases:
+  - /docs/guides/triggers-2/making-logic-gates/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

@@ -22,6 +22,7 @@ seo:
 aliases:
   - Creating Decoration
   - creating-decoration
+  - /docs/guides/deco-1/how-to-decorate/
 ---
 
 {{< callout context="note" title="TLDR – What this guide covers" icon="outline/info-circle" >}}

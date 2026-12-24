@@ -18,6 +18,8 @@ math: true
 contributors:
   - tv_box
   - electrifyxd
+aliases:
+  - /docs/guides/triggers-1/sfx-edit-sfx/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

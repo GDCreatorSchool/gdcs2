@@ -20,6 +20,8 @@ description: |-
 tags:
   - Grade 2
   - Gameplay Pacing
+aliases:
+  - /docs/guides/gameplay-2/pacing-1-basics/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

@@ -17,6 +17,8 @@ description: This guide explains what intensity is and how to develop it using p
 tags:
   - Grade 2
   - Gameplay Pacing
+aliases:
+  - /docs/guides/gameplay-2/pacing-5-intensity/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

@@ -17,6 +17,8 @@ seo:
   description: How to use the Custom Object tab and the Autobuild system in Geometry Dash.
   canonical: ""
   noindex: false
+aliases:
+  - /docs/guides/the-editor/custom-objects-autobuild/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

@@ -17,6 +17,8 @@ seo:
   description: Learn how to find and use sound effects in Geometry Dash to make your levels more immersive and engaging.
   canonical: ""
   noindex: false
+aliases:
+  - /docs/guides/gameplay-2/sound-design-1-basics/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

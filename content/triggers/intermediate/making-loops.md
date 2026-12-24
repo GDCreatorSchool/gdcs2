@@ -17,6 +17,8 @@ contributors:
 tags:
   - Grade 2
   - Trigger Setups
+aliases:
+  - /docs/guides/triggers-2/making-loops/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

@@ -17,6 +17,8 @@ description: When we are making levels, we usually expect the game's triggers to
 tags:
   - Grade 1
   - Trigger Concepts
+aliases:
+  - /docs/guides/triggers-1/fixing-bugs/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

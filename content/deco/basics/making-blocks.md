@@ -16,6 +16,8 @@ contributors:
 tags:
   - Grade 1
   - Deco Skills
+aliases:
+  - /docs/guides/deco-1/making-blocks/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

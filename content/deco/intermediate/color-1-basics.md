@@ -17,6 +17,8 @@ seo:
   description: Learn the fundamentals of color and how hue, saturation, and value can improve Geometry Dash decoration.
   canonical: ""
   noindex: false
+aliases:
+  - /docs/guides/deco-2/color-1-basics/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

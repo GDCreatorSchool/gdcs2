@@ -19,6 +19,8 @@ description: Designing mechanics involves heavy nuance behind connecting major p
 tags:
   - Grade 2
   - Mechanics
+aliases:
+  - /docs/guides/gameplay-2/mechanics-5-limitations-strategy/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

@@ -17,6 +17,8 @@ description: The last few guides have focused on how pacing works in the short t
 tags:
   - Grade 2
   - Gameplay Pacing
+aliases:
+  - /docs/guides/gameplay-2/pacing-2-progression/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

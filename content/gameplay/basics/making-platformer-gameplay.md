@@ -17,6 +17,8 @@ contributors:
 tags:
   - Grade 1
   - Types of Gameplay
+aliases:
+  - /docs/guides/gameplay-1/making-platformer-gameplay/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

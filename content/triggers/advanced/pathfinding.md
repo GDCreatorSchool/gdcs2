@@ -18,6 +18,8 @@ seo:
   description: Basics of graph theory and pathfinding algorithms for Geometry Dash
   canonical: ""
   noindex: false
+aliases:
+  - /docs/guides/triggers-3/pathfinding/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

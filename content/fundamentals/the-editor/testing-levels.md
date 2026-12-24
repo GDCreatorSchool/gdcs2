@@ -19,6 +19,8 @@ seo:
   description: A short explanation of the GD editor's playtesting features.
   canonical: ""
   noindex: false
+aliases:
+  - /docs/guides/the-editor/testing-levels/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

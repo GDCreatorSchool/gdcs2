@@ -18,6 +18,8 @@ description: Optimization, like simplification, is an important way to make your
 tags:
   - Grade 1
   - Deco Skills
+aliases:
+  - /docs/guides/deco-1/optimizing/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

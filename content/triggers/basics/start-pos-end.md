@@ -20,6 +20,8 @@ contributors:
 tags:
   - Grade 1
   - Gameplay Triggers
+aliases:
+  - /docs/guides/triggers-1/start-pos-end/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

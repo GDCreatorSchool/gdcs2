@@ -18,6 +18,8 @@ seo:
   description: Learn the fundamentals of movement design and how responsive, enjoyable movement can improve immersion and gameplay in Geometry Dash.
   canonical: ""
   noindex: false
+aliases:
+  - /docs/guides/gameplay-2/game-design-2-movement-design/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

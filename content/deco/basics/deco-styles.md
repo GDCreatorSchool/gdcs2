@@ -18,6 +18,8 @@ description: This guide will explain what decoration styles are. Even if you don
 tags:
   - Grade 1
   - Deco Skills
+aliases:
+  - /docs/guides/deco-1/deco-styles/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

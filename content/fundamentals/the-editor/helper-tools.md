@@ -17,6 +17,8 @@ seo:
   description: null
   canonical: ""
   noindex: false
+aliases:
+  - /docs/guides/the-editor/helper-tools/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

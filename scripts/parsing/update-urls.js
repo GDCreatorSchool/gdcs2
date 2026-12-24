@@ -46,7 +46,7 @@ const OPTIONS = {
 
 // MARK THIS AS TRUE WHILE TESTING NEW SCRIPTS
 // ONLY MARK AS FALSE WHEN YOU ARE 100% SURE THE SCRIPT IS WORKING AS INTENDED
-const USE_TEST = true;
+const USE_TEST = false;
 
 if (USE_TEST) {
     processContent(CONTENT_SRC, CONTENT_DST, frontmatterTransforms, bodyTransforms, OPTIONS);

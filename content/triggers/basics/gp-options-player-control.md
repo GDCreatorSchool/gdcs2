@@ -17,6 +17,8 @@ description: This guide explains how the GP Options & Player Control triggers wo
 tags:
   - Grade 1
   - Gameplay Triggers
+aliases:
+  - /docs/guides/triggers-1/gp-options-player-control/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

@@ -17,6 +17,8 @@ description: "This guide explains how to create the following data storage syste
 tags:
   - Grade 2
   - Trigger Setups
+aliases:
+  - /docs/guides/triggers-2/data-storage/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

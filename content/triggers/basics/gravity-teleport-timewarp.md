@@ -18,6 +18,8 @@ description: This guide explains how the Gravity, Teleport, & Timewarp triggers 
 tags:
   - Grade 1
   - Gameplay Triggers
+aliases:
+  - /docs/guides/triggers-1/gravity-teleport-timewarp/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

@@ -17,6 +17,8 @@ seo:
   description: Learn how structuring affects readability, gameplay & decoration, and how to take advantage of it in order to build clearer Geometry Dash levels.
   canonical: ""
   noindex: false
+aliases:
+  - /docs/guides/gameplay-1/making-structures/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

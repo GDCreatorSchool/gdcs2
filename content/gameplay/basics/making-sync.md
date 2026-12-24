@@ -17,6 +17,8 @@ description: Sync is one of the most intuitive appeal factors in gameplay. As su
 tags:
   - Grade 1
   - Types of Gameplay
+aliases:
+  - /docs/guides/gameplay-1/making-sync/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

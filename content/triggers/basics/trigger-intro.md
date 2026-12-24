@@ -17,6 +17,8 @@ seo:
   description: The basics of what triggers are, how to set them up, and when to use them.
   canonical: ""
   noindex: false
+aliases:
+  - /docs/guides/triggers-1/trigger-intro/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

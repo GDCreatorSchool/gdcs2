@@ -18,6 +18,8 @@ seo:
   description: Do you struggle to find objects in the Geometry Dash editor? This guide explains how to find them faster.
   canonical: ""
   noindex: false
+aliases:
+  - /docs/guides/the-editor/object-types/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

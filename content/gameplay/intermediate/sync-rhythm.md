@@ -17,6 +17,8 @@ description: This guide explains how to use sync to develop engagement (impact t
 tags:
   - Grade 2
   - Gameplay Pacing
+aliases:
+  - /docs/guides/gameplay-2/pacing-4-note-representation/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

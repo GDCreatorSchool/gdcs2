@@ -17,6 +17,8 @@ seo:
   description: Learn practical frameworks for identifying issues, finding solutions, and overcoming bugs and problems in Geometry Dash.
   canonical: ""
   noindex: false
+aliases:
+  - /docs/guides/main-skills/solving-problems/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

@@ -17,6 +17,8 @@ seo:
   description: Learn how to playtest Geometry Dash levels, find gameplay and decoration problems, and use feedback to refine your work.
   canonical: ""
   noindex: false
+aliases:
+  - /docs/guides/main-skills/playtesting/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

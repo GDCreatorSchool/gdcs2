@@ -12,6 +12,8 @@ description: Stacking is an important component of using triggers. By combining 
 tags:
   - Grade 1
   - Trigger Concepts
+aliases:
+  - /docs/guides/triggers-1/stacking/
 ---
 
 {{< callout context="caution" title="This guide is outdated" icon="outline/alert-triangle" >}}

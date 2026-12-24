@@ -17,6 +17,8 @@ contributors:
 tags:
   - Grade 1
   - Gameplay Features
+aliases:
+  - /docs/guides/gameplay-1/frame-perfects-alignment/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

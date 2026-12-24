@@ -20,6 +20,8 @@ seo:
   description: A short guide to camera triggers - Zoom, Static, Offset, Gameplay Offset, Rotate, Edge, Mode, Guide, and Shake.
   canonical: ""
   noindex: false
+aliases:
+  - /docs/guides/triggers-1/camera-triggers/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

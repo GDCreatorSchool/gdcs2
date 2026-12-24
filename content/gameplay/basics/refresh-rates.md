@@ -17,6 +17,8 @@ description: Refresh Rates are an integral part of how Geometry Dash physics wor
 tags:
   - Grade 1
   - Gameplay Features
+aliases:
+  - /docs/guides/gameplay-1/refresh-rates/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

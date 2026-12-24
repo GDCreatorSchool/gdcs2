@@ -17,6 +17,8 @@ contributors:
 tags:
   - Grade 2
   - Trigger Concepts
+aliases:
+  - /docs/guides/triggers-2/the-trigger-process/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

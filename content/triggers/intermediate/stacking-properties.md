@@ -22,6 +22,8 @@ contributors:
   - komatic5
   - typexleta
   - electrifyxd
+aliases:
+  - /docs/guides/triggers-2/stacking-properties/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

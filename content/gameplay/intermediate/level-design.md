@@ -20,6 +20,8 @@ description: Level design is the process of designing and building areas, or lev
 tags:
   - Grade 2
   - Game Design
+aliases:
+  - /docs/guides/gameplay-2/game-design-1-level-design/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

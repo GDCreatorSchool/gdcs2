@@ -18,6 +18,8 @@ seo:
   description: Everything you need to know about colors, covering how to use color channels, opacity, HSV and HEX codes.
   canonical: ""
   noindex: false
+aliases:
+  - /docs/guides/the-editor/choosing-colors/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

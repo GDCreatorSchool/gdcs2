@@ -17,6 +17,8 @@ description: This guide explains how the Screen Filter triggers work. These trig
 tags:
   - Grade 1
   - Effect Triggers
+aliases:
+  - /docs/guides/triggers-1/screen-filters/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

@@ -21,6 +21,8 @@ seo:
   description: Part 2 of how to use Geometry Dash's level editor, going over Z layer and Z Order, tilesets, groups, the Extra tabs, and Edit Object.
   canonical: ""
   noindex: false
+aliases:
+  - /docs/guides/the-editor/editing-objects/
 ---
 
 {{< callout context="danger" title="This guide is outdated" icon="outline/info-circle" >}}

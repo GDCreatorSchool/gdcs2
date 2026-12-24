@@ -18,6 +18,8 @@ seo:
   description: A full explanation of collectable objects in Geometry Dash, such as keys and coins.
   canonical: ""
   noindex: false
+aliases:
+  - /docs/guides/the-editor/collectable-objects/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

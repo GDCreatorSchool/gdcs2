@@ -18,6 +18,8 @@ seo:
   description: This explains every type of ID in the Geometry Dash level editor, such as color channels, Group IDs, and more.
   canonical: ""
   noindex: false
+aliases:
+  - /docs/guides/the-editor/using-ids/
 ---
 
 {{< callout context="danger" title="This guide is outdated" icon="outline/info-circle" >}}

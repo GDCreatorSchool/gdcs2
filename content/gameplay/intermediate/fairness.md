@@ -17,6 +17,8 @@ description: When you think of playing a level, you would expect it to be enjoya
 tags:
   - Grade 2
   - Gameplay Pacing
+aliases:
+  - /docs/guides/gameplay-2/pacing-3-fairness/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

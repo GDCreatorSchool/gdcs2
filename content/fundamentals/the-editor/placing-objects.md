@@ -20,6 +20,7 @@ seo:
 aliases:
   - Placing Objects
   - placing-objects
+  - /docs/guides/the-editor/creating-basics/
 ---
 
 {{< callout context="caution" title="Some emojis are outdated or missing" icon="alert-triangle" >}}

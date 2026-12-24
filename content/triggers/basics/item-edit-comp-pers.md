@@ -18,6 +18,8 @@ seo:
   description: A short guide to using the Item Edit, Item Compare, and Item Persist triggers in Geometry Dash.
   canonical: ""
   noindex: false
+aliases:
+  - /docs/guides/triggers-1/item-edit-comp-pers/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

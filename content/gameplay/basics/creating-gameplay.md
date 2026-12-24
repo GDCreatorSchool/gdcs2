@@ -17,6 +17,8 @@ seo:
   description: This explains the process of making gameplay in Geometry Dash for beginner creators.
   canonical: ""
   noindex: false
+aliases:
+  - /docs/guides/gameplay-1/creating-gameplay/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

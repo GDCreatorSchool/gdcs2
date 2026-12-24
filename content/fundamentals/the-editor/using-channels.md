@@ -17,6 +17,8 @@ seo:
   description: Trigger Order and Trigger Channels are often misunderstood. This guide explains what they do and how to use them properly.
   canonical: using-channels
   noindex: false
+aliases:
+  - /docs/guides/the-editor/trigger-systems/
 ---
 
 {{< callout context="danger" title="This guide is outdated" icon="outline/info-circle" >}}

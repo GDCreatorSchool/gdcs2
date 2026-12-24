@@ -18,6 +18,8 @@ seo:
   description: Part 3 of how to use Geometry Dash's level editor, going over editor layers, select filter, and select all.
   canonical: ""
   noindex: false
+aliases:
+  - /docs/guides/the-editor/organizing-objects/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

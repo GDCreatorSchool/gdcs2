@@ -19,6 +19,8 @@ description: Priority Order is the second activation system in Geometry Dash. It
 tags:
   - Grade 2
   - Trigger Concepts
+aliases:
+  - /docs/guides/triggers-2/priority-order/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

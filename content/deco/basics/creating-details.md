@@ -17,6 +17,8 @@ contributors:
 tags:
   - Grade 1
   - Deco Basics
+aliases:
+  - /docs/guides/deco-1/creating-details/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

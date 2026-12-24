@@ -17,6 +17,8 @@ seo:
   description: Learn how to design memorable Geometry Dash bossfights.
   canonical: bossfight-design
   noindex: false
+aliases:
+  - /docs/guides/gameplay-2/game-design-4-bossfight-design/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

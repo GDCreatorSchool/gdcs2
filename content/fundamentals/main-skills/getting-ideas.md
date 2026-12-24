@@ -18,6 +18,8 @@ seo:
   description: A short guide with four ways to make ideas for Geometry Dash levels.
   canonical: ""
   noindex: false
+aliases:
+  - /docs/guides/main-skills/getting-ideas/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

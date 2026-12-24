@@ -18,6 +18,8 @@ seo:
   description: How to use the traslation, flipping, rotation, scaling and warping transformations in Geometry Dash.
   canonical: ""
   noindex: false
+aliases:
+  - /docs/guides/the-editor/transforming-objects/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

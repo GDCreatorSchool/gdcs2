@@ -18,6 +18,8 @@ seo:
   description: Learn how to understand Geometry Dash triggers as a programming language.
   canonical: ""
   noindex: false
+aliases:
+  - /docs/guides/triggers-2/function-abstraction/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

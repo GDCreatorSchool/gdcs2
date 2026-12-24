@@ -16,6 +16,8 @@ contributors:
 tags:
   - Grade 3
   - Design Theory
+aliases:
+  - /docs/guides/deco-3/elements-of-decoration/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

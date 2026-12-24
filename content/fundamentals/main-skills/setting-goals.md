@@ -17,6 +17,8 @@ seo:
   description: Learn how to use SMART goals and smaller milestones to stay motivated and make progress on your Geometry Dash levels.
   canonical: ""
   noindex: false
+aliases:
+  - /docs/guides/main-skills/setting-goals/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

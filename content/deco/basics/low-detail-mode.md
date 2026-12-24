@@ -20,6 +20,8 @@ contributors:
 tags:
   - Grade 1
   - Deco Features
+aliases:
+  - /docs/guides/deco-1/low-detail-mode/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

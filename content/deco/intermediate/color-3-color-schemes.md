@@ -17,6 +17,8 @@ contributors:
 tags:
   - Grade 2
   - Light & Color
+aliases:
+  - /docs/guides/deco-2/color-3-color-schemes/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

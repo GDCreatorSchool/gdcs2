@@ -18,6 +18,8 @@ seo:
   description: How to get good reception for your Geometry Dash levels.
   canonical: ""
   noindex: false
+aliases:
+  - /docs/guides/main-skills/reception/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

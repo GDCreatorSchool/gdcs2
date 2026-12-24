@@ -19,6 +19,8 @@ seo:
   description: Learn why patience matters when creating Geometry Dash levels and how to handle setbacks.
   canonical: ""
   noindex: false
+aliases:
+  - /docs/guides/main-skills/staying-patient/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

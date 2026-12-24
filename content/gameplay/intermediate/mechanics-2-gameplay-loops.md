@@ -17,6 +17,8 @@ description: 'Ensuring player engagement throughout gameplay is crucial for any 
 tags:
   - Grade 2
   - Mechanics
+aliases:
+  - /docs/guides/gameplay-2/mechanics-2-gameplay-loops/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

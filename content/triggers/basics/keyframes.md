@@ -17,6 +17,8 @@ description: This guide explains how the Keyframe System works. It allows for co
 tags:
   - Grade 1
   - Transformation Triggers
+aliases:
+  - /docs/guides/triggers-1/keyframes/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

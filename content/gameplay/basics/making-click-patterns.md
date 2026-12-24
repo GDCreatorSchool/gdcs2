@@ -18,6 +18,8 @@ seo:
   description: Learn how to create click patterns in Geometry Dash gameplay that feel fun and natural to play.
   canonical: ""
   noindex: false
+aliases:
+  - /docs/guides/gameplay-1/making-click-patterns/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

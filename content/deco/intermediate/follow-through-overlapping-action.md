@@ -17,6 +17,8 @@ description: "Creators use animation principles to give life and visual appeal t
 tags:
   - Grade 2
   - Animation
+aliases:
+  - /docs/guides/deco-2/animation-3-follow-through-overlapping-action/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

@@ -17,6 +17,8 @@ seo:
   description: Learn how to make a simple draft or minimum viable product for a Geometry Dash level and use early feedback to improve it.
   canonical: ""
   noindex: false
+aliases:
+  - /docs/guides/main-skills/making-a-draft/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

@@ -20,6 +20,8 @@ seo:
   description: null
   canonical: ""
   noindex: false
+aliases:
+  - /docs/guides/the-editor/extra-properties/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

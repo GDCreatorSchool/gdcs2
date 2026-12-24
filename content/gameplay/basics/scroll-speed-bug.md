@@ -19,6 +19,8 @@ description: The Scroll Speed Bug is something you'll encounter when making very
 tags:
   - Grade 1
   - Gameplay Features
+aliases:
+  - /docs/guides/gameplay-1/scroll-speed-bug/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

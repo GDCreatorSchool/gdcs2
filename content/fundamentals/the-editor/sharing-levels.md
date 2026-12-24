@@ -19,6 +19,8 @@ seo:
   description: An explanation of every feature you can use when uploading a GD level.
   canonical: ""
   noindex: false
+aliases:
+  - /docs/guides/the-editor/sharing-levels/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

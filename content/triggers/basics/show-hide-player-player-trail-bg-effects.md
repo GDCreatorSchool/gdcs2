@@ -17,6 +17,8 @@ description: This guide explains how the Show/Hide Player, Player Trail, & BG Ef
 tags:
   - Grade 1
   - Gameplay Triggers
+aliases:
+  - /docs/guides/triggers-1/show/hide-player-player-trail-bg-effects/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

@@ -22,6 +22,8 @@ seo:
   description: A short guide to choosing a song for your Geometry Dash level, using Newgrounds, the Music Library, and NONG file replacement.
   canonical: ""
   noindex: false
+aliases:
+  - /docs/guides/the-editor/choosing-a-song/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

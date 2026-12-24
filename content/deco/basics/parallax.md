@@ -17,6 +17,8 @@ description: This guide will explain the main properties you need to know to eff
 tags:
   - Grade 1
   - Visual Effects
+aliases:
+  - /docs/guides/deco-1/parallax/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

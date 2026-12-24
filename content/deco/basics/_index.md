@@ -12,4 +12,6 @@ seo:
   description: Learn the basics of Geometry Dash decoration with guides on object use, details, colors, and more.
   canonical: ""
   noindex: false
+aliases:
+  - /docs/guides/deco-1/
 ---

@@ -12,4 +12,6 @@ seo:
   description: ""
   canonical: ""
   noindex: false
+aliases:
+  - /docs/guides/triggers-3/
 ---

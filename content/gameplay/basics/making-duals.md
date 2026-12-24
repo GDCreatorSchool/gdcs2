@@ -19,6 +19,8 @@ description: Duals have a lot of use and versatility in Geometry Dash, yet they 
 tags:
   - Grade 1
   - Types of Gameplay
+aliases:
+  - /docs/guides/gameplay-1/making-duals/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

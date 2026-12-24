@@ -17,6 +17,8 @@ seo:
   description: A short guide with ways to get indpiration for your Geometry Dash levels.
   canonical: ""
   noindex: false
+aliases:
+  - /docs/guides/main-skills/getting-inspired/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

@@ -17,6 +17,8 @@ description: Backgrounds are often difficult to create because they must not onl
 tags:
   - Grade 1
   - Deco Skills
+aliases:
+  - /docs/guides/deco-1/making-backgrounds/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

@@ -16,6 +16,8 @@ description: After a bit of introduction to the mechanics of light and other pri
 tags:
   - Grade 2
   - Light & Color
+aliases:
+  - /docs/guides/deco-2/light-3-value/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

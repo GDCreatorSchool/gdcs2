@@ -18,6 +18,8 @@ description: "How does a drawing come to life? For every animation movie that yo
 tags:
   - Grade 2
   - Animation
+aliases:
+  - /docs/guides/deco-2/animation-1-timing-easing/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}

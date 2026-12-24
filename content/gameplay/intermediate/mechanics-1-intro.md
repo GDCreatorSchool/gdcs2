@@ -17,6 +17,8 @@ description: This guide explains what mechanics are, how they relate to player s
 tags:
   - Grade 2
   - Mechanics
+aliases:
+  - /docs/guides/gameplay-2/mechanics-1-intro/
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
