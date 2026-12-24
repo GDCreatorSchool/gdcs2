@@ -9,7 +9,7 @@
     "url": "https://github.com/thuliteio/doks.git"
   },
   "scripts": {
-    "predev": "node scripts/prepare-content.js && node scripts/copy-css.js && node scripts/copy-assets-for-decap-preview.js",
+    "predev": "node scripts/build/_predev.js",
     "create": "hugo new",
     "dev": "hugo server --disableFastRender --noHTTPCache",
     "format": "prettier **/** -w -c",

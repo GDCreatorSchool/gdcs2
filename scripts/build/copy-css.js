@@ -1,8 +1,8 @@
 const fs = require('fs');
 const path = require('path');
 
-const publicDir = path.join(__dirname, '../public');
-const targetDir = path.join(__dirname, '../public/admin');
+const publicDir = path.join(__dirname, '../../public');
+const targetDir = path.join(__dirname, '../../public/admin');
 
 if (!fs.existsSync(targetDir)) {
     console.warn("Creating '/public/admin' folder.");
