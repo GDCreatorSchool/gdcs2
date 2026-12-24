@@ -6,37 +6,31 @@
 [[main]]
   parent="Guides"
   name = "User Guide"
-  url = "/docs/user-guide"
+  url = "/user-guide"
   weight = 5
 
 [[main]]
   parent="Guides"
-  name = "The Editor"
-  url = "/docs/guides/the-editor/creating-basics"
+  name = "Fundamentals"
+  url = "/fundamentals/the-editor/creating-basics"
   weight = 10
 
 [[main]]
   parent="Guides"
-  name = "General Skills"
-  url = "/docs/guides/main-skills/getting-ideas"
-  weight = 15
-
-[[main]]
-  parent="Guides"
   name = "Triggers"
-  url = "/docs/guides/triggers-1/trigger-intro"
+  url = "/triggers/basics/trigger-intro"
   weight = 20
 
 [[main]]
   parent="Guides"
   name = "Gameplay"
-  url = "/docs/guides/gameplay-1/using-gamemodes"
+  url = "/gameplay/basics/using-gamemodes"
   weight = 30
 
 [[main]]
   parent="Guides"
   name = "Decoration"
-  url = "/docs/guides/deco-1/how-to-decorate"
+  url = "/deco/basics/how-to-decorate"
   weight = 40
 
 [[main]]

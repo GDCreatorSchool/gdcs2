@@ -70,6 +70,7 @@ An important thing to keep in mind when considering your click patterns is how y
 **Hyperheist** by LightPotatoDev is a perfect example of consistent click patterns, namely at 0:00-0:20, 0:22-0:40, and 1:09-1:27. These click patterns make the level much more fun to play in general.
 
 You’ll notice that the parts mentioned above have their own respective click patterns, since the song is pretty repetitive in those spots when it comes to rhythm. LightPotatoDev only breaks the click pattern to:
+
 - Account for readability via breathing room (0:22, 0:33)
 - Transition to another part (0:38)
 - Account for the song switching up majorly in the middle of a part (1:14, 1:25)
