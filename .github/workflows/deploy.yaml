@@ -103,6 +103,7 @@ jobs:
       - name: Build the site
         run: |
           node scripts/build/copy-assets-for-decap-preview.js
+          node scripts/build/content-metadata.js
           hugo build \
             --gc \
             --minify \
