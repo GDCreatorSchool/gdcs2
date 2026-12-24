@@ -9,16 +9,13 @@ contributors:
   - sookio
   - azgamezyt
   - sethlai
-description: Click patterns are the series of inputs the player makes in order
-  to play the level. For this reason, it's important to think about how you
-  create them.
+description: Click patterns are the series of inputs the player makes in order to play the level. For this reason, it's important to think about how you create them.
 tags:
   - Grade 1
   - Types of Gameplay
 seo:
   title: How to Make Click Patterns in Geometry Dash
-  description: Learn how to create click patterns in Geometry Dash gameplay that
-    feel fun and natural to play.
+  description: Learn how to create click patterns in Geometry Dash gameplay that feel fun and natural to play.
   canonical: ""
   noindex: false
 ---
@@ -73,6 +70,7 @@ An important thing to keep in mind when considering your click patterns is how y
 **Hyperheist** by LightPotatoDev is a perfect example of consistent click patterns, namely at 0:00-0:20, 0:22-0:40, and 1:09-1:27. These click patterns make the level much more fun in general.
 
 You’ll notice that the parts mentioned above have their own respective click patterns, since the song is pretty repetitive in those spots when it comes to rhythm. LightPotatoDev only breaks the click pattern to:
+
 - Account for readability via breathing room (0:33)
 - Transition to another part (0:38)
 - Account for the song switching up majorly in the middle of a part (1:14, 1:25)
@@ -90,6 +88,3 @@ Another inconsistency is at 1:01, where the established click pattern was broken
 There are other inconsistencies, but they won’t be listed here. As a challenge, try to find some inconsistent click patterns on your own!
 
 {{< youtube id="L-A1jC-O77Q" start="17" >}}
-
-
-
