@@ -133,7 +133,7 @@ function contributorRewriter(contributorLUT) {
     /**
      * Rewrites contributor-related fields inside a frontmatter object.
      * @param {Frontmatter} frontmatter - Frontmatter object parsed from a guide.
-     * @returns {Frontmatter} Mutated frontmatter
+     * @returns {Frontmatter} Mutated frontmatter.
      */
     return function rewriteContributors(frontmatter) {
         const changesReport = new Set();

@@ -1,5 +1,5 @@
-const { processContent } = require('../process-content.js');
-const rewriteContributors = require('./contributors.js');
+const { processContent } = require('../parsing/process-content.js');
+const rewriteContributors = require('../parsing/_contributors.js');
 
 /**
  * List of transformations applied to frontmatter objects.
