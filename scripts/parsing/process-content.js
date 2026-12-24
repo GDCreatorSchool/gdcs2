@@ -2,8 +2,6 @@ const fs = require('fs');
 const path = require('path');
 const yaml = require('js-yaml');
 
-const rewriteContributors = require('./contributors.js');
-
 /**
  * @typedef {object} Frontmatter
  * @property {string} title
@@ -47,55 +45,6 @@ function serializeFrontmatter(frontmatter) {
     );
 }
 
-// -------------------------------------------- TRANSFORMATION PIPELINES --------------------------------------------
-
-/**
- * List of transformations applied to frontmatter objects.
- * Each function receives a frontmatter object and must return a modified frontmatter.
- * @type {Array<(frontmatter: Frontmatter) => Frontmatter>}
- */
-const frontmatterTransforms = [rewriteContributors];
-
-/**
- * List of transformations applied to Markdown bodies.
- * Each function receives the body and optionally the frontmatter.
- * @type {Array<(body: string, frontmatter: Frontmatter) => string>}
- */
-const bodyTransforms = [
-    (body) => body // placeholder transform until future transforms are added
-];
-
-/**
- * Applies all frontmatter transformations sequentially.
- * @param {Frontmatter} frontmatter Frontmatter object.
- * @returns {string} Serialized YAML frontmatter including delimiters.
- */
-function applyFrontmatterTransforms(frontmatter) {
-    let current = frontmatter;
-
-    for (const transform of frontmatterTransforms) {
-        current = transform(current);
-    }
-
-    return serializeFrontmatter(current);
-}
-
-/**
- * Applies all body transformations sequentially.
- * @param {string} body Markdown body content.
- * @param {Frontmatter} frontmatter Parsed frontmatter associated with the body.
- * @returns {string} Transformed Markdown body.
- */
-function applyBodyTransforms(body, frontmatter) {
-    let current = body;
-
-    for (const transform of bodyTransforms) {
-        current = transform(current, frontmatter);
-    }
-
-    return current;
-}
-
 // -------------------------------------------- PROCESS SPECIFIED CONTENT FOLDER --------------------------------------------
 
 /**
@@ -103,51 +52,77 @@ function applyBodyTransforms(body, frontmatter) {
  * For each file:
  * - extracts frontmatter
  * - applies transformation pipelines
- * - writes the modified content back to disk
+ * - writes the modified content back
  * @param {string} dir Directory to process.
+ * @param {Array<(frontmatter: Frontmatter) => Frontmatter>} [frontmatterTransforms]
+ * Transformations applied to each file's frontmatter.
+ * @param {Array<(body: string) => string>} [bodyTransforms]
+ * Transformations applied to each file's body.
+ * @param {string[]} filters File names to exclude.
  */
-function processDir(dir) {
+function processDir(dir, frontmatterTransforms, bodyTransforms, filters) {
     for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
         const filePath = path.join(dir, entry.name);
 
         if (entry.isDirectory()) {
-            processDir(filePath);
+            processDir(filePath, frontmatterTransforms, bodyTransforms, filters);
             continue;
         }
 
-        if (!filePath.endsWith('.md')) continue;
+        if (!filePath.endsWith('.md') || filters.includes(entry.name)) continue;
 
         const text = fs.readFileSync(filePath, 'utf8');
         const page = extractFrontmatter(text);
 
         if (!page) continue;
 
-        const newFrontmatter = applyFrontmatterTransforms(page.frontmatter);
-        const newBody = applyBodyTransforms(page.body);
+        // Process frontmatter
 
-        fs.writeFileSync(filePath, newFrontmatter + newBody);
+        let newFrontmatter = page.frontmatter;
+
+        for (const transform of frontmatterTransforms) {
+            newFrontmatter = transform(newFrontmatter);
+        }
+
+        const newFrontmatterString = serializeFrontmatter(newFrontmatter);
+
+        // Process body
+
+        let newBody = page.body;
+
+        for (const transform of bodyTransforms) {
+            newBody = transform(newBody);
+        }
+
+        fs.writeFileSync(filePath, newFrontmatterString + newBody);
+
+        console.debug(`Processed ${filePath}`);
     }
 }
 
 /* ---------- prebuild pipeline ---------- */
 
 /**
- * Runs the content prebuild pipeline. It will execute scripts on the frontmatter and body
- * of all markdown files specified in `src`.
+ * Runs scripts on the frontmatter and body of all markdown files specified in `src`.
  *
  * If a destination directory is provided, the source directory is copied there before processing,
  * and scripts will run there instead of directly in `src`.
  * @param {string} src Source content directory.
  * @param {string} [dst] Destination directory where content will be copied.
+ * @param {Array<(frontmatter: Frontmatter) => Frontmatter>} [frontmatterTransforms]
+ * Transformations applied to each file's frontmatter.
+ * @param {Array<(body: string) => string>} [bodyTransforms]
+ * Transformations applied to each file's body.
  * @param {object} [options]
  * @param {boolean} [options.clean=false] Whether to remove dst before copying.
+ * @param {string[]} [options.filters=[]] File names to exclude.
  */
-function processContent(src, dst, options = {}) {
+function processContent(src, dst, frontmatterTransforms, bodyTransforms, options = {}) {
     if (dst === src) {
         throw new Error('Source and destination directories must be different.');
     }
 
-    const { clean = false } = options;
+    const { clean = false, filters = [] } = options;
 
     let targetDir = src;
 
@@ -163,23 +138,9 @@ function processContent(src, dst, options = {}) {
         targetDir = dst;
     }
 
-    processDir(targetDir);
+    processDir(targetDir, frontmatterTransforms, bodyTransforms, filters);
 
-    console.log(`\n${targetDir} folder processed successfully.`);
+    console.log(`\n${targetDir} folder processed successfully!`);
 }
 
-const CONTENT_SRC = 'content';
-const CONTENT_DST = 'content-test';
-const TEST_OPTIONS = {
-    clean: false
-};
-
-// MARK THIS AS TRUE WHILE TESTING NEW SCRIPTS
-// ONLY MARK AS FALSE WHEN YOU ARE 100% SURE THE SCRIPT IS WORKING AS INTENDED
-const USE_TEST = false;
-
-if (USE_TEST) {
-    processContent(CONTENT_SRC, CONTENT_DST, TEST_OPTIONS);
-} else {
-    processContent(CONTENT_SRC);
-}
+module.exports = { processContent };

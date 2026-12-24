@@ -102,13 +102,14 @@ jobs:
 
       - name: Build the site
         run: |
-          node scripts/copy-assets-for-decap-preview.js
+          node scripts/build/copy-assets-for-decap-preview.js
+          node scripts/build/content-metadata.js
           hugo build \
             --gc \
             --minify \
             --baseURL "${{ steps.pages.outputs.base_url }}/" \
             --cacheDir "${{ runner.temp }}/hugo_cache"
-          node scripts/copy-css.js
+          node scripts/build/copy-css.js
 
       - name: Cache save
         id: cache-save
