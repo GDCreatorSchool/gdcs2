@@ -67,24 +67,23 @@ An important thing to keep in mind when considering your click patterns is how y
 
 # 3: Case Studies
 
-**Hyperheist** by LightPotatoDev is a perfect example of consistent click patterns, namely at 0:00-0:20, 0:22-0:40, and 1:09-1:27. These click patterns make the level much more fun in general.
+**Hyperheist** by LightPotatoDev is a perfect example of consistent click patterns, namely at 0:00-0:20, 0:22-0:40, and 1:09-1:27. These click patterns make the level much more fun to play in general.
 
 You’ll notice that the parts mentioned above have their own respective click patterns, since the song is pretty repetitive in those spots when it comes to rhythm. LightPotatoDev only breaks the click pattern to:
-
-- Account for readability via breathing room (0:33)
+- Account for readability via breathing room (0:22, 0:33)
 - Transition to another part (0:38)
 - Account for the song switching up majorly in the middle of a part (1:14, 1:25)
 
-LightPotatoDev purposely does not implement a consistent click pattern at the drop (0:44) to reflect the chaos of the song at that part.
+LightPotatoDev purposely does not implement a consistent click pattern at the drop (0:44) to reflect the **chaos** of the song at that part.
 
 {{< youtube id="SihO6sIVCAY" >}}
 
 **NIGHTFALL** by Sander Team has inconsistent click patterns, despite the rather repetitive song.
 
-At 0:27, the creator randomly breaks the pattern they had established a few seconds prior, then goes right back to the original pattern. This breaks the immersion the robot part would otherwise have.
+At 0:27, the creator randomly breaks the pattern they had established a few seconds prior, then goes right back to the original pattern. This breaks the **immersion** the robot part would otherwise have.
 
 Another inconsistency is at 1:01, where the established click pattern was broken by the spider pad. Once again, this takes the player out of the immersion that the level had built up.
 
-There are other inconsistencies, but they won’t be listed here. As a challenge, try to find some inconsistent click patterns on your own!
+There are other faulty click patterns in this level, but they won’t be listed here. As a challenge, try to find some of them on your own!
 
 {{< youtube id="L-A1jC-O77Q" start="17" >}}
