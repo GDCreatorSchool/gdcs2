@@ -162,11 +162,524 @@ Easier to resize but requires you to keep pointers in mind and makes the functio
 Useful for faster data retrieval/search than lists, and lets you have more complex relationships between data entries than linked lists
 Can also be used for many recursive things, thanks to tree variants like binary search trees & AVL trees which will be discussed in triggers 3
 
+# 6. Multiple Entries per ID
+
+We've looked at how ItemIDs can go up to 2 billion, it is quite big by all means, but such a size is not always necessary. Sometimes we might prefer to store three, even four smaller numbers within a bigger number.
+
+Take an example, one ItemID can store three numbers between 0 and 1000. The number 280,038,212 can be decomposed into three numbers: 280, 38, and 212, each of them potentially serving a wholly different purpose.
+
+{{< callout context="caution" title="Note" icon="outline/info-circle" >}}
+
+If you know a thing or two about C++, the `std::vector<bool>` data type operates the exact same way, using 8 bits of a byte individually instead of storing each true-false value on all 8.
+
+{{< /callout >}}
+
+## Setup
+
+There are two subroutines at hand here: right shifting and remainder.
+
+Right shifting involves taking the leading digits of a number. It is the whole quotient of a division by a round number. Likewise, the remainder takes over the trailing digits of said number.
+
+{{< callout context="note" icon="outline/photo" >}}
+
+round kelly
+
+{{< /callout >}}
+
+The number $280,038,212$ can be divided by $1,000,000$ (a round number) to obtain $280$, with $38,212$ as the remainder. The right shifting derives the former number, while the remainder churns out the latter.
+
+It can be further divided by $1,000$ (another round number) to obtain $38$ with $212$ as a remainder.
+
+We have decomposed a single number into three smaller numbers. Let's see how they recombine:
+
+$$ 280 \cdot 1,000,000 + 38 \cdot 1,000 + 212 = 280,038,212 $$
+
+There is a minor caveat: the remainder subroutine is not built directly into the triggers. However, you may have noticed that you can extract it by multiplying the round number back into the quotient, and then taking its difference with the original input. Here's how it's done in Geometry Dash:
+
+{{< callout context="success" title="53. Number Decomposition (Thousand + Million)" icon="outline/movie" >}}
+C:1=280038212 (Input) C:2=0 (Temp remainder) C:3 (Output Entry 1) C:4 (Output Entry 2) C:5 (Output Entry 3)
+
+`I3 = FLR(I1 / 1000000.000)` (Right shift)
+
+C:3=280
+
+`I2 = I1` `I2 = I2 - I3 · 1000000.000` (Remainder)
+
+C:2=38212
+
+`I4 = FLR(I2 / 1000.000)` (Right shift)
+
+C:4=38
+
+`I5 = I5 - I4 · 1000.000` (Remainder)
+
+C:5=212
+
+{{< /callout >}}
+
+As usual (and I love to say it again!), it's quite easy. Once you have the digits extracted, you can do whatever you want with them. Add, subtract, even multiplication and division are permitted, These dereferenced numbers act just like regular numbers... for the most part.
+
+{{< callout context="caution" title="Note" icon="outline/info-circle" >}}
+
+When working with these split-up numbers, **do be cautious of their limits.** These numbers may hold any value an ItemID can, but issues **will** arise if you're not careful with out-of-bounds numbers.
+
+{{< /callout >}}
+
+Once you're done working with them, put them back in the correct place. This is where you recombine the small numbers back onto a big one. This is just as simple as splitting them up:
+
+{{< callout context="success" title="54. Number Recombination (Thousand + Million)" icon="outline/movie" >}}
+C:1 (Output) C:3=280 (Entry 1) C:4=38 (Entry 2) C:5=212 (Entry 3)
+
+`I1 = I3 · 1000000.000`
+
+`I1 = I1 + I4 · 1000.000`
+
+`I1 = I1 + I5`
+
+C:1=280038212
+
+{{< /callout >}}
+
+## The Number Salami: Uneven Segments
+
+Some of you may prefer dividing the same value into thousands, lakhs and crores instead: $28,00,38,212$
+
+This difference often boils down to the **round numbers** chosen in the right shifting process. They serve as digital knives, splitting up a number chunk into two segments.
+
+{{< callout context="note" icon="outline/photo" >}}
+
+Everything at the $1$ and left, goes on one side, everything to the right of $1$, goes on the other! (Kelly cutting up a number salami)
+
+{{< /callout >}}
+
+By choosing different cutting spots, we get different round numbers. To divide up a number into thousands, lakhs and crores, we use three round numbers to do the slicing: $1,00,00,000$ (crore), $1,00,000$ (lakh) and $1,000$ (thousand).
+
+{{< callout context="success" title="55. Number Decomposition (Lakh + Crore)" icon="outline/movie" >}}
+C:1=280038212 (Input) C:2=0 (Lakh remainder) C:3=0 (Thousand remainder) C:4 (Crores) C:5 (Lakhs) C:6 (Thousands) C:7 (Units)
+
+`I4 = FLR(I1 / 10000000.000)` (Right shift)
+
+C:4=28
+
+`I2 = I1` `I2 = I2 - I4 · 10000000.000` (Remainder)
+
+C:2=38212
+
+`I5 = FLR(I2 / 100000.000)` (Right shift)
+
+C:5=0
+
+`I3 = I2` `I3 = I3 - I5 · 100000.000` (Remainder)
+
+C:3=38212
+
+`I6 = FLR(I2 / 1000.000)` (Right shift)
+
+C:6=38
+
+`I7 = I3` `I7 = I7 - I6 · 1000.000` (Remainder)
+
+C:7=212
+
+{{< /callout >}}
+
+Recombining uneven segments uses the same princple:
+
+{{< callout context="success" title="56. Number Recombination (Lakh + Crore)" icon="outline/movie" >}}
+C:1 (Output) C:4=28 (Crores) C:5=0 (Lakhs) C:6=38 (Thousands) C:7=212 (Units)
+
+`I1 = I3 · 10000000.000`
+
+`I1 = I1 + I5 · 100000.000`
+
+`I1 = I1 + I6 · 1000.000`
+
+`I1 = I1 + I7`
+
+C:1=280038212
+
+{{< /callout >}}
+
+## Numerical Spot Surgery
+
+<!-- (Multiple IDs - Order Consideration) -->
+
+Say a number salami tracks player movement and attack at the same time. Attacks take a while, but movements are instant. You charge your attack, then you start moving, once the attack is complete, the movement is also reset, causing you to grind into a halt. Whoops!
+
+{{< callout context="caution" title="Note" icon="outline/info-circle" >}}
+
+In computer science, this is known as a **race condition**. When both threads read off the same data, the thread that writes first gets overwritten by the one that writes later.
+
+{{< /callout >}}
+
+There are two approaches to this: one is to make a new "lock" ItemID that checks if the data is occupied, and forbid any reading operation until the data is freed. This is known as a mutual exclusion, or **mutex**.
+
+{{< callout context="tip" title="Further Reading" icon="outline/book" >}}
+
+You can read more about concurrency in the [Synchronous & Asynchronous Functions](/docs/guides/triggers-2/making-functions/#synchronous--asynchronous-functions) section of the Making Functions guide.
+
+{{< /callout >}}
+
+The second, more elegant solution is to only target one slice of the number salami. Instead of recombining the slices into a new one, just swap one of them out for the other.
+
+Returning to our uneven slices, we see that we have no spare lakhs! You don't need to decompose all of your money and then add the lakhs, just put them directly into the number.
+
+{{< callout context="success" title="57. Number Spot Addition" icon="outline/movie" >}}
+C:1=280038212 (Input) C:5=36 (Lakhs to add)
+
+`I1 = I1 + I5 · 100000.00`
+
+C:1=283638212
+
+{{< /callout >}}
+
+We have effectively added $36$ lakhs to our wallet, bringing the number to $28,36,38,212$.
+
+Let's say we spend some lakhs such that $24$ remain. You know what the solution is: subtract all lakhs, then add $24$.
+
+{{< callout context="success" title="58. Number Spot Replacement" icon="outline/movie" >}}
+C:1=283638212 (Input) C:5=36 (Old lakhs) C:8=24 (New lakhs)
+
+`I1 = I1 - I5 · 100000.00`
+
+`I1 = I1 + I8 · 100000.00`
+
+C:1=282438212
+
+{{< /callout >}}
+
+This "spot-surgery" approach allows us to have finer control over the value, preventing some forms of data overwriting.
+
+<!-- (Multiple IDs - Segment Consideration) -->
+
+{{< callout context="caution" title="Note" icon="outline/info-circle" >}}
+
+Be careful about where you place your surgical data knives - incisions into the wrong spots can be disastrous!
+
+{{< /callout >}}
+
+<!-- (Multiple IDs - Multiple Substrings Consideration - can ignore) -->
+
+## The Manageable Enemy Horde
+
+So far we've explained the concept and implementation of multiple entries per ID. It can be used for technical applications (as we will see for the [Linked Lists data structure](/docs/guides/triggers-2/making-data-structures)), but also for more practical ones.
+
+Let's say you want to make a battle system where the player and enemies have health and attack stats. You could use different IDs that store separately the health and attack stats of the enemies, but if you intend to create a lot of enemies that could get difficult to manage and you'd have less IDs for everything else. This problem would be further exacerbated if the enemies also have defense, evasion, speed or other stats. For this reason, we can store all that information in one or few IDs and use different functions for stat manipulation.
+
+Suppose we want to make an enemy with five stats: Health (0-100), Attack (0-50), Defense (0-20), Evasion (0-20) and Speed (0-5). The range of values our combined enemy stat can range would be:
+
+$$ 101 \times 51 \times 21 \times 21 \times 6 = 13,629,546 $$
+
+We've looked at an example with clean, round salami knives (à la $1,000,000$), but that need not always be the case. Numbers can be split into slices of **any** size, provided you stack the right multiples together.
+
+{{< callout context="success" title="59. Enemy Stat Decomposition" icon="outline/movie" >}}
+
+C:1=8388608 (Input) C:2 (Health) C:3 (Attack) C:4 (Defense) C:5 (Evasion) C:6 (Speed)
+C:7 (Temp Remainder) C:8 (Temp Remultiply) C:9=13629546 (Knife)
+
+Our first knife splits off the unused excess part.
+
+`I8 = I1 / I9`
+
+`I8 = I8 · I9`
+
+`I7 = I1 - I8`
+
+Our salami should be ready for splitting.
+
+First, we cut off the health.
+
+`I9 = I9 / 101.000` (Prepare the knife)
+
+C:9=134946
+
+`I2 = I7 / I9`
+
+`I8 = I2 · I9`
+
+`I7 = I7 - I8`
+
+C:2=62 C:7=21956
+
+Second, cut off the attack.
+
+`I9 = I9 / 51.000`
+
+`I3 = I7 / I9`
+
+`I8 = I3 · I9`
+
+`I7 = I7 - I8`
+
+C:3=8 C:7=788 C:9=2646
+
+Now, the defense.
+
+`I9 = I9 / 21.000`
+
+`I4 = I7 / I9`
+
+`I8 = I4 · I9`
+
+`I7 = I7 - I8`
+
+C:4=6 C:7=32 C:9=126
+
+Finally, the evasion and speed.
+
+`I9 = I9 / 21.000`
+
+`I5 = I7 / I9`
+
+`I8 = I4 · I9`
+
+`I6 = I7 - I8`
+
+C:5=5 C:6=2 C:9=6
+
+{{< /callout >}}
+
+With this, we have effectively decomposed our value into the following stats:
+
+- **Health:** 62/100
+- **Attack:** 8/50
+- **Defense:** 6/20
+- **Evasion:** 5/20
+- **Speed:** 2/5
+
+You should also pay attention to the knives used to cut up numbers:
+
+- **Health:** $134,946$
+- **Attack:** $2,646$
+- **Defense:** $126$
+- **Evasion & Speed:** $6$
+
+We will use these values during recombination.
+
+{{< callout context="success" title="60. Enemy Stat Recombination" icon="outline/movie" >}}
+C:1 (Output) C:2=62 (Health) C:3=8 (Attack) C:4=6 (Defense) C:5=5 (Evasion) C:6=2 (Speed)
+
+`I1 = I2 · 134946.000` (Health)
+
+`I1 = I1 + I3 · 2646.000` (Attack)
+
+`I1 = I1 + I4 · 126.000` (Defense)
+
+`I1 = I1 + I5 · 6.000` (Evasion)
+
+`I1 = I1 + I6` (Speed)
+
+{{< /callout >}}
+
+{{< callout context="caution" title="Note" icon="outline/info-circle" >}}
+
+You can also perform spot surgery with these crooked knives!
+
+Just, be careful with them. Number decomposition can be hard to notice with these uneven divisions.
+
+{{< /callout >}}
+
+{{< callout context="note" icon="outline/photo" >}}
+
+They really aren't that useless after all (Kelly holding crooked knives)
+
+{{< /callout >}}
+
+Each enemy can have one ItemID to store all of its stats. You can use re-mapping to make it work for each enemy you spawn, reducing logical complexity.
+
+{{< callout context="note" icon="outline/photo" >}}
+
+Try these values out! (Diagram with an arrow pointing each small thorn to a value and five decomposed stats)
+
+{{< /callout >}}
+
+## Binary-Maxxing, Sign-Maxxing
+
+You may have realized that we're not making use of the last digit, or even the leftovers of very large or very small quantities. We have also left out all of the potentially useful negative numbers like $-2,067,420,666$. This is partly due to how ItemIDs are stored: binary, not decimal.
+
+To recap, here is how a number is really stored in game:
+
+$$ -2067420666_{10} = 1~~0000100110001011010101000000110_2 $$
+
+The leading bit acts as the sign. It is $1$, meaning that the number is negative.
+
+Suppose we want four numbers that range from $-128$ to $127$. There are 256 values in total, which fit into 8 bits (256 is the 8th doubling number).
+
+Our number salami will look as follows:
+
+$$ 1\space\space00001001\space\space\space\space1\space\space1000101\space\space\space\space1\space\space0101010\space\space\space\space0\space\space0000110 $$
+
+In decimal, this corresponds to $-124,-59,-86,6$. Note that the second number $-59$ would be $197$, but due to the negative sign bit it gets subtracted by $256$
+
+Processing this chain would proceed rather normally for the latter 3 numbers, using a binary knife, chopping them all into raw values, and making them negative when they are above certain threshold (in this case $127$).
+
+The first part demands a more special treatment. The sign bit is shared with the first number, so a simple floored division-remainder will suffice.
+
+All of these steps can be done in GD as follows:
+
+{{< callout context="success" title="61. Binary Decomposition" icon="outline/movie" >}}
+C:1=-2067420666 (Input) C:2 (Temporary second) C:3 (Temporary third)
+C:4 (First part) C:5 (Second part) C:6 (Third part) C:8 (Fourth part) C:24=16777216 ($2^{24}$) C:31=-2147483648 ($-2^{31}$)
+
+Process the sign.
+
+If it's negative, add $2^{31} = 2,147,483,648$.
+
+`I1 < 0` → `I4 = -128.000` `I3 = I1 - I31` ($2^{31}$)
+
+↳ `I4 = 0.000` `I3 = I1`
+
+C:3=80062982
+
+`I4 = FLR(I4 + I3 / I24)`
+
+C:4=-124
+
+`I2 = I3` `I2 = I2 - I4 · I24`
+
+C:2=12954118
+
+`I5 = FLR(I2 / 65536.000)`
+
+`I3 = I2` `I3 = I3 - I5 · 65536.000`
+
+C:3=43526 C:5=197
+
+`I6 = FLR(I3 / 256.000)`
+
+`I7 = I3` `I7 = I7 - I6 · 256.000`
+
+C:6=170 C:7=6
+
+Now, for the other three numbers, check for the sign bit.
+
+`I5 > 127.000` → `I5 = I5 - 128.000`
+
+`I6 > 127.000` → `I6 = I6 - 128.000`
+
+`I7 > 127.000` → `I7 = I7 - 128.000`
+
+C:5=-59 C:6=-86 C:7=6
+
+{{< /callout >}}
+
+As for the recombination, the flow is the same for the other three parts with the signs readjusted, while the first part carries the sign.
+
+{{< callout context="success" title="62. Binary Recombination" icon="outline/movie" >}}
+C:1 (Output) C:4=-124 (First part) C:5=-59 (Second part) C:6=-86 (Third part) C:7=6 (Fourth part) C:8=0 (Sign tracker)
+
+For the last three parts, check for sign as normal.
+
+`I5 < 0.000` → `I5 = I5 + 256.000`
+
+`I6 < 0.000` → `I6 = I6 + 256.000`
+
+`I7 < 0.000` → `I7 = I7 + 256.000`
+
+For the first part, do not add the sign bit in, and keep a tracker somewhere.
+
+`I4 < 0.000` → `I4 = I4 + 128.000` `I8 = 1.000`
+
+C:4=4 C:5=94 C:6=170 C:7=6
+
+Recombine as normal.
+
+`I1 = I4 · I24`
+
+`I1 = I1 + I5 · 65536.000`
+
+`I1 = I1 + I6 · 256.000`
+
+`I1 = I1 + I7`
+
+If the sign tracker is on, subtract $2^{31}=2,147,483,648$.
+
+`I8 == 1.000` →  `I1 = I1 + I31`
+
+{{< /callout >}}
+
+In binary, our knives are placed apart every 8 bits, so the round numbers are: $256, 65536, 16777216$. Much like how $1000$ is a large round number for decimal, $65536$ is a large round number for binary.
+
+This setup seems a bit ad-hoc at first due to the presence of the sign bit, but this idea can be easily extended into other number ranges. By analyzing a number's binary representation and identifying the sign bit where needed, you can easily extend this concept into other bit divisions, such as 16\~8\~8, 4\~24\~4 or even 17\~3\~4\~8.
+
+{{< callout context="caution" title="Handling the sign bit" icon="outline/info-circle" >}}
+
+When removing the sign (by adding $2,147,483,648$), if the first part has $n$ bits, subtract $2^{n-1}$ if working with signed numbers, otherwise add $2^{n-1}$.
+
+**Example:** If your number has 17 bits and you're working with unsigned numbers, add $2^{16}=65536$ to the first part.
+
+When recombining the sign, if the first part is negative (signed) or is at least $2^{n-1}$ (unsigned), add or subtract $2^{n-1}$ such that it is positive and in range, then subtract the combined number by $2,147,483,648$.
+
+{{< /callout >}}
+
 # Appendix
+
+## D. Reference Implementations
+
+A list of useful functions presented in this guide.
+The code snippets provided can be copied and pasted directly into the game.
+
+{{< callout context="caution" title="Note" icon="outline/info-circle" >}}
+
+Some extra counters have a set value:
+
+> T8 (=ln 2=0.693)
+
+These are constants that you will have to set before the function is run. Their best approximations are detailed in the guide, or you can set the indicated value directly in exchange for less accuracy.
+
+{{< /callout >}}
+
+### Multiple Entries, Thousand + Million
+
+- **Entry Point (Decomposition):** Group 136
+- **Entry Point (Recombination):** Group 137
+- **Input:** I1
+- **Output:** I3, I4, I5
+- **Extra Counters:** I2
+
+```txt
+1,3619,2,4005,3,1905,20,3,57,136,155,1,62,1,87,1,36,1,80,1,476,1,478,1,51,3,479,1e+06,481,1,482,4,485,2;1,3619,2,3945,3,1905,20,3,57,136,155,1,62,1,87,1,36,1,80,1,476,1,478,1,51,2,479,1,481,1,482,3;1,3619,2,4065,3,1905,20,3,57,136,155,1,62,1,87,1,36,1,80,3,476,1,478,1,51,2,479,1e+06,480,2,481,1,482,3;1,3619,2,4125,3,1905,20,3,57,136,155,1,62,1,87,1,36,1,80,2,476,1,478,1,51,4,479,1000,481,1,482,4,485,2;1,3619,2,4245,3,1905,20,3,57,136,155,1,62,1,87,1,36,1,80,2,476,1,478,1,51,5,479,1,481,1,482,3;1,3619,2,4185,3,1905,20,3,57,136,155,1,62,1,87,1,36,1,80,4,476,1,478,1,51,2,479,1000,480,2,481,1,482,3;1,914,2,3960,3,1957,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STIgPSBJMQ==;1,914,2,4056.5,3,1993.5,108,16,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STMgPSBGTFIoSTEgLyAxMDAwMDA=;1,914,2,4125.5,3,2062.5,108,16,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,MC4wMDAp;1,914,2,4113,3,1990,108,17,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STIgPSBJMiAtIEkzICogMTAwMDA=;1,914,2,4179,3,2056,108,17,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,MDAuMDAw;1,914,2,4175,3,1992,108,18,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STQgPSBGTFIoSTIgLyAxMDAwLjA=;1,914,2,4234.5,3,2051.5,108,18,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,MDAp;1,914,2,4260,3,1957,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STUgPSBJMg==;1,914,2,4231,3,1988,108,19,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STIgPSBJMiAtIEk0ICogMTAwMC4=;1,914,2,4288,3,2045,108,19,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,MDAw;1,914,2,4005,3,1845,20,3,155,4,6,90,128,0.5,129,0.5,31,UmlnaHQgU2hpZnQ=;1,914,2,4065,3,1848,20,3,155,4,6,90,128,0.5,129,0.5,31,UmVtYWluZGVy;1,914,2,4125,3,1845,20,3,155,4,6,90,128,0.5,129,0.5,31,UmlnaHQgU2hpZnQ=;1,914,2,4185,3,1848,20,3,155,4,6,90,128,0.5,129,0.5,31,UmVtYWluZGVy;1,3619,2,4575,3,1905,20,3,57,137,155,1,62,1,87,1,36,1,80,3,476,1,478,1,51,1,479,1e+06,481,1,482,3;1,3619,2,4635,3,1905,20,3,57,137,155,1,62,1,87,1,36,1,80,4,476,1,478,1,51,1,479,1000,480,1,481,1,482,3;1,3619,2,4695,3,1905,20,3,57,137,155,1,62,1,87,1,36,1,80,5,476,1,478,1,51,1,479,1,480,1,481,1,482,3;1,914,2,4626,3,1993,108,20,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STEgPSBJMyAqIDEwMDAwMDAuMDA=;1,914,2,4681.5,3,2048.5,108,20,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,MA==;1,914,2,4681,3,1988,108,21,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STEgPSBJMSArIEk0ICogMTAwMC4=;1,914,2,4738,3,2045,108,21,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,MDAw;1,914,2,4721.5,3,1968.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STEgPSBJMSArIEk1;1,914,2,4245,3,1845,20,3,155,4,6,90,128,0.5,129,0.5,31,UmlnaHQgU2hpZnQ=;
+```
+
+### Multiple Entries, Lakh + Crore
+
+- **Entry Point (Decomposition):** Group 138
+- **Entry Point (Recombination):** Group 139
+- **Input:** I1
+- **Output:** I3, I4, I5, I6
+- **Extra Counters:** I2
+
+```txt
+1,3619,2,5205,3,1905,20,3,57,138,155,1,62,1,87,1,36,1,80,1,476,1,478,1,51,3,479,1e+07,481,1,482,4,485,2;1,3619,2,5145,3,1905,20,3,57,138,155,1,62,1,87,1,36,1,80,1,476,1,478,1,51,2,479,1,481,1,482,3;1,3619,2,5265,3,1905,20,3,57,138,155,1,62,1,87,1,36,1,80,3,476,1,478,1,51,2,479,1e+07,480,2,481,1,482,3;1,3619,2,5325,3,1905,20,3,57,138,155,1,62,1,87,1,36,1,80,2,476,1,478,1,51,4,479,100000,481,1,482,4,485,2;1,914,2,5160,3,1957,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STIgPSBJMQ==;1,914,2,5256.5,3,1993.5,108,22,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STMgPSBGTFIoSTEgLyAxMDAwMDA=;1,914,2,5328.5,3,2065.5,108,22,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,MDAuMDAwKQ==;1,914,2,5433,3,1990,108,23,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STIgPSBJMiAtIEk0ICogMTAwMDA=;1,914,2,5496,3,2053,108,23,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,MC4wMDA=;1,914,2,5376.5,3,1993.5,108,24,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STQgPSBGTFIoSTIgLyAxMDAwMDA=;1,914,2,5442,3,2059,108,24,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,LjAwMCk=;1,914,2,5205,3,1845,20,3,155,4,6,90,128,0.5,129,0.5,31,UmlnaHQgU2hpZnQ=;1,914,2,5265,3,1848,20,3,155,4,6,90,128,0.5,129,0.5,31,UmVtYWluZGVy;1,914,2,5325,3,1845,20,3,155,4,6,90,128,0.5,129,0.5,31,UmlnaHQgU2hpZnQ=;1,3619,2,5745,3,1905,20,3,57,139,155,1,62,1,87,1,36,1,80,3,476,1,478,1,51,1,479,1e+06,481,1,482,3;1,3619,2,5865,3,1905,20,3,57,139,155,1,62,1,87,1,36,1,80,5,476,1,478,1,51,1,479,1000,480,1,481,1,482,3;1,3619,2,5925,3,1905,20,3,57,139,155,1,62,1,87,1,36,1,80,6,476,1,478,1,51,1,479,1,480,1,481,1,482,3;1,914,2,5796,3,1993,108,25,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STEgPSBJMyAqIDEwMDAwMDAwLjA=;1,914,2,5854.5,3,2051.5,108,25,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,MDA=;1,914,2,5911,3,1988,108,26,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STEgPSBJMSArIEk1ICogMTAwMC4=;1,914,2,5968,3,2045,108,26,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,MDAw;1,914,2,5951.5,3,1968.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STEgPSBJMSArIEk2;1,3619,2,5385,3,1905,20,3,57,138,155,1,62,1,87,1,36,1,80,4,476,1,478,1,51,2,479,1e+06,480,2,481,1,482,3;1,914,2,5313,3,1990,108,27,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STIgPSBJMiAtIEkzICogMTAwMDA=;1,914,2,5382.5,3,2059.5,108,27,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,MDAwLjAwMA==;1,914,2,5385,3,1848,20,3,155,4,6,90,128,0.5,129,0.5,31,UmVtYWluZGVy;1,3619,2,5445,3,1905,20,3,57,138,155,1,62,1,87,1,36,1,80,2,476,1,478,1,51,5,479,1000,481,1,482,4,485,2;1,914,2,5495,3,1992,108,28,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STUgPSBGTFIoSTIgLyAxMDAwLjA=;1,914,2,5554,3,2051,108,28,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,MDAp;1,914,2,5445,3,1845,20,3,155,4,6,90,128,0.5,129,0.5,31,UmlnaHQgU2hpZnQ=;1,3619,2,5565,3,1905,20,3,57,138,155,1,62,1,87,1,36,1,80,2,476,1,478,1,51,6,479,1,481,1,482,3;1,3619,2,5505,3,1905,20,3,57,138,155,1,62,1,87,1,36,1,80,5,476,1,478,1,51,2,479,1000,480,2,481,1,482,3;1,914,2,5580,3,1957,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STYgPSBJMg==;1,914,2,5551,3,1988,108,29,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STIgPSBJMiAtIEk1ICogMTAwMC4=;1,914,2,5608,3,2045,108,29,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,MDAw;1,914,2,5505,3,1848,20,3,155,4,6,90,128,0.5,129,0.5,31,UmVtYWluZGVy;1,914,2,5565,3,1845,20,3,155,4,6,90,128,0.5,129,0.5,31,UmlnaHQgU2hpZnQ=;1,3619,2,5805,3,1905,20,3,57,139,155,1,62,1,87,1,36,1,80,4,476,1,478,1,51,1,479,100000,480,1,481,1,482,3;1,914,2,5853,3,1990,108,30,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STEgPSBJMSArIEk0ICogMTAwMDA=;1,914,2,5916,3,2053,108,30,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,MC4wMDA=;
+```
+
+### Multiple Entries, Enemy Example
+
+- **Entry Point (Decomposition):** Group 140
+- **Entry Point (Recombination):** Group 141
+- **Input:** I1
+- **Output:** I2, I3, I4, I5, I6
+- **Extra Counters:** I7, I9
+
+```txt
+1,3619,2,7485,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,80,1,95,9,476,1,477,1,478,1,51,8,479,1,481,4,482,3;1,3619,2,7575,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,478,1,51,9,479,101,480,4,481,1,482,3;1,3619,2,7635,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,80,7,95,9,476,1,477,1,478,1,51,2,479,1,481,4,482,3;1,3619,2,7725,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,478,1,51,9,479,51,480,4,481,1,482,3;1,3619,2,7785,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,80,7,95,9,476,1,477,1,478,1,51,3,479,1,481,4,482,3;1,3619,2,7815,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,80,3,95,9,476,1,477,1,478,1,51,7,479,1,480,2,481,3,482,3;1,3619,2,7875,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,478,1,51,9,479,21,480,4,481,1,482,3;1,3619,2,7935,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,80,7,95,9,476,1,477,1,478,1,51,4,479,1,481,4,482,3;1,3619,2,8025,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,478,1,51,9,479,21,480,4,481,1,482,3;1,3619,2,8085,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,80,7,95,9,476,1,477,1,478,1,51,5,479,1,481,4,482,3;1,914,2,7512,3,2029,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STggPSBJMSAvIEk5;1,914,2,7616.5,3,2043.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STkgPSBJOSAvIDEwMS4wMDA=;1,914,2,7662,3,2029,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STIgPSBJNyAvIEk5;1,914,2,7763.5,3,2040.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STkgPSBJOSAvIDUxLjAwMA==;1,914,2,7812,3,2029,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STMgPSBJNyAvIEk5;1,914,2,7913.5,3,2040.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STkgPSBJOSAvIDIxLjAwMA==;1,914,2,7962,3,2029,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STQgPSBJNyAvIEk5;1,914,2,8063.5,3,2040.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STkgPSBJOSAvIDIxLjAwMA==;1,914,2,8112,3,2029,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STUgPSBJNyAvIEk5;1,914,2,8153,3,2040,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STcgPSBJNyAtIEk1ICogSTk=;1,3619,2,8205,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,80,7,476,1,478,1,51,6,479,1,481,4,482,3;1,914,2,8220.5,3,2017.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STYgPSBJNw==;1,914,2,7635,3,1905,20,3,155,4,6,90,128,0.5,129,0.5,31,UmlnaHQgU2hpZnQ=;1,914,2,7665,3,1908,20,3,155,4,6,90,128,0.5,129,0.5,31,UmVtYWluZGVy;1,914,2,7785,3,1905,20,3,155,4,6,90,128,0.5,129,0.5,31,UmlnaHQgU2hpZnQ=;1,914,2,7815,3,1908,20,3,155,4,6,90,128,0.5,129,0.5,31,UmVtYWluZGVy;1,914,2,7935,3,1905,20,3,155,4,6,90,128,0.5,129,0.5,31,UmlnaHQgU2hpZnQ=;1,914,2,7965,3,1908,20,3,155,4,6,90,128,0.5,129,0.5,31,UmVtYWluZGVy;1,914,2,8085,3,1905,20,3,155,4,6,90,128,0.5,129,0.5,31,UmlnaHQgU2hpZnQ=;1,914,2,8115,3,1908,20,3,155,4,6,90,128,0.5,129,0.5,31,UmVtYWluZGVy;1,914,2,7485,3,1905,20,3,155,4,6,90,128,0.5,129,0.5,31,UmlnaHQgU2hpZnQ=;1,914,2,7515,3,1908,20,3,155,4,6,90,128,0.5,129,0.5,31,UmVtYWluZGVy;1,914,2,7650,3,1845,20,3,155,4,128,0.75,129,0.75,31,SGVhbHRo;1,914,2,7800,3,1845,20,3,155,4,128,0.75,129,0.75,31,QXR0YWNr;1,914,2,7950,3,1845,20,3,155,4,128,0.75,129,0.75,31,RGVmLg==;1,914,2,8100,3,1845,20,3,155,4,128,0.75,129,0.75,31,RXZhc2lvbg==;1,914,2,8205,3,1845,20,3,155,4,128,0.75,129,0.75,31,U3BlZWQ=;1,914,2,7500,3,1845,20,3,155,4,128,0.75,129,0.75,31,KEV4Y2Vzcyk=;1,3619,2,7665,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,80,2,95,9,476,1,477,1,478,1,51,7,479,1,480,2,481,3,482,3;1,3619,2,7515,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,80,8,95,9,476,1,477,1,478,1,51,7,479,1,480,2,481,3,482,3;1,3619,2,7965,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,80,4,95,9,476,1,477,1,478,1,51,7,479,1,480,2,481,3,482,3;1,3619,2,8115,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,80,5,95,9,476,1,477,1,478,1,51,7,479,1,480,2,481,3,482,3;1,914,2,8003,3,2040,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STcgPSBJNyAtIEk0ICogSTk=;1,914,2,7853,3,2040,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STcgPSBJNyAtIEkzICogSTk=;1,914,2,7703,3,2040,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STcgPSBJNyAtIEkyICogSTk=;1,914,2,7553,3,2040,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STcgPSBJNyAtIEk4ICogSTk=;1,3619,2,7425,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,80,1,476,1,478,1,51,7,479,1,481,3,482,3;1,914,2,7440.5,3,2017.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STcgPSBJMQ==;1,914,2,8205,3,1905,20,3,155,4,6,90,128,0.5,129,0.5,31,UmlnaHQgU2hpZnQ=;1,3619,2,8685,3,1905,20,3,57,141,155,1,62,1,87,1,36,1,80,2,476,1,478,1,51,1,479,134946,481,1,482,3;1,3619,2,8745,3,1905,20,3,57,141,155,1,62,1,87,1,36,1,80,3,476,1,478,1,51,1,479,2646,480,1,481,1,482,3;1,3619,2,8805,3,1905,20,3,57,141,155,1,62,1,87,1,36,1,80,4,476,1,478,1,51,1,479,126,480,1,481,1,482,3;1,3619,2,8865,3,1905,20,3,57,141,155,1,62,1,87,1,36,1,80,5,476,1,478,1,51,1,479,6,480,1,481,1,482,3;1,3619,2,8925,3,1905,20,3,57,141,155,1,62,1,87,1,36,1,80,6,476,1,478,1,51,1,479,1,480,1,481,1,482,3;1,914,2,8736,3,1993,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STEgPSBJMiAqIDEzNDk0Ni4wMDA=;1,914,2,8791,3,1988,108,31,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STEgPSBJMSArIEkzICogMjY0Ni4=;1,914,2,8848,3,2045,108,31,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,MDAw;1,914,2,8851,3,1988,108,32,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STEgPSBJMSArIEk0ICogMTI2LjA=;1,914,2,8904.5,3,2041.5,108,32,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,MDA=;1,914,2,8911,3,1988,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STEgPSBJMSArIEk1ICogNi4wMDA=;1,914,2,8951,3,1968,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STEgPSBJMSArIEk2;1,3619,2,7365,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,478,1,51,9,479,46,480,1,481,3,482,3;1,3619,2,7335,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,478,1,51,9,479,1.36295e+07,481,3,482,3;1,914,2,7403,3,2040,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STkgPSBJOSArIDQ2LjAwMA==;1,914,2,7381,3,2048,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STkgPSAxMzYyOTUwMC4wMDA=;
+```
+
+### Multiple Entries, Binary-Maxxing
+
+- **Entry Point (Decomposition):** Group 142
+- **Entry Point (Recombination):** Group 143
+- **Input:** I1
+- **Output:** I3, I4, I5, I6
+- **Extra Counters:** I2, I24 (=16777216), I31 (=-2147483648)
+
+```txt
+1,3619,2,7485,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,80,1,95,9,476,1,477,1,478,1,51,8,479,1,481,4,482,3;1,3619,2,7575,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,478,1,51,9,479,101,480,4,481,1,482,3;1,3619,2,7635,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,80,7,95,9,476,1,477,1,478,1,51,2,479,1,481,4,482,3;1,3619,2,7725,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,478,1,51,9,479,51,480,4,481,1,482,3;1,3619,2,7785,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,80,7,95,9,476,1,477,1,478,1,51,3,479,1,481,4,482,3;1,3619,2,7815,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,80,3,95,9,476,1,477,1,478,1,51,7,479,1,480,2,481,3,482,3;1,3619,2,7875,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,478,1,51,9,479,21,480,4,481,1,482,3;1,3619,2,7935,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,80,7,95,9,476,1,477,1,478,1,51,4,479,1,481,4,482,3;1,3619,2,8025,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,478,1,51,9,479,21,480,4,481,1,482,3;1,3619,2,8085,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,80,7,95,9,476,1,477,1,478,1,51,5,479,1,481,4,482,3;1,914,2,7512,3,2029,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STggPSBJMSAvIEk5;1,914,2,7616.5,3,2043.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STkgPSBJOSAvIDEwMS4wMDA=;1,914,2,7662,3,2029,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STIgPSBJNyAvIEk5;1,914,2,7763.5,3,2040.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STkgPSBJOSAvIDUxLjAwMA==;1,914,2,7812,3,2029,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STMgPSBJNyAvIEk5;1,914,2,7913.5,3,2040.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STkgPSBJOSAvIDIxLjAwMA==;1,914,2,7962,3,2029,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STQgPSBJNyAvIEk5;1,914,2,8063.5,3,2040.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STkgPSBJOSAvIDIxLjAwMA==;1,914,2,8112,3,2029,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STUgPSBJNyAvIEk5;1,914,2,8153,3,2040,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STcgPSBJNyAtIEk1ICogSTk=;1,3619,2,8205,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,80,7,476,1,478,1,51,6,479,1,481,4,482,3;1,914,2,8220.5,3,2017.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STYgPSBJNw==;1,914,2,7635,3,1905,20,3,155,4,6,90,128,0.5,129,0.5,31,UmlnaHQgU2hpZnQ=;1,914,2,7665,3,1908,20,3,155,4,6,90,128,0.5,129,0.5,31,UmVtYWluZGVy;1,914,2,7785,3,1905,20,3,155,4,6,90,128,0.5,129,0.5,31,UmlnaHQgU2hpZnQ=;1,914,2,7815,3,1908,20,3,155,4,6,90,128,0.5,129,0.5,31,UmVtYWluZGVy;1,914,2,7935,3,1905,20,3,155,4,6,90,128,0.5,129,0.5,31,UmlnaHQgU2hpZnQ=;1,914,2,7965,3,1908,20,3,155,4,6,90,128,0.5,129,0.5,31,UmVtYWluZGVy;1,914,2,8085,3,1905,20,3,155,4,6,90,128,0.5,129,0.5,31,UmlnaHQgU2hpZnQ=;1,914,2,8115,3,1908,20,3,155,4,6,90,128,0.5,129,0.5,31,UmVtYWluZGVy;1,914,2,7485,3,1905,20,3,155,4,6,90,128,0.5,129,0.5,31,UmlnaHQgU2hpZnQ=;1,914,2,7515,3,1908,20,3,155,4,6,90,128,0.5,129,0.5,31,UmVtYWluZGVy;1,914,2,7650,3,1845,20,3,155,4,128,0.75,129,0.75,31,SGVhbHRo;1,914,2,7800,3,1845,20,3,155,4,128,0.75,129,0.75,31,QXR0YWNr;1,914,2,7950,3,1845,20,3,155,4,128,0.75,129,0.75,31,RGVmLg==;1,914,2,8100,3,1845,20,3,155,4,128,0.75,129,0.75,31,RXZhc2lvbg==;1,914,2,8205,3,1845,20,3,155,4,128,0.75,129,0.75,31,U3BlZWQ=;1,914,2,7500,3,1845,20,3,155,4,128,0.75,129,0.75,31,KEV4Y2Vzcyk=;1,3619,2,7665,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,80,2,95,9,476,1,477,1,478,1,51,7,479,1,480,2,481,3,482,3;1,3619,2,7515,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,80,8,95,9,476,1,477,1,478,1,51,7,479,1,480,2,481,3,482,3;1,3619,2,7965,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,80,4,95,9,476,1,477,1,478,1,51,7,479,1,480,2,481,3,482,3;1,3619,2,8115,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,80,5,95,9,476,1,477,1,478,1,51,7,479,1,480,2,481,3,482,3;1,914,2,8003,3,2040,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STcgPSBJNyAtIEk0ICogSTk=;1,914,2,7853,3,2040,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STcgPSBJNyAtIEkzICogSTk=;1,914,2,7703,3,2040,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STcgPSBJNyAtIEkyICogSTk=;1,914,2,7553,3,2040,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STcgPSBJNyAtIEk4ICogSTk=;1,3619,2,7425,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,80,1,476,1,478,1,51,7,479,1,481,3,482,3;1,914,2,7440.5,3,2017.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STcgPSBJMQ==;1,914,2,8205,3,1905,20,3,155,4,6,90,128,0.5,129,0.5,31,UmlnaHQgU2hpZnQ=;1,3619,2,8685,3,1905,20,3,57,141,155,1,62,1,87,1,36,1,80,2,476,1,478,1,51,1,479,134946,481,1,482,3;1,3619,2,8745,3,1905,20,3,57,141,155,1,62,1,87,1,36,1,80,3,476,1,478,1,51,1,479,2646,480,1,481,1,482,3;1,3619,2,8805,3,1905,20,3,57,141,155,1,62,1,87,1,36,1,80,4,476,1,478,1,51,1,479,126,480,1,481,1,482,3;1,3619,2,8865,3,1905,20,3,57,141,155,1,62,1,87,1,36,1,80,5,476,1,478,1,51,1,479,6,480,1,481,1,482,3;1,3619,2,8925,3,1905,20,3,57,141,155,1,62,1,87,1,36,1,80,6,476,1,478,1,51,1,479,1,480,1,481,1,482,3;1,914,2,8736,3,1993,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STEgPSBJMiAqIDEzNDk0Ni4wMDA=;1,914,2,8791,3,1988,108,31,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STEgPSBJMSArIEkzICogMjY0Ni4=;1,914,2,8848,3,2045,108,31,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,MDAw;1,914,2,8851,3,1988,108,32,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STEgPSBJMSArIEk0ICogMTI2LjA=;1,914,2,8904.5,3,2041.5,108,32,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,MDA=;1,914,2,8911,3,1988,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STEgPSBJMSArIEk1ICogNi4wMDA=;1,914,2,8951,3,1968,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STEgPSBJMSArIEk2;1,3619,2,9915,3,1935,20,3,57,142,155,1,62,1,87,1,36,1,80,1,476,1,478,1,51,2,479,1,481,1,482,3;1,3619,2,9975,3,1935,20,3,57,142,155,1,62,1,87,1,36,1,80,2,95,24,476,1,477,1,478,1,51,3,479,1,481,4,482,3,485,2;1,3619,2,10005,3,1935,20,3,57,142,155,1,62,1,87,1,36,1,80,3,95,24,476,1,477,1,478,1,51,2,479,1,480,2,481,3,482,3;1,3619,2,10095,3,1935,20,3,57,142,155,1,62,1,87,1,36,1,80,4,476,1,478,1,51,2,479,65536,480,2,481,4,482,3;1,3619,2,10065,3,1935,20,3,57,142,155,1,62,1,87,1,36,1,80,2,476,1,478,1,51,4,479,65536,481,3,482,4;1,3619,2,10185,3,1935,20,3,57,142,155,1,62,1,87,1,36,1,80,5,476,1,478,1,51,2,479,256,480,2,481,4,482,3;1,3619,2,10155,3,1935,20,3,57,142,155,1,62,1,87,1,36,1,80,2,476,1,478,1,51,5,479,256,481,3,482,4;1,3619,2,10245,3,1935,20,3,57,142,155,1,62,1,87,1,36,1,80,2,476,1,478,1,51,6,479,1,481,3,482,4;1,3620,2,10305,3,1935,20,3,57,142,155,1,62,1,87,1,36,1,80,4,51,145,476,1,479,1,483,128,480,3,481,3,482,1;1,3619,2,10305,3,1845,20,3,57,145,155,1,62,1,87,1,36,1,478,1,51,4,479,256,480,2,481,1,482,3;1,3812,2,10305,3,1905,20,3,155,8,6,90,21,7;1,3620,2,10335,3,1935,20,3,57,142,155,1,62,1,87,1,36,1,80,5,51,146,476,1,479,1,483,128,480,3,481,3,482,1;1,3619,2,10335,3,1845,20,3,57,146,155,1,62,1,87,1,36,1,478,1,51,5,479,256,480,2,481,1,482,3;1,3812,2,10335,3,1905,20,3,155,8,6,90,21,7;1,3620,2,10365,3,1935,20,3,57,142,155,1,62,1,87,1,36,1,80,6,51,147,476,1,479,1,483,128,480,3,481,3,482,1;1,3619,2,10365,3,1845,20,3,57,147,155,1,62,1,87,1,36,1,478,1,51,6,479,256,480,2,481,1,482,3;1,3812,2,10365,3,1905,20,3,155,8,6,90,21,7;1,914,2,10260.5,3,1987.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STYgPSBJMg==;1,914,2,10018.5,3,2015.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STMgPSBGTFIoSTIgLyBJMjQp;1,914,2,10046,3,2013,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STIgPSBJMiAtIEkzICogSTI0;1,914,2,10113,3,2020,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STQgPSBJMiAvIDY1NTM2LjAwMA==;1,914,2,10143,3,2020,108,33,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STIgPSBJMiAtIEk0ICogNjU1MzY=;1,914,2,10203,3,2080,108,33,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,LjAwMA==;1,914,2,10196.5,3,2013.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STUgPSBJMiAvIDI1Ni4wMDA=;1,914,2,10231,3,2018,108,34,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STIgPSBJMiAtIEk1ICogMjU2LjA=;1,914,2,10284.5,3,2071.5,108,34,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,MDA=;1,914,2,9930,3,1987,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STIgPSBJMQ==;1,914,2,10335,3,2002,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STQgPiAxMjguMDAw;1,914,2,10395,3,2002,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STYgPiAxMjguMDAw;1,914,2,10401.5,3,1777.5,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,STYgPSBJNiAtIDI1Ni4wMDA=;1,914,2,10371.5,3,1777.5,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,STUgPSBJNSAtIDI1Ni4wMDA=;1,914,2,10341.5,3,1777.5,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,STQgPSBJNCAtIDI1Ni4wMDA=;1,914,2,9975,3,1875,20,3,155,4,6,90,128,0.5,129,0.5,31,UmlnaHQgU2hpZnQ=;1,914,2,10005,3,1878,20,3,155,4,6,90,128,0.5,129,0.5,31,UmVtYWluZGVy;1,914,2,10065,3,1875,20,3,155,4,6,90,128,0.5,129,0.5,31,UmlnaHQgU2hpZnQ=;1,914,2,10095,3,1878,20,3,155,4,6,90,128,0.5,129,0.5,31,UmVtYWluZGVy;1,914,2,10155,3,1875,20,3,155,4,6,90,128,0.5,129,0.5,31,UmlnaHQgU2hpZnQ=;1,914,2,10185,3,1878,20,3,155,4,6,90,128,0.5,129,0.5,31,UmVtYWluZGVy;1,914,2,10245,3,1875,20,3,155,4,6,90,128,0.5,129,0.5,31,UmlnaHQgU2hpZnQ=;1,914,2,10365,3,2002,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STUgPiAxMjguMDAw;1,3620,2,11055,3,1935,20,3,57,143,155,1,62,1,87,1,36,1,80,4,51,148,476,1,479,1,480,3,481,3,482,3;1,3619,2,11055,3,1845,20,3,57,148,155,1,62,1,87,1,36,1,478,1,51,4,479,256,480,1,481,1,482,3;1,3812,2,11055,3,1905,20,3,155,8,6,90,21,7;1,3620,2,11085,3,1935,20,3,57,143,155,1,62,1,87,1,36,1,80,5,51,149,476,1,479,1,480,3,481,3,482,3;1,3619,2,11085,3,1845,20,3,57,149,155,1,62,1,87,1,36,1,478,1,51,5,479,256,480,1,481,1,482,3;1,3812,2,11085,3,1905,20,3,155,8,6,90,21,7;1,3620,2,11115,3,1935,20,3,57,143,155,1,62,1,87,1,36,1,80,6,51,150,476,1,479,1,480,3,481,3,482,3;1,3619,2,11115,3,1845,20,3,57,150,155,1,62,1,87,1,36,1,478,1,51,6,479,256,480,1,481,1,482,3;1,3812,2,11115,3,1905,20,3,155,8,6,90,21,7;1,914,2,11078.5,3,1995.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STQgPCAwLjAwMA==;1,914,2,11138.5,3,1995.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STYgPCAwLjAwMA==;1,914,2,11151.5,3,1777.5,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,STYgPSBJNiArIDI1Ni4wMDA=;1,914,2,11121.5,3,1777.5,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,STUgPSBJNSArIDI1Ni4wMDA=;1,914,2,11091.5,3,1777.5,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,STQgPSBJNCArIDI1Ni4wMDA=;1,914,2,11108.5,3,1995.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STUgPCAwLjAwMA==;1,914,2,10035,3,1770,20,3,155,4,6,45,128,0.5,129,0.5,31,TnVtIFNpZ24gLT4gMXN0IFNpZ24=;1,3619,2,11205,3,1935,20,3,57,143,155,1,25,2,24,5,62,1,87,1,36,1,80,3,95,24,476,1,477,1,478,1,51,1,479,1,481,3,482,3;1,3619,2,11265,3,1935,20,3,57,143,155,1,25,2,24,5,62,1,87,1,36,1,80,4,476,1,478,1,51,1,479,65536,480,1,481,3,482,3;1,3619,2,11325,3,1935,20,3,57,143,155,1,25,2,24,5,62,1,87,1,36,1,80,5,476,1,478,1,51,1,479,256,480,1,481,3,482,3;1,3619,2,11385,3,1935,20,3,57,143,155,1,25,2,24,5,62,1,87,1,36,1,80,6,476,1,478,1,51,1,479,1,480,1,481,3,482,4;1,914,2,11371,3,2018,108,35,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STEgPSBJMSArIEk1ICogMjU2LjA=;1,914,2,11424.5,3,2071.5,108,35,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,MDA=;1,914,2,11313,3,2020,108,36,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STEgPSBJMSArIEk0ICogNjU1MzY=;1,914,2,11373,3,2080,108,36,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,LjAwMA==;1,914,2,11235,3,2002,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STEgPSBJMyAqIEkyNA==;1,914,2,11411,3,1998,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STEgPSBJMSArIEk2;1,914,2,11250,3,1860,20,3,155,4,6,45,128,0.5,129,0.5,31,MXN0IFNpZ24gLT4gTnVtIFNpZ24=;1,3619,2,7365,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,478,1,51,9,479,46,480,1,481,3,482,3;1,3619,2,7335,3,1965,20,3,57,140,155,1,62,1,87,1,170,1,36,1,478,1,51,9,479,1.36295e+07,481,3,482,3;1,914,2,7403,3,2040,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STkgPSBJOSArIDQ2LjAwMA==;1,914,2,7381,3,2048,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STkgPSAxMzYyOTUwMC4wMDA=;
+```
 
 ## Objects
 
-(this is probably its own guide after data structures)
+(this is probably its own guide after data structures, or maybe move it to triggers 3 or scrap it)
 
 Collection of data (data structures / variables) and behavior (methods - functions which use the object’s specific data to do stuff)
 Data in objects usually “private” & cannot be accessed w/o getter & setter methods (literally Item Edit lol)
