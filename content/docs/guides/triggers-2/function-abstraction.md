@@ -1,7 +1,7 @@
 ---
 draft: false
-title: Making Functions
-weight: 6170
+title: Function Abstraction
+weight: 6180
 date: 2026-09-06T00:00:00.000Z
 description: Once you start building increasingly complex systems, your setups may become unmanageable or even you may begin to lose understanding of the whole web of triggers being created. This is where functions come in. They isolate individual bits of logic into atomized setups with clear purposes, making setups easier to utilize, understand, reuse and expand. This guide will cover all the considerations you must know in order to properly create functions without shooting yourself in the foot.
 authors:

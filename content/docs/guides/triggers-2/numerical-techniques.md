@@ -1,7 +1,7 @@
 ---
 draft: false
 title: Numerical Techniques
-weight: 6170
+weight: 6190
 date: 2026-12-18T00:00:00.000Z
 description: null
 authors:
@@ -56,92 +56,6 @@ Even if you don’t know what functions are or how to use them, this guide can h
 Hello! I’m Kelly, your favorite soybean drone! I talk a lot, so don’t mind me if I go too deep!
 
 {{< /callout >}}
-
-# 0. A Gentle Introduction Into Variables & Functions
-
-## Your First Variable
-
-{{< youtube VHkBpwVvd7A >}}
-
-If you managed to successfully reproduce this, congratulations! You have made what’s known as a **variable**. The details of it are not important for now, but this allows you to have numbers in your level.
-
-Well… sort of. The keen in you might be yelling at me: “This is the 0️⃣ object, you can only make more 0️⃣s from this!”. You’re valid to say that, as we haven’t added anything to this number. Let’s put something in there! Let's start by increasing the counter with a Pickup trigger.
-
-{{< youtube DZqZ6du2r48 >}}
-
-This is one way to change the number, and it works! You can keep playing around with this simple mechanic, who knows, maybe you can get as high as `100`!
-
-{{< callout context="note" icon="outline/photo" >}}
-
-You may already know this, but how do we subtract? What do the other checkboxes do?
-
-{{< /callout >}}
-
-Our first variable is fun to play around, maybe you’ve already found out its biggest and smallest value, and everything interesting in between. Eventually, it too got bored of itself, and oftentimes we can’t just use one number for everything. This is where you’ll want a second number. Two numbers, double the fun!
-
-{{< youtube 81s7Mpp-8bc >}}
-
-You might have noticed that the number doesn’t change when you hit the pickup trigger. You have just made your second variable! Just like before, you can place another Pickup trigger and set ItemID to 2, so when you touch it only that number will change while the other one stays the same.
-
-{{< youtube VLqJwS8JtWM >}}
-
-You can, of course, call them by their ItemID. Variable 1, variable 2, variable 68, so on and so forth. But what if you want to describe what they actually do? _This is where names come in._
-
-{{< callout context="tip" title="Further Reading" icon="outline/book" >}}
-
-The main ID names we'll be using throughout this guide are **Group ID Names, Item ID Names and Timer ID Names**. These will be indicated in the examples as needed.
-
-For more information, refer to the [Using IDs](/docs/guides/the-editor/using-ids/) guide. You are not required to name your variables the same as the guide, but try to name them something memorable so you and other people can easily understand what they do.
-
-{{< /callout >}}
-
-## Your First Function
-
-{{< callout context="note" icon="outline/photo" >}}
-
-Kelly holding 4 color package CDs next to a PlayStation 5.
-
-{{< /callout >}}
-
-It is very fun to play with the systems, but you soon get bored even with two variables. So far you can only do one thing with these numbers every time: add, subtract, multiply, or divide.
-
-{{< callout context="note" icon="outline/photo" >}}
-
-Kelly holding a spawn trigger, with arrows chaining across item edit triggers
-
-{{< /callout >}}
-
-The answer is the humble Spawn Trigger. If you recall from [previous guides](docs/guides/triggers-2/spawn-order/), the spawn trigger runs triggers left to right. This means you can order triggers by the order they run onto a horizontal sequence.
-
-I will take the quick example of doubling and then subtracting 1. This is broken down into two steps, multiplying by 2 and then adding -1. For instance: 2 × 2 = 4, 4 - 1 = 3; quick math. Let’s see the triggers in action:
-
-{{< youtube oxGQdIuAe-k >}}
-
-Congratulations, you have just made your first function in the game!
-
-## Making It Proper
-
-The attentive among you might have noticed that I’m modifying the input and might be yelling at me for creating so-called “side effects”. Functions that directly modify the input are called **in-place** functions, and if you're not careful it can lead to unexpected behavior. We can use the **out-of-place** approach instead, which makes a copy of the input and changes that, and avoids side effects in the original variable. This is why I instructed you to make two variables rather than one, such that the second one can serve as our function’s output.
-
-Let’s revisit our workflow and improve on it a bit. This is what we'll do now:
-
-1. Copy input to output
-2. Multiply output by 2
-3. Subtract output by 1
-
-The latter two steps are exactly the same as our previous one, but the first one is different. Up to now we’ve only ever added raw numbers, not other variables. Unfortunately, our Pickup trigger cannot accomplish such a task, so I will introduce you to a new trigger, Item Edit.
-
-{{< callout context="caution" title="Note" icon="outline/info-circle" >}}
-
-You can find more information about this trigger in [Item Edit, Comp, & Pers](/docs/guides/triggers-1/item-edit-comp-pers/) guide.
-
-{{< /callout >}}
-
-Observe closely. Our input will be Variable 1, or `I1`, and our output will be Variable 2, or `I2`. The Item Edit trigger will do `I2 = I1 · 2.000`, copying the multiplied value of `I1` into `I2`.
-
-{{< youtube mHS8zvTUTNY >}}
-
-With this, you now have a proper function. The output is now one less than double the input, and the input stays intact, matching up with how out-of-place functions work.
 
 # 1. Understanding Integer & Float Numbers
 
@@ -346,85 +260,27 @@ Additionally, the Item Edit trigger sets a soft limit for what timer values it c
 
 {{< /callout >}}
 
-One problem you’ll see frequently with move triggers is that they only allow you to type in hard-coded values, no variables - how terrible!
+One problem you’ll see frequently with Move triggers is that they only allow you to type in hard-coded values, no variables - how terrible!
 
 For simple uses this is not a problem, as you can always place more triggers as you need, but if we wanted to warp the distance dynamically over time, the manual way can get clunky and messy and may not even cover all the cases we need.
 
-This is possible, though you will need more than one of these triggers, as well as a dedicated setup to go with it.
+It _is_ possible to use dynamic values, but you will need more than one of these triggers, as well as a dedicated setup to go with it.
 
 ## Basic IDs to Values Conversion
 
 Here’s a problem: You are making a background such that it changes color based on the number of times you click during the transition.
 
-{{< callout context="success" title="7. ID To Value Mechanic" icon="outline/movie" >}}
+{{< youtube jB9MmHo4rzI >}}
 
-(You clicked 5 times, blue)
+The idea is that for every distinct value, you assign to it a particular color: red for 1 click, orange for 2 clicks, and blue for 5 clicks. To pull this off, you need a series of conditions: If 1, show red; If 2, show orange, and so on. This is achievable with the Item Compare trigger.
 
-(You clicked 2 times, orange)
+In this example, if you click once, the background will change to red.
 
-(You clicked 3 times, yellow)
-
-{{< /callout >}}
-
-The idea is that for every distinct value, you assign to it a particular color, 1 for red, 2 for orange, 5 for blue. To pull this off, you need a series of conditions: If 1, show red; If 2, show orange. This is achievable with the item compare trigger.
-
-{{< callout context="success" title="8. ID To Value Impl Module 1" icon="outline/movie" >}}
-
-Place down an item compare trigger.
-
-Set ItemID1 to 1 and enable Item.
-
-The left hand side should be Variable 1.
-
-Set Mod2 to 1.
-
-The right hand side should be the number 1.
-
-Set TrueID to 6.
-
-_Spawn + Multi + Group 4_
-
-Now, place a color trigger.
-
-It changes the background to red.
-
-Also enable Spawn Trigger and Multi Trigger for this one!
-
-This object should be assigned group 6.
-
-Finally, place a spawn trigger somewhere.
-
-It spawns group 4.
-
-{{< /callout >}}
-
-Now, if you click once, the background will change to red.
+{{< youtube uEz0XPoEGN8 >}}
 
 We can use the same logic for the other colors. Let’s say you want the background to be orange if you click twice. The steps are almost the same as above. Just change up a few things.
 
-{{< callout context="success" title="9. ID To Value Impl Module 2" icon="outline/movie" >}}
-
-Place down an item compare trigger next to your first one.
-
-Set ItemID1 to 1 and enable Item.
-
-Set Mod2 to 2.
-
-Set TrueID to 7.
-
-Don’t forget to enable Spawn Trigger and Multi Trigger!
-
-Grant this object group 4.
-
-Now, place a color trigger.
-
-It changes the background to orange.
-
-Also enable Spawn Trigger and Multi Trigger for this one!
-
-This object should be assigned group 7.
-
-{{< /callout >}}
+{{< youtube xHrrWwThrnc >}}
 
 Now, pressing once corresponds to red, and pressing twice corresponds to orange.
 
@@ -438,9 +294,9 @@ You can use this idea to switch between different “modes” that an operation 
 
 ## ID Conversion for Stackable Triggers
 
-The previous section has already demonstrated how you may switch between different, distinct modes. This allows you select between a predetermined set of options: Choose 1 to move 232, 2 to move 451, 3 to move 506, the rest is upon you.
+The previous section has already demonstrated how you may switch between different, distinct modes. This allows you to **select between a predetermined set of options**: Choose 1 to move 232 units, 2 to move 451, 3 to move 506, the rest is upon you.
 
-However, there are some cases where you want your number value to directly correspond to the amount of movements. Setting the number to 451 should cause the object to move 451 units. While it is tempting to invent a new TrueID and move trigger for every single number possible, this setup becomes messy when the amount of possible inputs becomes arbitrarily large.
+However, there are some cases where you want your number value to directly correspond to the amount of movements. Setting the number to 451 should cause the object to move 451 units. While it is tempting to use a new TrueID and move trigger for every single number possible, this setup becomes messy when the amount of possible inputs becomes arbitrarily large.
 
 {{< callout context="note" icon="outline/photo" >}}
 
@@ -450,11 +306,9 @@ However, there are some cases where you want your number value to directly corre
 
 Luckily, move triggers can have their effects **stacked**, meaning two move triggers running at the same time will produce the combined distance. This allows us to combine the effects of multiple move triggers as if they were a single one.
 
-Let’s focus on the “Move X” for the Move trigger. Suppose, you want the object to move 648 blocks to the right. How would you do that?
+Let’s focus on the “Move X” for the Move trigger. Suppose, you want the object to move 648 blocks to the right. How would you do that? Your first instinct could be to split these numbers into digits, and then move them said digits. However, making one condition for every tens from `10`, `20` all the way to `90`, takes up a lot of triggers and GroupIDs that could be better used for something else.
 
-Your first instinct could be to split these numbers into digits, and then move them said digits. However, making one condition for every tens from `10`, `20` all the way to `90`, takes up a lot of triggers and GroupIDs that could be better used for something else.
-
-There's already a better method discussed previously, which is looking at it, how computers interpret it: binary!
+There's already a better method discussed previously, which is looking at it like how computers do it: binary!
 
 {{< callout context="tip" title="Further Reading: Binary Stacking" icon="outline/book" >}}
 
