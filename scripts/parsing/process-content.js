@@ -58,17 +58,18 @@ function serializeFrontmatter(frontmatter) {
  * Transformations applied to each file's frontmatter.
  * @param {Array<(body: string) => string>} [bodyTransforms]
  * Transformations applied to each file's body.
+ * @param {string[]} filters File names to exclude.
  */
-function processDir(dir, frontmatterTransforms, bodyTransforms) {
+function processDir(dir, frontmatterTransforms, bodyTransforms, filters) {
     for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
         const filePath = path.join(dir, entry.name);
 
         if (entry.isDirectory()) {
-            processDir(filePath, frontmatterTransforms, bodyTransforms);
+            processDir(filePath, frontmatterTransforms, bodyTransforms, filters);
             continue;
         }
 
-        if (!filePath.endsWith('.md')) continue;
+        if (!filePath.endsWith('.md') || filters.includes(entry.name)) continue;
 
         const text = fs.readFileSync(filePath, 'utf8');
         const page = extractFrontmatter(text);
@@ -114,13 +115,14 @@ function processDir(dir, frontmatterTransforms, bodyTransforms) {
  * Transformations applied to each file's body.
  * @param {object} [options]
  * @param {boolean} [options.clean=false] Whether to remove dst before copying.
+ * @param {string[]} [options.filters=[]] File names to exclude.
  */
 function processContent(src, dst, frontmatterTransforms, bodyTransforms, options = {}) {
     if (dst === src) {
         throw new Error('Source and destination directories must be different.');
     }
 
-    const { clean = false } = options;
+    const { clean = false, filters = [] } = options;
 
     let targetDir = src;
 
@@ -136,7 +138,7 @@ function processContent(src, dst, frontmatterTransforms, bodyTransforms, options
         targetDir = dst;
     }
 
-    processDir(targetDir, frontmatterTransforms, bodyTransforms);
+    processDir(targetDir, frontmatterTransforms, bodyTransforms, filters);
 
     console.log(`\n${targetDir} folder processed successfully!`);
 }
