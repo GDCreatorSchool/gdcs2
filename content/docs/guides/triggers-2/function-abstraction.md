@@ -35,9 +35,9 @@ seo:
 
 Before reading this guide, you _must_ already have some experience with the remapping system and with using logic in trigger setups. In particular, these guides could come in handy:
 
-- [Making Loops](/docs/guides/triggers-2/making-loops)
-- [Making Logic Gates](/docs/guides/triggers-2/making-logic-gates)
-- [Using Remap Properties](/docs/guides/triggers-2/using-remap-properties)
+- [Making Loops](/docs/guides/triggers-2/making-loops/)
+- [Making Logic Gates](/docs/guides/triggers-2/making-logic-gates/)
+- [Using Remap Properties](/docs/guides/triggers-2/using-remap-properties/)
 
 Additionally, having a basic understanding in any programming language will be helpful as well, but not required.
 
