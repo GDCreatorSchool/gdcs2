@@ -6,7 +6,7 @@ seo:
   description: Learn how attempt-based data works and how to use it to track player attempts and build persistent Geometry Dash systems.
   canonical: ""
   noindex: false
-weight: 6170
+weight: 6370
 date: 2024-04-19T00:00:00.000Z
 description: This guide delves into an application of Activation Order to save binary values between attempts.
 authors:

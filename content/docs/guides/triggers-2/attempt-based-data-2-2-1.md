@@ -6,7 +6,7 @@ seo:
   description: Learn more advanced techniques for storing and using attempt-based data in Geometry Dash trigger setups.
   canonical: ""
   noindex: false
-weight: 6180
+weight: 6380
 date: 2024-04-19T00:00:00.000Z
 description: This guide delves into an application of Activation Order to save integer values between attempts.
 authors:

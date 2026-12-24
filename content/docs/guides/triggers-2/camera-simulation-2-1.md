@@ -6,7 +6,7 @@ seo:
   description: Learn how to simulate camera movement and effects with Geometry Dash triggers when building custom gameplay and scenes.
   canonical: ""
   noindex: false
-weight: 6190
+weight: 6390
 date: 2024-04-20T00:00:00.000Z
 description: This guide looks at how the GD camera works and how to simulate it in GD 2.1.
 contributors:

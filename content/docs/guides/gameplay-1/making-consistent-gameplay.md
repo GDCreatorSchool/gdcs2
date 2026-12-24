@@ -8,35 +8,26 @@ date: 2025-01-16T00:00:00.000Z
 contributors:
   - e.clypse
   - psytrancegd
-description: Human inputs are never perfect. Clicks will always vary between
-  attempts, and levels will always have to account for a certain margin of
-  error. When creating gameplay, consistency and fairness should be emphasized
-  so that the player’s experience with the level is as good as possible. This
-  guide explains the main factors behind consistent gameplay (Margin of Error,
-  Punishment, Bugfixing, and Transitions), as well as how players should use
-  these to make their gameplay consistent.
+description: Human inputs are never perfect. Clicks will always vary between attempts, and levels will always have to account for a certain margin of error. When creating gameplay, consistency and fairness should be emphasized so that the player’s experience with the level is as good as possible. This guide explains the main factors behind consistent gameplay (Margin of Error, Punishment, Bugfixing, and Transitions), as well as how players should use these to make their gameplay consistent.
 tags:
   - Grade 1
   - Types of Gameplay
 seo:
   title: How to Make Consistent Gameplay in Geometry Dash
-  description: Learn how to account for player input, margin of error, punishment,
-    bugs, and transitions when creating fair Geometry Dash gameplay.
+  description: Learn how to account for player input, margin of error, punishment, bugs, and transitions when creating fair Geometry Dash gameplay.
   canonical: ""
   noindex: false
 ---
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
 
-
 - Consistency is an integral part of creating a good and fair player experience in a level
 - Playtesting and study can help you identify common inconsistencies in your level
 - Using gameplay objects, game physics, and the options trigger are great ways to fix bugs
 
-
 {{< /callout >}}
 
-- - -
+---
 
 # 1: What Is Consistent Gameplay?
 
@@ -44,7 +35,7 @@ seo:
 
 ## Why Is It Important to Have Consistent Gameplay?
 
-When a player dies in a level, *they should understand why they died and how they can avoid dying next time*. When the gameplay in a level is inconsistent, players don’t feel like the deaths are their fault, meaning they don’t feel like they can improve and learn from each death. Having consistent gameplay is important to avoid making the player feel punished for doing something that isn't their fault. Levels that have inconsistent gameplay are often heavily criticized, with players saying that the level is bad, the level did not get playtested, and they would rather not beat the level. This negatively affects the perception of the level in one of the worst ways possible, making consistent gameplay one of the most important features in a high-quality level.
+When a player dies in a level, _they should understand why they died and how they can avoid dying next time_. When the gameplay in a level is inconsistent, players don’t feel like the deaths are their fault, meaning they don’t feel like they can improve and learn from each death. Having consistent gameplay is important to avoid making the player feel punished for doing something that isn't their fault. Levels that have inconsistent gameplay are often heavily criticized, with players saying that the level is bad, the level did not get playtested, and they would rather not beat the level. This negatively affects the perception of the level in one of the worst ways possible, making consistent gameplay one of the most important features in a high-quality level.
 
 # 2: Identifying Gameplay Errors
 
@@ -58,7 +49,7 @@ An **unjustified death**, often known as a bug, is **an area in a level where sl
 
 ## Unfair Transitions
 
-Momentum and icon position are very important when transitioning into another gamemode. *It is important to consider the player’s movement speed since this will change where the player is going to land*. For example, clicking with a cube right before entering a ball portal can have different results if there is a slight timing difference. Entering with a wave into a ship portal will have different results when holding and when releasing before entering the portal. Touching a portal a bit late or a bit early can also have a huge difference in result even if the difference in position is small.
+Momentum and icon position are very important when transitioning into another gamemode. _It is important to consider the player’s movement speed since this will change where the player is going to land_. For example, clicking with a cube right before entering a ball portal can have different results if there is a slight timing difference. Entering with a wave into a ship portal will have different results when holding and when releasing before entering the portal. Touching a portal a bit late or a bit early can also have a huge difference in result even if the difference in position is small.
 
 ## Slopes
 
@@ -80,17 +71,17 @@ There are several ways to fix gameplay errors. Implementing gameplay objects to 
 
 There are many different types of gameplay objects such as slopes, pads, portals, and certain triggers that can be used to correct the player's path.
 
-* **Slopes** can be used to fix the player's path by leaving a gridblock space to reset the player’s Y position during transitions.
+- **Slopes** can be used to fix the player's path by leaving a gridblock space to reset the player’s Y position during transitions.
 
 {{< img src="https://lh3.googleusercontent.com/d/1hErNpe-EnsSHcOos6QjWkLgwLCRkrmW-" >}}
 
-* **Pads** can be used to keep transitions from one gamemode to another consistent. Wave is the only exception since pads don't affect the wave’s trajectory.
+- **Pads** can be used to keep transitions from one gamemode to another consistent. Wave is the only exception since pads don't affect the wave’s trajectory.
 
 {{< img src="https://lh3.googleusercontent.com/d/1TBzdiqu63vAHpeWWoaf_4NhNklnOmRPl" >}}
 
-* **Teleport Portals** and the **Teleport Trigger** are used to instantly move the player to a specific position. The force sliders in these objects can be used to keep gameplay consistent no matter how the player enters the objects.
+- **Teleport Portals** and the **Teleport Trigger** are used to instantly move the player to a specific position. The force sliders in these objects can be used to keep gameplay consistent no matter how the player enters the objects.
 
-* **Special Blocks** are some of the most useful objects in the game. H and J blocks are especially useful for making consistent gameplay in certain scenarios. Sometimes orbs will launch you higher than you want. A H block on top of another block can act as a “roof” to realign the player. When using black or blue orbs close to a structure you're supposed to land on, the player may hold too long and jump accidentally, causing the player to die. Placing a J block will avoid this by making you not jump automatically every time, having the same outcome in every attempt.
+- **Special Blocks** are some of the most useful objects in the game. H and J blocks are especially useful for making consistent gameplay in certain scenarios. Sometimes orbs will launch you higher than you want. A H block on top of another block can act as a “roof” to realign the player. When using black or blue orbs close to a structure you're supposed to land on, the player may hold too long and jump accidentally, causing the player to die. Placing a J block will avoid this by making you not jump automatically every time, having the same outcome in every attempt.
 
 {{< img-grid >}}
 {{< img src="https://lh3.googleusercontent.com/d/1hU-XdErJTRpKRwmuEg7rpoJF374PzUVs" >}}
@@ -99,7 +90,7 @@ There are many different types of gameplay objects such as slopes, pads, portals
 {{< /img-grid >}}
 
 **Drawbacks**<br>
-Using this method could make the rest of the gameplay different than originally planned since you are resetting the player's momentum. Using other gameplay objects could increase the risk of encountering new bugs right after the fixed part. *You need to consider which objects to use based on the gameplay that follows afterwards*. The gameplay might feel unnatural due to sudden changes in the gameplay. These changes may be visually unpleasant and can make the gameplay feel forced. The player might not expect the sudden changes which might cause confusion, making the gameplay feel unfair. With any method you use to fix the player's trajectory you might need to move around a few structures to keep the gameplay consistent throughout.
+Using this method could make the rest of the gameplay different than originally planned since you are resetting the player's momentum. Using other gameplay objects could increase the risk of encountering new bugs right after the fixed part. _You need to consider which objects to use based on the gameplay that follows afterwards_. The gameplay might feel unnatural due to sudden changes in the gameplay. These changes may be visually unpleasant and can make the gameplay feel forced. The player might not expect the sudden changes which might cause confusion, making the gameplay feel unfair. With any method you use to fix the player's trajectory you might need to move around a few structures to keep the gameplay consistent throughout.
 
 ## Using Game Physics
 
@@ -109,7 +100,7 @@ Platforms and structures are essential. When jumping or falling off platforms, t
 
 Orbs and Pads will launch the player at the same speed and height in every attempt, as long as the player enters or clicks the object at roughly the same spot every time. Using several orbs consecutively is not ideal since the player's position will be altered depending on when you click the orb. As explained in the previous point, using orbs can be consistent if you use them when jumping or falling off a platform.
 
-Flying Game Modes (Ship, UFO, Wave, Swing) are more likely to cause issues with consistency, especially during transitions. Using orbs with ship and swing, wave spam sections, gravity changes and slopes with UFO, and clicking right before entering any portal can cause potential inconsistencies, causing players to die unfairly due to the variation in potential outcomes. To avoid this, *you need to consider how the game modes behave, keeping things like acceleration and position in mind*. You can also place portals before orbs as it will make the gameplay more understandable and consistent. The images below show how inconsistent orb clicks into portals can be. These inconsistencies can be fixed by simply moving the portal slightly in front of the orb.
+Flying Game Modes (Ship, UFO, Wave, Swing) are more likely to cause issues with consistency, especially during transitions. Using orbs with ship and swing, wave spam sections, gravity changes and slopes with UFO, and clicking right before entering any portal can cause potential inconsistencies, causing players to die unfairly due to the variation in potential outcomes. To avoid this, _you need to consider how the game modes behave, keeping things like acceleration and position in mind_. You can also place portals before orbs as it will make the gameplay more understandable and consistent. The images below show how inconsistent orb clicks into portals can be. These inconsistencies can be fixed by simply moving the portal slightly in front of the orb.
 
 {{< img-grid >}}
 {{< img src="https://lh3.googleusercontent.com/d/1cuQNnSS2i9_Nmz4DxOWfC0ySZ-5_rsLz" >}}

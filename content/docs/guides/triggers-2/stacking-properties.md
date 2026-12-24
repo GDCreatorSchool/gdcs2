@@ -5,7 +5,7 @@ authors:
 title: Stacking Properties
 seo:
   title: How to Stack Triggers in Geometry Dash
-  description: Learn how stacking combines trigger effects and how to control multiple values in Geometry Dash setups.
+  description: Learn how stacking combines trigger effects in Geometry Dash setups.
   canonical: ""
   noindex: false
 weight: 6045
