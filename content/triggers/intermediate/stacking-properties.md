@@ -40,7 +40,7 @@ aliases:
 
 **Stacking** is the act of **combining two or more triggers of _the same type_ in order to mix their _prolonged_ effects**. For example, an object targeted by two move triggers activated simultaneously will have both effects applied.
 
-It’s important to make the distinction between stacking and dependencies. A trigger **dependency** is **a relation between multiple triggers where they rely on each other in order to produce a desired output**. In this context, trigger stacking is a special type of dependency, but not all dependencies have to do with stacking. You can check more information about dependencies in the [Trigger Dependencies](/docs/guides/triggers-2/trigger-dependencies) guide.
+It’s important to make the distinction between stacking and dependencies. A trigger **dependency** is **a relation between multiple triggers where they rely on each other in order to produce a desired output**. In this context, trigger stacking is a special type of dependency, but not all dependencies have to do with stacking. You can check more information about dependencies in the [Trigger Dependencies](/triggers/intermediate/trigger-dependencies/) guide.
 
 ## No Stacking
 
@@ -99,7 +99,7 @@ Activating many multiplicative triggers at different times will still output a t
 
 **If you give an object multiple groups, all effects applied to each group will mix together**. This works for triggers that support additive and multiplicative stacking, where the result would be the same as applying them all to a single group. Some triggers that support override stacking can stack across groups too, which are:
 
-- {{< img src="images/gd-emotes/triggers/toggle.png" class="emote">}} Toggle Triggers: If an object has multiple groups, it will be toggled off if any one of the groups are toggled off. This is common for AND gates, which are covered in the [logic gates guide](/docs/guides/triggers-2/making-logic-gates/).
+- {{< img src="images/gd-emotes/triggers/toggle.png" class="emote">}} Toggle Triggers: If an object has multiple groups, it will be toggled off if any one of the groups are toggled off. This is common for AND gates, which are covered in the [logic gates guide](/triggers/intermediate/making-logic-gates/).
 - {{< img src="images/gd-emotes/triggers/alpha.png" class="emote">}} Alpha Triggers: If an object has multiple groups, its opacity will be the product of each group's opacity.
 
 {{< youtube hAYcHdrSgzg >}}
@@ -439,7 +439,7 @@ Suppose we want to use a number $X$ to control the value of some effect applied 
 
 What we are essentially doing here is converting from decimal to binary, where we transform an object by $2^k$ units, if and only if the $k-$th position of the binary representation of $X$ is 1. Since the effects stack additively, the sum of all contributions will match $X$ exactly, and thus $O$ will be transformed $X$ units (this process can be seen in the video when spawn order is activated).
 
-We use binary units to ensure the entire process is done within a frame. Since any number can be represented in binary, we read the digits from left to right to determine how the object should move; object $A$ moves $2^k$ units if the $k-$th digit is 1. By setting a maximum distance $d$, we know the binary representations of all numbers available will not exceed $d$, guaranteeing spawn loops won’t be used to handle digit lengths, which would make this process slower. We will expand more on this setup and other ones involving advanced logic on the [Function Abstraction](/docs/guides/triggers-2/function-abstraction/) guide.
+We use binary units to ensure the entire process is done within a frame. Since any number can be represented in binary, we read the digits from left to right to determine how the object should move; object $A$ moves $2^k$ units if the $k-$th digit is 1. By setting a maximum distance $d$, we know the binary representations of all numbers available will not exceed $d$, guaranteeing spawn loops won’t be used to handle digit lengths, which would make this process slower. We will expand more on this setup and other ones involving advanced logic on the [Function Abstraction](/triggers/intermediate/function-abstraction/) guide.
 
 # Sources
 

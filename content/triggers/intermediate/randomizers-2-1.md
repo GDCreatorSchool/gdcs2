@@ -25,7 +25,7 @@ aliases:
 ---
 
 {{< callout context="caution" title="Outdated Guide" icon="outline/info-circle" >}}
-As of Update 2.2, this guide is now functionally useless. It will remain for legacy reasons, but you should visit the [Camera Triggers](/docs/guides/triggers-1/camera-triggers) guide.
+As of Update 2.2, this guide is now functionally useless. It will remain for legacy reasons, but you should visit the [Camera Triggers](/triggers/basics/camera-triggers/) guide.
 
 {{< /callout >}}
 

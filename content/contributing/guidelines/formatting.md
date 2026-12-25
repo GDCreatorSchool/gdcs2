@@ -31,7 +31,7 @@ seo:
 
 Every page starts with a **frontmatter** section. It defines metadata such as the page title, description, and visibility. The frontmatter _must_ be included at the top of every file, and it's very important to configure correctly to ensure that more people will see your work.
 
-To do this, modify the frontmatter for your page. Every page starts with a frontmatter which is inside `---` triple dash areas. Here's an example from the [Making Optimized Setups](/docs/guides/triggers-2/making-optimized-setups) guide:
+To do this, modify the frontmatter for your page. Every page starts with a frontmatter which is inside `---` triple dash areas. Here's an example from the [Making Optimized Setups](/triggers/intermediate/making-optimized-setups/) guide:
 
 ```yaml
 ---
@@ -243,10 +243,10 @@ Links are formatted as `[text you want](link you want)`. You can link to externa
 
 | Syntax                                                   | Result                                                 |
 | -------------------------------------------------------- | ------------------------------------------------------ |
-| `[Object Types](/docs/guides/the-editor/object-types)`   | [Object Types](/docs/guides/the-editor/object-types)   |
+| `[Object Types](/fundamentals/the-editor/object-types/)` | [Object Types](/fundamentals/the-editor/object-types/) |
 | `[Youtube](https://www.youtube.com/watch?v=BbeeuzU5Qc8)` | [Youtube](https://www.youtube.com/watch?v=BbeeuzU5Qc8) |
 
-For internal links, use the folder/file path shown on the website URL, not the GitHub file path. For instance, if you want to link to the page `https://www.gdcreatorschool.com/docs/guides/the-editor/object-types`, use the URL `/docs/guides/the-editor/object-types`.
+For internal links, use the folder/file path shown on the website URL, not the GitHub file path. For instance, if you want to link to the page `https://www.gdcreatorschool.com/fundamentals/the-editor/object-types/`, use the URL `/fundamentals/the-editor/object-types/`.
 
 ### Tables
 
@@ -289,13 +289,13 @@ will have this display.
 ## HTML
 
 {{< callout context="danger" title="This subsection is a work in progress." icon="outline/info-circle" >}}
-Check the [Sharing Levels](/docs/guides/the-editor/sharing-levels/) guide for a working example.
+Check the [Sharing Levels](/fundamentals/the-editor/sharing-levels/) guide for a working example.
 {{< /callout >}}
 
 ## MathJax
 
 {{< callout context="danger" title="This subsection is a work in progress." icon="outline/info-circle" >}}
-Check the [Making Vectors](/docs/guides/triggers-2/making-vectors/) guide for a working example.
+Check the [Making Vectors](/triggers/intermediate/making-vectors/) guide for a working example.
 {{< /callout >}}
 
 # 3: Shortcodes
@@ -347,7 +347,7 @@ You can find a list of all emojis [on GitHub](https://github.com/GDCreatorSchool
 
 When inserting an emoji, use the `{{</* img */>}}` shortcode. For instance, `{{</* img src="images/gd-emotes/icons/clock.png" class="emote" */>}}` displays as the {{< img src="images/gd-emotes/icons/clock.png" class="emote" >}} emoji. Use the `class="emote"` part to ensure emotes show as the right size.
 
-You can find multiple examples of emojis in the [github page](https://github.com/GDCreatorSchool/gdcs2/blob/main/content/docs/guides/the-editor/placing-objects.md) for this example.
+You can find multiple examples of emojis in the [github page](https://github.com/GDCreatorSchool/gdcs2/blob/main/content/fundamentals/the-editor/creating-basics.md) for this example.
 
 ## Videos
 
@@ -371,7 +371,7 @@ For instance, the shortcode `{{</* audio src=/audio/sync-rhythm/1-unsyncopated.m
 
 {{< audio src=/audio/sync-rhythm/1-unsyncopated.mp3 title="Unsyncopated" >}}
 
-You can check audio shortcodes being used in the [Note Representation](/docs/guides/gameplay-2/note-representation) guide.
+You can check audio shortcodes being used in the [Note Representation](/gameplay/intermediate/note-representation/) guide.
 
 ## Callouts
 
@@ -406,5 +406,5 @@ A few things to note:
 ## Details
 
 {{< callout context="danger" title="This subsection is a work in progress." icon="outline/info-circle" >}}
-Check the [Control Schemes](/docs/guides/triggers-2/control-schemes/) guide for a working example.
+Check the [Control Schemes](/triggers/intermediate/control-schemes/) guide for a working example.
 {{< /callout >}}

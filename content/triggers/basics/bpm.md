@@ -44,7 +44,7 @@ Place down the {{< img src="images/gd-emotes/triggers/bpm.png" class="emote">}} 
 
 # 2: Finding Song BPM
 
-Finding your song's BPM can be the trickiest part of using this trigger, but there are tools you can use to speed up the process. In this example I'll use "Goa Codex" by Waterflame as the song; if you haven't already done so, you should [choose a song](/docs/guides/the-editor/choosing-a-song/) for your level before starting this.
+Finding your song's BPM can be the trickiest part of using this trigger, but there are tools you can use to speed up the process. In this example I'll use "Goa Codex" by Waterflame as the song; if you haven't already done so, you should [choose a song](/fundamentals/the-editor/choosing-a-song/) for your level before starting this.
 
 Once you've found your song, you'll need to download a .mp3 of it. On Newgrounds, you can do this through the Download button here.
 
@@ -60,7 +60,7 @@ Drag your .mp3 file into the right area and the site will determine the BPM for 
 
 {{< img src="https://lh3.googleusercontent.com/d/1swVkjR06_ldJJi8laT5Kkh9qiDzJsaXR" >}}
 
-In my case the song's BPM is 146, so I configure the BPM trigger accordingly and can see the results inside the editor. The yellow lines aren't as random as the Guideline Creator, which is very useful for [making sync](/docs/guides/gameplay-1/making-sync/) for the level.
+In my case the song's BPM is 146, so I configure the BPM trigger accordingly and can see the results inside the editor. The yellow lines aren't as random as the Guideline Creator, which is very useful for [making sync](/gameplay/basics/making-sync/) for the level.
 
 {{< img src="https://lh3.googleusercontent.com/d/1p4Oxiym-f4_mUWFPzUJify84gfJH2HU8" >}}
 

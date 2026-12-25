@@ -68,7 +68,7 @@ As the official Rating System guide already covers the technical side of the pro
 
 ## Stage 1: Introduction
 
-Assuming that you’ve already uploaded your level publicly as per the [Sharing Levels](/docs/guides/the-editor/sharing-levels/) guide, your level will be unrated {{< img src="images/gd-emotes/icons/na.png" class="emote" >}}. Every level ever made and will be made goes through this stage. It’s the common denominator that ties every single uploaded level, whether it’s a serious project, a collab part, a gift, or a complete joke. This is similar to how businesses do a product launch.
+Assuming that you’ve already uploaded your level publicly as per the [Sharing Levels](/fundamentals/the-editor/sharing-levels/) guide, your level will be unrated {{< img src="images/gd-emotes/icons/na.png" class="emote" >}}. Every level ever made and will be made goes through this stage. It’s the common denominator that ties every single uploaded level, whether it’s a serious project, a collab part, a gift, or a complete joke. This is similar to how businesses do a product launch.
 
 {{< img src="https://lh3.googleusercontent.com/d/1fGeZpIGKaFXHbDLg1_MpVuRlzhDP-zjg" >}}
 

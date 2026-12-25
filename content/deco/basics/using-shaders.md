@@ -72,7 +72,7 @@ It is important to realize that shaders do not change the actual gameplay; they 
 
 # 2: How to Use Shaders
 
-Learning what the different shader triggers do and can be found in Screen Filters in the Basic Triggers Section. We have a full guide on how to use and set up each shader trigger. If you don't know how to use one of them, you can read the [Screen Filters guide](/docs/guides/triggers-1/screen-filters/).
+Learning what the different shader triggers do and can be found in Screen Filters in the Basic Triggers Section. We have a full guide on how to use and set up each shader trigger. If you don't know how to use one of them, you can read the [Screen Filters guide](/triggers/basics/screen-filters/).
 
 We won't go too in-depth as we already have a guide on how to use them, but here's how it works.
 

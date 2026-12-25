@@ -45,7 +45,7 @@ aliases:
 
 {{< youtube 05Z6yPc7ZSM >}}
 
-- **NoTouch** **removes an object's hitbox completely**, making it unable to be interacted with by the player. This option converts [static objects](/docs/guides/the-editor/static-objects/) into [detail objects](/docs/guides/deco-1/detail-objects/), allowing them to be rotated.
+- **NoTouch** **removes an object's hitbox completely**, making it unable to be interacted with by the player. This option converts [static objects](/fundamentals/the-editor/static-objects/) into [detail objects](/deco/basics/detail-objects/), allowing them to be rotated.
 
 {{< img src="https://lh3.googleusercontent.com/d/1yhkBYgZnFhYFg8LuXc-Gc3KesqWFcMzK" >}}
 
@@ -95,7 +95,7 @@ aliases:
 
 ## Visual Options
 
-- **Don’t Fade** and **Don’t Enter**: Stops the object from having an [enter effect](/docs/guides/triggers-1/enter-triggers/) at the edge of the screen.
+- **Don’t Fade** and **Don’t Enter**: Stops the object from having an [enter effect](/triggers/basics/enter-triggers/) at the edge of the screen.
 - **No Effects**: Stops pads and portals from having effects as you interact with them, like the background flashes in size portals.
 - **Hide** **completely removes the visual appearance of an object**. You can press `F6` in the editor to show these hidden objects if needed.
 
@@ -115,7 +115,7 @@ aliases:
 
 {{< youtube ZaVu3diSP0g >}}
 
-- **Area Parent**: Functions as a group parent, but for [area triggers](/docs/guides/triggers-1/area-triggers/). Make sure you link a set of objects together before making one object the area parent.
+- **Area Parent**: Functions as a group parent, but for [area triggers](/triggers/basics/area-triggers/). Make sure you link a set of objects together before making one object the area parent.
 
 {{< img src="https://lh3.googleusercontent.com/d/1FxtrxLTBRW7zz6la6_T-FSIHTOsaLx33" >}}
 
@@ -151,7 +151,7 @@ In addition to these properties, some objects can have more options, which inclu
 
 - **Single P Touch**: If one player touches an arrow trigger {{< img src="images/gd-emotes/triggers/arrow.png" class="emote" >}} in Dual Mode, the trigger will only activate for the player that touches it. _However, this feature is currently bugged as of Update 2.205._
 
-- **Center Effect**: [Touch Triggered](/docs/guides/triggers-1/spawn/) triggers will only activate once the player touches the center of the trigger.
+- **Center Effect**: [Touch Triggered](/triggers/basics/spawn/) triggers will only activate once the player touches the center of the trigger.
 
 {{< img src="https://lh3.googleusercontent.com/d/1nwXiNU3gzHLcZgVWw5y1pVMqG_desEwW" >}}
 
@@ -159,7 +159,7 @@ In addition to these properties, some objects can have more options, which inclu
 
 # 2. Extra 2 Tab
 
-This tab is somewhat self-explanatory. There are various counters that let you to change the IDs shown in the [Using IDs](/docs/guides/the-editor/using-ids/) guide.
+This tab is somewhat self-explanatory. There are various counters that let you to change the IDs shown in the [Using IDs](/fundamentals/the-editor/using-ids/) guide.
 
 Keep in mind that not all objects are able to have certain IDs, meaning that some objects will not have some counters that other objects do have.
 
@@ -167,10 +167,10 @@ Keep in mind that not all objects are able to have certain IDs, meaning that som
 
 # 3. Anim Tab
 
-The **Anim** button right under the Extra2 button serves as a shortcut to creating [keyframes](/docs/guides/triggers-1/keyframes/#3-the-keyframe-object).
+The **Anim** button right under the Extra2 button serves as a shortcut to creating [keyframes](/triggers/basics/keyframes/#3-the-keyframe-object).
 
 If you give some objects a group, and have only one object as the "parent group", you can click the Snim button and it will spawn a {{< img src="images/gd-emotes/triggers/keyframe-object.png" class="emote">}} keyframe object on top of the parent group. You can then use the keyframe object as normal.
 
 {{< youtube d0TATu-MdOI >}}
 
-Keep in mind that **this ONLY WORKS if you have a parent group**. Check out the [Keyframes](/docs/guides/triggers-1/keyframes/#3-the-keyframe-object) guide for more information.
+Keep in mind that **this ONLY WORKS if you have a parent group**. Check out the [Keyframes](/triggers/basics/keyframes/#3-the-keyframe-object) guide for more information.

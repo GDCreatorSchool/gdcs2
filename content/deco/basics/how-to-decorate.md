@@ -54,30 +54,30 @@ An example of clear block designs is in the level Royal Roost Ruins by Glubfuber
 {{< youtube id="BmDUemwIJ-I" end=26 >}}
 
 - Sometimes, other gameplay objects will be decorated too, such as spikes and orbs. Here, the spikes have some glow added to make them look more interesting.
-- You can read more about block designs in the [Making Blocks guide](/docs/guides/deco-1/making-blocks/).
+- You can read more about block designs in the [Making Blocks guide](/deco/basics/making-blocks/).
 
 The mountains behind the blocks in Royal Roost Ruins are part of the **Background**. These _fill up space behind the blocks_ so the decoration can look more interesting.
 
 - It's important for your background to "feel" different from your block designs. This way, players won't be confused about what's a gameplay object and what is not.
 - **Foregrounds** also exist to _fill up space in front of blocks_. They aren't as common, but some levels make use of them. Here, some trees and rocks are intentionally darkened and used as foreground.
-- You can read more about backgrounds in the [Making Backgrounds guide](/docs/guides/deco-1/making-backgrounds/).
+- You can read more about backgrounds in the [Making Backgrounds guide](/deco/basics/making-backgrounds/).
 
 The arrows in the level are a form of **Air Deco**. While backgrounds fill space behind blocks and foregrounds fill space in front of them, air deco _fills space on the same layer as blocks_.
 
 - Air deco comes in many forms. Particles are one such form, but creators often use arrows, connectors between blocks, and other decoration for the same purpose.
-- You can find info on air deco in the [Making Air Deco guide](/docs/guides/deco-1/making-air-deco/).
+- You can find info on air deco in the [Making Air Deco guide](/deco/basics/making-air-deco/).
 
 When watching a video of this level, there are many parts of the deco that move, change shape, or change color. These are **Animations**, which _make levels feel alive_ instead of static.
 
 - Animation is a very common thing in decoration, since there are plenty of ways to go about it.
-- Most animation techniques will use [animated objects](/docs/guides/deco-1/animated-objects/), or [triggers](/docs/guides/triggers-1/trigger-intro/) to work.
-- You can find info on animations in the [Making Animations guide](/docs/guides/deco-1/making-animations/).
+- Most animation techniques will use [animated objects](/deco/basics/animated-objects/), or [triggers](/triggers/basics/trigger-intro/) to work.
+- You can find info on animations in the [Making Animations guide](/deco/basics/making-animations/).
 
 Some levels use animations with optical illusions to make neat decorations that wouldn't be possible otherwise. These are **Visual Effects**, and they often create crazy visuals because of their nature.
 
 - Visual effects require a lot of technical knowledge. You must know how editor features like Z layers, blending, and opacity work innately.
 - These effects often make use of triggers and the game's rendering quirks as well.
-- You can find info on visual effects in the [Making Effects](/docs/guides/deco-1/making-effects/).
+- You can find info on visual effects in the [Making Effects](/deco/basics/making-effects/).
 
 ## Deco Styles
 
@@ -121,14 +121,14 @@ Here is an example video from And Ever by Galofuf, showing how he organized his 
 
 ## Z Layers & Z Order
 
-Z Layers and Z Order control what objects show on top of others. This is explained more in [this guide](/docs/guides/the-editor/editing-objects).
+Z Layers and Z Order control what objects show on top of others. This is explained more in [this guide](/fundamentals/the-editor/editing-objects/).
 
 As before, you have a lot of freedom with how you organize objects, but experienced creators typically follow some of these guidelines.
 
 - Use **one Z Layer** for each deco element. For example, you may put blocks on layer T1, a custom background on layer B1, and so on.
 - **Complex deco will use more Z layers** for everything; for example, a background may be from B5-B3, blocks from B2-T1, and so on.
 - **Make sure your deco doesn't overlap!** It looks very weird if parts of your background show up above objects in your blocks, because your background uses B2-T1 and your blocks use T1.
-- Be aware of how [tilesets and blending colors](/docs/guides/the-editor/editing-objects/#tilesets) work, especially when using animated objects and particles. These can complicate your layers a lot otherwise.
+- Be aware of how [tilesets and blending colors](/fundamentals/the-editor/editing-objects/#tilesets) work, especially when using animated objects and particles. These can complicate your layers a lot otherwise.
 - When using Z Order, try to **leave gaps of 3-5 orders between objects**. For instance, if the base of a block is on T1 with order 5, your first details should be on T1 with order 10, then the next on T1 with order 15, and so on. This makes it much easier to adjust your deco later.
 
 Although Z Order and Z Layer are quite similar, they have many differences too. Z Order is a more precise version of Z Layer, where you can adjust the layering of objects even if they're on the same Z Layer. Think about it Like this: I have several objects in the background of my level, and my background is on Z Layer B5. By using Z Order, I can layer the objects in the background even when they're on the same Z Layer. This helps you organize your decoration between the base and the details, on just one Z Layer, especially if you have a lot of things in your level going on.
@@ -139,7 +139,7 @@ Editor and Z layers are best seen in the actual editor, so I strongly recommend 
 
 ## Color Channels
 
-Color Channels are another resource you should organize. These are explained in the [Using Channels](/docs/guides/the-editor/choosing-colors/) guide, but as before, creators often follow certain guidelines when using them.
+Color Channels are another resource you should organize. These are explained in the [Using Channels](/fundamentals/the-editor/choosing-colors/) guide, but as before, creators often follow certain guidelines when using them.
 
 - **Set aside some channels for special colors.** For instance, many creators use either Color 1 or 2 for pure black. I personally use 1 for pure white, 2 for pure black, and 3 for black with blending (which is invisible).
 - **Know how to find colors you need.** You don't need to organize every single color like how you use Z Layers & Z Order, but you should know how to find colors you use frequently in a level. I personally will scroll through the custom color list until I find one that looks good enough for my needs; if I don't find one, I'll use a new channel or the HSV button.
@@ -177,7 +177,7 @@ After all the previous steps, the last is to figure out how to make the deco its
 
 Ideas are the first step of decorating. Without knowing _what_ you want to make, it's hard to decide _how_ you'll make it.
 
-If you're unfamiliar, you should read the [guide on making ideas](/docs/guides/main-skills/getting-ideas).
+If you're unfamiliar, you should read the [guide on making ideas](/fundamentals/main-skills/getting-ideas/).
 
 In this example, my idea was to recreate a block from the level Azimuth by Knots, and put my own spin on it.
 
@@ -187,7 +187,7 @@ It's _very difficult_ to make an idea completely from scratch. You may have an i
 
 That's why references and inspiration are so helpful. Inspiration helps you think of ideas you could include in your deco, while references are images you rely on when learning how to make a detail.
 
-It helps to read the [guide on inspiration](/docs/guides/main-skills/getting-inspired) if you're unfamiliar. Reference images will be covered in a [later guide](/docs/guides/deco-1/creating-details).
+It helps to read the [guide on inspiration](/fundamentals/main-skills/getting-inspired/) if you're unfamiliar. Reference images will be covered in a [later guide](/deco/basics/creating-details/).
 
 In this example, my inspiration source _and_ reference was this screenshot from the level Azimuth.
 
@@ -199,7 +199,7 @@ It's tempting to start working on details first, but that is risky. It helps to 
 
 Think of this like making a house. You can't get started on buying furniture before the foundations and structure of the house are set up. Otherwise, your furniture might not fit in the rooms – or worse yet, the house might collapse completely.
 
-Making basic shapes is covered in a [later guide](/docs/guides/deco-1/fill-1) – in fact, there are [two of them](/docs/guides/deco-1/fill-2). For now, I used squares as my basic shapes, and used a few shades of blue for the basic colors.
+Making basic shapes is covered in a [later guide](/deco/basics/fill-1/) – in fact, there are [two of them](/deco/basics/fill-2/). For now, I used squares as my basic shapes, and used a few shades of blue for the basic colors.
 
 {{< img-grid >}}
 
@@ -213,7 +213,7 @@ Making basic shapes is covered in a [later guide](/docs/guides/deco-1/fill-1) �
 
 With your foundation set up, it's finally time to add details. Details are just additional features of your deco, like new shapes, colors, and textures. They usually fit inside the foundation, meaning you'll have plenty of small, intricate shapes to manage.
 
-Details will be covered more in a [later guide](/docs/guides/deco-1/creating-details). For now, try not to go overboard; adding too many details to a small place can make it messy.
+Details will be covered more in a [later guide](/deco/basics/creating-details/). For now, try not to go overboard; adding too many details to a small place can make it messy.
 
 Here, I included some bright sections as details. They're smaller than the full block, but that helps make it more intricate.
 

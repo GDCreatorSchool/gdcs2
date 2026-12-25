@@ -59,7 +59,7 @@ Many of GD’s older assets – specifically the ones from before 1.9 – have r
 
 ## Circles and Curves
 
-If you’ve read the [previous guide](/docs/guides/deco-1/detail-objects/) this will be fairly self-explanatory. You can use objects like the ones below to make circles and curves; some will be more beneficial than the default lines too.
+If you’ve read the [previous guide](/deco/basics/detail-objects/) this will be fairly self-explanatory. You can use objects like the ones below to make circles and curves; some will be more beneficial than the default lines too.
 
 {{< img-grid >}}
 

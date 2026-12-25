@@ -37,9 +37,9 @@ aliases:
 
 # 1: Properties
 
-Collectable objects can be set to give the player points, [toggle](/docs/guides/triggers-1/toggle/) or [spawn](/docs/guides/triggers-1/spawn/) groups, or change the value of an [item ID](/docs/guides/triggers-1/pickup/#1-item-ids--pickup-trigger/). To edit the properties of a collectable, you need to click on the edit special button {{< img src="images/gd-emotes/buttons/edit-special.png" class="emote">}}. This will bring up a menu with the following options:
+Collectable objects can be set to give the player points, [toggle](/triggers/basics/toggle/) or [spawn](/triggers/basics/spawn/) groups, or change the value of an [item ID](/triggers/basics/pickup/#1-item-ids--pickup-trigger/). To edit the properties of a collectable, you need to click on the edit special button {{< img src="images/gd-emotes/buttons/edit-special.png" class="emote">}}. This will bring up a menu with the following options:
 
-**Pickup Item:** Lets you set an [Item ID](/docs/guides/triggers-1/pickup/#1-item-ids--pickup-trigger/) that the collectable affects. You specify the Item ID by typing one into the "Item ID" field. By default on collection the item id will increase by 1, but if you enable the “Sub Count” (Subtract Count) it will decrease by 1.
+**Pickup Item:** Lets you set an [Item ID](/triggers/basics/pickup/#1-item-ids--pickup-trigger/) that the collectable affects. You specify the Item ID by typing one into the "Item ID" field. By default on collection the item id will increase by 1, but if you enable the “Sub Count” (Subtract Count) it will decrease by 1.
 
 {{< youtube xEPtX2kVoRU >}}
 
@@ -47,7 +47,7 @@ Collectable objects can be set to give the player points, [toggle](/docs/guides/
 
 {{< youtube dMBGEMf5nds >}}
 
-**Particle:** Lets you customize the particles created when the object is collected. You must create a particle with the [Particle Editor](/docs/guides/deco-1/particle-system/), give that object a group, and enter that group into this field. Multiple particles can be activated at once.
+**Particle:** Lets you customize the particles created when the object is collected. You must create a particle with the [Particle Editor](/deco/basics/particle-system/), give that object a group, and enter that group into this field. Multiple particles can be activated at once.
 
 **No Anim:** If you enable this option, the collectable will turn off its "floaty" animation, making it stay completely still.
 
@@ -55,4 +55,4 @@ Collectable objects can be set to give the player points, [toggle](/docs/guides/
 
 {{< youtube rHlKqZXz470 >}}
 
-In the collectible tab you can also find the Silver Coin objects. Its edit special menu is different from the rest of the collectable objects, it has the same edit special menu as an [Animated Object](/docs/guides/deco-1/animated-objects/) would.
+In the collectible tab you can also find the Silver Coin objects. Its edit special menu is different from the rest of the collectable objects, it has the same edit special menu as an [Animated Object](/deco/basics/animated-objects/) would.

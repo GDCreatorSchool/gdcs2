@@ -51,7 +51,7 @@ This video shows an example of how this works. The important fact here is that s
 
 The two most noticeable differences between lower refresh rates and higher refresh rates are _input delay_ and _response time_ while playing. _Every input the player makes triggers an event in-game, the response time of which depends on the refresh rate_. A higher refresh rate allows for more accurate inputs and a lower response time, while a lower refresh rate limits accuracy and response time.
 
-Given that the game checks for collisions [every frame](/docs/guides/gameplay-1/advanced-hitboxes/), things like frame-perfect inputs will vary between refresh rates. Most of all, this greatly affects ship gameplay. With more accurate controls, ship gameplay becomes far easier to control and create difficult gameplay around, increasing the possibilities for creating gameplay.
+Given that the game checks for collisions [every frame](/gameplay/basics/advanced-hitboxes/), things like frame-perfect inputs will vary between refresh rates. Most of all, this greatly affects ship gameplay. With more accurate controls, ship gameplay becomes far easier to control and create difficult gameplay around, increasing the possibilities for creating gameplay.
 
 A higher refresh rate makes it easier to straight fly, move around objects, and react to quick transitions . It’s no wonder why the most difficult levels in the game have increasingly difficult ship sections, seeing as the refresh rate standard in the community keeps increasing.
 

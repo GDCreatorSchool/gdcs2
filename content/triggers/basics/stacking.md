@@ -18,7 +18,7 @@ aliases:
 
 {{< callout context="caution" title="This guide is outdated" icon="outline/alert-triangle" >}}
 
-Check the [Stacking Properties](/docs/guides/triggers-2/stacking-properties/) guide for the full version.
+Check the [Stacking Properties](/triggers/intermediate/stacking-properties/) guide for the full version.
 
 {{< /callout >}}
 

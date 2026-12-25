@@ -161,4 +161,4 @@ In this video, you can see the particle trails collide with the player, re-targe
 
 # 5: Stacking
 
-Advanced follow triggers are stackable, although the way they do so isn't as straightforward as other triggers. This topic is discussed further in the [Stacking Properties](/docs/guides/triggers-2/stacking-properties) guide.
+Advanced follow triggers are stackable, although the way they do so isn't as straightforward as other triggers. This topic is discussed further in the [Stacking Properties](/triggers/intermediate/stacking-properties/) guide.

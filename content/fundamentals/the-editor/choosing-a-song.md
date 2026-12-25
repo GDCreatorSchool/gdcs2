@@ -42,7 +42,7 @@ aliases:
 
 Newgrounds is the official website RobTop endorses for songs that aren’t in the main levels. Only certain artists and their songs whitelisted by RobTop can be used, which explains why not every newgrounds song ID can be used in GD. Here’s how you use a song from Newgrounds.
 
-1. Open a level in the editor and locate the {{< img class="emote" src="images/gd-emotes/buttons/settings.png" >}} [level settings](/docs/guides/the-editor/editor-settings/#1-level-settings) button.
+1. Open a level in the editor and locate the {{< img class="emote" src="images/gd-emotes/buttons/settings.png" >}} [level settings](/fundamentals/the-editor/level-settings/) button.
 
 {{< img src="https://lh3.googleusercontent.com/d/1IlP67nmieM95CK8lKnmu04CL6pszKjYi" >}}
 

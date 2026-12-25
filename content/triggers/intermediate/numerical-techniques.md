@@ -37,9 +37,9 @@ seo:
 
 While there are no hard pre-requisites for reading this guide, the following guides may also be helpful when read in conjunction.
 
-- [Using IDs](/docs/guides/the-editor/using-ids) provides instructions on how assign names to your variables. A lot of numerical-based functions can be clunky to read through, and ItemID/TimerID names provide the needed context for understanding them.
-- [Making Functions](/docs/guides/triggers-2/making-functions) goes deep into how functions operate, as well as how they can be represented in the structure of a programming language. Pseudocode may be provided as an alternative for video tutorials if a more intuitive explanation of a procedure is needed.
-- [Stacking Properties](/docs/guides/triggers-2/stacking-properties) has a detailed explanation on binary stacking and ID conversion setups. This stacking technique will be frequently employed in this guide to handle repeated multiplications with doubling numbers.
+- [Using IDs](/fundamentals/the-editor/using-ids/) provides instructions on how assign names to your variables. A lot of numerical-based functions can be clunky to read through, and ItemID/TimerID names provide the needed context for understanding them.
+- [Making Functions](/triggers/intermediate/making-functions/) goes deep into how functions operate, as well as how they can be represented in the structure of a programming language. Pseudocode may be provided as an alternative for video tutorials if a more intuitive explanation of a procedure is needed.
+- [Stacking Properties](/triggers/intermediate/stacking-properties/) has a detailed explanation on binary stacking and ID conversion setups. This stacking technique will be frequently employed in this guide to handle repeated multiplications with doubling numbers.
 
 Additionally, there will be further reading materials sprinkled throughout this guide for in-depth explanations of certain procedures. These may include dedicated guides, tutorials or supplementary lecture notes on complex topics.
 
@@ -614,7 +614,7 @@ You might have noticed that we can repeat this process for as much as we want. W
 
 {{< callout context="caution" title="Note" icon="outline/info-circle" >}}
 
-You can learn more about zero-tick mechanisms in the [Loop Unrolling](/docs/guides/triggers-2/making-functions/#loop-unrolling) section of the Making Functions guide.
+You can learn more about zero-tick mechanisms in the [Loop Unrolling](/triggers/intermediate/making-functions/#loop-unrolling) section of the Making Functions guide.
 
 {{< /callout >}}
 
@@ -1823,7 +1823,7 @@ _(example remap)_
 
 {{< callout context="tip" title="Further Reading: Variable Remaps" icon="outline/book" >}}
 
-More information about remaps can be found in the [Adding Remappable Local Variables](/docs/guides/triggers-2/making-functions#3-adding-remappable-local-variables) section of the Making Functions guide.
+More information about remaps can be found in the [Adding Remappable Local Variables](/triggers/intermediate/making-functions/#3-adding-remappable-local-variables) section of the Making Functions guide.
 
 {{< /callout >}}
 

@@ -182,7 +182,7 @@ This can also be a stylistic choice. If you want more realistic-looking deco, in
 
 ## Reflected Light
 
-Light doesn’t just sit still—it bounces off objects and the ground constantly. **Reflected light** is **simply photons that bounce off the ground or other objects and light up your main object**. This is usually most visible in the form and cast shadows, as it makes them less intense over time. You can usually eyeball the construction for this, since it affects the darkness of your shadows and not their actual shape. However, you will be able to explicitly construct these after reading {{< img src="images/gd-emotes/custom-guide-icons/intermediate-deco/reflections.png" class="emote" >}} [Light 4](/docs/guides/deco-2/light-4-reflections/).
+Light doesn’t just sit still—it bounces off objects and the ground constantly. **Reflected light** is **simply photons that bounce off the ground or other objects and light up your main object**. This is usually most visible in the form and cast shadows, as it makes them less intense over time. You can usually eyeball the construction for this, since it affects the darkness of your shadows and not their actual shape. However, you will be able to explicitly construct these after reading {{< img src="images/gd-emotes/custom-guide-icons/intermediate-deco/reflections.png" class="emote" >}} [Light 4](/deco/intermediate/reflections/).
 
 {{< img src="https://lh3.googleusercontent.com/d/1Htaq0YeLapdScklHwg-3s8Gd0ONLdkU1" >}}
 

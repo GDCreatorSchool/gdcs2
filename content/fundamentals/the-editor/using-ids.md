@@ -41,7 +41,7 @@ With update 2.209, a lot of changes were made to the editor. This guide on its c
 
 # 1: Group IDs
 
-Let’s start with the most common and versatile ID in the editor: **group IDs**. As noted in the [Groups](/docs/guides/triggers-1/groups/) guide, these are commonly used so your triggers can target a specific set of objects.
+Let’s start with the most common and versatile ID in the editor: **group IDs**. As noted in the [Groups](/triggers/basics/groups/) guide, these are commonly used so your triggers can target a specific set of objects.
 
 As of Update 2.2, the maximum group IDs that you can use is 9999, up from 999 in Update 2.1.
 
@@ -89,15 +89,15 @@ Force IDs are only used in force blocks. Blocks with the same force ID will not 
 
 ## Song Channel IDs
 
-These IDs allow you to add multiple songs in the same level. Depending on how you set up the {{< img src="images/gd-emotes/triggers/song.png" class="emote" >}} [Song or Edit Song trigger](/docs/guides/triggers-1/song-edit-song/), the songs can be switched or played simultaneously.
+These IDs allow you to add multiple songs in the same level. Depending on how you set up the {{< img src="images/gd-emotes/triggers/song.png" class="emote" >}} [Song or Edit Song trigger](/triggers/basics/song-edit-song/), the songs can be switched or played simultaneously.
 
 ## Animation IDs
 
-Animation IDs give monsters different expressions in the animate trigger. If you want the bat monster to sleep, for example, you would simply type the animation ID which corresponds with the bat’s sleeping animation. The {{< img src="images/gd-emotes/triggers/animate.png" class="emote" >}} [Animate Trigger](/docs/guides/triggers-1/animate/) guide details the many possible expressions that you can give.
+Animation IDs give monsters different expressions in the animate trigger. If you want the bat monster to sleep, for example, you would simply type the animation ID which corresponds with the bat’s sleeping animation. The {{< img src="images/gd-emotes/triggers/animate.png" class="emote" >}} [Animate Trigger](/triggers/basics/animate/) guide details the many possible expressions that you can give.
 
 ## Material IDs
 
-Material IDs make {{< img src="images/gd-emotes/triggers/event-link.png" class="emote" >}} [Event Link Triggers](/docs/guides/triggers-1/event-link/) activate when you interact with objects of the specified material ID.
+Material IDs make {{< img src="images/gd-emotes/triggers/event-link.png" class="emote" >}} [Event Link Triggers](/triggers/basics/event-link/) activate when you interact with objects of the specified material ID.
 
 You may assign a Material ID in the “Extra ID” box of the trigger.
 
@@ -142,7 +142,7 @@ The next set of IDs are easy to grasp on their own, but they also depend on othe
 
 ## Effect IDs
 
-Effect IDs are used by {{< img src="images/gd-emotes/triggers/area-move.png" class="emote" >}} [Area](/docs/guides/triggers-1/area-triggers/) and {{< img src="images/gd-emotes/triggers/enter-move.png" class="emote" >}} [Enter](/docs/guides/triggers-1/enter-triggers/) triggers. They have four uses depending on the group of triggers they’re used in.
+Effect IDs are used by {{< img src="images/gd-emotes/triggers/area-move.png" class="emote" >}} [Area](/triggers/basics/area-triggers/) and {{< img src="images/gd-emotes/triggers/enter-move.png" class="emote" >}} [Enter](/triggers/basics/enter-triggers/) triggers. They have four uses depending on the group of triggers they’re used in.
 
 {{< img src="https://lh3.googleusercontent.com/d/1AsKKUBZ1X12_S3z1Ur7EqTy6IDl9sPK6" >}}
 
@@ -168,17 +168,17 @@ Another crucial note about EffectIDs is that Area and Enter triggers can share t
 
 ## Block IDs
 
-BlockIDs are assigned to collision blocks, which are used by the {{< img src="images/gd-emotes/custom-guide-icons/basic-triggers/collision-instant-collision.png" class="emote" >}} [Collision and Instant Collision triggers](/docs/guides/triggers-1/collision-instant-collision/). You’ll need at least one BlockID to set up these triggers – usually two, but you can also use the player’s hitbox as well. When using a trigger with two BlockIDs, one of them needs to have “Dynamic Block” enabled.
+BlockIDs are assigned to collision blocks, which are used by the {{< img src="images/gd-emotes/custom-guide-icons/basic-triggers/collision-instant-collision.png" class="emote" >}} [Collision and Instant Collision triggers](/triggers/basics/collision-instant-collision/). You’ll need at least one BlockID to set up these triggers – usually two, but you can also use the player’s hitbox as well. When using a trigger with two BlockIDs, one of them needs to have “Dynamic Block” enabled.
 
 ## Unique IDs / SFX Group IDs
 
-UniqueIDs and SFXGroupIDs are used for the {{< img src="images/gd-emotes/triggers/sfx.png" class="emote" >}} [SFX and Edit SFX triggers](/docs/guides/triggers-1/sfx-edit-sfx/). Just like EffectIDs, they let you edit existing SFX triggers by specifying an ID to modify. The difference between them is that multiple SFX triggers can share a SFX Group, but only one trigger within a SFX Group can have a Unique ID.
+UniqueIDs and SFXGroupIDs are used for the {{< img src="images/gd-emotes/triggers/sfx.png" class="emote" >}} [SFX and Edit SFX triggers](/triggers/basics/sfx-edit-sfx/). Just like EffectIDs, they let you edit existing SFX triggers by specifying an ID to modify. The difference between them is that multiple SFX triggers can share a SFX Group, but only one trigger within a SFX Group can have a Unique ID.
 
 When combined with a one object group, you can adjust the sound’s proximity, where the noise changes depending on the player’s distance.
 
 ## Gradient IDs
 
-GradientIDs allow you to construct multiple gradient shapes when using “Vertex Mode” in the {{< img src="images/gd-emotes/triggers/gradient.png" class="emote" >}} [Gradient trigger](/docs/guides/triggers-1/gradient/). Depending on the shape, you will end up using at least 3 group IDs for every 1 gradient ID used.
+GradientIDs allow you to construct multiple gradient shapes when using “Vertex Mode” in the {{< img src="images/gd-emotes/triggers/gradient.png" class="emote" >}} [Gradient trigger](/triggers/basics/gradient/). Depending on the shape, you will end up using at least 3 group IDs for every 1 gradient ID used.
 
 Unlike effect IDs, you can only assign one gradient ID for one gradient trigger. If multiple gradients use the same gradient ID, the most recently activated gradient will override the others.
 
@@ -196,21 +196,21 @@ These IDs have many varied applications, but can also be tedious to set up. Make
 
 ControlIDs only target triggers and gameplay objects. They limit the groups that a trigger targets, much like how you use groups for the same purpose. This can help save groups you’d otherwise use for these objects.
 
-For example, when using a {{< img src="images/gd-emotes/triggers/stop.png" class="emote" >}} [Stop trigger](/docs/guides/triggers-1/stop/), you can use Control IDs to stop specific triggers instead of giving them additional groups. Another use for them is in Advanced Follow Triggers where instead of targeting groups, you target control IDs.
+For example, when using a {{< img src="images/gd-emotes/triggers/stop.png" class="emote" >}} [Stop trigger](/triggers/basics/stop/), you can use Control IDs to stop specific triggers instead of giving them additional groups. Another use for them is in Advanced Follow Triggers where instead of targeting groups, you target control IDs.
 
 ## Item IDs/Timer IDs
 
 Item IDs act like a variable. You use these IDs to store numbers that can then be compared with a specific condition in the level.
 
-Arguably, Item IDs have the most use cases because the triggers they connect with have the most variables to tweak. Update 2.1 added the {{< img src="images/gd-emotes/triggers/pickup.png" class="emote" >}} [Pickup](/docs/guides/triggers-1/pickup/), {{< img src="images/gd-emotes/custom-guide-icons/basic-triggers/count-instant-count.png" class="emote" >}} [Count, and Instant Count triggers](/docs/guides/triggers-1/count-instant-count/), and 2.2 added {{< img src="images/gd-emotes/custom-guide-icons/basic-triggers/item-edit-comp-pers.png" class="emote" >}} [Item Edit, Item Compare and Item Persistence](/docs/guides/triggers-1/item-edit-comp-pers/).
+Arguably, Item IDs have the most use cases because the triggers they connect with have the most variables to tweak. Update 2.1 added the {{< img src="images/gd-emotes/triggers/pickup.png" class="emote" >}} [Pickup](/triggers/basics/pickup/), {{< img src="images/gd-emotes/custom-guide-icons/basic-triggers/count-instant-count.png" class="emote" >}} [Count, and Instant Count triggers](/triggers/basics/count-instant-count/), and 2.2 added {{< img src="images/gd-emotes/custom-guide-icons/basic-triggers/item-edit-comp-pers.png" class="emote" >}} [Item Edit, Item Compare and Item Persistence](/triggers/basics/item-edit-comp-pers/).
 
-Timer IDs are another type of Item ID used for the {{< img src="images/gd-emotes/custom-guide-icons/basic-triggers/time-time-event-time-control.png" class="emote" >}} [Time, Time Event, and Time Control triggers](/docs/guides/triggers-1/time-time-event-time-control/). Their main feature is that they can take decimals up to the hundredths place, while Item IDs can only take whole numbers.
+Timer IDs are another type of Item ID used for the {{< img src="images/gd-emotes/custom-guide-icons/basic-triggers/time-triggers.png" class="emote" >}} [Time, Time Event, and Time Control triggers](/triggers/basics/time-triggers/). Their main feature is that they can take decimals up to the hundredths place, while Item IDs can only take whole numbers.
 
 ## Trigger Channels
 
-Trigger Channels act like a separate limiter on objects. When you’re playing through a level normally, the only triggers that will activate normally are ones which have the active Trigger Channel. This is explained further in the [Using Channels](/docs/guides/the-editor/using-channels/) guide.
+Trigger Channels act like a separate limiter on objects. When you’re playing through a level normally, the only triggers that will activate normally are ones which have the active Trigger Channel. This is explained further in the [Using Channels](/fundamentals/the-editor/using-channels/) guide.
 
-You can change trigger channels using the {{< img src="images/gd-emotes/triggers/arrow.png" class="emote" >}} [Arrow Trigger](/docs/guides/triggers-1/reverse-arrow/).
+You can change trigger channels using the {{< img src="images/gd-emotes/triggers/arrow.png" class="emote" >}} [Arrow Trigger](/triggers/basics/reverse-arrow/).
 
 ## Group IDs (Again)
 

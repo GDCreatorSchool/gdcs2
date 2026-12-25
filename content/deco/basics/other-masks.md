@@ -82,7 +82,7 @@ This mask can make colors look a bit pale, so make sure your background colors a
 
 # 2: Color Pair Mask (Blending)
 
-This masking technique is similar to the normal [color pair mask](/docs/guides/deco-1/layering-masks/), however it uses the addition of blending colors to perform its goal. To do this, it sandwiches a gray block between a layer of non-blending colors and another of blending colors.
+This masking technique is similar to the normal [color pair mask](/deco/basics/layering-masks/), however it uses the addition of blending colors to perform its goal. To do this, it sandwiches a gray block between a layer of non-blending colors and another of blending colors.
 
 ## Setup
 
@@ -141,7 +141,7 @@ Note that the colors are slightly off, as previously stated.
 
 # 3: Color Pair Mask (Lightened)
 
-This masking method is similar to the [color pair mask](/docs/guides/deco-1/layering-masks/), but instead of darkening overlapping blocks, the end result becomes lighter.
+This masking method is similar to the [color pair mask](/deco/basics/layering-masks/), but instead of darkening overlapping blocks, the end result becomes lighter.
 
 Once again, it uses multiple layers to do this.
 

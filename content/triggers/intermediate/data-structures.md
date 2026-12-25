@@ -316,7 +316,7 @@ There are two approaches to this: one is to make a new "lock" ItemID that checks
 
 {{< callout context="tip" title="Further Reading" icon="outline/book" >}}
 
-You can read more about concurrency in the [Synchronous & Asynchronous Functions](/docs/guides/triggers-2/making-functions/#synchronous--asynchronous-functions) section of the Making Functions guide.
+You can read more about concurrency in the [Synchronous & Asynchronous Functions](/triggers/intermediate/making-functions/#synchronous--asynchronous-functions) section of the Making Functions guide.
 
 {{< /callout >}}
 
@@ -362,7 +362,7 @@ Be careful about where you place your surgical data knives - incisions into the 
 
 ## The Manageable Enemy Horde
 
-So far we've explained the concept and implementation of multiple entries per ID. It can be used for technical applications (as we will see for the [Linked Lists data structure](/docs/guides/triggers-2/making-data-structures)), but also for more practical ones.
+So far we've explained the concept and implementation of multiple entries per ID. It can be used for technical applications (as we will see for the [Linked Lists data structure](/triggers/intermediate/data-structures/)), but also for more practical ones.
 
 Let's say you want to make a battle system where the player and enemies have health and attack stats. You could use different IDs that store separately the health and attack stats of the enemies, but if you intend to create a lot of enemies that could get difficult to manage and you'd have less IDs for everything else. This problem would be further exacerbated if the enemies also have defense, evasion, speed or other stats. For this reason, we can store all that information in one or few IDs and use different functions for stat manipulation.
 

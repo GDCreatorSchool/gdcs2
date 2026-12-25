@@ -41,7 +41,7 @@ The Reverse trigger {{< img src="images/gd-emotes/triggers/reverse.png" class="e
 
 {{< img src="https://lh3.googleusercontent.com/d/1LZSQMhF_gTwSB8JmeVJg3vc2noc-tC9R" >}}
 
-This is because the reverse trigger placed on the left activates first. While you can use the **Touch Triggered** option to make your gameplay, this will mess up the music playtest line unless you change the [trigger order](/docs/guides/the-editor/using-channels/#trigger-order) or use an arrow trigger to change the target channel, which will be explained in a later section.
+This is because the reverse trigger placed on the left activates first. While you can use the **Touch Triggered** option to make your gameplay, this will mess up the music playtest line unless you change the [trigger order](/fundamentals/the-editor/using-channels/#trigger-order) or use an arrow trigger to change the target channel, which will be explained in a later section.
 
 {{< youtube cGpifgeiIX8 >}}
 
@@ -89,7 +89,7 @@ Additionally, you can replace a gravity portal with this trigger. However, it is
 
 ## Offsetting Players in Dual Mode
 
-By placing two purple jump pads next to each other, you can offset one of the icons, making the dual the more engaging and challenging. This was doable in Update 2.1, however it relied on a [bug](/docs/guides/gameplay-1/player-snap-bug/) to make it possible.
+By placing two purple jump pads next to each other, you can offset one of the icons, making the dual the more engaging and challenging. This was doable in Update 2.1, however it relied on a [bug](/gameplay/basics/player-snap-bug/) to make it possible.
 
 This exact thing was done multiple times in Badland Full Version by MusicSounds.
 

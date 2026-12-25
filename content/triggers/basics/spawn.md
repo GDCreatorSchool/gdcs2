@@ -60,7 +60,7 @@ Additionally, the **Editor Disable** checkbox **disables spawn triggers when you
 
 {{< youtube c7y50CHgAr4 >}}
 
-Spawn triggers activate triggers instantly from left to right. This is a feature known as Spawn Order, and it’ll be discussed more in a [later guide](/docs/guides/triggers-2/spawn-order/). Do not confuse this with “Spawn Ordered”.
+Spawn triggers activate triggers instantly from left to right. This is a feature known as Spawn Order, and it’ll be discussed more in a [later guide](/triggers/intermediate/spawn-order/). Do not confuse this with “Spawn Ordered”.
 
 {{< youtube 4OggbYHQEvY >}}
 

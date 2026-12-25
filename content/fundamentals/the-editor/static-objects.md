@@ -218,4 +218,4 @@ You can select a saw and click on {{< img src="images/gd-emotes/buttons/edit-spe
 
 # 5: Object Options
 
-In addition to these objects, you can modify their properties to your liking. To do this, select an object, click on {{< img src="images/gd-emotes/buttons/edit-group.png" class="emote">}} Edit Group, and click on the Extra button to the right. These properties will be covered on the [Extra Properties](/docs/guides/the-editor/extra-properties/) guide.
+In addition to these objects, you can modify their properties to your liking. To do this, select an object, click on {{< img src="images/gd-emotes/buttons/edit-group.png" class="emote">}} Edit Group, and click on the Extra button to the right. These properties will be covered on the [Extra Properties](/fundamentals/the-editor/extra-properties/) guide.

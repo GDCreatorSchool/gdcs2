@@ -43,7 +43,7 @@ For the scope of this guide, 2 factors come to mind: **active object counts** an
 
 ## Active Objects
 
-[Show Info Label](/docs/guides/the-editor/testing-levels/#4-show-info-label) has a description that measures the amount of active objects that are visible on screen at any given moment.
+[Show Info Label](/fundamentals/the-editor/testing-levels/#4-show-info-label) has a description that measures the amount of active objects that are visible on screen at any given moment.
 
 Every detail created, every orb that was placed, and every trigger that was set up contributes to your level’s object count. Those corner pieces and low-opacity blocks that you might have used for parallax or texturing will also add up in the object count. **With high active object counts, the risk of lag and input delays increase, which can affect the level’s experience as a whole.**
 
@@ -100,7 +100,7 @@ With that said, if you end up using an alpha trigger for hiding your layout bloc
 
 ## Which Details Need LDM?
 
-Every level has their own vision, plan, idea, and details in mind when created. So how would someone know which details need to be included in the LDM? Going back to the [Creating Details](/docs/guides/deco-1/creating-details/) guide and the different types of details, LDM mostly applies to aesthetic details, which narrows down what objects can be set to LDM:
+Every level has their own vision, plan, idea, and details in mind when created. So how would someone know which details need to be included in the LDM? Going back to the [Creating Details](/deco/basics/creating-details/) guide and the different types of details, LDM mostly applies to aesthetic details, which narrows down what objects can be set to LDM:
 
 - Subtle atmosphere for immersion such as background or air decoration
 - Visual-heavy effects
@@ -127,7 +127,7 @@ If the details you created are more intricate, the higher the active object coun
 
 **Complex shapes** are **created once you start combining or skewing shapes to create new ones**. For example, pentagons don't exist in the editor as one object, so you need to make 1 yourself.
 
-While there are curved objects available in the editor, sometimes they might not match your level’s vision. To that effect, you may want to make your own curves as explained in the [Using Deco Objects](/docs/guides/deco-1/using-deco-objects/) guide. However, these creations consume more objects that increase the risk of lag, especially when locked into triggers for effects.
+While there are curved objects available in the editor, sometimes they might not match your level’s vision. To that effect, you may want to make your own curves as explained in the [Using Deco Objects](/deco/basics/using-deco-objects/) guide. However, these creations consume more objects that increase the risk of lag, especially when locked into triggers for effects.
 
 # 4: Methods of Optimization
 
@@ -151,7 +151,7 @@ Note: This can be remedied by enabling NoTouch to remove the hitbox.
 
 ## 1c Object Types
 
-**Object Types** is the strongest way to efficiently optimize, although using this requires more experience. Essentially, some objects can be sufficient to maintain similar quality with far lower object counts. These optimized objects will depend on what you’re trying to do with the unoptimized objects as shown in [Creating Details](/docs/guides/deco-1/creating-details/). For example, you can get away with using the wood objects in the 1st and 9th tabs in the editor instead of making your own custom wood. In general, be aware that custom assets will always be more inefficient than using default objects, which includes things like creating custom curves instead of default curves.
+**Object Types** is the strongest way to efficiently optimize, although using this requires more experience. Essentially, some objects can be sufficient to maintain similar quality with far lower object counts. These optimized objects will depend on what you’re trying to do with the unoptimized objects as shown in [Creating Details](/deco/basics/creating-details/). For example, you can get away with using the wood objects in the 1st and 9th tabs in the editor instead of making your own custom wood. In general, be aware that custom assets will always be more inefficient than using default objects, which includes things like creating custom curves instead of default curves.
 
 With other object types that have both base and detail color channels, you can also make use of partial masking to make them part of a detail.
 

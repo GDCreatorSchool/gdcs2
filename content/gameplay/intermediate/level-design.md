@@ -94,7 +94,7 @@ While there are many ways to ensure players’ solutions are valid, the most com
 
 ## Lock and Key Principle
 
-As mentioned before, the Lock and Key principle is greatly related to objectives. Most objectives will follow it by having a lock (problem) opened by a key (solution). Do note that the Lock and Key principle is covered more in depth in [Mechanics 5](/docs/guides/gameplay-2/mechanics-5-limitations-strategy/); this just explains some ways it’s used in room design.
+As mentioned before, the Lock and Key principle is greatly related to objectives. Most objectives will follow it by having a lock (problem) opened by a key (solution). Do note that the Lock and Key principle is covered more in depth in [Mechanics 5](/gameplay/intermediate/limitations-strategy/); this just explains some ways it’s used in room design.
 
 The Lock and Key principle can be used in far more complex ways. It’s very easy to make intricate puzzles by combining many small objectives together into one larger task. For instance, a player may need to obtain two keys; one to open the main lock, and a second key to open a _path to_ the first key.
 
@@ -275,15 +275,15 @@ Here’s an example map which uses the nodes mentioned above, grouped into spati
 
 This is how you tell a story using elements in the environment. Environmental storytelling has major ties to your decoration, but it has a place in gameplay so it’s worth mentioning here.
 
-To start environmental storytelling, decide what story you’re telling and the environment you want to design, including the emotions you wish to convey. It helps to get inspiration sources and brainstorm with others during this process, as mentioned in the [Getting Ideas](/docs/guides/main-skills/getting-ideas/) guide. You may also develop concept art or sketches to assist here.
+To start environmental storytelling, decide what story you’re telling and the environment you want to design, including the emotions you wish to convey. It helps to get inspiration sources and brainstorm with others during this process, as mentioned in the [Getting Ideas](/fundamentals/main-skills/getting-ideas/) guide. You may also develop concept art or sketches to assist here.
 
 When actually developing your gameplay, it’s crucial to make the world feel **tangible**. Environments don’t revolve around the player unless you’re a deity in the story; as such, things should feel like they can logically continue without your presence. If a location’s been abandoned for a while, make its elements look overgrown and weathered, and include that as part of the gameplay. A warzone would have contested territory, barracks for soldiers, front & back lines, and so on.
 
 Tangibility often means researching the environment to learn what components exist in it and how they interact with each other. While doing this, you can consider logic from the real world, such as geography. For instance, prosperous cities are built around rivers more often than deserts, and deserts can occur if rain clouds are blocked by mountains. Fortresses may often be built into rough terrain which makes them easier to defend, and bodies of water like rivers always come from a source. An example of this is the City of Tears in _Hollow Knight_, which experiences constant rainfall due to being built below the Blue Lake - while this doesn’t influence gameplay at all, it shows players that you _care_ about your world.
 
-In addition to tangibility, be aware of how you present your environment and the inferences players can draw from it. If your environment includes weathered ruins, players will conclude that a civilization used to live there. You can use [Narrative Details](/docs/guides/deco-1/creating-details/) to your advantage here by creating context clues for the player to use.
+In addition to tangibility, be aware of how you present your environment and the inferences players can draw from it. If your environment includes weathered ruins, players will conclude that a civilization used to live there. You can use [Narrative Details](/deco/basics/creating-details/) to your advantage here by creating context clues for the player to use.
 
-When decorating, we suggest learning about color theory via the [Deco 2 guides](/docs/guides/deco-2/color-1-basics/). Different color schemes can greatly impact the emotions an area gives off, and provide info about things like the climate at play. As an example, the first panel below feels boring and dull compared to the ones next to it.
+When decorating, we suggest learning about color theory via the [Deco 2 guides](/deco/intermediate/color-basics/). Different color schemes can greatly impact the emotions an area gives off, and provide info about things like the climate at play. As an example, the first panel below feels boring and dull compared to the ones next to it.
 
 {{< img src="https://lh3.googleusercontent.com/d/12sNCw9o67Oh_4vRW40qYXeFXGfHZtnXf" >}}
 

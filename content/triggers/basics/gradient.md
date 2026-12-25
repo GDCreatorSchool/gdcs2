@@ -44,7 +44,7 @@ ID is for the ID of the gradient effect. There cannot be two gradient effects wi
 Blending changes the way the gradient blends. There are 4 blending modes:
 
 - **Normal:** No blending.
-- **Additive:** Acts the same as [blending in a color channel](/docs/guides/deco-1/blending-masks/). Adds its RGB values with objects below.
+- **Additive:** Acts the same as [blending in a color channel](/deco/basics/blending-masks/). Adds its RGB values with objects below.
 - **Multiply:** Multiplies RGB values with the values of objects below.
 - **Invert:** Takes the difference between RGB values of the gradient and of objects below.
 

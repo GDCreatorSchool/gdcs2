@@ -199,7 +199,7 @@ This mask is similar to the RGB Color mask, but it lets 3 different masks occur 
 
 ## Setup
 
-1. Start by making blocks of cyan, yellow, and magenta. You can use [this link](/docs/guides/deco-1/blending-masks/) if you need help making these colors.
+1. Start by making blocks of cyan, yellow, and magenta. You can use [this link](/deco/basics/blending-masks/) if you need help making these colors.
 
 {{< img src="https://lh3.googleusercontent.com/d/1sYqIXNJWfl675PUcyPWViDTDPU2MPOhU" >}}
 

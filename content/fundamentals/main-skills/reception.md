@@ -62,7 +62,7 @@ This boils down to the level you want to make. What kind of experience do you wa
 
 I can blabber about what you might want out of your level all day, but the point is that _you get to decide the type of value that you want to share from your level_.
 
-At the end of the day, you are the one building the level, seeking feedback, playtesting for quality control, establishing its selling point, [creating those details](/docs/guides/deco-1/creating-details/), and polishing them.
+At the end of the day, you are the one building the level, seeking feedback, playtesting for quality control, establishing its selling point, [creating those details](/deco/basics/creating-details/), and polishing them.
 
 While you get to decide the level’s value, you can’t decide other players’ values. As a result, your level can’t please everyone, _so target accordingly_. Is this level made for a specific player or group of players? Or is it for yourself?
 
@@ -173,7 +173,7 @@ One notable example is [Emerald Realm](https://www.youtube.com/watch?v=MCXTkGU30
 
 > “Hold It! White Space also had that same behavior where a Viprin showcase was made before the level itself came out months later and yet that did not die out.”
 
-That’s true! However, keep in mind that White Space is a _solo level made by one creator_, while Emerald Realm is a _collab with multiple creators_. As collabs have more resources on their hands than solo levels, the community’s expectations are much higher. Because of the overhype and subsequent disappointment caused by Viprin’s showcase, Emerald Realm’s performance was not enough to give the community interest in seeing the level finished. Going back to the [collab guide](/docs/guides/main-skills/hosting-a-collab/), one individual part cannot carry the entire level on its own.
+That’s true! However, keep in mind that White Space is a _solo level made by one creator_, while Emerald Realm is a _collab with multiple creators_. As collabs have more resources on their hands than solo levels, the community’s expectations are much higher. Because of the overhype and subsequent disappointment caused by Viprin’s showcase, Emerald Realm’s performance was not enough to give the community interest in seeing the level finished. Going back to the [collab guide](/fundamentals/main-skills/hosting-a-collab/), one individual part cannot carry the entire level on its own.
 
 Here’s another notable example of overhype: Update 2.2. Of course, the hype for the first update to the game in seven years can never really go away, but the more Robtop delayed the update, the more the hype decreased, being replaced with frustration instead. This frustration was also enhanced when Robtop failed to follow through with his pre-promoted “31st October, 2023” deadline inside the GD10 anniversary video.
 
@@ -248,9 +248,9 @@ For starters, if your level becomes massively received, you may receive attentio
 
 Another potential cost of this type of mass reception is turning into a **one-trick pony**: **you end up being known solely because of your most critically acclaimed work and nothing else**. This can make it more difficult for you to release successful new works and can also prove discouraging to you when people put you into a box as “the creator who made this one level.”
 
-Flipping this script around, let’s say you have garnered poor reception. Let’s suppose that one of your levels that hypothetically has bad gameplay for today’s standards becomes the new daily level. How do you handle that situation where potentially negative comments run amok? In the world of marketing, this aspect centering around handling situations like these is known as public relations. Most of the time, you only have one way to proceed: [calm your mind down](/docs/guides/main-skills/staying-patient/).
+Flipping this script around, let’s say you have garnered poor reception. Let’s suppose that one of your levels that hypothetically has bad gameplay for today’s standards becomes the new daily level. How do you handle that situation where potentially negative comments run amok? In the world of marketing, this aspect centering around handling situations like these is known as public relations. Most of the time, you only have one way to proceed: [calm your mind down](/fundamentals/main-skills/staying-patient/).
 
-If you made a mistake with the gameplay, then make the necessary updates to fix it and learn from it; take notes and improve on the next project. If you made a severe mistake that betrays and loses the trust of the GD community, acknowledge those mistakes, learn from it, and strive to be better through your actions, not just your words. Recapping the [feedback](/docs/guides/main-skills/giving-taking-feedback/) guide and how to receive it, the same applies to handling reception, Avoid feeding the flames and joining in the emotional rollercoaster, as that is a ride that rarely ends productively.
+If you made a mistake with the gameplay, then make the necessary updates to fix it and learn from it; take notes and improve on the next project. If you made a severe mistake that betrays and loses the trust of the GD community, acknowledge those mistakes, learn from it, and strive to be better through your actions, not just your words. Recapping the [feedback](/fundamentals/main-skills/giving-taking-feedback/) guide and how to receive it, the same applies to handling reception, Avoid feeding the flames and joining in the emotional rollercoaster, as that is a ride that rarely ends productively.
 
 # 6: Wrap Up
 

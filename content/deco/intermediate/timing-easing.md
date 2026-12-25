@@ -92,7 +92,7 @@ Use the video below to visualize each easing option in Geometry Dash.
 
 {{< youtube pPfMCqZe360 >}}
 
-You have the freedom to use easings to communicate how an object moves and behaves. Even more, you can stack those easings to create more complex movements. For instance, by stacking Sine In and Sine Out easings, you can create curvy movements, [as shown here.](/docs/guides/triggers-1/stacking/#3-combined-effects)
+You have the freedom to use easings to communicate how an object moves and behaves. Even more, you can stack those easings to create more complex movements. For instance, by stacking Sine In and Sine Out easings, you can create curvy movements, [as shown here](/triggers/basics/stacking/#3-combined-effects).
 
 Additionally, easing rates (available in Ease and Elastic easings) can give you more freedom with your movements. An easing rate less than 1.00 with Ease In Out will move an object quickly at first, slow down in the middle, and move quickly near the end of its movement. Easing rates 1.00, 2.00, 3.00, 4.00, and 5.00 represent linear (sine), quadratic, cubic, quart, and quint easings respectively, which are represented visually below. You'll notice that these easings get progressively faster in the middle of the movement. Additionally, if you look closely, Elastic In Out has a very subtle "rubber band" movement, where it oscillates around the origin, shoots towards the target, and oscillates around that before coming to a complete stop. The more you lower the easing rate, the more apparent this effect becomes.
 

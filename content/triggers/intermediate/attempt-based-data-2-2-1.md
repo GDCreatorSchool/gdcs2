@@ -22,7 +22,7 @@ aliases:
 ---
 
 {{< callout context="caution" title="Outdated Guide" icon="outline/info-circle" >}}
-As of Update 2.2, this guide is now functionally useless. It will remain for legacy reasons, but you should visit the [Item Persistence Trigger](/docs/guides/triggers-1/item-edit-comp-pers) if you wish to replicate this setup.
+As of Update 2.2, this guide is now functionally useless. It will remain for legacy reasons, but you should visit the [Item Persistence Trigger](/triggers/basics/item-edit-comp-pers/) if you wish to replicate this setup.
 
 {{< /callout >}}
 

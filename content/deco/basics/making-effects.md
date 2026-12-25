@@ -39,7 +39,7 @@ aliases:
 
 ## Color Effects
 
-There are a lot of interesting applications when using colors. However, you need to understand how [color channels](/docs/guides/the-editor/choosing-colors/) work first. Color channels have three main properties you can use to your advantage; _Copy Color, Opacity, and Blending_.
+There are a lot of interesting applications when using colors. However, you need to understand how [color channels](/fundamentals/the-editor/choosing-colors/) work first. Color channels have three main properties you can use to your advantage; _Copy Color, Opacity, and Blending_.
 
 **Copy Color** _allows the color channel to copy the color of another channel_, meaning if you change one color channel, you can change the color of other channels as well. Using the HSV sliders, you can create a new color based off of an old color channel. Your colors are now linked; you can do whatever you want with one color and it will display in your other colors.
 
@@ -107,7 +107,7 @@ Sandwiching also applies to Gradient triggers in 2.2. Here is a part I made wher
 
 This subsection will go over various specific effects that don't have enough information to warrant their own subsection.
 
-**[Shader triggers](/docs/guides/triggers-1/screen-filters/)** are a new addition to 2.2 that have lots of applications effect-wise. The Shader trigger specifically allows you to lock other shaders to specific layers, letting you have full control over that layer without conflicting with your other deco. Most of the “transformation” shaders like Shockwave, Bulge, and Pinch can help create lots of new and unique shapes. The various color shaders like Hue, Sepia, Grayscale and Invert allow you to have wonky colors as well.
+**[Shader triggers](/triggers/basics/screen-filters/)** are a new addition to 2.2 that have lots of applications effect-wise. The Shader trigger specifically allows you to lock other shaders to specific layers, letting you have full control over that layer without conflicting with your other deco. Most of the “transformation” shaders like Shockwave, Bulge, and Pinch can help create lots of new and unique shapes. The various color shaders like Hue, Sepia, Grayscale and Invert allow you to have wonky colors as well.
 
 What makes the shader triggers even more compelling though is their Strength, Intensity, or Target values. **Typing in a number that goes over the slider limit creates unique shapes and colors that have a near endless amount of possibilities.** Levels like Out of This World by Perox8, Metamorphosis by Blogde, Wulzy’s pixelate level, and a recent part in my solo, take advantage of these mechanics to create wonky structures.
 
@@ -123,7 +123,7 @@ Unfortunately, one limitation that they have is that individual shaders can’t 
 
 ---
 
-**[Area triggers](/docs/guides/triggers-1/area-triggers/)** are another gold mine of possibilities because of how versatile they are. They all allow you to make objects move in unique ways without any manual work. Almost all the Area triggers have a +- box, letting you input randomization within the movement.
+**[Area triggers](/triggers/basics/area-triggers/)** are another gold mine of possibilities because of how versatile they are. They all allow you to make objects move in unique ways without any manual work. Almost all the Area triggers have a +- box, letting you input randomization within the movement.
 
 Once you think about all the things you could do with this, you will have ideas for weeks. For example, my collab part here uses Area Scale to seemingly make the structures melt into place, and also uses Area Tint to bring a splash of color to the edges of the screen.
 
@@ -133,7 +133,7 @@ Here is another part I made, where the vertices of the Gradient triggers moved a
 
 {{< youtube AB2qkjRym3o >}}
 
-**[Animated objects](/docs/guides/deco-1/animated-objects/)** when scaled up, feature unique shapes and movements that can be used to your advantage. You could have bright periodic flashes by slowing them down and putting them on a bright, low-opacity color, or have them animate really fast on really low opacity on top of everything to convey texture. Here are two parts that use animated objects to their advantage.
+**[Animated objects](/deco/basics/animated-objects/)** when scaled up, feature unique shapes and movements that can be used to your advantage. You could have bright periodic flashes by slowing them down and putting them on a bright, low-opacity color, or have them animate really fast on really low opacity on top of everything to convey texture. Here are two parts that use animated objects to their advantage.
 
 {{< youtube id="HxzcrtNtYw0" start="66" >}}
 
@@ -141,7 +141,7 @@ Here is another part I made, where the vertices of the Gradient triggers moved a
 
 The second example also acts as an example of Area triggers, as the structure's outlines randomly move into place.
 
-**[The Particle Editor](/docs/guides/deco-1/particle-system/)** is in my opinion, easily the second-best addition to the game effect-wise. You can make backgrounds, structures, overlays, air decoration, and even combine them using other effects. The number of things you could do with these should be self-explanatory, and as long as you know the basics, you can always make them work. Rather than talking about every possible thing you can do, I will list some parts that take advantage of the Particle Editor.
+**[The Particle Editor](/deco/basics/particle-system/)** is in my opinion, easily the second-best addition to the game effect-wise. You can make backgrounds, structures, overlays, air decoration, and even combine them using other effects. The number of things you could do with these should be self-explanatory, and as long as you know the basics, you can always make them work. Rather than talking about every possible thing you can do, I will list some parts that take advantage of the Particle Editor.
 
 - This example was used previously, but the background of this part is entirely made out of one particle object. I did this by randomizing almost every option in order to make the background chaotic.
 
@@ -171,7 +171,7 @@ There is a category of effects called **manual effects**, which as the name sugg
 
 {{< img src="https://lh3.googleusercontent.com/d/1xCvCTyJ5LjKTjZL2vDhT-iEF-drkDCTs" >}}
 
-To end this section off, we have an honorable mention for the **[Advanced Follow trigger](/docs/guides/triggers-1/advanced-follow/)**. I won’t go into detail on why this trigger is amazing for effects because of how advanced it is, but if you are confident with the trigger, go ahead and mess around with it to see what you can get. Below is one of the examples from earlier; this time, I want to bring your attention to the background which was made using Gradient triggers and Advanced follow triggers. The concept of this background is complex, being based off of the butterfly effect and the three-body problem, but it helps demonstrate how versatile Advanced Follow can be.
+To end this section off, we have an honorable mention for the **[Advanced Follow trigger](/triggers/basics/advanced-follow/)**. I won’t go into detail on why this trigger is amazing for effects because of how advanced it is, but if you are confident with the trigger, go ahead and mess around with it to see what you can get. Below is one of the examples from earlier; this time, I want to bring your attention to the background which was made using Gradient triggers and Advanced follow triggers. The concept of this background is complex, being based off of the butterfly effect and the three-body problem, but it helps demonstrate how versatile Advanced Follow can be.
 
 {{< img src="https://lh3.googleusercontent.com/d/1QchSrYR9G2EARpN4Px7nV_L7WgbyCqed" >}}
 
@@ -199,7 +199,7 @@ Now that you know what your effect does and how it works, you should start brain
 
 - **Trust the process**. Your effect won’t always look good at the start and it will feel weird; just keep working on it until it works. Having a block design in the middle of a layout won’t fit until you start decorating the entire level after all.
 - **Keep track and organize**. Your effect may get messy depending on its type. Make sure you keep track of where everything is in order to not get confused. Messing up isn’t the end of the world but it will definitely cost you some time.
-- **Stay patient**. If your effect breaks either during the process or later on, just stay patient. It is not the end of the world if you slowly figure out the cause of the problem, and if the problem ends up being something unfixable, just move onto the next effect. It probably won’t always work the first time. In case you want more tips on fixing your problem, head to the [Solving Problems](/docs/guides/main-skills/solving-problems/) guide.
+- **Stay patient**. If your effect breaks either during the process or later on, just stay patient. It is not the end of the world if you slowly figure out the cause of the problem, and if the problem ends up being something unfixable, just move onto the next effect. It probably won’t always work the first time. In case you want more tips on fixing your problem, head to the [Solving Problems](/fundamentals/main-skills/solving-problems/) guide.
 
 # Sources
 

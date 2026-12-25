@@ -50,7 +50,7 @@ When starting a guide, you may use the following document with a [pre-filled tem
 
 Start by **doing any research you need to understand the topic**, like asking knowledgeable people, reading related sources, or experimenting with it yourself. Then, make a short **bullet-point summary** of the guide’s topics. Restating these topics in your own words should help you understand them, and it also serves as a quick reference when you build out the rest of the guide.
 
-Here’s an example summary for a guide on [Low Detail Mode](/docs/guides/deco-1/low-detail-mode/).
+Here’s an example summary for a guide on [Low Detail Mode](/deco/basics/low-detail-mode/).
 
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
 

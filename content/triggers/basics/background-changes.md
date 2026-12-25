@@ -73,4 +73,4 @@ You may also change the position of your level's MG using this trigger. As with 
 
 # 5: Additional BG Changes
 
-If you are bored with the default backgrounds that GD offers, you can make your own custom ones with unique designs and movements. You can learn more about decorating custom backgrounds by reading [another guide](/docs/guides/deco-1/making-backgrounds/) here.
+If you are bored with the default backgrounds that GD offers, you can make your own custom ones with unique designs and movements. You can learn more about decorating custom backgrounds by reading [another guide](/deco/basics/making-backgrounds/) here.

@@ -120,7 +120,7 @@ Suppose we want to use a number $X$ to control the value of some effect applied 
 
 What we are essentially doing here is converting from decimal to binary, where we transform an object by $2^k$ units, if and only if the $k-$th position of the binary representation of $X$ is 1. Since the effects stack additively, the sum of all contributions will match $X$ exactly, and thus $O$ will be transformed $X$ units (this process can be seen in the video when spawn order is activated).
 
-We use binary units to ensure the entire process is done within a frame. Since any number can be represented in binary, we read the digits from left to right to determine how the object should move; object $A$ moves $2^k$ units if the $k-$th digit is 1. By setting a maximum distance $d$, we know the binary representations of all numbers available will not exceed $d$, guaranteeing spawn loops won’t be used to handle digit lengths, which would make this process slower. We will expand more on this setup and other ones involving advanced logic on the [Making Functions](/docs/guides/triggers-2/making-functions/) guide.
+We use binary units to ensure the entire process is done within a frame. Since any number can be represented in binary, we read the digits from left to right to determine how the object should move; object $A$ moves $2^k$ units if the $k-$th digit is 1. By setting a maximum distance $d$, we know the binary representations of all numbers available will not exceed $d$, guaranteeing spawn loops won’t be used to handle digit lengths, which would make this process slower. We will expand more on this setup and other ones involving advanced logic on the [Making Functions](/triggers/intermediate/making-functions/) guide.
 
 ===
 
@@ -192,7 +192,7 @@ There's already a better method discussed previously, which is looking at it lik
 
 {{< callout context="tip" title="Further Reading: Binary Stacking" icon="outline/book" >}}
 
-A detailed explanation about how this works can be found in [Binary Stacking](/docs/guides/triggers-2/stacking-properties/#4-binary-stacking) section of the Stacking Properties guide. I will only go through a basic example to illustrate how it can be applied.
+A detailed explanation about how this works can be found in [Binary Stacking](/triggers/intermediate/stacking-properties/#4-binary-stacking) section of the Stacking Properties guide. I will only go through a basic example to illustrate how it can be applied.
 
 {{< /callout >}}
 
@@ -349,7 +349,7 @@ One other potential use case for more granular control over movement involves us
 
 {{< callout context="tip" title="Small Step" icon="outline/edit" >}}
 
-Quoting from the [Move & Rotate](/docs/guides/triggers-1/move-rotate/#1-move-trigger) guide:
+Quoting from the [Move & Rotate](/triggers/basics/move-rotate/#1-move-trigger) guide:
 
 > Enabling **Small Step** will make your input values three times smaller, so inputting “+30” into the X input will move your object 1 block to the right instead of 3.
 
@@ -555,7 +555,7 @@ If each tick is a grain of sand, how long will they last? (Kelly watching an hou
 
 {{< callout context="tip" title="Second vs tick delays" icon="outline/book" >}}
 
-A 0.0001s spawn loop by itself fails after 2 iterations. This is because spawn triggers are **second-accurate**. More information can be found in the [Spawn](/docs/guides/triggers-1/spawn/) trigger guide.
+A 0.0001s spawn loop by itself fails after 2 iterations. This is because spawn triggers are **second-accurate**. More information can be found in the [Spawn](/triggers/basics/spawn/) trigger guide.
 
 Placing an item compare trigger allows the spawn trigger to adjust its second delay and align itself onto game ticks.
 

@@ -58,28 +58,28 @@ To change an object's color, click on one of the buttons. Each button correspond
 - The "P-Col 1", "P-Col 2", "Light BG", and "Default" buttons are **special color channels**. You cannot customize their color yourself.
 - Objects will have a "Base" color, a "Detail" color, or both. If an object has both types of color channels, you can switch between them in the top left of the UI.
 - Use the **Next Free** button to select the next unused (custom) color channel.
-- Use the **HSV** button to adjust an object's colors relative to its color channel. This is explained in detail in [this guide](/docs/guides/the-editor/choosing-colors/#1-color-channels).
+- Use the **HSV** button to adjust an object's colors relative to its color channel. This is explained in detail in [this guide](/fundamentals/the-editor/choosing-colors/#1-color-channels).
 
 Use the {{< img src="images/gd-emotes/buttons/rgb.png" class="emote">}} RGB button to adjust a color channel in real-time. Clicking the {{< img src="images/gd-emotes/buttons/rgb.png" class="emote">}} button a second time adjusts an object's HSV as well in real-time.
 
-[This guide](/docs/guides/the-editor/choosing-colors/#1-color-channels) explains how color channels work in more detail.
+[This guide](/fundamentals/the-editor/choosing-colors/#1-color-channels) explains how color channels work in more detail.
 
 ## Special Objects
 
 **Some objects have unique uses for Edit Object:**
-**[Gameplay objects](/docs/guides/gameplay-1/gameplay-objects/#2-portals)** like gamemode portals and orbs don't let you change their color.
+**[Gameplay objects](/gameplay/basics/gameplay-objects/#2-portals)** like gamemode portals and orbs don't let you change their color.
 
 - When using gamemode portals and dual portals, you can sometimes click Edit Object to change how the camera works in those gamemodes. For instance, this lets you **remove borders** from the floor and ceiling of your gameplay.
-- You can still color these objects using custom color channels. To do so, use [Copy Values](/docs/guides/the-editor/editing-objects/#4-copying--pasting-values) to copy the color channel from another object, and Paste State to paste it onto your gameplay objects.
-- Alternatively, you can give these objects a [Group](/docs/guides/triggers-1/groups/) and color them using a [Pulse trigger](/docs/guides/triggers-1/pulse/).
+- You can still color these objects using custom color channels. To do so, use [Copy Values](/fundamentals/the-editor/editing-objects/#4-copying--pasting-values) to copy the color channel from another object, and Paste State to paste it onto your gameplay objects.
+- Alternatively, you can give these objects a [Group](/triggers/basics/groups/) and color them using a [Pulse trigger](/triggers/basics/pulse/).
 
 **Text objects** have an extra tab in this UI. You can use that UI to customize what text they show.
 
-**[Triggers](/docs/guides/triggers-1/trigger-intro/)** use this UI to customize their behavior.
+**[Triggers](/triggers/basics/trigger-intro/)** use this UI to customize their behavior.
 
 # 2: Edit Group
 
-{{< img src="images/gd-emotes/buttons/edit-group.png" class="emote" >}} Despite the name of this button, it's used for far more than just [adding groups to objects](/docs/guides/triggers-1/groups/). You also use it to change the **Z Layer and Z Order** of objects, customize parts of their behavior through the **Extra Tabs**, change their [editor layer](/docs/guides/the-editor/organizing-objects/#changing-editor-layers), and change how they interact with gameplay, decoration, and the music.
+{{< img src="images/gd-emotes/buttons/edit-group.png" class="emote" >}} Despite the name of this button, it's used for far more than just [adding groups to objects](/triggers/basics/groups/). You also use it to change the **Z Layer and Z Order** of objects, customize parts of their behavior through the **Extra Tabs**, change their [editor layer](/fundamentals/the-editor/organizing-objects/#changing-editor-layers), and change how they interact with gameplay, decoration, and the music.
 
 ## Editor Layers
 
@@ -97,12 +97,12 @@ Pressing the {{< img src="images/gd-emotes/buttons/plus-2.png" class="emote">}} 
 
 ## Groups
 
-Groups are a fundamental system that allows triggers to target certain objects. These are explained in depth in the [Using IDs](/docs/guides/the-editor/using-ids/) and [Groups](/docs/guides/triggers-1/groups/) guides. For now, we will only cover how to manage groups.
+Groups are a fundamental system that allows triggers to target certain objects. These are explained in depth in the [Using IDs](/fundamentals/the-editor/using-ids/) and [Groups](/triggers/basics/groups/) guides. For now, we will only cover how to manage groups.
 
 Here’s how to manage groups:
 
 - In the middle of the {{< img src="images/gd-emotes/buttons/edit-group.png" class="emote" >}} menu, there is a counter labeled "Add Group ID".
-- You can type in or select an ID, then click **Add** to add the object to the group. Alternatively, click **P** to make the object a [Parent Group](/docs/guides/triggers-1/groups/#3-parent-ids).
+- You can type in or select an ID, then click **Add** to add the object to the group. Alternatively, click **P** to make the object a [Parent Group](/triggers/basics/groups/#3-parent-ids).
 - If you want a brand new group that hasn’t been used before, click **Next Free** and then click Add.
 - To delete a group, click its number in the Group Box. To remove an object from its Parent Group, click its number once.
 
@@ -138,11 +138,11 @@ This diagram by WLS6 shows which objects have what tilesets.
 
 {{< img src="https://lh3.googleusercontent.com/d/1D2oIlQ4kqEfq1JAyhIlSiLzq7KzAFAkR" >}}
 
-[Blending](/docs/guides/the-editor/choosing-colors/#2-blending) objects will always display below non-blending objects on the same Z layer, regardless of their tilesets.
+[Blending](/fundamentals/the-editor/choosing-colors/#2-blending) objects will always display below non-blending objects on the same Z layer, regardless of their tilesets.
 
 ## Extra Tabs
 
-The Edit Group menu also has extra tabs that allows you to edit different object properties. These are more niche features and thus will be explained in the dedicated [Extra Properties](/docs/guides/the-editor/extra-properties) guide.
+The Edit Group menu also has extra tabs that allows you to edit different object properties. These are more niche features and thus will be explained in the dedicated [Extra Properties](/fundamentals/the-editor/extra-properties/) guide.
 
 (image on where to find these)
 
@@ -152,15 +152,15 @@ Some objects have special properties, which are edited in the {{< img src="image
 
 - **Gameplay Objects**: Clicking {{< img src="images/gd-emotes/buttons/edit-special.png" class="emote" >}} on gameplay objects like orbs or portals allows you to _select whether the object can be multi-activated_.
 - **Teleport Objects**: Clicking {{< img src="images/gd-emotes/buttons/edit-special.png" class="emote" >}} on teleport portals or teleport triggers _opens a menu with options for how the player behaves when teleporting_.
-- **Animated Objects**: Clicking {{< img src="images/gd-emotes/buttons/edit-special.png" class="emote" >}} on rotating objects, such as saws, allows you to _change the rotation speed_. Clicking **Edit Special** on animated objects gives you _more options for editing these animations_, which are discussed in the [Animated Objects](/docs/guides/deco-1/animated-objects/) guide.
-- **Particle Editor**: Clicking {{< img src="images/gd-emotes/buttons/edit-special.png" class="emote" >}} on the particle object _opens the [particle editor](/docs/guides/deco-1/particle-system/) menu_.
+- **Animated Objects**: Clicking {{< img src="images/gd-emotes/buttons/edit-special.png" class="emote" >}} on rotating objects, such as saws, allows you to _change the rotation speed_. Clicking **Edit Special** on animated objects gives you _more options for editing these animations_, which are discussed in the [Animated Objects](/deco/basics/animated-objects/) guide.
+- **Particle Editor**: Clicking {{< img src="images/gd-emotes/buttons/edit-special.png" class="emote" >}} on the particle object _opens the [particle editor](/deco/basics/particle-system/) menu_.
 
 Note that if you have multiple objects selected, {{< img src="images/gd-emotes/buttons/edit-special.png" class="emote" >}} may still be highlighted; this is a bug, and you will not be able to edit those objects.
 
 # 4: Copying & Pasting Values
 
 {{< img src="images/gd-emotes/buttons/copy-values.png" class="emote">}} To copy an object’s properties, such as Z Layer and color, press the **Copy Values** button.
-{{< img src="images/gd-emotes/buttons/paste-state.png" class="emote" >}} To paste Z layer to another object, press the **Paste State** button. This button will also paste groups from one object to another unless "Disable Paste State Groups" is enabled in [editor settings](/docs/guides/the-editor/editor-settings/#extra-settings).
+{{< img src="images/gd-emotes/buttons/paste-state.png" class="emote" >}} To paste Z layer to another object, press the **Paste State** button. This button will also paste groups from one object to another unless "Disable Paste State Groups" is enabled in [editor settings](/fundamentals/the-editor/editor-settings/#extra-settings).
 {{< img src="images/gd-emotes/buttons/paste-color.png" class="emote">}} You can use **Paste Color** to paste an object’s colors to another object.
 
 {{<youtube fGDM86UWd6A >}}

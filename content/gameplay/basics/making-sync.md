@@ -67,7 +67,7 @@ Since this feature doesn’t allow for differently colored or different opacitie
 
 ## BPM Trigger
 
-The {{< img src="images/gd-emotes/triggers/bpm.png" class="emote">}} [BPM trigger](/docs/guides/triggers-1/bpm/) works similarly to guidelines, but is strictly aligned to the BPM set. You can also place beats between the bars with the **BPB** (Beats Per Bar) slider. This is helpful for adding extra clicks in the gameplay, which allows for engaging click patterns.
+The {{< img src="images/gd-emotes/triggers/bpm.png" class="emote">}} [BPM trigger](/triggers/basics/bpm/) works similarly to guidelines, but is strictly aligned to the BPM set. You can also place beats between the bars with the **BPB** (Beats Per Bar) slider. This is helpful for adding extra clicks in the gameplay, which allows for engaging click patterns.
 
 This feature doesn’t work with vertical gameplay, limiting sync with things such as percussive instruments to the X-axis. It also suffers the same cons as music guidelines, and should be used in moderation to avoid clutter.
 

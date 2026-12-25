@@ -84,7 +84,7 @@ In side-scroller levels, zooming also changes how much the player can anticipate
 
 When talking about **progression** in this context, it usually refers to the evolution of the camera’s behavior. The camera fundamentally defines how players perceive a part. This helps you control the vibe of a part compared to others in your level. This means the camera is an essential factor for making your levels evolve. A good example for this is how a zoomed in part leading into a zoomed out part can emphasize the contrast in space perception or how camera movements can increase in speed to focalize the rising tension or danger. This evolution is multidirectional, this means that said movements can go back and forth, creating a cycle or going to its original state anytime. This also applies for any action or event, like velocity or rotation in movement.
 
-Progression, among other elements like designs, is what makes a part feel unique and distinguishable while also putting it into relation to the other parts. It essentially shows you how far you have come, giving your project a type of sequence which can greatly help make your project feel cohesive. If you want to know more about progression, you should read our [progression guide](/docs/guides/gameplay-2/pacing-progression/)
+Progression, among other elements like designs, is what makes a part feel unique and distinguishable while also putting it into relation to the other parts. It essentially shows you how far you have come, giving your project a type of sequence which can greatly help make your project feel cohesive. If you want to know more about progression, you should read our [progression guide](/gameplay/intermediate/progression/)
 
 # 3: Different Camera Controls
 

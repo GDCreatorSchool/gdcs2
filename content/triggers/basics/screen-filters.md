@@ -240,7 +240,7 @@ Generally, shaders can be divided into 2 categories: Screen effects and Color fi
 - **Target**: **How much the filter is applied**. Lower values mean less grayscale.
 - **FadeTime**: How long, in seconds, it takes to transition into the effect. Easing gives options on what easing the transition will use.
 - **Tint Channel**: Uses a color channel to tint the screen by instead of gray. The box next to the input must be checked in order to work.
-- **UseLum**: **Uses a different color conversion method for the grayscale filter**. Instead of simply desaturating the end image, it applies a “value” filter which is more accurate for [color theory](/docs/guides/deco-2/light-3-value/).
+- **UseLum**: **Uses a different color conversion method for the grayscale filter**. Instead of simply desaturating the end image, it applies a “value” filter which is more accurate for [color theory](/deco/intermediate/value/).
 
 {{< youtube VLX5-fKeYpg >}}
 

@@ -60,7 +60,7 @@ Texture is one of those things where it's a good idea to build up from a point o
 
 But which objects should you give more texture than others? Well besides objects that are closer to the camera, you should give texture to objects that you want to emphasize more. Textures are another way to create contrast, just like shapes and colors, so a more textured object will stand out more than a less textured one assuming everything else about those objects are the same.
 
-Generally the more detailed a texture is, the wider the value range and the more attention that object will demand. This links back to [Depth of Field](/docs/guides/deco-2/light-5-texture/) and [Atmospheric Perspective](/docs/guides/deco-2/light-5-texture/), since they’re both ways to control the viewer’s focus and make certain details less prominent.
+Generally the more detailed a texture is, the wider the value range and the more attention that object will demand. This links back to [Depth of Field](/deco/intermediate/texture/) and [Atmospheric Perspective](/deco/intermediate/texture/), since they’re both ways to control the viewer’s focus and make certain details less prominent.
 
 # 2: Rendering Specific Materials
 

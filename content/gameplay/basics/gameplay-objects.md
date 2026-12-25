@@ -99,12 +99,12 @@ You can even type in negative numbers to create opposite effects.
 
 {{< img src="https://lh3.googleusercontent.com/d/1hddrBpJ5quHLlZNSwpmm3qU_qXuSL9xI" >}}
 
-- Toggle Orbs activate a group ID. Depending on how you set this orb’s Edit Special, it can act as a Toggle trigger or Spawn trigger. The [Touch trigger](/docs/guides/triggers-1/touch/) guide further explains their features.
-- Teleport Orb: This orb’s UI customizes how the player can teleport throughout the level. This is especially useful for platformer levels. This UI is identical to the [teleport trigger’s setup menu](/docs/guides/triggers-1/gravity-teleport-timewarp/#2-teleport-trigger).
+- Toggle Orbs activate a group ID. Depending on how you set this orb’s Edit Special, it can act as a Toggle trigger or Spawn trigger. The [Touch trigger](/triggers/basics/touch/) guide further explains their features.
+- Teleport Orb: This orb’s UI customizes how the player can teleport throughout the level. This is especially useful for platformer levels. This UI is identical to the [teleport trigger’s setup menu](/triggers/basics/teleport).
 
 {{< callout context="note" title="Note" icon="outline/clipboard-text" >}}
 
-If you check the Edit Group’s Extra Menu, orbs and pads have the Reverse option, which is explained in the [Editing Objects](/docs/guides/the-editor/editing-objects/) guide.
+If you check the Edit Group’s Extra Menu, orbs and pads have the Reverse option, which is explained in the [Editing Objects](/fundamentals/the-editor/editing-objects/) guide.
 
 {{< /callout >}}
 
@@ -194,7 +194,7 @@ The blue dual portal reverts back to one player.
 
 Its Edit Special also enables Free Fly Mode which allows borderless dual gameplay. However, when switching gamemodes in the duals, you will need to also tick Free Fly Mode for that gamemode portal unless you placed a Camera Mode trigger with Free Fly Mode ticked before the duals start.
 
-The [Making Duals](/docs/guides/gameplay-1/making-duals/) guide further elaborates more possibilities on how you can build duals.
+The [Making Duals](/gameplay/basics/making-duals/) guide further elaborates more possibilities on how you can build duals.
 
 ## Teleport Portals
 
@@ -206,7 +206,7 @@ Because 2.2 allows horizontal teleportation, these portals can come together or 
 
 {{< img src="https://lh3.googleusercontent.com/d/1zYW9ciE_c75Kj5GaDm3nEKXZYGUsGLRk" >}}
 
-This menu is used to teleport the player to a specific location based on a Group ID. It is identical to the teleport trigger which is covered in [this guide.](/docs/guides/triggers-1/gravity-teleport-timewarp/)
+This menu is used to teleport the player to a specific location based on a Group ID. It is identical to the teleport trigger which is covered in [this guide.](/triggers/basics/teleport/)
 
 # 3: Special Letter Blocks
 

@@ -102,7 +102,7 @@ Update 2.2 introduced several new triggers which allow you to create your own en
 
 {{< img src="https://lh3.googleusercontent.com/d/1H31DjTCEh-300JIAf1qXWVRjWb4PTVpc" >}}
 
-All custom enter effect triggers have a common GUI. This should be familiar if you’ve used [Area Triggers](/docs/guides/triggers-1/area-triggers/) before.
+All custom enter effect triggers have a common GUI. This should be familiar if you’ve used [Area Triggers](/triggers/basics/area-triggers/) before.
 
 - **Length**: Determines the length from the screen borders the effect is applied.
 

@@ -46,7 +46,7 @@ The **"All"** layer shows you every single layer. Every layer after that is numb
 
 - If you place objects down on the "All" section, those objects go to layer 0 by default.
 - If you have an object selected and press the {{< img src="images/gd-emotes/buttons/go-to-layer.png" class="emote">}} **Go To Layer** button above the layer interface, you are brought to the layer that the object is in.
-- If you have the "[Show Object Info](/docs/guides/the-editor/editor-settings/#left-screen-options)" setting enabled, you can see which layers an object is on by selecting it and looking at the "EL:" category. This does not work with multiple objects with different editor layers attached.
+- If you have the "[Show Object Info](/fundamentals/the-editor/editor-settings/#left-screen-options)" setting enabled, you can see which layers an object is on by selecting it and looking at the "EL:" category. This does not work with multiple objects with different editor layers attached.
 
 ## Changing Editor Layers
 
@@ -64,15 +64,15 @@ Pressing the {{< img src="images/gd-emotes/buttons/plus-2.png" class="emote">}} 
 
 **Layer locking** prevents you from typically selecting or deleting objects from that layer, even from the "All" section. However, you can still place objects onto a locked layer. You can also delete objects using the "delete all of x objects" button in the delete tab, and you can select objects from locked layers using the "Select Filter" and the "Select All" buttons (more info in the next section).
 
-You can "Lock" editor layers if you have the "[Layer Locking](/docs/guides/the-editor/editor-settings/#extra-settings)" setting enabled. To toggle between locking and unlocking a layer, click the layer number on the layer interface. The number will be orange when locked and white when unlocked.
+You can "Lock" editor layers if you have the "[Layer Locking](/fundamentals/the-editor/editor-settings/#extra-settings)" setting enabled. To toggle between locking and unlocking a layer, click the layer number on the layer interface. The number will be orange when locked and white when unlocked.
 
-To unlock all layers in your level, press the "[Unlock Layers](/docs/guides/the-editor/editor-settings/#right-screen-options)" button.
+To unlock all layers in your level, press the "[Unlock Layers](/fundamentals/the-editor/editor-settings/#right-screen-options)" button.
 
 {{< youtube gwgdjI6ZkaY >}}
 
 # 2: Select Filter
 
-- **Select filter** is a setting you can enable in the editor [view tab](/docs/guides/the-editor/editor-settings/#left-screen-options). It allows you to select objects that have specified attributes on them.
+- **Select filter** is a setting you can enable in the editor [view tab](/fundamentals/the-editor/editor-settings/#left-screen-options). It allows you to select objects that have specified attributes on them.
 
 {{< img-grid >}}
 {{< img src="https://lh3.googleusercontent.com/d/11_Fg8yqZhxj_6ahDlM71RJH19PD2Y7fX" >}}
@@ -95,7 +95,7 @@ The trash button to the left of these filters resets the GroupID and Color Chann
 
 {{< youtube R8WHURiq_U0 >}}
 
-Out of the four right buttons, **the bottom right button is the only one that works with the select filter.** It allows you to select objects of the same object type as your currently selected object. Choosing "None" will revert the selection to normal. Static deletes [static objects](/docs/guides/the-editor/static-objects/) like blocks. Details target everything else.
+Out of the four right buttons, **the bottom right button is the only one that works with the select filter.** It allows you to select objects of the same object type as your currently selected object. Choosing "None" will revert the selection to normal. Static deletes [static objects](/fundamentals/the-editor/static-objects/) like blocks. Details target everything else.
 
 # 3: Select All
 

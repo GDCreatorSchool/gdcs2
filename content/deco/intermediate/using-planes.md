@@ -38,7 +38,7 @@ This is where perspective tools come into play. All of these tools are useful fo
 
 {{< img src="https://lh3.googleusercontent.com/d/10GNRXcR8jGUrhiIVDW9e47atwWTknz6i" >}}
 
-For all of these operations, please refer back to the [Creating Decoration guide](/docs/guides/deco-1/creating-decoration/) and use multiple editor layers to organize yourself and keep track of what you’re doing. Otherwise, this can get very messy. Additionally, if you’re struggling with executing the later techniques here, go back and practice on the earlier techniques more. This is crucial because they all build on top of each other.
+For all of these operations, please refer back to the [Creating Decoration guide](/deco/basics/how-to-decorate/) and use multiple editor layers to organize yourself and keep track of what you’re doing. Otherwise, this can get very messy. Additionally, if you’re struggling with executing the later techniques here, go back and practice on the earlier techniques more. This is crucial because they all build on top of each other.
 
 This guide will assume that you’re working with 2-point perspective, as it makes all of these operations much easier to learn.
 

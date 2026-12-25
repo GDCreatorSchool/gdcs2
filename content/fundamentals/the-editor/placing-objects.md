@@ -75,7 +75,7 @@ Doing this while the object is **selected** lets you _copy its properties_, such
 
 {{< youtube BS2FuhxDZ6Y >}}
 
-**Objects are organized into many tabs**, which you’ll learn about later. If you want to find a specific object, decide what [category](/docs/guides/the-editor/object-types) it goes in, such as blocks or spikes, then try searching for it in that tab.
+**Objects are organized into many tabs**, which you’ll learn about later. If you want to find a specific object, decide what [category](/fundamentals/the-editor/object-types/) it goes in, such as blocks or spikes, then try searching for it in that tab.
 
 But what if you want to place many objects at once?
 
@@ -109,7 +109,7 @@ The {{< img src="images/gd-emotes/buttons/edit-tab-arrow.png" class="emote">}} a
 - {{< img src="images/gd-emotes/buttons/edit-tab-sub-arrow.png" class="emote">}} The **leftmost split arrow** moves objects by **1/2 of a grid space**.
 - {{< img src="images/gd-emotes/buttons/edit-tab-arrow-yellow.png" class="emote">}} The **leftmost yellow arrow** (Shift + WASD) moves objects by **1/15th of a grid space**.
 
-You can find out about the rest of the movement options in [this guide](/docs/guides/the-editor/transforming-objects/#1-arrow-buttons) once you feel ready to explore this area of the editor more.
+You can find out about the rest of the movement options in [this guide](/fundamentals/the-editor/transforming-objects/#1-arrow-buttons) once you feel ready to explore this area of the editor more.
 
 In the **bottom right** of the editor, you can find the {{< img src="images/gd-emotes/buttons/free-move.png" class="emote">}} **Free Move** and {{< img src="images/gd-emotes/buttons/snap.png" class="emote">}} **Snap** buttons.
 
@@ -136,7 +136,7 @@ In the **bottom right** of the editor, you can find the {{< img src="images/gd-e
 
 - {{< img src="images/gd-emotes/buttons/scale-xy.png" class="emote">}} Use the **scale XY button** to squash or stretch an object. You can make an object's X or Y scale anything between `0.25` and `4`.
 
-- {{< img src="images/gd-emotes/buttons/warp.png" class="emote">}} Use the **warp button** to change an object's size and skew. Unlike scaling, there is no size limit here. This is explained more in the [Transforming Objects](/docs/guides/the-editor/transforming-objects/#4-warp--scale-buttons) guide.
+- {{< img src="images/gd-emotes/buttons/warp.png" class="emote">}} Use the **warp button** to change an object's size and skew. Unlike scaling, there is no size limit here. This is explained more in the [Transforming Objects](/fundamentals/the-editor/transforming-objects/#4-warp--scale-buttons) guide.
 
 {{< youtube KQF2t2wYFaU >}}
 
@@ -148,7 +148,7 @@ In the **bottom right** of the editor, you can find the {{< img src="images/gd-e
 
 While in this tab, the {{< img src="images/gd-emotes/buttons/swipe.png" class="emote">}} **Swipe** button lets you **delete many objects** by _clicking and dragging_.
 
-The other buttons in this tab let you _filter what objects you delete_ based on their properties. This is explained in more detail [in this guide](/docs/guides/the-editor/organizing-objects/#2-select-filter).
+The other buttons in this tab let you _filter what objects you delete_ based on their properties. This is explained in more detail [in this guide](/fundamentals/the-editor/organizing-objects/#2-select-filter).
 
 {{< youtube XzBn1lW2eXo >}}
 
@@ -160,7 +160,7 @@ This tab houses different settings that affect how you view the editor. You can 
 - **Hitbox**: Allows you to toggle the **internal hitboxes** of your level.
 - **Ground**: Allows you to toggle the **ground** of your level in the editor.
 
-If you'd like to know more, this tab is explained in detail in the {{< img src="images/gd-emotes/custom-guide-icons/the-editor/helper-tools.png" class="emote">}} [Helper Tools](/docs/guides/the-editor/helper-tools/#3-view-tab) guide.
+If you'd like to know more, this tab is explained in detail in the {{< img src="images/gd-emotes/custom-guide-icons/the-editor/helper-tools.png" class="emote">}} [Helper Tools](/fundamentals/the-editor/helper-tools/#3-view-tab) guide.
 
 {{< youtube ZbzPyO53O2M >}}
 

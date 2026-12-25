@@ -60,7 +60,7 @@ Game Type allows you to choose between classic mode and platformer mode for your
 
 ## Select Song
 
-Select the starting song for the level from the list of default songs or [use a custom song](/docs/guides/the-editor/choosing-a-song).
+Select the starting song for the level from the list of default songs or [use a custom song](/fundamentals/the-editor/choosing-a-song/).
 
 ## Options
 

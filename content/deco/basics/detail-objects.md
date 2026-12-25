@@ -122,7 +122,7 @@ Here is an example from Galofuf's part in Carcass, where you can see various cha
 
 {{< img src="https://lh3.googleusercontent.com/d/1qa8hyqnVYFNt7KPl-W7b1pUdL43FHBKM" >}}
 
-[Animated Objects](/docs/guides/deco-1/animated-objects/) also work well as details. Since you can pause each individual frame of them, you can effectively get multiple shapes out of one specific object.
+[Animated Objects](/deco/basics/animated-objects/) also work well as details. Since you can pause each individual frame of them, you can effectively get multiple shapes out of one specific object.
 
 {{< img src="https://lh3.googleusercontent.com/d/1b5HzlqmFZ3eVZe7CGuBp2hINLXlA9gmW" >}}
 

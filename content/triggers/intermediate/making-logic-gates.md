@@ -155,7 +155,7 @@ However, if more than one condition is true, you will get the output spawned sev
 To avoid getting several outputs, you can use Toggle triggers. This is the setup:
 
 1. Place a Toggle trigger that toggles off the output at the start of your gate.
-2. Place the condition triggers such that they activate after the Toggle trigger. (Check [spawn order](/docs/guides/triggers-2/spawn-order/) for more details)
+2. Place the condition triggers such that they activate after the Toggle trigger. (Check [spawn order](/triggers/intermediate/spawn-order/) for more details)
 3. Make each of those triggers spawn a Toggle trigger that toggles on the output.
 4. Place the output such that it executes after everything.
 
@@ -205,7 +205,7 @@ You can use toggles to make a NOT gate. The way you do this is by toggling off a
 
 1. Place your trigger with the condition of your choice.
 2. Make it activate a Toggle trigger that toggles off group `A`. Note that you can also use the toggle off option of the trigger if it is available.
-3. Place the output trigger of your choice and give it the group `A`. Make sure it executes after the condition trigger. (Check [spawn order](/docs/guides/triggers-2/spawn-order/) for more details)
+3. Place the output trigger of your choice and give it the group `A`. Make sure it executes after the condition trigger. (Check [spawn order](/triggers/intermediate/spawn-order/) for more details)
 4. If you want to use the gate several times, toggle on the output trigger right after the gate is activated.
    Here is an example on how to make the setup that will pulse the background if Item ID 1 is not 5.
 
@@ -258,7 +258,7 @@ The XOR gate is the least used gate. It is mostly used in computers to make a bi
 - Output type: Toggle/spawn truth
 - Several inputs
 
-[You can use a T-flip flop with a Sequence trigger](/docs/guides/triggers-1/sequence/) and make your conditions activate the T-flip flop. In this example the block will be toggled on if Item ID 1 is 3 XOR Item ID 2 is 5:
+[You can use a T-flip flop with a Sequence trigger](/triggers/basics/sequence/) and make your conditions activate the T-flip flop. In this example the block will be toggled on if Item ID 1 is 3 XOR Item ID 2 is 5:
 
 {{< youtube HWhSGZUDrU0 >}}
 

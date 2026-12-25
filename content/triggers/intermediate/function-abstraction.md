@@ -37,9 +37,9 @@ aliases:
 
 Before reading this guide, you _must_ already have some experience with the remapping system and with using logic in trigger setups. In particular, these guides could come in handy:
 
-- [Making Loops](/docs/guides/triggers-2/making-loops/)
-- [Making Logic Gates](/docs/guides/triggers-2/making-logic-gates/)
-- [Using Remap Properties](/docs/guides/triggers-2/using-remap-properties/)
+- [Making Loops](/triggers/intermediate/making-loops/)
+- [Making Logic Gates](/triggers/intermediate/making-logic-gates/)
+- [Using Remap Properties](/triggers/intermediate/using-remap-properties/)
 
 Additionally, having a basic understanding in any programming language will be helpful as well, but not required.
 
@@ -397,7 +397,7 @@ This is great for GD, as levels can have lots of movements, color changes and ot
 
 ## Sequential Execution
 
-Recall from the [Spawn Order guide](/docs/guides/triggers-2/spawn-order/) that Spawn triggers will activate triggers from left to right on the X-axis, where every trigger that shares the same X-position will be triggered according to priority order. Because of this, **trigger setups are better read from left to right instead of top to bottom**, thus if we have to make setups that follow instructions sequentially, we _must_ order triggers this way in order to avoid problems. Also, because of order inheritance, if a Spawn trigger activates multiple Spawn triggers, then whatever these triggers spawn will do so in the order in which the parent Spawn triggers activate.
+Recall from the [Spawn Order guide](/triggers/intermediate/spawn-order/) that Spawn triggers will activate triggers from left to right on the X-axis, where every trigger that shares the same X-position will be triggered according to priority order. Because of this, **trigger setups are better read from left to right instead of top to bottom**, thus if we have to make setups that follow instructions sequentially, we _must_ order triggers this way in order to avoid problems. Also, because of order inheritance, if a Spawn trigger activates multiple Spawn triggers, then whatever these triggers spawn will do so in the order in which the parent Spawn triggers activate.
 
 Below is an example showcasing how order works, notice that it isn't purely from left to right but it obeys the order of the Spawn triggers; once a Spawn trigger finishes, it jumps back to the parent to keep executing new triggers.
 
@@ -613,7 +613,7 @@ The modulo function from the previous sections is already an example of a 0-tick
 
 ### ID Conversion Setups
 
-Another example is the _ID to trigger values conversion setup_ found in the [Stacking Properties guide](/docs/guides/triggers-2/stacking-properties.md). There we took advantage of spawn order and that Item Edit & Item Comp are 0-tick functions, so that the binary conversion takes place in a single tick and thus that single setup can be reused multiple times by a lot of different IDs simultaneously via remapping, without altering the behaviour of each other. Do note that the transformation you choose for the conversion (Move, Rotate, Pulse, etc) will most likely still be triggered one frame after spawning the setup, **so although the logic is 0-tick, the final effect _is not_**.
+Another example is the _ID to trigger values conversion setup_ found in the [Stacking Properties guide](/triggers/intermediate/stacking-properties/). There we took advantage of spawn order and that Item Edit & Item Comp are 0-tick functions, so that the binary conversion takes place in a single tick and thus that single setup can be reused multiple times by a lot of different IDs simultaneously via remapping, without altering the behaviour of each other. Do note that the transformation you choose for the conversion (Move, Rotate, Pulse, etc) will most likely still be triggered one frame after spawning the setup, **so although the logic is 0-tick, the final effect _is not_**.
 
 {{< youtube 3M5twZpBMFU >}}
 
@@ -710,7 +710,7 @@ Now, the function $\verb|power_5|$ works for any exponent from 0 through 5, wher
 
 {{< youtube jpOoYlADYvc >}}
 
-Let's look at another example. If you recall the [ID to trigger values conversion setup](/docs/guides/triggers-2/stacking-properties/#id-to-trigger-values-conversion), you may have noticed that loop unrolling was applied there as well. There, we assumed a maximum allowed distance, in order to make the binary conversion in a 0-tick way. In fact, now that we've introduced more advanced ideas, we can condense the entire explanation of that setup with the following pseudocode:
+Let's look at another example. If you recall the [ID to trigger values conversion setup](/triggers/intermediate/stacking-properties/#id-to-trigger-values-conversion), you may have noticed that loop unrolling was applied there as well. There, we assumed a maximum allowed distance, in order to make the binary conversion in a 0-tick way. In fact, now that we've introduced more advanced ideas, we can condense the entire explanation of that setup with the following pseudocode:
 
 ```c
 // n is the exponent of the largest power of two the setup considers

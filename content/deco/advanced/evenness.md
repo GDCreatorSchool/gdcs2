@@ -85,7 +85,7 @@ There are many common ways for evenness to unintentionally sneak itself into you
 
 This occurs when you have **many even details in one area**.
 
-Usually, sandwiching is a result of bad detail grouping, meaning your details are evenly spread out. This is why the [Making Blocks](/docs/guides/deco-1/making-blocks/#3-making-details) guide recommends placing most details at the _edges_ and _corners_ of blocks; it helps group details better and avoid sandwiching.
+Usually, sandwiching is a result of bad detail grouping, meaning your details are evenly spread out. This is why the [Making Blocks](/deco/basics/making-blocks/#3-making-details) guide recommends placing most details at the _edges_ and _corners_ of blocks; it helps group details better and avoid sandwiching.
 
 Sandwiching is very noticeable on the wrecked car model in the image above. The red lines represent areas with the same length, while the purple areas have similar sizes.
 

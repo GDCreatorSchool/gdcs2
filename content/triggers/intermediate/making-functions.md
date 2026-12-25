@@ -64,7 +64,7 @@ You can, of course, call them by their ItemID. Variable 1, variable 2, variable 
 
 The main ID names we'll be using throughout this guide are **Group ID Names, Item ID Names and Timer ID Names**. These will be indicated in the examples as needed.
 
-For more information, refer to the [Using IDs](/docs/guides/the-editor/using-ids/) guide. You are not required to name your variables the same as the guide, but try to name them something memorable so you and other people can easily understand what they do.
+For more information, refer to the [Using IDs](/fundamentals/the-editor/using-ids/) guide. You are not required to name your variables the same as the guide, but try to name them something memorable so you and other people can easily understand what they do.
 
 {{< /callout >}}
 
@@ -106,7 +106,7 @@ The latter two steps are exactly the same as our previous one, but the first one
 
 {{< callout context="caution" title="Note" icon="outline/info-circle" >}}
 
-You can find more information about this trigger in [Item Edit, Comp, & Pers](/docs/guides/triggers-1/item-edit-comp-pers/) guide.
+You can find more information about this trigger in [Item Edit, Comp, & Pers](/triggers/basics/item-edit-comp-pers/) guide.
 
 {{< /callout >}}
 

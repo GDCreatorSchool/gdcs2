@@ -58,7 +58,7 @@ Meanwhile, the **editor settings** can be accessed on the main editor screen by 
 - **Show Ground**: Shows the ground.
 - **Show Object Info**: Shows information about the object(s) you have selected. This includes the groups, colors, and editor layers they have, their Z-Order and Z-Layer, control IDs, and more.
 - **Show Grid**: Shows the editor grid.
-- **Select Filter**: Allows you to select certain objects based on the filters you put in place in the delete tab. Check the [Organizing Objects](/docs/guides/the-editor/organizing-objects/#2-select-filter) guide for a more in-depth explanation.
+- **Select Filter**: Allows you to select certain objects based on the filters you put in place in the delete tab. Check the [Organizing Objects](/fundamentals/the-editor/organizing-objects/#2-select-filter) guide for a more in-depth explanation.
 - **Ignore Damage**: Makes it so that you can’t die while playtesting in the editor.
 
 ## Music Guidelines
@@ -111,7 +111,7 @@ These settings can be found by clicking the {{< img class="emote" src="images/gd
 
 {{< youtube fpQ2H4lGHeo >}}
 
-- **Layer Locking**: Allows you to lock layers by clicking the layer number in the editor. Makes it so you cannot build or select objects in them. This is explained more in the [Organizing Objects](/docs/guides/the-editor/organizing-objects/#locking-editor-layers) guide.
+- **Layer Locking**: Allows you to lock layers by clicking the layer number in the editor. Makes it so you cannot build or select objects in them. This is explained more in the [Organizing Objects](/fundamentals/the-editor/organizing-objects/#locking-editor-layers) guide.
 - **Show Clicks**: Places down small, orange squares at points you click during playtesting.
 - **Auto-Pause**: Pauses playtesting when spawning from a start position to reduce lag.
 - **Hide Path**: Hides the player path.

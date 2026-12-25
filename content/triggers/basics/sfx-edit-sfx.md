@@ -57,7 +57,7 @@ Once you select an audio, you are able to replay it and use the sliders and chec
 
 Speaking of which, let's talk about the SFX options on the first page:
 
-- As mentioned in the [Song Trigger](/docs/guides/triggers-1/song-edit-song/), the **Speed slider** **changes the velocity of the song** that is played in the channel.
+- As mentioned in the [Song Trigger](/triggers/basics/song-edit-song/), the **Speed slider** **changes the velocity of the song** that is played in the channel.
 - **Pitch**: **Transposes the sound per semitone**. In music theory, there are 12 semitones in one octave, ranging from keys C to B.
 
 {{< img src="https://lh3.googleusercontent.com/d/1HTo4Tp6QfbySbXbYOFBVOdbqfj-dED8p" >}}
