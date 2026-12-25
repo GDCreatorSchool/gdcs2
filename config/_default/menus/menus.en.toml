@@ -57,7 +57,7 @@
 
 [[main]]
   name = "Creator Showcase"
-  url = "/showcase"
+  url = "/creator-showcase"
   weight = 200
 
 [[social]]
