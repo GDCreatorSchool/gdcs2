@@ -21,16 +21,20 @@ We use Git-based systems to handle contributions, so you'll need a [GitHub accou
 <div class="row row-cols-1 row-cols-md-2 g-3">
 
 {{< link-card
-  title="Decap"
-  description="Learn how to contribute directly from our website, better for non-technical users and quick changes."
-  href="/contributing/getting-started/decap"
-  class="hover-scale" >}}
+title="Decap"
+description="Learn how to contribute directly from our website, better for non-technical users and quick changes."
+href="/contributing/getting-started/decap"
+class="hover-scale"
+
+> }}
 
 {{< link-card
-  title="Local Host"
-  description="Learn how to contribute through the standard Git pipeline."
-  href="/contributing/getting-started/localhost"
-  class="hover-scale" >}}
+title="Local Host"
+description="Learn how to contribute through the standard Git pipeline."
+href="/contributing/getting-started/localhost"
+class="hover-scale"
+
+> }}
 
 </div>
 
@@ -41,15 +45,19 @@ Before submitting content, review our guidelines to ensure consistency and quali
 <div class="row row-cols-1 row-cols-md-2 g-3">
 
 {{< link-card
-  title="Formatting"
-  description="Learn what the frontmatter is and how to style your guide correctly."
-  href="/contributing/guidelines/formatting"
-  class="hover-scale">}}
+title="Formatting"
+description="Learn what the frontmatter is and how to style your guide correctly."
+href="/contributing/guidelines/formatting"
+class="hover-scale"
+
+> }}
 
 {{< link-card
-  title="Writing Style"
-  description="Learn writing techniques and our guide standards."
-  href="/contributing/guidelines/writing-style"
-  class="hover-scale" >}}
+title="Writing Style"
+description="Learn writing techniques and our guide standards."
+href="/contributing/guidelines/writing-style"
+class="hover-scale"
+
+> }}
 
 </div>

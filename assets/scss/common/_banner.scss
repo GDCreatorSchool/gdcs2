@@ -30,3 +30,33 @@
     border: 2px solid #000;
     box-shadow: 0 0 0 2px #fff;
 }
+
+.hub-banner {
+    max-width: none;
+    min-height: 200px;
+    margin-inline: calc(50% - 50vw);
+    margin-bottom: 2rem;
+
+    background-image: linear-gradient(rgba(0, 23, 65, 0.432), rgba(5, 221, 221, 0.507)), url("/background.png");
+    background-position: center;
+    background-size: cover;
+    display: grid;
+    place-items: center;
+    padding: 24px 12px;
+    text-align: center;
+    color: #fff;
+}
+
+.hub-banner-title img {
+    display: block;
+    width: 80vw;
+    max-height: 120px;
+    object-fit: contain;
+}
+
+@media (max-width: 768px) {
+    .hub-banner {
+        min-height: 180px;
+        padding: 8px 4px;
+    }
+}

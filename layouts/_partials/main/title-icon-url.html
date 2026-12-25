@@ -1,0 +1,12 @@
+{{- $url := urlize . -}}
+{{- $fileKebab := printf "%s.png" (replace $url "/" "-") -}}
+{{- $filePascal := printf "%s.png" (replace . " " "") -}}
+
+{{- $icon := resources.GetMatch (printf "**/%s" $fileKebab) -}}
+{{- if not $icon -}}
+  {{- $icon = resources.GetMatch (printf "**/%s" $filePascal) -}}
+{{- end -}}
+
+{{- with $icon -}}
+  {{- .RelPermalink -}}
+{{- end -}}

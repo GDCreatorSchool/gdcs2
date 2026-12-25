@@ -1,17 +1,8 @@
 <div class="d-flex flex-grow-0 align-items-center justify-content-inherit" >
 
   <div class="flex-shrink-0 flex-grow-0">
-    {{ $url := urlize . }}
-    {{ $fileKebab := printf "%s.png" (replace $url "/" "-") }}
-    {{ $filePascal := printf "%s.png" (replace . " " "") }}
-
-    {{ $icon := resources.GetMatch (printf "**/%s" $fileKebab) }}
-    {{ if not $icon }}
-      {{ $icon = resources.GetMatch (printf "**/%s" $filePascal) }}
-    {{ end }}
-
-    {{ with $icon }}
-      <img src="{{ .RelPermalink }}" class="headingemote flex-shrink-0 lazyload blur-up me-3">
+    {{ with partial "main/title-icon-url.html" . }}
+      <img src="{{ . }}" class="headingemote flex-shrink-0 lazyload blur-up me-3">
     {{ end }}
   </div>
 
