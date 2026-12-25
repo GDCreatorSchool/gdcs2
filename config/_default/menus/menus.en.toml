@@ -35,8 +35,25 @@
 
 [[main]]
   name = "Contributing"
-  url = "/contributing/contributing-guide"
   weight = 100
+
+[[main]]
+  parent="Contributing"
+  name = "Contributing Guide"
+  url = "/contributing-guide"
+  weight = 110
+
+[[main]]
+  parent="Contributing"
+  name = "Getting Started"
+  url = "/contributing/getting-started/decap"
+  weight = 120
+
+[[main]]
+  parent="Contributing"
+  name = "Guidelines"
+  url = "/contributing/guidelines/formatting"
+  weight = 130
 
 [[main]]
   name = "Creator Showcase"

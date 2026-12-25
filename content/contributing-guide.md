@@ -4,7 +4,7 @@ description: ""
 summary: ""
 draft: false
 weight: 50
-toc: true
+toc: false
 type: hub
 seo:
   title: Contributing

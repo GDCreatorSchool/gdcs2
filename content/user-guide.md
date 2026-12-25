@@ -4,11 +4,11 @@ weight: 1
 description: ""
 summary: ""
 draft: false
-toc: true
+toc: false
 type: hub
 seo:
   title: All GDCS Guides
-  description: Browse every Geometry Dash Creator School guide, ordered from beginner (grade 0), intermediate (grade 1), advanced (grade 2) and expert (grade 3) difficulty.
+  description: Browse every Geometry Dash Creator School guide, ordered from fundamentals (grade 0), basics (grade 1), intermediate (grade 2) and advanced (grade 3) difficulty.
   canonical: ""
   noindex: false
 aliases:
@@ -25,7 +25,7 @@ aliases:
 {{< /callout >}}
 </div>
 
-# Beginner (Grade 0)
+# Fundamentals (Grade 0)
 
 New to the Geometry Dash editor? Don't worry! You'll find all the info you need to get up to speed.
 
@@ -40,7 +40,7 @@ New to the Geometry Dash editor? Don't worry! You'll find all the info you need 
   image="https://lh3.googleusercontent.com/d/1085rRnQxURnHbEuFf2nkPEhHR1o3oY5L"
   href="/fundamentals/main-skills/getting-ideas/" >}}
 
-# Intermediate (Grade 1)
+# Basics (Grade 1)
 
 Already got some experience? This section will help you learn more about gameplay, triggers, and decoration.
 
@@ -60,7 +60,7 @@ Already got some experience? This section will help you learn more about gamepla
   image="https://lh3.googleusercontent.com/d/1Z0x-tnuioj6FWiUMgnk7-BLhsqfIOlPJ"
   href="/deco/basics/how-to-decorate/" >}}
 
-# Advanced (Grade 2)
+# Intermediate (Grade 2)
 
 Here's where you'll hone your skills, learning complex subjects like color theory, trigger logic, and game design.
 

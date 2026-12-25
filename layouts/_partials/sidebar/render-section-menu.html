@@ -53,6 +53,26 @@ skipped. To override this behavior, set $skipHome to false below.
 {{- /* Render. */}}
 <nav class="section-nav docs-links">
   <ul class="list-unstyled">
+    {{- if in (slice "fundamentals" "deco" "gameplay" "triggers") $currentPage.Section }}
+      {{- $guideSections := slice
+        (dict "section" "fundamentals" "name" "Fundamentals" "url" "/fundamentals/the-editor/creating-basics/")
+        (dict "section" "triggers" "name" "Triggers" "url" "/triggers/basics/trigger-intro/")
+        (dict "section" "gameplay" "name" "Gameplay" "url" "/gameplay/basics/using-gamemodes/")
+        (dict "section" "deco" "name" "Decoration" "url" "/deco/basics/how-to-decorate/")
+      }}
+      {{- range $guideSections }}
+        {{- if ne .section $currentPage.Section }}
+          <li><a href="{{ .url }}">
+            {{- with resources.Get (printf "images/gd-emotes/buttons/pink-arrow-right.png") }}
+              <img src="{{ .RelPermalink }}" class="smallemote me-1" alt="">
+            {{- end -}}
+            Go to {{ .name }}
+          </a>
+          </li>
+        {{- end }}
+      {{- end }}
+    {{- end }}
+
     {{- range $nodes }}
       {{- if and .Page.IsHome $skipHome }}
         {{- continue }}
