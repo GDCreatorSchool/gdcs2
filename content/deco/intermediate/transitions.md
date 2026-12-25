@@ -2,7 +2,7 @@
 draft: false
 authors:
   - sparktwee
-title: Animation 5 (Transitions)
+title: Transitions
 seo:
   title: How to Make Transitions in Geometry Dash
   description: Learn how to connect different parts of a Geometry Dash level with hard cuts, fades, wipes, match cuts, and continuous transitions.

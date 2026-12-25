@@ -1,6 +1,6 @@
 ---
 draft: false
-title: Color 3 (Color Schemes)
+title: Color Schemes
 seo:
   title: How to Make Color Schemes in Geometry Dash
   description: Learn how to create effective color schemes in Geometry Dash that support your level's mood, hierarchy, and visual style.

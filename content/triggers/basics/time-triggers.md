@@ -1,6 +1,6 @@
 ---
 draft: false
-title: Time, Time Event, & Time Control
+title: Time Triggers
 seo:
   title: How to Use Time Triggers in Geometry Dash
   description: Learn how Time, Time Event, and Time Control triggers track time and activate timed events in Geometry Dash.

@@ -2,7 +2,7 @@
 draft: false
 authors:
   - intercomprehensible
-title: Mechanics 4 (Decision-Making)
+title: Decision-Making
 seo:
   title: How to Design Gameplay Decisions in Geometry Dash
   description: Learn how to design choices, tradeoffs, strategy, and risk-versus-reward situations that make Geometry Dash gameplay more compelling.

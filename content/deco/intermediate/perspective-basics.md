@@ -1,6 +1,6 @@
 ---
 draft: false
-title: Perspective 1 (Basics)
+title: Perspective Basics
 seo:
   title: Perspective Basics for Geometry Dash
   description: Learn the fundamentals of perspective and how to create the impression of depth in Geometry Dash decoration.

@@ -2,7 +2,7 @@
 draft: false
 authors:
   - komatic5
-title: Pacing 2 (Progression)
+title: Progression
 seo:
   title: How to Use Progression in Geometry Dash Levels
   description: Learn how to vary difficulty, intensity, and gimmicks across an entire Geometry Dash level to keep players engaged and in flow.

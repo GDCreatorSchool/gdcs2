@@ -2,7 +2,7 @@
 draft: false
 authors:
   - illusion2
-title: Pacing 4 (Note Representation)
+title: Note Representation
 seo:
   title: How to Use Rhythm and Note Representation in Geometry Dash
   description: Learn how sync, rhythm, strong beats, click patterns, movement, and repetition can make Geometry Dash gameplay more engaging.

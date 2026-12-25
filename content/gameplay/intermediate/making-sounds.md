@@ -2,7 +2,7 @@
 draft: false
 authors:
   - electrifyxd
-title: Sound Design 2 (Making Sounds)
+title: Making Sounds
 weight: 7225
 date: 2025-03-01T00:00:00.000Z
 contributors:

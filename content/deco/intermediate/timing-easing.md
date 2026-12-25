@@ -2,7 +2,7 @@
 draft: false
 authors:
   - sparktwee
-title: Animation 1 (Timing & Easing)
+title: Timing & Easing
 seo:
   title: How to Use Timing and Easing in Geometry Dash
   description: Learn how to use the Timing and Easing animation principle to give organic movements to animations for your Geometry Dash levels.

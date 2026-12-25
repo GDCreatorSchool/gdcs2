@@ -2,7 +2,7 @@
 draft: false
 authors:
   - kde
-title: Color 2 (Using Colors)
+title: Using Colors
 seo:
   title: How to Use Colors in Geometry Dash Decoration
   description: Learn how to choose and apply colors in Geometry Dash to create appealing decoration.

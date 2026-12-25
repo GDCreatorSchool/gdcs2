@@ -2,7 +2,7 @@
 draft: false
 authors:
   - komatic5
-title: Mechanics 2 (Gameplay Loops)
+title: Gameplay Loops
 seo:
   title: How to Create Gameplay Loops in Geometry Dash
   description: Learn how gameplay loops keep Geometry Dash players engaged, teach mechanics naturally, and build toward rewarding experiences.

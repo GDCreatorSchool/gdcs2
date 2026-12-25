@@ -2,7 +2,7 @@
 draft: false
 authors:
   - intercomprehensible
-title: Game Design 1 (Level Design)
+title: Level Design
 seo:
   title: Level Design for Geometry Dash
   description: Learn the fundamentals of level design and how to shape player behavior and experience when building complex Geometry Dash gameplay.

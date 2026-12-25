@@ -2,7 +2,7 @@
 draft: false
 authors:
   - asandboxer
-title: Animation 3 (Follow Through & Overlapping Action)
+title: Follow Through & Overlapping Action
 seo:
   title: How to Use Follow-Through and Overlapping Action in Geometry Dash
   description: Learn how follow-through and overlapping action create more natural, dynamic, and convincing animations in Geometry Dash levels.

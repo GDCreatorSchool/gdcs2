@@ -2,7 +2,7 @@
 draft: false
 authors:
   - tdp9
-title: Pacing 3 (Fairness)
+title: Fairness
 seo:
   title: How to Make Fair Gameplay in Geometry Dash
   description: Learn what fairness means in Geometry Dash, how to teach mechanics clearly, and how to create gameplay that keeps players in flow.

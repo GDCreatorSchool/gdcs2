@@ -3,7 +3,7 @@ draft: false
 authors:
   - komatic5
   - chunlv1
-title: Perspective 2 (Making Forms)
+title: Making Forms
 seo:
   title: How to Make Forms Using Perspective in Geometry Dash
   description: Learn how to use perspective to turn flat shapes into convincing forms and create depth in Geometry Dash decoration.

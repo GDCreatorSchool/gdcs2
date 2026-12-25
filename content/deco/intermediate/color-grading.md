@@ -1,6 +1,6 @@
 ---
 draft: false
-title: Color 4 (Color Grading)
+title: Color Grading
 seo:
   title: How to Use Color Grading in Geometry Dash
   description: Learn what color grading is and how it can change the mood, atmosphere, and visual impact of Geometry Dash levels.

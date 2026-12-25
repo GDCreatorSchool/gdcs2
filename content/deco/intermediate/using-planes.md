@@ -1,6 +1,6 @@
 ---
 draft: false
-title: Perspective 3 (Using Planes)
+title: Using Planes
 seo:
   title: How to Use Planes in Geometry Dash Perspective
   description: Learn how planes help define perspective when building Geometry Dash decoration.

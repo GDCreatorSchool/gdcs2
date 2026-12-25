@@ -1,6 +1,6 @@
 ---
 draft: false
-title: Light 5 (Texture)
+title: Texture
 seo:
   title: How to Use Texture in Geometry Dash Decoration
   description: Learn how lighting and color can communicate texture and make Geometry Dash objects appear to have different materials.

@@ -1,6 +1,6 @@
 ---
 draft: false
-title: Color 5 (Human Perception)
+title: Human Perception
 seo:
   title: How Human Color Perception Affects Geometry Dash Decoration
   description: Learn how people process and perceive color and how you can apply that knowledge.

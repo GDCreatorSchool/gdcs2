@@ -2,7 +2,7 @@
 draft: false
 authors:
   - eyz
-title: BG/MG/G Change & BG/MG Speed
+title: Background Changes
 seo:
   title: How to Use BG, MG, and G Triggers in Geometry Dash
   description: Learn how to change backgrounds, middlegrounds, and ground layers and control their speed with Geometry Dash triggers.

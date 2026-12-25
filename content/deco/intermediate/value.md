@@ -2,7 +2,7 @@
 draft: false
 authors:
   - lifecheck
-title: Light 3 (Value)
+title: Value
 seo:
   title: How to Use Value in Geometry Dash Lighting
   description: Learn what value means in lighting and how brightness and darkness define forms and improve Geometry Dash decoration.

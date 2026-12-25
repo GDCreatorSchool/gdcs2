@@ -2,7 +2,7 @@
 draft: false
 authors:
   - zek.1612
-title: Game Design 5 (Camera Controls)
+title: Camera Controls
 weight: 7215
 date: 2026-02-27T00:00:00.000Z
 contributors:

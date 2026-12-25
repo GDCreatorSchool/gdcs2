@@ -2,7 +2,7 @@
 draft: false
 authors:
   - electrifyxd
-title: Sound Design 1 (Basics)
+title: Sound Design Basics
 weight: 7220
 date: 2024-09-06T00:00:00.000Z
 contributors:

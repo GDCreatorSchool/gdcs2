@@ -2,7 +2,7 @@
 draft: false
 authors:
   - electrifyxd
-title: Sound Design 4 (Advanced Sounds)
+title: Advanced Sounds
 weight: 7235
 date: 2026-11-02T00:00:00.000Z
 contributors:

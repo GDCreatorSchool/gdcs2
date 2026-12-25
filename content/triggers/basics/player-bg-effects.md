@@ -2,7 +2,7 @@
 draft: false
 authors:
   - tdp9
-title: Show/Hide Player, Player Trail, & BG Effects
+title: Player & BG Effects
 seo:
   title: How to Show and Hide Player Effects in Geometry Dash
   description: Learn how to control the player, player trail, and background effects with Show and Hide triggers in Geometry Dash.

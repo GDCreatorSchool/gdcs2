@@ -2,7 +2,7 @@
 draft: false
 authors:
   - komatic5
-title: Pacing 1 (Basics)
+title: Pacing Basics
 seo:
   title: What Is Pacing in Geometry Dash?
   description: Learn how pacing and progression change gameplay elements over time and how they shape player attention and flow in Geometry Dash levels.

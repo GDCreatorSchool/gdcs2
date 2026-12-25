@@ -2,7 +2,7 @@
 draft: false
 authors:
   - komatic5
-title: Mechanics 1 (Intro)
+title: Gameplay Mechanics
 seo:
   title: Gameplay Mechanics for Geometry Dash
   description: Learn what gameplay mechanics are, how they relate to player skill, and how to introduce and combine mechanics in Geometry Dash levels.

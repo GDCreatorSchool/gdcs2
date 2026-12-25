@@ -2,7 +2,7 @@
 draft: false
 authors:
   - illusion2
-title: Mechanics 5 (Limitations & Strategy)
+title: Limitations & Strategy
 seo:
   title: How to Use Limitations to Design Strategy in Geometry Dash
   description: Learn how limitations shape strategic mechanics and gameplay, and how to use constraints to make Geometry Dash systems more interesting.

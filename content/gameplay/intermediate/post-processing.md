@@ -2,7 +2,7 @@
 draft: false
 authors:
   - electrifyxd
-title: Sound Design 3 (Post Processing)
+title: Post Processing
 weight: 7230
 date: 2025-10-01T00:00:00.000Z
 contributors:

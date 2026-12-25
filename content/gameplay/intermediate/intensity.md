@@ -2,7 +2,7 @@
 draft: false
 authors:
   - tdp9
-title: Pacing 5 (Intensity)
+title: Intensity
 seo:
   title: How to Create Intense Gameplay in Geometry Dash
   description: Learn what intensity means in Geometry Dash and how progression, movement, pacing, and music can make a level feel more intense.

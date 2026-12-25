@@ -2,7 +2,7 @@
 draft: false
 authors:
   - illusion2
-title: Game Design 3 (Combat Design)
+title: Combat Design
 seo:
   title: How to Design Combat in Geometry Dash
   description: Learn how to design engaging combat systems, attacks, enemy encounters, progression, and strategy for Geometry Dash levels.

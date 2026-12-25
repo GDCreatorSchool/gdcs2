@@ -1,6 +1,6 @@
 ---
 draft: false
-title: Light 4 (Reflections)
+title: Reflections
 seo:
   title: How to Make Reflections in Geometry Dash
   description: Learn how reflections work and how to use them to make Geometry Dash levels feel more immersive.
