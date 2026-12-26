@@ -1,5 +1,5 @@
 # Overrides for production environment
-baseurl = "https://gdcreatorschool.com/"
+baseurl = "https://www.gdcreatorschool.com/"
 
 [params.repository]
 branch = 'main'
@@ -8,3 +8,5 @@ repo = 'gdcs2'
 service = 'GitHub'
 urlPatternEdit = 'https://github.com/%s/%s/edit/%s/%s'
 urlPatternView = 'https://github.com/%s/%s/blob/%s/%s'
+
+enableRobotsTXT = true

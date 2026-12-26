@@ -3,7 +3,7 @@
 {{/* Writers */}}
 {{ with $page.Params.authors }}
   <div class="credits-line">
-    {{ $writerIcon := resources.Get "images/GDEmotes/Badges/writer.png" }}
+    {{ $writerIcon := resources.Get "images/gd-emotes/badges/writer.png" }}
     <img src="{{ $writerIcon.RelPermalink }}" class="smallemote hover-scale" title="Main Writers">
 
     Written by
@@ -36,7 +36,7 @@
 
   {{ if gt (len $nonAuthors) 0 }}
     <div class="credits-line">
-      {{ $contributorIcon := resources.Get "images/GDEmotes/Buttons/+2.png" }}
+      {{ $contributorIcon := resources.Get "images/gd-emotes/buttons/plus-2.png" }}
       <img src="{{ $contributorIcon.RelPermalink }}" class="smallemote hover-scale" title="Contributors">
 
       Contributions by

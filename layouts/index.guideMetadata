@@ -1,0 +1,30 @@
+{{- $metadata := newScratch -}}
+{{- $home := "https://www.gdcreatorschool.com" -}}
+
+{{- range site.Pages -}}
+  {{- $page := . -}}
+  {{- $frontmatter := $page.Params -}}
+
+  {{- if in (slice "tags" "fundamentals" "deco" "gameplay" "triggers" ) $page.Section -}}
+
+    {{- $pageMetadata := newScratch -}}
+    {{- $pageMetadata.Set "title" $page.Title -}}
+    {{- $pageMetadata.Set "date" ($page.Date.Format "2006-01-02") -}}
+    {{- $pageMetadata.Set "section" $page.Section -}}
+    {{- $pageMetadata.Set "kind" $page.Kind -}}
+    {{- $pageMetadata.Set "url" (print $home $page.RelPermalink) -}}
+    {{- $pageMetadata.Set "tags" $frontmatter.tags -}}
+    {{- $pageMetadata.Set "description" $page.Description -}}
+
+    {{- with partial "main/title-icon-url.html" $page.Title -}}
+      {{- $pageMetadata.Set "icon" (print $home .) -}}
+    {{- else -}}
+      {{- $pageMetadata.Set "icon" "" -}}
+    {{- end -}}
+
+    {{- $metadata.Set $page.Title $pageMetadata.Values -}}
+
+  {{- end -}}
+
+{{- end -}}
+{{- $metadata.Values | jsonify (dict "indent" "  ") -}}

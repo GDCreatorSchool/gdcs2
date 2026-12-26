@@ -18,11 +18,10 @@ seo:
   canonical: ""
   noindex: false
 ---
+
 {{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
 
-
-* How to use [Decap CMS](https://decapcms.org/) to make changes to the site.
-
+- How to use [Decap CMS](https://decapcms.org/) to make changes to the site.
 
 {{< /callout >}}
 

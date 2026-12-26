@@ -22,6 +22,7 @@ No data is shared with other organizations for commercial purposes; it is only u
 # Data Collection and Usage
 
 We collect the following types of information:
+
 - Users who directly edit website pages using our content management system (CMS), available through any “edit this page” links, must authenticate using GitHub. This information is stored locally and does not leave your device. You can remove it by signing out of the CMS, or by clearing your cookies.
 - Aggregate user information (device type, country of origin, and usage statistics) are collected for the purpose of analytics. This information is shared with Google Analytics to monitor website use and make improvements to the site. You consent to this information being collected when you enable analytics cookies in <a href="#" data-cc="show-preferencesModal">cookie settings</a>. You may also withdraw your consent at any time, and we will promptly stop collecting analytics data about your device.
 - User search information (such as search terms, results, and any website interactions as a result of searches) are also collected for analytics purposes. This information is shared with Algolia Docsearch to monitor website use and make improvements to the site. This information is also used to retain your search history for your own personal use. This is necessary to provide the website’s search feature. You may remove this information by clearing your cookies or avoiding the search feature altogether.
@@ -56,5 +57,6 @@ We may update this privacy policy at any time. Please review the policy periodic
 # Questions
 
 If you have any questions about this policy, you may contact us through one of these methods.
+
 - Sending an email to creatorschoolmail@gmail.com
 - Joining our [Discord Server](https://discord.gg/gdlevels/) and contacting a user with the “Staff Manager” or “Co-Owner” roles

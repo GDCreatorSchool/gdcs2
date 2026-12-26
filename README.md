@@ -14,5 +14,3 @@ For now, you can modify contents in your own fork and send a pull request, or al
 ## Need Help?
 
 Please contact one of our Server Admins in the Discord server, they'll be happy to help you with any issue you have!
-
-

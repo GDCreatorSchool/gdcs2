@@ -2,7 +2,7 @@
 title: Extra
 description: ""
 summary: ""
-draft: false
+draft: true
 weight: 700
 toc: true
 sidebar:

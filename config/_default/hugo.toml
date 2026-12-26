@@ -1,6 +1,6 @@
 title = "GD Creator School"
 baseurl = "http://localhost/"
-disableAliases = true
+disableAliases = false
 disableHugoGeneratorInject = true
 # disableKinds = ["taxonomy", "term"]
 enableEmoji = true
@@ -30,8 +30,14 @@ copyRight = "Copyright (c) 2026 Geometry Dash Creator School"
   suffixes = [""]
 
 [outputs]
-  home = ["HTML", "RSS", "searchIndex", "redirects"]
-  section = ["HTML", "RSS", "SITEMAP"]
+  home = ["HTML", "RSS", "searchIndex", "redirects", "guideMetadata"]
+  section = ["HTML", "RSS"]
+
+[outputFormats.guideMetadata]
+  mediaType = "application/json"
+  baseName = "guide-metadata"
+  isPlainText = true
+  notAlternative = true
 
 [outputFormats.searchIndex]
   mediaType = "application/json"
@@ -44,15 +50,6 @@ copyRight = "Copyright (c) 2026 Geometry Dash Creator School"
   baseName = "_redirects"
   isPlainText = true
   notAlternative = true
-
-# Add output format for section sitemap.xml
-[outputFormats.SITEMAP]
-  mediaType = "application/xml"
-  baseName = "sitemap"
-  isHTML = false
-  isPlainText = true
-  noUgly = true
-  rel  = "sitemap"
 
 [sitemap]
   changefreq = "weekly"
@@ -74,12 +71,18 @@ copyRight = "Copyright (c) 2026 Geometry Dash Creator School"
 
 [permalinks]
 # blog = "/blog/:slug/"
-  docs = "/docs/:sections[1:]/:slug/"
   contributing = "/contributing/:sections[1:]/:slug/"
+  fundamentals = "/fundamentals/:sections[1:]/:slug/"
+  deco = "/deco/:sections[1:]/:slug/"
+  gameplay = "/gameplay/:sections[1:]/:slug/"
+  triggers = "/triggers/:sections[1:]/:slug/"
 # docs = "/docs/1.0/:sections[1:]/:slug/"
 
 [frontmatter]
   lastmod = ["lastmod", ":git", ":fileModTime", "date", "publishDate"]
+
+[minify]
+  disableJSON = true
 
 [minify.tdewolff.html]
   keepWhitespace = false
@@ -110,3 +113,9 @@ copyRight = "Copyright (c) 2026 Geometry Dash Creator School"
 
 [params.analytics]
   ga4 = 'G-BQTM4KS0M7'
+
+[[cascade]]
+  [cascade.target]
+    path = "/contributors{,/**}"
+  [cascade.params.sitemap]
+    disable = true

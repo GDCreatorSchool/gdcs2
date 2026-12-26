@@ -61,4 +61,3 @@ jobs:
         run: |
           npm run predev
           hugo --gc --minify --cacheDir "${{ runner.temp }}/hugo_cache"
-

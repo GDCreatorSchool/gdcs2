@@ -13,7 +13,7 @@ const updateMinWrapWidths = () => {
 
         const clientRect = range.getBoundingClientRect();
         el.style.width = `${clientRect.width}px`;
-    };
+    }
 };
 
 // Initial execution

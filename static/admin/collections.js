@@ -1,16 +1,1 @@
-export default [
-  "the-editor",
-  "main-skills",
-  "gameplay-1",
-  "deco-1",
-  "triggers-1",
-  "gameplay-2",
-  "deco-2",
-  "triggers-2",
-  "gameplay-3",
-  "deco-3",
-  "triggers-3",
-  "getting-started",
-  "guidelines",
-  "extra",
-];
+export default ['the-editor', 'main-skills', 'gameplay-1', 'deco-1', 'triggers-1', 'gameplay-2', 'deco-2', 'triggers-2', 'gameplay-3', 'deco-3', 'triggers-3', 'getting-started', 'guidelines', 'extra'];
