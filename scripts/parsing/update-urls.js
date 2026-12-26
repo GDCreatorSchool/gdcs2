@@ -4,7 +4,7 @@ const { processContent } = require('./process-content.js');
 // NOTE: THIS SCRIPT DOESN'T RUN AUTOMATICALLY AND SHOULD
 // ONLY BE USED WHEN CHANGING URLS MASSIVELY
 
-const metadata = fs.readFileSync('static/metadata.json', { encoding: 'utf8' });
+const metadata = fs.readFileSync('public/guide-metadata.json', { encoding: 'utf8' });
 const metadataJson = JSON.parse(metadata);
 console.log(metadataJson);
 
@@ -25,7 +25,7 @@ function appendAlias(frontmatter) {
     }
 
     const aliases = frontmatter.aliases ?? [];
-    const filePath = fileMetadata.permalink.slice(urlStart);
+    const filePath = fileMetadata.url.slice(urlStart);
 
     if (!aliases.includes(filePath)) {
         frontmatter.aliases = [...aliases, filePath];
@@ -37,8 +37,8 @@ function appendAlias(frontmatter) {
 const frontmatterTransforms = [appendAlias];
 const bodyTransforms = [];
 
-const CONTENT_SRC = 'content/docs';
-const CONTENT_DST = 'content-test/docs';
+const CONTENT_SRC = 'content/';
+const CONTENT_DST = 'content-test/';
 const OPTIONS = {
     clean: false,
     filters: ['_index.md']
