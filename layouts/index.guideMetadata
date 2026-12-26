@@ -8,9 +8,10 @@
   {{- if in (slice "tags" "fundamentals" "deco" "gameplay" "triggers" ) $page.Section -}}
 
     {{- $pageMetadata := newScratch -}}
-    {{- $pageMetadata.Set "title" $page.Title -}}
+    {{- $pageMetadata.Set "name" $page.Title -}}
     {{- $pageMetadata.Set "date" ($page.Date.Format "2006-01-02") -}}
     {{- $pageMetadata.Set "section" $page.Section -}}
+    {{- $pageMetadata.Set "subsection" (path.Base $page.CurrentSection.Path) -}}
     {{- $pageMetadata.Set "kind" $page.Kind -}}
     {{- $pageMetadata.Set "url" (print $home $page.RelPermalink) -}}
     {{- $pageMetadata.Set "tags" $frontmatter.tags -}}
@@ -22,9 +23,15 @@
       {{- $pageMetadata.Set "icon" "" -}}
     {{- end -}}
 
-    {{- $metadata.Set $page.Title $pageMetadata.Values -}}
+    {{- $metadata.Set (replace (urlize $page.Title) "/" "-")  $pageMetadata.Values -}}
 
   {{- end -}}
 
 {{- end -}}
-{{- $metadata.Values | jsonify (dict "indent" "  ") -}}
+{{- $json := $metadata.Values | jsonify (dict "indent" "  ") -}}
+
+{{- $version := crypto.SHA256 $json -}}
+{{- $versionFile := resources.FromString "website-version.txt" $version -}}
+{{- with $versionFile.Publish }}{{ end -}}
+
+{{- $json -}}
