@@ -31,7 +31,7 @@ copyRight = "Copyright (c) 2026 Geometry Dash Creator School"
 
 [outputs]
   home = ["HTML", "RSS", "searchIndex", "redirects"]
-  section = ["HTML", "RSS", "SITEMAP"]
+  section = ["HTML", "RSS"]
 
 [outputFormats.searchIndex]
   mediaType = "application/json"
@@ -44,15 +44,6 @@ copyRight = "Copyright (c) 2026 Geometry Dash Creator School"
   baseName = "_redirects"
   isPlainText = true
   notAlternative = true
-
-# Add output format for section sitemap.xml
-[outputFormats.SITEMAP]
-  mediaType = "application/xml"
-  baseName = "sitemap"
-  isHTML = false
-  isPlainText = true
-  noUgly = true
-  rel  = "sitemap"
 
 [sitemap]
   changefreq = "weekly"
@@ -113,3 +104,9 @@ copyRight = "Copyright (c) 2026 Geometry Dash Creator School"
 
 [params.analytics]
   ga4 = 'G-BQTM4KS0M7'
+
+[[cascade]]
+  [cascade.target]
+    path = "/contributors{,/**}"
+  [cascade.params.sitemap]
+    disable = true
