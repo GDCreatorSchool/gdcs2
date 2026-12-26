@@ -41,7 +41,7 @@ The Reverse trigger {{< img src="images/gd-emotes/triggers/reverse.png" class="e
 
 {{< img src="https://lh3.googleusercontent.com/d/1LZSQMhF_gTwSB8JmeVJg3vc2noc-tC9R" >}}
 
-This is because the reverse trigger placed on the left activates first. While you can use the **Touch Triggered** option to make your gameplay, this will mess up the music playtest line unless you change the [trigger order](/fundamentals/the-editor/using-channels/#trigger-order) or use an arrow trigger to change the target channel, which will be explained in a later section.
+This is because the reverse trigger placed on the left activates first. While you can use the **Touch Triggered** option to make your gameplay, this will mess up the music playtest line unless you change the [trigger order](/fundamentals/the-editor/trigger-systems/#trigger-order) or use an arrow trigger to change the target channel, which will be explained in a later section.
 
 {{< youtube cGpifgeiIX8 >}}
 

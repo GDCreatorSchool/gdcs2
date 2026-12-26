@@ -6,6 +6,8 @@ draft: false
 weight: 50
 toc: false
 type: hub
+aliases:
+  - /contributing/contributing-guide/
 seo:
   title: Contributing
   description: Learn how to contribute to Geometry Dash Creator School, write guides, edit the site, and submit improvements through Git-based workflows.

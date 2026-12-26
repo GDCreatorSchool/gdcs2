@@ -208,7 +208,7 @@ Timer IDs are another type of Item ID used for the {{< img src="images/gd-emotes
 
 ## Trigger Channels
 
-Trigger Channels act like a separate limiter on objects. When you’re playing through a level normally, the only triggers that will activate normally are ones which have the active Trigger Channel. This is explained further in the [Using Channels](/fundamentals/the-editor/using-channels/) guide.
+Trigger Channels act like a separate limiter on objects. When you’re playing through a level normally, the only triggers that will activate normally are ones which have the active Trigger Channel. This is explained further in the [Trigger Systems](/fundamentals/the-editor/trigger-systems/) guide.
 
 You can change trigger channels using the {{< img src="images/gd-emotes/triggers/arrow.png" class="emote" >}} [Arrow Trigger](/triggers/basics/reverse-arrow/).
 

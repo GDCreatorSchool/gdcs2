@@ -5,6 +5,8 @@ summary: ""
 draft: false
 toc: false
 type: hub
+aliases:
+  - /showcase/
 seo:
   title: Creator Showcase
   description: Explore levels made by Geometry Dash Creator School users.

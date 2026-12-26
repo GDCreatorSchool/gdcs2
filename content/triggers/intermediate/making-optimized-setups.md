@@ -231,7 +231,7 @@ However, managing IDs can be challenging to pull off correctly, as it can raise 
 - **Case 1:** a tight range of IDs prevents further additions to a trigger setup. For the previous example, adding a second attack for the enemy would require me to use a couple of IDs above 120, which are already used by the second enemy.
 - **Case 2:** a loose range of IDs creates wasted IDs. In the same enemy example, if I used IDs 100-139 (accounting for the first case), then 20 IDs would go to waste if kept unused.
 
-To mitigate this, you can use multiple types of ID within a single remap. In the example above, IDs 100-110 can host the group IDs for deco, the item IDs for health, _and_ the block IDs for collisions, while saving the rest for additional features. Although, if you do this you’d need more comprehensive ID tracking. You can check the [Using IDs guide](/fundamentals/the-editor/using-ids/"). for more information. In any case, this step should be used close to finalizing the trigger system or in advanced trigger setups where ID management is mandatory.
+To mitigate this, you can use multiple types of ID within a single remap. In the example above, IDs 100-110 can host the group IDs for deco, the item IDs for health, _and_ the block IDs for collisions, while saving the rest for additional features. Although, if you do this you’d need more comprehensive ID tracking. You can check the [Using IDs guide](/fundamentals/the-editor/using-ids/). for more information. In any case, this step should be used close to finalizing the trigger system or in advanced trigger setups where ID management is mandatory.
 
 # Sources
 

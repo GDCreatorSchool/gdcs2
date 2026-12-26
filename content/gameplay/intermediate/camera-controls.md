@@ -13,7 +13,7 @@ tags:
   - Grade 2
   - Game Design
 seo:
-  canonical: camera-controls
+  canonical: ""
   title: How to Use Cameras in Geometry Dash
   description: Learn how to use Geometry Dash camera controls to convey different vibes and scale while improving gameplay through padding and framing.
   noindex: false

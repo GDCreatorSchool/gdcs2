@@ -15,7 +15,7 @@ tags:
 seo:
   title: How to Make Sound Effects for Geometry Dash
   description: Learn how to create basic Geometry Dash sound effects with a DAW and use soundwave types and plugins to shape your level's audio.
-  canonical: basic-sound-design
+  canonical: ""
   noindex: false
 aliases:
   - /docs/guides/gameplay-2/sound-design-2-making-sounds/

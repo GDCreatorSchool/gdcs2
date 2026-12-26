@@ -37,7 +37,7 @@ aliases:
 
 During discussions about creating, it is not uncommon to hear the term “style” get thrown about. Decoration styles are the set of creative decisions you make.
 
-Many styles can be described with simple ideas, such as “I want outlines on all of the main shapes”, or “I want only flat colors in my designs”. There also exist more complex ones like “I want to use dynamic shapes only” which may be present in the [Color Guides](/deco/intermediate/using-colors/), and [Elements of Decoration](/deco/advanced/deco-elements/). However, these will not be the main focus of this guide.
+Many styles can be described with simple ideas, such as “I want outlines on all of the main shapes”, or “I want only flat colors in my designs”. There also exist more complex ones like “I want to use dynamic shapes only” which may be present in the [Color Guides](/deco/intermediate/using-colors/), and [Elements of Decoration](/deco/advanced/elements-of-decoration/). However, these will not be the main focus of this guide.
 
 Styles are born from limitations. If you are limited by the medium you are using or intentionally set limits on yourself, those limits may affect how the end product looks. It is not a coincidence that the main style genres in Geometry Dash have their own limitations which define them. In this guide, we will discuss these main genres, what broadly defines them, and some of the limitations you can set on yourself to get a certain result.
 

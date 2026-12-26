@@ -15,7 +15,7 @@ tags:
 seo:
   title: How to Make a Bossfight in Geometry Dash
   description: Learn how to design memorable Geometry Dash bossfights.
-  canonical: bossfight-design
+  canonical: ""
   noindex: false
 aliases:
   - /docs/guides/gameplay-2/game-design-4-bossfight-design/

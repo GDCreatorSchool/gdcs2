@@ -15,7 +15,7 @@ tags:
 seo:
   title: How to Use Post-Processing for Geometry Dash Sounds
   description: Learn how to use distortion, delays, reverb, compression, and other effects to refine and transform Geometry Dash sound effects.
-  canonical: post-processing
+  canonical: ""
   noindex: false
 aliases:
   - /docs/guides/gameplay-2/sound-design-3-post-processing/
