@@ -30,8 +30,14 @@ copyRight = "Copyright (c) 2026 Geometry Dash Creator School"
   suffixes = [""]
 
 [outputs]
-  home = ["HTML", "RSS", "searchIndex", "redirects"]
+  home = ["HTML", "RSS", "searchIndex", "redirects", "guideMetadata"]
   section = ["HTML", "RSS"]
+
+[outputFormats.guideMetadata]
+  mediaType = "application/json"
+  baseName = "guide-metadata"
+  isPlainText = true
+  notAlternative = true
 
 [outputFormats.searchIndex]
   mediaType = "application/json"
@@ -74,6 +80,9 @@ copyRight = "Copyright (c) 2026 Geometry Dash Creator School"
 
 [frontmatter]
   lastmod = ["lastmod", ":git", ":fileModTime", "date", "publishDate"]
+
+[minify]
+  disableJSON = true
 
 [minify.tdewolff.html]
   keepWhitespace = false
