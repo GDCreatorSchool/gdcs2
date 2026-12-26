@@ -1,5 +1,5 @@
 ---
-draft: false
+draft: true
 title: Troubleshooting
 weight: 900
 tags:

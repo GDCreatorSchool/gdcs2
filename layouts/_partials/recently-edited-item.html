@@ -1,7 +1,11 @@
 <div class="h-100 px-1.2 border rounded shadow-sm hover-scale">
     <h4 class="h5 px-2">
         <a class="d-inline-flex" href="{{ .RelPermalink }}">
-            {{ partial "main/title.html" .Title }}
+            {{- if eq .Type "hub" }}
+                {{ .Title  }}
+            {{- else }}
+                {{ partial "main/title.html" .Title }}
+            {{- end }}
         </a>
     </h4>
     <p class="">

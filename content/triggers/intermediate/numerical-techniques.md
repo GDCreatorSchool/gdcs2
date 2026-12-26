@@ -1,0 +1,1939 @@
+---
+draft: true
+title: Numerical Techniques
+weight: 6190
+date: 2026-12-18T00:00:00.000Z
+description: null
+authors:
+  - tildeman123
+  - chuckolate
+contributors:
+  - tildeman123
+  - chuckolate
+tags:
+  - Grade 2
+  - Trigger Abstraction
+math: true
+seo:
+  title: How to Use Math in Geometry Dash
+  description: Learn how numbers work in Geometry Dash and how to use them for math applications.
+  canonical: ""
+  noindex: false
+---
+
+{{< callout context="note" title="TLDR - What this guide covers" icon="outline/info-circle" >}}
+
+- Numbers in Geometry Dash are provided as Item and Timer IDs, which are finite and have different ranges.
+- Positions of players (and other objects) can be represented with two numbers, and a trigger setup can be used to keep track of it.
+- A TPS loop can be utilized to create custom delays.
+- Plenty of calculator functions can be evaluated using polynomial sums of varying patterns.
+- The inputs of some functions can be shrunk to a small range near the center, allowing for accurate computations.
+- Chebyshev roots serve as useful, anti-wobble reference points for approximating certain functions.
+- One big number can be broken down into smaller, component values by alternating two simple operations.
+
+{{< /callout >}}
+
+{{< callout context="tip" title="Useful Stuff" icon="outline/book" >}}
+
+While there are no hard pre-requisites for reading this guide, the following guides may also be helpful when read in conjunction.
+
+- [Using IDs](/fundamentals/the-editor/using-ids/) provides instructions on how assign names to your variables. A lot of numerical-based functions can be clunky to read through, and ItemID/TimerID names provide the needed context for understanding them.
+- [Making Functions](/triggers/intermediate/making-functions/) goes deep into how functions operate, as well as how they can be represented in the structure of a programming language. Pseudocode may be provided as an alternative for video tutorials if a more intuitive explanation of a procedure is needed.
+- [Stacking Properties](/triggers/intermediate/stacking-properties/) has a detailed explanation on binary stacking and ID conversion setups. This stacking technique will be frequently employed in this guide to handle repeated multiplications with doubling numbers.
+
+Additionally, there will be further reading materials sprinkled throughout this guide for in-depth explanations of certain procedures. These may include dedicated guides, tutorials or supplementary lecture notes on complex topics.
+
+{{< /callout >}}
+
+# Motivation
+
+If you’ve tried out game making, you might be familiar with a few fancy operations. Maybe you’ve used sine or cosine for directional movement, or perhaps you might have heard of the normal distribution for random values. In any case, these aren’t normally values that you can calculate by hand, but rather something you put in a scientific calculator during your math exam. That said, how they arrive at those results might still be a mystery to you.
+
+Even if you don’t know what functions are or how to use them, this guide can help you get a basic understanding of various number tricks you can implement in Geometry Dash.
+
+{{< callout context="note" icon="outline/photo" >}}
+
+Hello! I’m Kelly, your favorite soybean drone! I talk a lot, so don’t mind me if I go too deep!
+
+{{< /callout >}}
+
+# 1. Understanding Integer & Float Numbers
+
+The Item Edit trigger has quite a lot of buttons, and I mean it! This is because Geometry Dash offers multiple **kinds** of numbers. The main two we'll be looking at for this guide are **ItemIDs** (for whole numbers) and **TimerIDs** (for decimals).
+
+## TL;DR - Numbers in Geometry Dash
+
+I have sorted the main properties of each kind of ID on a table, as well as some triggers that interact with them.
+
+|              | ItemID                                     | TimerID                       |
+| ------------ | ------------------------------------------ | ----------------------------- |
+| **Values**   | Whole numbers (e.g. $342$)                 | Decimals (e.g. $3.42$)        |
+| **Lowest**   | $-2,147,483,648$                           | $-9,999,999.00$               |
+| **Highest**  | $2,147,483,647$ (Displayed as `999999999`) | $9,999,999.00$                |
+| **Triggers** | Pickup, Count, Item Edit, Item Compare     | Time, Item Edit, Item Compare |
+
+{{< callout context="caution" title="Note" icon="outline/info-circle" >}}
+
+The following two sections will go into a **lot** of detail about how numbers work, and I mean it!
+
+You are not required to understand how numbers are stored in Geometry Dash to follow along the guide, so these sections can be freely skipped!
+
+{{< /callout >}}
+
+## Whole Numbers (a.k.a.) Integers
+
+The letter `I` here stands for "Item", or a number to count items, this is typically done with **whole numbers**.
+
+In theory, numbers can extend out and up to infinity, and some games do make use of really large numbers. However, **most computer programs only need to work with numbers within a certain range**. This is where we see the distinction between 32-bit and 64-bit values come into play.
+
+When looking at numbers, you can see the individual digits that compose them, as well as how much they contribute. For example, the hundreds digit shows how much of a multiple of 100 is needed for this number.
+
+{{< callout context="note" icon="outline/photo" >}}
+
+Kelly in front of a row of 0, 100, 200, …, 900
+
+{{< /callout >}}
+
+Let's take an example: 158. It has three digits, 1 hundred, 5 tens and 8 ones. From a mathematical perspective:
+
+$$ 158 = 100 + 50 + 8. $$
+
+{{< callout context="note" icon="outline/photo" >}}
+
+Kelly tapping digits 1, 5 and 8.
+
+{{< /callout >}}
+
+Computers do indeed store numbers in a very similar fashion. That said you'll probably know that under the hood they never work with decimal values directly, but in "bits and bytes" or "binary".
+
+I know the idea of bits might sound scary at first, but one of the special things about it is how simple it really is. **Each bit is presented as a yes-no choice:** chicken or egg, live wire or neutral wire, to add 64 or not to, zero or one, that’s it.
+
+{{< callout context="note" icon="outline/photo" >}}
+
+To peanut or not to peanut (Kelly in peanut shape)
+
+{{< /callout >}}
+
+To illustrate an example, let’s take our 158 again and run it through my curated set of yes-no questions:
+
+1. Is 158… larger than or equal to 256? No! {{< img src="images/gd-emotes/icons/x.png" class="smallemote">}}
+2. Is 158… larger than or equal to 128? Yes! {{< img src="images/gd-emotes/icons/checkmark.png" class="smallemote">}} 158 - 128 = 30
+3. Is 30… larger than or equal to 64? No! {{< img src="images/gd-emotes/icons/x.png" class="smallemote">}}
+4. Is 30… larger than or equal to 32? No! {{< img src="images/gd-emotes/icons/x.png" class="smallemote">}}
+5. Is 30… larger than or equal to 16? Yes! {{< img src="images/gd-emotes/icons/checkmark.png" class="smallemote">}} 30 - 16 = 14
+6. Is 14… larger than or equal to 8? Yes! {{< img src="images/gd-emotes/icons/checkmark.png" class="smallemote">}} 14 - 8 = 6
+7. Is 6… larger than or equal to 4? Yes! {{< img src="images/gd-emotes/icons/checkmark.png" class="smallemote">}} 6 - 4 = 2
+8. Is 2… larger than or equal to 2? Yes! {{< img src="images/gd-emotes/icons/checkmark.png" class="smallemote">}} 2 - 2 = 0
+9. Is 0… larger than or equal to 1? No! {{< img src="images/gd-emotes/icons/x.png" class="smallemote">}}
+
+This is interesting in a few ways. Notice The value in each question is twice that of the next one: 256 is 128 twice, 128 is 64 twice, so on and so forth. However, you can start trying out the numbers immediately after 158: 159, 160, etc. What you’ll see is that they all eventually reach 0 in some way or another, meaning that if you add up all the values to the “Yes!” responses, you get back to the original number.
+
+$$ 158 = 128 + 16 + 8 + 4 + 2. $$
+
+The “yes-no” responses act as digits for the number’s binary representation. In this case, we can write down 158 in binary as `010011110`.
+
+Much like how numbers are unique in decimal, they also have unique representations in binary. In a way, all “yes-no” sequences are exclusive to one number.
+
+{{< callout context="note" icon="outline/photo" >}}
+
+It’s like a Rorschach test for numbers! Don’t you think?
+
+{{< /callout >}}
+
+All numbers below 500 can be broken down into a sum with only these 9 numbers, and they either appear once (Yes) or not at all (No). This is what's known as a **9-bit number**.
+
+As stated earlier, a computer generally deals with 32 or 64 bits, meaning they have 32 or 64 of these yes-no questions, and they have very long strings of `0`s and `1`s! For example, the number 387420489 in binary looks like this:
+
+$$ 387420489_{10} = 00010111000101111001000101001001_2. $$
+
+The maximum that a 32 bit number can hold is the number $1$, doubled 32 times, which amounts to $4,294,967,296$ (a huge number!), but since computers also need to store the number $0$, the actual cap is bumped down to $4,294,967,295$.
+
+Additionally, they might also need to store negative numbers in equal capacity, so the leading bit is typically reserved for a different yes-no question:
+
+> _Is this number negative?_
+
+The idea is that if the answer is no (meaning that it's a positive number), nothing happens. If the answer is yes (negative), then the actual number is **subtracted by** $\mathbf{4,294,967,296}$, ensuring that it stays negative. This is what's known as the **sign bit**.
+
+This clamps our range of numbers between $-2,147,483,648$ and $2,147,483,647$, and this is exactly the range of item counters in Geometry Dash. You might see that the number seemingly stops increasing past $999,999,999$; this is only a visual quirk and does not affect the actual number value.
+
+{{< callout context="caution" title="Note" icon="outline/info-circle" >}}
+
+I'll spare you most of the details of 64-bit values, since
+
+- They aren't needed for the vast majority of setups.
+- They lack out of the box implementaions, so you'll have to implement one yourself.
+
+As they have double the bits, two item counters can do the trick. And similar to how 32-bit numbers operate, they have a hard range that goes from $-9,223,372,036,854,775,808$ to $9,223,372,036,854,775,807$.
+
+{{< /callout >}}
+
+## Decimals and Floating-Point Values
+
+Whole numbers have one bit for the sign (the sign bit) and 31 for everything else... great. The problem comes when you try to put a decimal point somewhere.
+
+If you put it right in the middle, you get this:
+
+$$ 0001011100010111.1001000101001001_2. $$
+
+Now, the first 16 bits become part of the whole number, while the latter 16 are used for the fraction. This binary representation corresponds with:
+
+$$ \frac {387420489} {65536} = 5911\frac {37193} {65536} = 5911.5675201416015625. $$
+
+By doing this, you introduce two new problems:
+
+1. When the whole value is too small, the decimal precision might not be adequate.
+2. When the whole value is too large, the decimal is effectively nothing.
+3. The amount of values this number can take gets massively truncated; now your number can only range from $-32768$ up to $32767.9999...$, which is absurdly low!
+
+{{< callout context="note" icon="outline/photo" >}}
+
+(Kelly next to a dinosaur) Yes, this dinosaur is 66,000,006 years old!
+
+{{< /callout >}}
+
+Don't get me wrong, there are valid uses for this kind of decimal point placement, perhaps you need position calculations to be consistent even at large distances, or maybe you want to simplify operations. That said, most of the time, this clean 50/50 decimal split is not needed. You might prefer going between -256 and 256 with more precision, or reach the tens of millions with less.
+
+{{< callout context="note" icon="outline/photo" >}}
+
+(Kelly confused in a web of binaries with floating points) Here, there, everywhere, but where?
+
+{{< /callout >}}
+
+Trying to remember where the decimal point is in each case is a solution, albeit not a very good one. Sometimes you want to work between big and small numbers, and a system like this fails to be flexible.
+
+This is where you let computers memorize the decimal point for you: sacrifice 8 bits out of 31 for the decimal point (also called the "exponent"), and the remaining 24 bits (23 available, plus an implicit leading `1`) can be the raw number (the "mantissa").
+
+{{< callout context="note" icon="outline/photo" >}}
+
+(Diagram of IEEE 754 single-precision float)
+
+{{< /callout >}}
+
+This means **a floating point technically consists of two numbers**, one to locate the decimal point, and the other to represent the raw number.
+
+There are 24 bits in the mantissa, which means we can expect about 6 to 7 significant digits of precision. This is more than enough for what we need... hopefully... I think.
+
+{{< callout context="caution" title="Note: How GD stores decimals under the hood" icon="outline/info-circle" >}}
+
+The method Geometry Dash (as well as a lot of other programs) uses to store these numbers can get really complicated, you can refer to [Kahan's FPA Lecture Notes](https://people.eecs.berkeley.edu/~wkahan/ieee754status/IEEE754.PDF) for further information. That page is over 25 years old!
+
+I will leave an example here for the curious of you.
+
+Let's look at how to represent $\frac {503586} {262144} (\approx 1.92)$ in this format:
+
+1. $503586_{10} = 1111010111100100010_2$.
+2. The number currently only has 19 bits, we can bump it up to 24 by doubling the number 5 times, or multiplying by $32$.
+
+$$ 503586_{10} \times 32_{10} = 16114752_{10}, $$
+
+$$ 16114752_{10} = 111101011110010001000000_2. $$
+
+3. We can omit the leading `1`, our mantissa becomes `11101011110010001000000`.
+4. The denominator must be equivalently multiplied by 32, $262144 \times 32 = 8388608$.
+5. This number is also the result of doubling $1$, 23 times!
+6. The decimal point always evens out at $127$, since we're halving the mantissa 23 times, the exclssed exponent is $127_{10} - 23_{10} = 104_{10}$.
+7. $104_{10} = 1101000_{2}$. Our exponent is `01101000`.
+8. The sign bit is `0` since the number is positive.
+9. Combining it all into a single representation:
+
+   `0 01101000 11101011110010001000000`.
+
+This is how Geometry Dash internally stores the number as a TimerID.
+
+{{< /callout >}}
+
+It's important to note that numbers lose precision as they get bigger in magnitude. TimerIDs like all other floats can only theoretically store second-accurate time up to `16,777,216.00` before it starts "skipping" (or counting by twos).
+
+Additionally, the Item Edit trigger sets a soft limit for what timer values it can output, between `-9,999,999.00` and `9,999,999.00`. You may want to consider storing the exponent on a separate ItemID variable to avoid reaching the cap.
+
+{{< callout context="note" icon="outline/photo" >}}
+
+(Derp mechanic Kelly sitting in a maintenance room) If you can't handle big jumpy timers, might as well bump it down to some arbitrary maximum...
+
+{{< /callout >}}
+
+# 3. Computing Math Functions
+
+So far we have found a way to use numbers and transform them into values that triggers can use. We could theoretically use any math function to use numbers in interesting ways that would allow us to create more advanced setups, however in GD we can only do math with addition and multiplication of numbers and IDs, using the item edit trigger. Even so, these are enough tools to reproduce most useful functions, via approximation methods. We will see what methods we can use, and how to compute them efficiently.
+
+{{< callout context="note" icon="outline/photo" >}}
+
+Kelly holding a wrench and a screwdriver.
+
+{{< /callout >}}
+
+## Polynomials
+
+### A Number, Times Itself
+
+Remember last time? You made a function that doubles the input, subtracts 1 from it, and writes it to the output. This is one of the simplest kinds of functions you can encounter, and a function that does this is **linear**, meaning that it is somehow related to lines.
+
+{{< callout context="note" icon="outline/photo" >}}
+
+This is your line! (Kelly holding a bar slanted $2:1$)
+
+{{< /callout >}}
+
+In mathematical notation, our function would be written as $p(x) = 2 \times x + (- 1)$. Specifically,
+
+- $x$ is our input number `I1`
+- $p(x)$ is our output `I2`
+- $2$ is the number we multiply
+- $- 1$ is the extra number we add
+
+Together, this means that we take our input number $x$, multiply it by $2$, add $-1$ and then give the result as an output.
+
+Usually we omit the multiplication sign (×), so our function is written as $p(x) = 2x-1$.
+
+{{< callout context="note" icon="outline/photo" >}}
+
+What does this function do? ($4x+9$)
+
+{{< /callout >}}
+
+This is the point where I need to introduce you to the concept of multiplying a number by itself. This is simple to pull off in Geometry Dash on its own, only requiring an item edit trigger.
+
+{{< callout context="note" icon="outline/photo" >}}
+
+This is how you do it! (`T2 = T1 · T1`)
+
+{{< /callout >}}
+
+If you pay close attention, the mod slider is also used in the multiplication. If you set it to a value other than 1, the right hand side gets multiplied by the mod.
+
+{{< callout context="caution" title="Note" icon="outline/info-circle" >}}
+
+In reality, this extra number is known as a coefficient. However I will be consistent with game terminology for this guide by using “mod.”
+
+{{< /callout >}}
+
+By setting the mod to `3.000`, the operation now reads `T2 = T1 · T1 · 3.000`, meaning that the output multiplies the input by itself, and then multiplies it by 3.
+
+In mathematical notation, this is referred to as $p(x) = x \times x \times 3$. Since we multiply the input (`T1` or $x$) two times, we can simplify the exclssion to $p(x) = 3x^2$.
+
+{{< callout context="caution" title="Note" icon="outline/info-circle" >}}
+
+For any whole number $x$, the function $p(x) = x^2$ produces a square number, therefore we refer to $x^2$ as “$x$ squared.”
+
+The exclssion $x^7$ would be called "$x$ to the power of $7$," and the corner number is known as the **power**. The power can be any number, like $8$, $15$ or $22$.
+
+{{< /callout >}}
+
+A full quadratic function is a sum of three things:
+
+1. The input multiplied by itself, then by some number: `T3 = T1 · T1 · 4.000`
+2. The input multiplied by some number: `T4 = T1 · 12.000`
+3. A loose number: `T5 = 9.000`
+
+I’ll give an example by constructing $p(x) = 4x^2 + 12x + 9$, our output `I2` will be a sum of the three above variables:
+
+{{< callout context="success" title="17. Polynomial 1" icon="outline/movie" >}}
+
+T:1=5.00 T:2 T:3 T:4 T:5
+
+`T3 = T1 · T1 · 4.000`
+
+`T4 = T1 · 12.000`
+
+`T5 = 9.000`
+
+One item trigger can handle up to 2 variables
+
+To add 3 variables, we use two item triggers.
+
+`T2 = T3 + T4`
+
+`T2 = T2 + T5`
+
+▶️
+
+Double-check the provided values.
+
+{{< /callout >}}
+
+### Constructing the Polynomial
+
+Let’s finish off this group of functions with my ultimate final boss:
+
+$$
+f(x) = 24 x^8 - 68 x^7 - 154 x^6 + 421 x^5 + 209 x^4 - 629 x^3 + 101 x^2 + 132 x -36
+$$
+
+I am deeply sorry if this looks intimidating to you. It is not that hard once you start getting around it.
+
+What is $x^8$? Easy, that’s $x \times x \times x \times x \times x \times x \times x \times x$, it is multiplied 8 times in total.
+
+It is tempting to calculate $x^8$ right away and put it on a variable like last time. However, you’d later have to recalculate $x^7$ and then $x^6$ from the ground up, which incurs a lot of repeated calculations.
+
+{{< callout context="note" icon="outline/photo" >}}
+
+Kelly hit by $x^8$
+
+{{< /callout >}}
+
+There is an easier way to do this. First, observe what happens when I multiply $x^2$ by $x$:
+
+$$
+x^2 \times x = x \times x \times x = x^3
+$$
+
+By multiplying the polynomial by $x$, we have effectively made it one power higher! You may have noticed that I’m working through the function from the lowest to the highest power, and you’ll be correct for that.
+
+The idea behind this is you have an extra “accumulator” variable, it increases from $x^0, x^1, x^2, \ldots$ all the way to $x^8$. The output then appends this accumulator multiplied by a mod.
+
+{{< callout context="caution" title="Note" icon="outline/info-circle" >}}
+
+$x^0$ is **always** equal to 1.
+
+$x^1$ is **always** equal to $x$.
+
+{{< /callout >}}
+
+Let’s take a look at the first step.
+
+{{< callout context="success" title="18. Polynomial 2 Part 1" icon="outline/movie" >}}
+
+We will assume `T1` as our input.
+
+`T2 = 0.000`
+
+Set `T2` as your output.
+
+`T3 = 1.000`
+
+Set `T3` as your $x$ accumulator.
+
+It starts at $x^0 = 1$.
+
+`T2 = T2 + T3 · -36.000`
+
+This is our first term.
+
+{{< /callout >}}
+
+In the first step, the term $-36$ (or $-36x^0$) is added to the total. Our timer variable 2 now has a value of -36.
+
+{{< callout context="success" title="19. Polynomial 2 Part 2" icon="outline/movie" >}}
+
+`T3 = T3 · T1`
+
+The `T3` variable now contains $x^1$.
+
+`T2 = T2 + T3 · 132`
+
+{{< /callout >}}
+
+Our second step calculates $136x$ and adds it to the output total.
+
+{{< callout context="success" title="20. Polynomial 2 Part 3" icon="outline/movie" >}}
+
+`T3 = T3 · T1`
+
+The `T3` variable now contains $x^2$.
+
+`T2 = T2 + T3 · 101`
+
+{{< /callout >}}
+
+Our third step calculates $101x^2$ and adds it to the output total.
+
+{{< callout context="note" icon="outline/photo" >}}
+
+`T3 = T3 · T1` $x^3$
+
+`T2 = T2 + T3 · -629.000`
+
+`T3 = T3 · T1` $x^4$
+
+`T2 = T2 + T3 · 209.000`
+
+`T3 = T3 · T1` $x^5$
+
+`T2 = T2 + T3 · 421.000`
+
+`T3 = T3 · T1` $x^6$
+
+`T2 = T2 + T3 · -154.000`
+
+`T3 = T3 · T1` $x^7$
+
+`T2 = T2 + T3 · -68.000`
+
+`T3 = T3 · T1` $x^8$
+
+`T2 = T2 + T3 · 24.000`
+
+{{< /callout >}}
+
+Here’s a video to demonstrate the function that we’ve made
+
+{{< callout context="success" title="21. Polynomial 2 Demo" icon="outline/movie" >}}
+
+T:2 =
+
+{{< /callout >}}
+
+You will see that with this iterative method you can easily tackle any power within a reasonable amount of objects and time.
+
+### The Alternative Method
+
+Watch.
+
+{{< callout context="success" title="22. Shifting" icon="outline/movie" >}}
+
+$24 x^3 - 68 x^2 - 154 x + 421$
+
+`T2 = T2 · T1`
+
+$24 x^4 - 68 x^3 - 154 x^2 + 421 x$
+
+{{< /callout >}}
+
+The core idea behind this transformation is absurdly simple, you shift everything to one power higher.
+
+An interesting result is that the number that comes first, will have the highest power. This means, rather than working backwards from $x^0$, we start from the highest ($x^8$) and work our way down.
+
+Let’s look at the first two steps with this method:
+
+{{< callout context="success" title="23. Polynomial 3 Shifting" icon="outline/movie" >}}
+
+`T2 = 24`
+
+Now for the second step,
+
+`T2 = T2 · T1`
+
+`T2 = T2 - 68`
+
+{{< /callout >}}
+
+The steps here are deceptively easy, just multiply by `T1` then add the mod. However, it is important that you know the underlying concept behind this method, it will be very useful once you start working with other breeds of functions.
+
+At the final step of the chain, you only add the mod. This constant will not be multiplied by $x$.
+
+{{< callout context="success" title="24. Polynomial 3 Demo" icon="outline/movie" >}}
+
+...
+
+{{< /callout >}}
+
+## Taylor Series
+
+{{< callout context="note" icon="outline/photo" >}}
+
+Don’t you sweat it, baby, $x$’s alright!
+
+{{< /callout >}}
+
+As we know how to compute polynomials, we can move on to more complicated functions. Trying to calculate arbitrary functions is trickier because they won’t necessarily be defined by using only summation and multiplication; the exponential functions is defined as a limit, the logarithm as the inverse of the exponential, sin and cosine as the projections on the x and y plane respectively of the unit circle, and so on. We can't apply these definitions using the item edit trigger since it only allows basic operations.
+
+Fortunately, we can work around this. Even though functions like the exponential, logarithm or sine aren't defined directly by basic arithmetic, we can _approximate_ them using polynomials, and although the approximation may not be perfect, it can come extremely close to the actual result. This is the key idea behind the **Taylor series**. Given this, if we can write a complicated function as a sum of polynomial terms, then we can compute it using the methods already discussed.
+
+From now on, we will introduce derivatives into the mix. If you’re not familiar with them, or calculus as a whole, _and_ you want to understand the logic of the stuff we will use, it’s highly recommended that you watch the Essence of Calculus series by 3Blue1Brown, as it intuitively explains where do derivatives come from and why they are useful, among other stuff.
+
+The main takeaway here is that **you do not need to actually memorize the definition** of a Taylor series, just know that a lot of the following functions you’re constructing will make use of this idea at some point.
+
+{{< callout context="note" icon="outline/photo" >}}
+
+These stuff just won’t come off my teeth will they? (Kelly using dental floss)
+
+{{< /callout >}}
+
+### The Exponential Function - $\exp(x)$
+
+We will start with the easiest example, I’ll call it $\exp(x) = e^x$, with the number $e=2.71828...$
+
+This function is special in that it turns addition into multiplication. Let’s sprinkle in a magic number to our input…
+
+$$
+\exp(x + 0.693) = e^{x+0.693} = e^{0.693} \times e^x = 2 \times e^x
+$$
+
+The intuition is, if we add a certain magic number $0.693$ to the input, the output doubles! The reason we chose this number is because $e^{0.693} = 2$. Similarly, if we choose the magic number to be $1.099$, you triple the result:
+
+$$
+\exp(x+1.099) = e^{1.099} \times e^x = 3 \times e^x
+$$
+
+Again, notice what this number is doing here, we have $e^{1.099} = 3$.
+
+{{< callout context="caution" title="Note" icon="outline/info-circle" >}}
+
+In case you really want to know, the function that undoes $\exp(x)$ is the natural logarithm $\ln(x)$. This is where we get our magic numbers, $\ln(2) = 0.693$ and $\ln(3) = 1.099$.
+
+{{< /callout >}}
+
+The way we construct $\exp(x)$ is from the following Taylor expansion (memorize - it's simple!)
+
+$$
+\exp(x) = \frac {x^0} {0!} + \frac {x^1} {1!} + \frac {x^2} {2!} + \frac {x^3} {3!} + \frac {x^4} {4!} + \cdots
+$$
+
+{{< callout context="caution" title="Note" icon="outline/info-circle" >}}
+
+You might already be familiar with the $!$ symbol, this is the factorial function where you multiply every whole number up to itself!
+
+$$ 0! = 1 $$
+
+$$ 4! = 4 \times 3 \times 2 \times 1 = 24 $$
+
+$$ 5! = 5 \times 4 \times 3 \times 2 \times 1 = 120 $$
+
+{{< /callout >}}
+
+You might have noticed that $4 \times 3 \times 2 \times 1$ also seems to appear in $5!$, which means:
+
+$$ 5! = 5 \times 4 \times 3 \times 2 \times 1 = 5
+ \times 4! $$
+
+This is important as we will rely on this knowledge to build up our sum. We can look at this transformation as follows:
+
+$$ \frac {x^5} {5!} = \frac {x^4 \times x} {4! \times 5} = \frac {x^4} {4!} \times \frac x 5 $$
+
+What you'll see is that our current term $\frac {x^5} {5!}$ is just our previous term $\frac {x^4} {4!}$, multiplied by an additional $\frac x 5$.
+
+The intuition follows that you have a variable that keeps track of the multiplied inputs ($x^4$), maybe called `T3`, and another variable `I4` to keep track of the factorial ($5!$), probably one more `I5` to keep track of the next number to multiply for said factorial.
+
+{{< callout context="success" title="25. Exponential Loop" icon="outline/movie" >}}
+
+`I5 = I5 + 1.000`
+
+`I4 = I4 · I5`
+
+`T3 = T3 · T1`
+
+Now, add the fraction to the total
+
+`T2 = T2 + T3 / I4`
+
+*Spawn + Multi + Group*
+
+{{< /callout >}}
+
+You might have noticed that we can repeat this process for as much as we want. We can package this into a spawn sequence and then call it multiple times:
+
+{{< callout context="caution" title="Note" icon="outline/info-circle" >}}
+
+You can learn more about zero-tick mechanisms in the [Loop Unrolling](/triggers/intermediate/making-functions/#loop-unrolling) section of the Making Functions guide.
+
+{{< /callout >}}
+
+So far we're 80% of the way there, however we're still missing one important piece - the first step!
+
+There, we will initialize the stuff required to run the loop correctly, namely the output and the extra variables.
+
+{{< callout context="success" title="26. Exponential Setup" icon="outline/movie" >}}
+
+`T2 = 1.000`
+
+Our first term is $\frac {x^0} {0!} = 1$.
+
+`T3 = 1.000` $x^0 = 1$
+
+`I4 = 1.000` $0! = 1$
+
+`I5 = 0.000`
+
+When the loop runs, this will be incremented. $1! = 1 \times 0!$
+
+*Spawn + Multi + Group*
+
+{{< /callout >}}
+
+Great job! You have just made your first complicated function!
+
+You'll notice that each repeat produces smaller and smaller differences to the output, but the numerator `T3` stays positive. Theoretically, the sum goes on forever without an ending, and it would seem quite daunting to add up all of the infinitely many terms.
+
+In reality, Timer IDs can only store numbers up to a certain number of decimal places. Eventually the denominator `I4` will get big enough that the whole fraction is effectively zero. You can safely cut this off after only a few repeats (8 would do) and get a fairly accurate answer.
+
+{{< callout context="note" icon="outline/photo" >}}
+
+(Kelly blowing a balloon)
+
+{{< /callout >}}
+
+That said, there is one slight problem with this: if you repeat the loop 13 or more times, the output value suddenly becomes pretty much useless.
+
+The problem arises when the game tries to compute $13!$, because it evaluates to $6,227,020,800$, which is almost three times the counter limit!
+
+Factorials are known to grow in size absurdly quickly. That said, this is a rather simple fix. Instead of calculating $x^4$ and $4!$ separately, we can combine those into a single variable `T3` that tracks the whole fraction. Here's the reworked version of our repeat code:
+
+{{< callout context="success" title="27. Exponential Loop Rework" icon="outline/movie" >}}
+
+`I5 = I5 + 1.000`
+
+`T3 = T3 · T1`
+
+`T3 = T3 / I5`
+
+Now, add the fraction to the total
+
+`T2 = T2 + T3`
+
+*Spawn + Multi + Group*
+
+{{< /callout >}}
+
+We will see that the more we run this, the closer `T3` approaches zero. Since factorials are already baked in the term, we no longer have to worry about number limits. This means we can finally go past 13 repeats and get eerily close to the actual value! Amazing!
+
+## Periodic Functions
+
+You might know a thing or two about rotations, the observation at hand here is that when a wheel rotates 360°, it makes a full turn. Turning a wheel 15° produces the same result as turning it 375°.
+
+{{< callout context="note" icon="outline/photo" >}}
+
+(Kelly spinning a disc upright)
+
+{{< /callout >}}
+
+If you've used the Rotate trigger before, you will know what the "x360" option does, leaving the resulting rotation intact while adding one or two additional twists in the process:
+
+{{< callout context="success" title="28. Periodic Rotation" icon="outline/movie" >}}
+
+Degrees: `60`
+x360: `0`
+
+Degrees: `60`
+x360: `1`
+
+▶️
+
+Both objects end up the same...
+
+...but one does an extra spin!
+
+{{< /callout >}}
+
+This is the core idea behind periodic functions: those that cycle over one pattern, over and over again. You will see yourself using them from time to time when dealing with motion, so do keep this in mind.
+
+### Sine and Cosine - $\sin(x), \cos(x)$
+
+Try to focus on the up-down motion of that red dot: it goes up, smootly glides over the top, goes down, glides over the bottom, then back up. This motion generates a wavy pattern that is extremely satisfying to watch!
+
+{{< callout context="note" icon="outline/photo" >}}
+
+Illustration of a point on a circle tracing out the sine and cosine functions
+
+{{< /callout >}}
+
+Notice how the blue function has a pattern that repeats forever, that's our periodic function! Let's call this one the sine or $\sin(x)$, since it moves like the "Sine In Out" easing option.
+
+{{< callout context="note" icon="outline/photo" >}}
+
+Just like a swing! (Swing moving up and down with dashed trails)
+
+{{< /callout >}}
+
+You might have noticed another of the same wave that goes up, it traces out basically the same path! That's our sine's cousin function! We'll call it the co-sine, since it's a **co**usin of **sine** (get it?); or $\cos(x)$ for short. It's always ahead of the regular sine by a right angle, this is where we get the relation:
+
+$$\cos(x) = \sin(x + 90^{\circ})$$
+
+These two functions are the bread and butter for all things periodic, we will use them a lot moving on!
+
+{{< callout context="caution" title="Degrees and Radians" icon="outline/info-circle" >}}
+
+Normally, you'll be taught the definition of sine and cosine involving angles in **degrees** (°). However, most computer programs, including Geometry Dash, will involve calculations with **radians**.
+
+Radians are special in that they make angles act like arc lengths:
+- An arc length of $\frac {\pi} 2$ is a quarter of the circumference $2\pi$, covering an angle of $90^{\circ}$.
+- An arc length of $\frac {\pi} 3$ is a sixth of the circumference $2\pi$, covering an angle of $60^{\circ}$.
+
+For this guide, we will assume that **units are given in radians**. If you have inputs in degrees, apply this conversion recipe: $1 ^{\circ} = \frac {180} {\pi}$
+
+{{< /callout >}}
+
+Their Taylor series are the following:
+
+$$
+
+\sin(x) = \frac {x^1} {1!} - \frac {x^3} {3!} + \frac {x^5} {5!} - \frac {x^7} {7!} + \frac {x^9} {9!} - \frac {x^{11}} {11!} + \cdots
+
+$$
+$$
+
+\cos(x) = \frac {x^0} {0!} - \frac {x^2} {2!} + \frac {x^4} {4!} - \frac {x^6} {6!} + \frac {x^8} {8!} - \frac {x^{10}} {10!} + \cdots
+
+$$
+
+These two functions look quite similar, and they in fact are. The key idea is that we can use the same loop for both sine and cosine. Let's see how the terms relate:
+
+$$ - \frac {x^{10}} {10!} = -1 \times \frac {x^2 \times x^8} {10 \times 9 \times 8!} = \frac {-1 \times x^2} {10 \times 9} \times \frac {x^8} {8!}
+$$
+
+Putting this into perspective, there are a total of five things to consider when transforming each term:
+
+1. Multiply by $-1$
+2. Multiply by $x^2$
+3. Divide by $n$
+4. Divide by $n+1$
+5. Add to total
+
+Let's look at how we can implement it:
+
+{{< callout context="success" title="29. Sine + Cosine Loop" icon="outline/movie" >}}
+
+T:6=2.40 (Input) T:7 = ??? (Output) T:8 = ??? (Term) I:9 = 5
+
+`T8 = T8 · -1.000`
+
+`T8 = T8 · T6 · T6`
+
+`T8 = T8 / I9`
+
+`I9 = I9 + 1.000` $n \to n+1$
+
+`T8 = T8 / I9`
+
+`T7 = T7 + T8`
+
+`I9 = I9 + 1.000` $n+1 \to n+2$
+
+_(Spawn + Trigger + Multi + G21)_
+
+{{< /callout >}}
+
+As stated earlier, both functions share the same loop. This means that they differ only by the first step. Let's take a look at both and see how they differ.
+
+Let's first look at one for $\cos(x)$:
+
+{{< callout context="success" title="30. Cosine Setup" icon="outline/movie" >}}
+
+T:6=2.40 (Input) T:7 = ??? (Output) T:8 = ??? (Term) I:9 = 5
+
+`T7 = 1.000` First term is $1$
+
+`T8 = 1.000` First term is $1$
+
+`I9 = 1.000` Divide by $1$ and $2$ next
+
+_(Spawn + Trigger + Multi + G22)_
+
+Using 5 iterations...
+
+▶️
+
+Can get you really close!
+
+{{< /callout >}}
+
+Now, for $\sin(x)$:
+
+{{< callout context="success" title="31. Sine Setup" icon="outline/movie" >}}
+
+T:6=2.40 (Input) T:7 = ??? (Output) T:8 = ??? (Term) I:9 = 5
+
+`T7 = T6` First term is $x$
+
+`T8 = T6` First term is $x$
+
+`I9 = 2.000` Divide by $2$ and $3$ next
+
+_(Spawn + Trigger + Multi + G23)_
+
+Using 5 iterations again...
+
+▶️
+
+Is way more than enough!
+
+{{< /callout >}}
+
+Now that you have working sine and cosine functions, let's take a look on how to make them work for large inputs!
+
+### Watching Waves Repeat
+
+You will see that you need a lot of iterations for $\sin(666)$ to ever approach an acceptable value, and probably waste a lot of your precious computing resources.
+
+The good thing is that periodic functions repeat themselves after a while. For sine and cosine, they repeat along lengths of $2\pi$ each.
+
+$$ \sin(x) = \sin(x+2\pi), ~~~~ \cos(x) = \cos(x + 2\pi) $$
+
+If you still remember how division works, there exists a quotient, and a remainder. The quotient here is irrelevant since it gets multiplied by $2\pi$ and ignored. This means that **only the remainder** is considered.
+
+Let's construct our division scenario:
+
+{{< callout context="success" title="32. Range Error" icon="outline/movie" >}}
+
+T:6 (Remainder) C:10 (Quotient) T:11=24000 (Input)
+
+`T6 = T11`
+
+`I10 = FLR(T6 / 6.283)`
+
+`T6 = T6 - I10 · 6.283`
+
+_(Spawn + Trigger + Multi + G22 + G23)_
+
+▶️
+
+T:6=5.223
+
+{{< /callout >}}
+
+You might have noticed that if you find the remainder on a calculator, it will return a number around $5.223$, which is quite far off from your $4.515$.
+
+{{< callout context="caution" title="Note: Alignment" icon="outline/info-circle" >}}
+
+Remember, small alignment errors can lead to massive differences over large distances!
+
+{{< /callout >}}
+
+Fortunately, TimerIDs can store up to 6 correct decimal places. Since $\pi \approx \frac {13176795}{4194304}$, we can save this fraction into a variable:
+
+{{< callout context="success" title="33. Fixed Pi Range" icon="outline/movie" >}}
+C:12 = 13176195 C:13 = 4194304 T:314 ($\pi$) T:628 ($2\pi$)
+
+`T314 = I12 / I13`
+
+`T157 = T314 / 2.000`
+
+`T628 = T314 · 2.000`
+
+▶️
+
+T:157=1.57 T:314=3.14 T:315=6.28
+
+{{< /callout >}}
+
+Now, we can try getting the remainder once again with a more accurate value of $\pi$:
+
+{{< callout context="success" title="34. Corrected Range" icon="outline/movie" >}}
+
+T:6 (Remainder) C:10 (Quotient) T:11=24000 (Input) T:628 ($2\pi$)
+
+`T6 = T11`
+
+`I10 = FLR(T6 / T628)`
+
+`T6 = T6 - I10 · T628`
+
+▶️
+
+T:6=4.515
+
+{{< /callout >}}
+
+This value is now practically the same as our calculator's! We're still not done with it, not yet at least. Flooring the quotient will yield a number from $0$ to $2\pi$. However, our Taylor expansions are centered at $0$, so we want to shift our range of remainders to between $-\pi$ and $\pi$.
+
+This is as simple as changing the NA-operation to `RND`; when the fractional part surpasses $0.5$, the division rounds the quotient up, causing the remainder to be negative:
+
+{{< callout context="success" title="35. Flooring & Rounding" icon="outline/movie" >}}
+
+T:6 (Remainder) C:10 (Quotient) T:11=24000 (Input) T:628 ($2\pi$)
+
+`I10 = RND(T6 / T628)`
+
+▶️
+
+T:6=-1.769
+
+{{< /callout >}}
+
+We have effectively made sine and cosine reasonably accurate for all values. However, don't get too excited about that just yet, because there is one more, ad-hoc optimization for our functions.
+
+The sine function input can be further constrained between $-\frac \pi 2$ and $\frac \pi 2$ through the trigonometric property:
+
+$$ \sin(x) = \cos \left( x - \frac \pi 2 \right) = -\cos \left( x + \frac \pi 2 \right) $$
+
+To implement it, we branch into two conditions: negative and positive.
+
+{{< callout context="success" title="36. Sine Sign Branching" icon="outline/movie" >}}
+
+`T6 >= 0.000`
+
+If true, run the following
+
+`T6 = T6 + T157`
+
+Otherwise, run the following
+
+`T6 = T6 - T157`
+
+`T7 = NEG(T7)`
+
+In both cases, initialize conditions for cosine, then loop.
+
+▶️
+
+{{< /callout >}}
+
+Similarly, with cosine we will use the following property:
+
+$$ \cos(x) = \sin \left( x + \frac \pi 2 \right) = -\sin \left( x - \frac \pi 2 \right) $$
+
+Branch into two conditions: negative and positive.
+
+{{< callout context="success" title="37. Cosine Sign Branching" icon="outline/movie" >}}
+
+`T6 >= 0.000`
+
+If true, run the following
+
+`T6 = T6 - T157`
+
+`T7 = NEG(T7)`
+
+Otherwise, run the following
+
+`T6 = T6 + T157`
+
+In both cases, initialize conditions for sine, then loop.
+
+▶️
+
+{{< /callout >}}
+
+This will ensure that inputs stay very close to the center $0$ and produce accurate results.
+
+### Making Everything Periodic
+
+Periodicity is not limited to the most special classes of functions, in fact you can construct any periodic function using another function as a base.
+
+{{< callout context="note" icon="outline/photo" >}}
+
+Kelly swimming in wavy function graph
+
+{{< /callout >}}
+
+I will demonstrate an example with this wavy shape function. Each section of this arc corresponds to the base function $f(x) = x^2$ between $-0.5$ and $0.5$.
+
+There are three steps to this procedure:
+
+1. Determine the period, or how far to go before your function repeats itself.
+2. Find the remainder after **RND**-dividing by the period. It goes from negative to positive and is centered at 0.
+3. Calculate the base function at that point.
+
+Let's see how we can implement this in action:
+
+{{< callout context="success" title="38. Arbitrary Periodic" icon="outline/movie" >}}
+T:13=66.60 (Input) T:14 (Working) T:15 (Output) C:16 (Quotient)
+
+`I16 = RND(T13)` (Division by 1 is ignored)
+
+`T14 = T13 - I16` (Multiplication by 1 is ignored)
+
+`T15 = T14 · T14`
+
+▶️
+
+T:15=0.16
+
+{{< /callout >}}
+
+Because the input is wrapped around the negative, the input gets transformed into $-0.4$, meaning the output is $(-0.4)^2=0.16$.
+
+{{< callout context="caution" title="Note" icon="outline/info-circle" >}}
+
+If your base function is not centered at 0, remember to introduce offsets on both sides!
+
+Suppose your function is centered at $5$:
+
+- Before dividing, subtract 5 from the input. `T14 = T14 - 5.000`
+- After dividing and before feeding into the base function, add 5 to shift the input back to the correct position: `T14 = T16 + 5.000`
+
+This way, the range of inputs will be perfectly aligned onto the input range.
+
+{{< /callout >}}
+
+## Range Reduction
+
+### What It Is
+
+{{< callout context="note" icon="outline/photo" >}}
+
+(Kelly throwing a computer out of a window)
+
+{{< /callout >}}
+
+Before moving on, let's take one final look of making a periodic function:
+
+1. Take a function, determine what part you want to repeat.
+2. Split the input into a quotient and a remainder
+3. Throw away the quotient, run the original function through the remainder
+
+Periodic functions are special in that this quotient can be thrown away and forgotten about. This is the simplest kind of what's known as a **range reduction**.
+
+Their ranges can be reduced due to a pure translational symmetry, $\sin(x) = \sin(x + 360^{\circ})$, this allows us to only focus on values $0^{\circ} \le x < 360^{\circ}$. There is no scaling applied here, so our quotient can effectively be ignored.
+
+Certain functions also possess this property of repeating themselves, but the twist is that every subsequent copy is transformed by some factors. This still allows us to perform range reduction, but this time the quotient would also be taken into account.
+
+This is evident when we look at how factors of $2$ show up in the exponentiation, and how better approximations can be done with this method.
+
+### A Second Look at the Exponential
+
+Our exponential function is remarkably accurate for small inputs, but its error also grows exponentially. This is where range reduction becomes useful, it allows us to work with smaller inputs and then scale the output consistently.
+
+We have taken a look at how exponentiation turns addition into multiplication:
+
+$$
+\exp(x + 0.693) = e^{x+0.693} = e^{0.693} \times e^x = 2 \times e^x
+$$
+
+{{< callout context="caution" title="Note" icon="outline/info-circle" >}}
+
+$0.693$ is approximate, not exact!
+
+You can use the fraction $\frac {1453635} {2097152}$, which is GD's best approximation of the real value.
+
+{{< /callout >}}
+
+From this, we can say that by adding $0.693$ to the input, we double the output. Likewise, if we subtract $0.693$, the number is halved.
+
+The idea is that we can continue subtracting $0.693$ until the input is within a small range, then compensate for all the halving by equivalent doubling. The same goes from the negative side, add $0.693$ until the input is within range, then compensate witdh halving.
+
+This allows us to bring our input down to a remainder between $-0.347$ and $0.347$, and a quotient pointing to a multiplier along the doubling sequence (e.g. $512, 1024$).
+
+Let's take a look at how we might implement this:
+
+{{< callout context="success" title="39. Exponential Input Reduction" icon="outline/movie" >}}
+T:6=8.5 (Input) C:7 (Quotient) T:1 (Remainder) T:8=0.693
+
+`T1 = T6`
+
+`I7 = T6 / T8`
+
+`T1 = T1 - I7 · T8`
+
+▶️
+
+C:7=12, T:1=0.182
+
+{{< /callout >}}
+
+Notice that we have turned the input into the following:
+
+$$
+e^{8.5} = e^{12 \times 0.693} \times e^{0.182} = 2^{12} \times e^{0.182}
+$$
+
+This entails two steps:
+
+1. Calculate $e^{0.182}$ using a known method (e.g. Taylor expansion)
+2. Multiply its output by $2^{12} = 4096$, the 12th doubling number.
+
+I will assume that you have already implemented the first step in some way, it is explained earlier in this guide. To multiply with a doubling number $2^n$ based on a position, we can use the following ID conversion setup:
+
+{{< callout context="success" title="40. Exponential Output Positive Scaling" icon="outline/movie" >}}
+T:2=1.20 (Output) C:7=12 (Quotient)
+
+`I7 >= 16.000` → `I7 = I7 - 16.000` `T2 = T2 · 65536.000`
+
+`I7 >= 8.000` → `I7 = I7 - 8.000` `T2 = T2 · 256.000`
+
+`I7 >= 4.000` → `I7 = I7 - 4.000` `T2 = T2 · 16.000`
+
+`I7 >= 2.000` → `I7 = I7 - 2.000` `T2 = T2 · 4.000`
+
+`I7 >= 1.000` → `I7 = I7 - 1.000` `T2 = T2 · 2.000`
+
+▶️
+
+T:2=4914.77 C:7=0
+
+{{< /callout >}}
+
+If the quotient `I7` turns out to be negative, the doubling numbers also continue on the negative side, generating numbers that halve every time ($0.5, 0.25, 0.125, 0.0625, etc.$)
+
+A similar ID conversion setup can be used to handle negative values of `I7`, forcing the number back to $0$ regardless of what it currently holds:
+
+{{< callout context="success" title="41. Exponential Output Negative Scaling" icon="outline/movie" >}}
+T:2=1.20 (Output) C:7=-5 (Quotient)
+
+`I7 <= -16.000` → `I7 = I7 + 16.000` `T2 = T2 / 65536.000`
+
+`I7 <= -8.000` → `I7 = I7 + 8.000` `T2 = T2 / 256.000`
+
+`I7 <= -4.000` → `I7 = I7 + 4.000` `T2 = T2 / 16.000`
+
+`I7 <= -2.000` → `I7 = I7 + 2.000` `T2 = T2 / 4.000`
+
+`I7 <= -1.000` → `I7 = I7 + 1.000` `T2 = T2 / 2.000`
+
+▶️
+
+T:2=0.04 C:7=0
+
+{{< /callout >}}
+
+This allows you to truncate the input range of exponentiation on both sides.
+
+### The Natural Logarithm - $\ln(x)$
+
+If exponents turn additions into multiplications, then logarithms do the reverse, turning multiplications back into addtions. The inverse operation of exponentiation ($e^x$) is the **natural logartihm** ($\ln(x)$).
+
+The series expansion for $\ln(x)$ we're using is:
+
+$$\ln(m) = 2 \cdot \left(z + \frac{z^3}{3} + \frac{z^5}{5} + \frac{z^7}{7} + \cdots \right)$$
+
+where $z = \frac {(m - 1)} {(m + 1)}$.
+
+This is easy enough to implement.
+
+{{< callout context="success" title="42. Logarithm" icon="outline/movie" >}}
+T:1 = 12 (Input) T:2 (Output) T:3 ($m-1$) T:4 ($z$) T:5 (${2z^k}$) C:6 ($2k + 1$)
+
+The first step is initialization
+
+`T4 = T1 + 1` $m - 1$
+
+`T3 = T1 - 1` $m + 1$
+
+`T4 = T4 - T3` $z = \frac {m-1} {m+1}$
+
+`T5 = T4 · 2.000` (First term is $2z$)
+
+`T2 = T5` (Add first term to the series)
+
+`I6 = 1.000` (Denominator is currently 1)
+
+Now, we start the loop.
+
+`T5 = T5 · T4 · T4` ($z \to z^{k + 2}$)
+
+`I6 = I6 + 2.000`
+
+`T2 = T2 + T5 / C6` ($z/k \to z^{k + 2}/k+2$)
+
+Repeat five more times.
+
+Five loops are sufficient for inputs between $1$ and $2$.
+
+{{< /callout >}}
+
+Unlike with a standard Taylor series, this series converges regardless of the input. However, it only guarantees a small error between $1$ and $2$. For bigger inputs, we would either need more terms, or find a way to limit inputs to that range.
+
+Evidently for us, range reduction can also be applied in this scenario. as stated earlier, this function produces minimal error between $1$ and $2$, so we'd like to shift our inputs into that range.
+
+Exponents and logarithms are considered polar opposites; whereas exponentiation scales the output by a factor of 2, taking logarithms would involve scaling the input instead! What now?
+
+{{< callout context="note" icon="outline/photo" >}}
+
+(Illustration of exp(x) scaling kelly up, and ln(x) laying kelly sideways)
+
+{{< /callout >}}
+
+The scaling factors also get flipped on their head, take a look:
+
+$$ \ln(x \times 2) = \ln(x) + \ln(2) = \ln(x) + 0.693 $$
+
+Our old friend $0.693$ is back, say hello to it (or not).
+
+Since the inputs are related by multiplication rather than addition, we do not split the input into the usual quotient + remainder, but rather through a technique I'll illustrate with an example:
+
+For a number ($563$), we can keep dividing it until it goes below $2$:
+
+$$ 563.0 \to 281.5 \to 140.75 \to 70.375 \to 35.1875 \to 17.59375 $$
+
+$$ \to 8.796875 \to 4.3984375 \to 2.19921875 \to 1.099609375 $$
+
+We have divided the number by a total of 9 times.
+
+This effectively turns our input into:
+
+$$ 563 = 1.099609375 \times 2^9 $$
+
+We have two numbers at play here, the $9$ corner number is called the "exponent", and $1.099609375$ we will refer to as the mantissa (or the significand).
+
+Let's look at the equation where we can use range reduction:
+
+$$ \ln(563) = \ln(1.099609375 \times 2^9) = \ln(1.099609375) + \ln(2^9) = \ln(1.099609375) + 9 \times 0.693 $$
+
+Finding the exponent and significand involves the usage of an ID conversion setup:
+
+{{< callout context="success" title="43. Logarithm Input Positive Reduction" icon="outline/movie" >}}
+T:1=563.00 (Input) C:7=0 (Exponent)
+
+`T1 >= 65536.000` → `I7 = I7 + 16.000` `T1 = T1 / 65536.000`
+
+`T1 >= 256.000` → `I7 = I7 + 8.000` `T1 = T1 / 256.000`
+
+`T1 >= 16.000` → `I7 = I7 + 4.000` `T1 = T1 / 16.000`
+
+`T1 >= 4.000` → `I7 = I7 + 2.000` `T1 = T1 / 4.000`
+
+`T1 >= 2.000` → `I7 = I7 + 1.000` `T1 = T1 / 2.000`
+
+▶️
+
+T:1=1.10 C:7=9
+
+{{< /callout >}}
+
+Likewise, we can do this for inputs between $0$ and $1$, however small they might get:
+
+{{< callout context="success" title="44. Logarithm Input Negative Reduction" icon="outline/movie" >}}
+T:1=0.0005369 (Input) C:7=0 (Exponent)
+
+`T1 · 65536.000 <= 2.000` → `I7 = I7 - 16.000` `T1 = T1 · 65536.000`
+
+`T1 · 256.000 <= 2.000` → `I7 = I7 - 8.000` `T1 = T1 · 256.000`
+
+`T1 · 16.000 <= 2.000` → `I7 = I7 - 4.000` `T1 = T1 · 16.000`
+
+`T1 · 4.000 <= 2.000` → `I7 = I7 - 2.000` `T1 = T1 · 4.000`
+
+`T1 · 2.000 <= 2.000` → `I7 = I7 - 1.000` `T1 = T1 · 2.000`
+
+▶️
+
+T:1=1.10 C:7=-11
+{{< /callout >}}
+
+This should extend our range of logarithms to work with any TimerID.
+
+The final step is to add back the logarithm of the exponent. This is a linear term, so a bare multiplication is all that's needed.
+
+{{< callout context="success" title="45. Logarithm Output Scaling" icon="outline/movie" >}}
+T:2=0.095 (Output) C:7=9 (Exponent) T:8=0.693 ($\ln(2)$)
+
+`T2 = T2 + I7 · T8`
+
+▶️
+
+T:2=6.33
+{{< /callout >}}
+
+And we are finally done! I hope so... correct?
+
+{{< callout context="note" icon="outline/photo" >}}
+
+NOOOOOO (Kelly reduced into a cubic pellet)
+
+{{< /callout >}}
+
+## The Cool Kids' Approximators
+
+You would think that using Taylor approximation gives you infinite aura... lol, lmao even, they converge slower than hell, and sometimes they swing off value and refuse to cooperate.
+
+{{< callout context="note" icon="outline/photo" >}}
+
+kelly bleh
+
+{{< /callout >}}
+
+This is the point where I have to introduce you to another class of polynomials, and let me tell you it's so amazing that all the cool kids are onto it: Chebyshev Polynomials!
+
+### The Inverse Tangent - $\tan^{-1}(x)$
+
+To illustrate how powerful Chebyshev can be, let's look at how it is used in the inverse tangent function $\tan^{-1}(x)$.
+
+From the interval between $0$ and $1$, there exists a polynomial that perfectly plops itself into the function:
+
+$$ \tan^{-1}(x) \approx \frac{62280}{440219} x^4 - \frac{184798}{538311} x^3 - \frac{6233}{384314} x^2 + \frac{371310}{369893} x - \frac{32}{204263}, ~~~~0 \le x \le 1 $$
+
+This is easy to replicate. Here's how you do exactly that!
+
+{{< callout context="success" title="46. Inverse Tangent" icon="outline/movie" >}}
+
+T:2=0.00 (Output) T:3 (Fractional Mod) T:4=1.00 ($x^n$ accumulator) T:5=0.50 (Input)
+
+`T3 = -32.000` `T3 = T3 / 204263.000` ($-\frac{32}{204263}$)
+
+`T2 = T2 + T3 · T4` (First term)
+
+`T4 = T4 · T5` ($x^0 \to x^1$)
+
+`T3 = 371310.000` `T3 = T3 / 369893.000` ($\frac{371310}{369893}$)
+
+`T2 = T2 + T3 · T4` (Second term)
+
+`T4 = T4 · T5` ($x^1 \to x^2$)
+
+`T3 = -6233.000` `T3 = T3 / 384314.000` ($-\frac{6233}{384314}$)
+
+`T2 = T2 + T3 · T4` (Third term)
+
+`T4 = T4 · T5` ($x^2 \to x^3$)
+
+`T3 = -184798.000` `T3 = T3 / 538311.000` ($-\frac{184798}{538311}$)
+
+`T2 = T2 + T3 · T4` (Fourth term)
+
+`T4 = T4 · T5` ($x^3 \to x^4$)
+
+`T3 = 62280.000` `T3 = T3 / 440219.000` ($\frac{62280}{440219}$)
+
+`T2 = T2 + T3 · T4` (Fifth term)
+
+▶️
+
+T:5=0.46
+
+{{< /callout >}}
+
+Do note again that this is only guaranteed to work for inputs between $0$ and $1$. To extend it to any number, you can use the following identities:
+
+$$ \tan^{-1}(x) = -\tan^{-1}\left(-x\right) $$
+
+$$ \tan^{-1}(x) = \frac {\pi} 2 - \tan^{-1}\left(\frac 1 x\right) $$
+
+Because of the reciprocal, for values above $1$, this pushes the input between $0$ and $1$; and for values below $-1$, this pushes the input between $-1$ and $0$.
+
+We can plug it into our function this way:
+
+{{< callout context="success" title="47. Inverse Tangent Input Processing" icon="outline/movie" >}}
+T:1=2.00 (Input) T:2=0.00 (Output) T:4=1.00 ($x^n$ accumulator) T:5=1.00 (Inner polynomial input) T:157=1.57 ($\frac {\pi} 2$)
+
+`ABS(T1) > 1.000` → `T2 = T157` `T5 = T5 / T1` `T4 = -1.000` Polynomial is negated via $-x^n$
+
+↳ `T5 = T1` Evaluate the polynomial as normal
+
+`T1 < 0.000` → `T2 = T2 · -1.000` `T4 = T4 · -1.000` `T5 = ABS(T5)` If the input is negative, calculate the polynomial negated.
+
+{{< /callout >}}
+
+This should provide an approximation of $\tan^{-1}(x)$ that is dangerously close to the real value, possibly as close as TimerIDs can get.
+
+### Chebyshev Polynomials
+
+These best-fit fractions appear completely random at first glance, they lack a recognizable pattern and explaining where they really come from will involve some knowledge about what's known as "Chebyshev polynomials."
+
+For come-and-go usages like the inverse tangent $\tan^{-1}(x)$, you really only need to memorize the first five mods of the approximating polynomial and move on. However an in-depth look into the process can reveal some interesting things about these mod values.
+
+{{< callout context="caution" title="Note" icon="outline/info-circle" >}}
+
+This is an overview as to what Chebyshev approximations really do.
+
+The details can get rather complicated, feel free to skip this part if you want. It is not required for most use cases.
+
+{{< /callout >}}
+
+Euclid told you that there is always a line between Dublin and Lublin. Here it is:
+
+{{< callout context="note" icon="outline/photo" >}}
+
+(A map of Europe, with a black line going through Dublin and Lublin)
+
+{{< /callout >}}
+
+Better yet, you might have found through online sources that there exists a parabola that goes through New York, Dallas and Seattle:
+
+{{< callout context="note" icon="outline/photo" >}}
+
+My planet is flat, yours isn't! (Parabola going through all three cities)
+
+{{< /callout >}}
+
+This is the general idea behind Lagrange interpolations: Given enough data points, you can always construct a polynomial function that satisfies all of them!
+
+You may also recognize this when solving systems of linear equations, solving two variables get a system of two equations, solving three variables get a system of three, so on and so forth.
+
+{{< callout context="caution" title="Note" icon="outline/info-circle" >}}
+
+Each data point will resolve the $x$ in polynomials, turning them into a problem of hunting down mod values via linear equations!
+
+{{< /callout >}}
+
+{{< callout context="note" icon="outline/photo" >}}
+
+Diagram showing how $x, x^2, x^3$ gets evaluated for $x=3$
+
+{{< /callout >}}
+
+Given this, we can try and sample some points of our target function between $0$ and $1$, and see where they land by hand. This should give us a good idea on how the function behaves, and how good we can approximate it with only polynomials:
+
+{{< callout context="note" icon="outline/photo" >}}
+
+Kelly picking up points of equal distance and working out their heights
+
+{{< /callout >}}
+
+We might potentially be churning out dozens of linear equations, and they might not even be solvable!
+
+That is totally okay because our goal isn't to satisfy every of them (and in fact we might satisfy none at all!), we are more concerned with how much it differs from $0$, squared, $\Delta^2$. The main aim of fitting is to minimize that error as much as possible.
+
+{{< callout context="note" icon="outline/photo" >}}
+
+(Diagram showing how 2.12 closely solves x^2 - 3x + 2 = 0, LHS = 0.1344)
+
+{{< /callout >}}
+
+You might be inclined to immediately take 1001 evenly-spaced points along the $0\to1$ range to cover the target function as much as possible, and it might initially seem like you would get a close result. However, there is a downside to this: your polynomial starts to wobble uncontrollably!
+
+{{< callout context="note" icon="outline/photo" >}}
+
+A wobbly polynomial that happens to intersect the first five points of the factorial, compared with $\Gamma(x+1)$.
+
+{{< /callout >}}
+
+A more clever way to work with this is via special **Chebyshev polynomials**, a brand-new collection of functions that make your approximations wobble-free!
+
+Consider the first few Chebyshev polynomials (of the first kind):
+
+$$ T_0(x) = 1 $$
+
+$$ T_1(x) = x $$
+
+$$ T_2(x) = 2x^2 - 1 $$
+
+$$ T_3(x) = 4x^3 - 3x $$
+
+$$ T_4(x) = 8x^4 - 8x^2 + 1 $$
+
+Any function with $x^4$ can be represented as a combination of these polynomials, with scaling of course.
+
+$$ g(x) = 40x^4 + 28x^3 - 34x^2 - 16x + 11 $$
+$$ g(x) = 5T_4(x) + 7T_3(x) + 3T_2(x) + 5T_1(x) + 9T_0(x) $$
+$$ g(50) = 5T_4(50) + 7T_3(50) + 3T_2(50) + 5T_1(50) + 9T_0(50) $$
+
+The numbers $5, 7, 3, 5$ and $9$ scale these polynomials. Our objective is to find numbers like these for our $\tan^{-1}(x)$.
+
+Now, plug in a value, like $50$. Aim it to the "actual result" of $\tan^{-1}(50)$. We get a linear system of equations after 5 tries. Do it 1000 times over and we will approach the _perfect_ combination of these.
+
+{{< callout context="note" icon="outline/photo" >}}
+
+Finding the closest solution for 1000 linear equations can be daunting! (Kelly in front of a paper stack of equations)
+
+{{< /callout >}}
+
+Note that this step is usually done with external software. It is not feasible to implement such a thing in Geometry Dash for the scope of this guide.
+
+{{< callout context="tip" title="Further Reading" icon="outline/book" >}}
+
+You can check out [lecture slides provided by San Diego State University](https://jmahaffy.sdsu.edu/courses/s10/math541/lectures/pdf/week12/lecture.pdf) for a guide on least-squares data fitting.
+
+If you have knowledge in scripting, you can use NumPy to fit Chebyshev polynomials into any function of your choice. An implementation can be found on [GeeksForGeeks](https://www.geeksforgeeks.org/python/get-the-least-squares-fit-of-chebyshev-series-to-data-in-python-numpy/).
+
+{{< /callout >}}
+
+## Newton-Raphson's Method
+
+{{< callout context="note" icon="outline/photo" >}}
+
+Newton gave me an F for not iterating functions correctly
+
+{{< /callout >}}
+
+Suppose you're finding solutions to $x^2 - 3x + 2 = 0$, but you forgot the quadratic formula!
+
+There is a technique that gets you closer and closer to either of the solutions, it goes like this:
+
+1. Take a random input
+2. Draw a line across it that just touches the function (the tangent line)
+3. Find where it intersects the horizontal axis
+4. Repeat 2 and 3
+
+{{< callout context="note" icon="outline/photo" >}}
+
+Graph of $x^3 - 2$, along with tangent slopes that tend towards the intersection.
+
+{{< /callout >}}
+
+It's not perfect since some functions can give off rather offensive slopes, but it produces extremely good results for certain functions.
+
+Taking a tangent line at a certain point makes use of what's known as a **derivative**. In simple terms, the derivative is a function transformation that returns the slope of its tangent, at a given point. It is typically notated as $f'(x)$ or $\frac {df} {dx}$.
+
+The Newton's method is applied as follows:
+
+$$ x_{1}=x_{0}-{\frac {f(x_{0})}{f'(x_{0})}} $$
+
+This is a mathematical description of the same steps listed above: the random input ($x_0$) gets fed into a tangent line, the line gets lifted to a point, and then its intersection at 0 is taken to be a better guess $x_1$.
+
+This process can be repeated indefinitely, but generally you will approach a really good approximation only after a few iterations.
+
+{{< callout context="note" icon="outline/photo" >}}
+
+Same graph, with the inputs now labeled $x_1 \to x_5$
+
+{{< /callout >}}
+
+### The Square Root - $\sqrt{x}$
+
+The square root is defined as the root of a square, that is, for a square input $a$, we want to find a value $x$ such that $x^2 - a = 0$.
+
+The derivative of $f(x) = x^2 - a$ is $f'(x) = 2x$.
+
+Let's plug that into our Newton's Method:
+
+$$ x_{1}=x_{0}-{\frac {f(x_{0})}{f'(x_{0})}} = x_0 - \frac {x_0^2 - a} {2x_0} = \frac 1 2 \left(x_0 + \frac a {x_0}\right) $$
+
+For this example, we will use six iterations:
+
+{{< callout context="success" title="48. Newton Square Root" icon="outline/movie" >}}
+
+T:2 (Output) T:3=2.00 (Current iteration) T:4 ($a/x_0$) T:5 (Input)
+
+`T4 = T5 / T3`
+
+`T2 = 0.500 · (T3 + T4)`
+
+`T3 = T2` (Next iteration: set to current iteration)
+
+`T4 = T5 / T3`
+
+`T2 = 0.500 · (T3 + T4)`
+
+`T3 = T2`
+
+`T4 = T5 / T3`
+
+`T2 = 0.500 · (T3 + T4)`
+
+`T3 = T2`
+
+`T4 = T5 / T3`
+
+`T2 = 0.500 · (T3 + T4)`
+
+`T3 = T2`
+
+`T4 = T5 / T3`
+
+`T2 = 0.500 · (T3 + T4)`
+
+`T3 = T2`
+
+`T4 = T5 / T3`
+
+`T2 = 0.500 · (T3 + T4)`
+
+{{< /callout >}}
+
+This should give off a decent approximation of $\sqrt{x}$, for inputs up to $10000$.
+
+### Range Reducing Roots
+
+To improve on this method, we can apply range reduction such that the input lies between $1$ and $2$.
+
+We can decompose the square root into the following structure:
+
+$$ \sqrt{x} = \sqrt{2^n \times k} = \sqrt{2^n} \times \sqrt{k} $$
+
+Oh look, it's the exponent and mantissa structure again!
+
+{{< callout context="note" icon="outline/photo" >}}
+
+Split it like this! (Kelly separating exponent from mantissa with supernatural powers)
+
+{{< /callout >}}
+
+For values greater than $2$, a positive $m$ will bump $k$ down in range. For values smaller than $1$, a negative $m$ will bump $k$ up in range.
+
+Better yet, this can be further divided into two separate cases:
+
+- If $n$ is even, $\sqrt{2^n} = \sqrt{2^{2m}} = 2^m$
+- If $n$ is odd, $\sqrt{2^n} = \sqrt{2^{2m+1}} = 2^m \times \sqrt{2}$
+
+We will visualize the whole process with this example:
+
+{{< callout context="success" title="49. Newton Square Root Reduction" icon="outline/movie" >}}
+
+T:1=1234567.00 (Input) T:5 (Output $k$) T:6=1.00 (Multiplier $\sqrt{2^n}$) T:7=1.41 ($\sqrt{2} \approx \frac {11863283} {8388608}$)
+
+Copy input to output. We will operate on the output value directly.
+
+`T5 = T1`
+
+First, handle the case where $0 \le x < 1$.
+
+`T5 · 65536.000 <= 2.000` → `T6 = T6 / 256.000` `T5 = T5 · 65536.000`
+
+`T5 · 256.000 <= 2.000` → `T6 = T6 / 16.000` `T5 = T5 · 256.000`
+
+`T5 · 16.000 <= 2.000` → `T6 = T6 / 4.000` `T5 = T5 · 16.000`
+
+`T5 · 4.000 <= 2.000` → `T6 = T6 / 2.000` `T5 = T5 · 4.000`
+
+`T5 · 2.000 <= 2.000` → `T6 = T6 · T7 · 0.500` `T5 = T5 · 2.000`
+
+Next, handle the case where $x \ge 2$
+
+`T5 >= 65536.000` → `T6 = T6 · 256.000` `T5 = T5 / 65536.000`
+
+`T5 >= 256.000` → `T6 = T6 · 16.000` `T5 = T5 / 256.000`
+
+`T5 >= 16.000` → `T6 = T6 · 4.000` `T5 = T5 / 16.000`
+
+`T5 >= 4.000` → `T6 = T6 · 2.000` `T5 = T5 / 4.000`
+
+`T5 >= 2.000` → `T6 = T6 · T7` `T5 = T5 / 2.000`
+
+Run the square root function as normal.
+
+After that, multiply the exponent back to the output.
+
+`T2 = T2 · T6`
+
+▶️
+
+T:5=1.177 T:6=0.00 ($= \frac 1 {1024} = 0.0009765625$)
+
+{{< /callout >}}
+
+By reducing the input to a small number, you reap the benefits of very accurate results that can scale infinitely.
+
+## Function Composition
+
+Did you know that you can combine multiple smaller functions into one big function? Yes? Not surprising at all? Oh well...
+
+{{< callout context="note" icon="outline/photo" >}}
+
+Kelly thinking
+
+{{< /callout >}}
+
+### The (Normal) Tangent - $\tan(x)$
+
+The tangent is just defined as:
+
+$$ \tan(x) = \frac {\sin(x)}{\cos(x)} $$
+
+Super easy, right?
+
+{{< callout context="success" title="50. Tangent" icon="outline/movie" >}}
+G:10 (Sine) G:11 (Cosine) T:1 (Sine/Cosine Input), T:2 (Sine/Cosine Output) T:12=1.4 (Input) T:13 (Output)
+
+`T1 = T12`
+
+_Spawn G10_
+
+`T13 = T2`
+
+_Spawn G11_
+
+`T13 = T13 / T2`
+
+{{< /callout >}}
+
+### Cheating the Square Root - $x^{0.5}$
+
+The square root has an alternative notation! $\sqrt{x} = x^{0.5} ~~ (x \ge 0)$
+
+Because this is just exponentiation, you can equally resolve it as follows:
+
+$$ x^{0.5} = e^{0.5 \ln(x)} $$
+
+You are essentially taking the logarithm of the input, halving it, and then exponentiating it back up. A peculiar dog's trick. Here's how it's implemented in-game:
+
+{{< callout context="success" title="51. Composed Square Root" icon="outline/movie" >}}
+
+G:10 (Exp) G:11 (Log) T:1 (Exp/Log Input), T:2 (Exp/Log Output) T:12=1.4 (Input) T:13 (Output)
+
+`T1 = T12`
+
+_Spawn G10_ (Logarithm)
+
+`T1 = T2 / 2.000` (Divide logarithm by 2 before exponentiating)
+
+_Spawn G11_ (Exponential)
+
+`T13 = T2` (Wrap output)
+
+{{< /callout >}}
+
+While it may give more accurate results than naive Newton's Method, it generally does not perform as well once range reduction comes into play, and the computational overhead for this kind of exchange is quite expensive. This example only exists here for demonstration purposes.
+
+### Calling It Twice - $\sin(\sin(x))$
+
+One of the downsides to calling via spawn triggers is that you can only spawn them once, there is apparently a limit to triggers.
+
+The workaround is notoriously simple - just make two of them!
+
+{{< callout context="success" title="52. Composed Sine" icon="outline/movie" >}}
+T:6=1.000 (Input) T:7 (Output) T:10 (Inner $\sin(x)$ Output)
+
+Our $\sin(x)$ function is GID 23.
+
+Copy + paste
+
+A duplicate $\sin(x)$ function is GID 24.
+
+Swap its input from `T6` to `T10`.
+
+Between the two, assign one sine's output to another's input.
+
+`T10 = T7`
+
+Now you have the function $\sin(\sin(x))$.
+
+▶️
+
+T:7=-0.75 T:10=0.84
+{{< /callout >}}
+
+# Appendix
+
+Random assortments of useful techniques that did not make their way onto the page structure.
+
+## A. Super Fast Sine
+
+You just need to squeeze out every last bit of performance, eh? Well, worry no more as there's an algorithm that does just that, named after Bhaskara I.
+
+The approximation formula is notoriously simple:
+
+$$ \sin x \approx \frac{16x (\pi - x)}{5\pi^2 - 4x (\pi - x)} $$
+
+This can be rewritten as:
+
+$$ \frac {-16x^2 + 16\pi x} {-4x^2 - 4\pi x + 5\pi ^2} $$
+
+Both of these are regular old polynomials, this equates to evaluating two polynomials and then dividing each other.
+
+{{< callout context="note" icon="outline/photo" >}}
+
+(The limited range implementation)
+
+{{< /callout >}}
+
+This setup only works for inputs from $0$ to $\pi$. To extend this, we can use the following properties:
+
+$$ \sin(x) = \sin(x + 2\pi) $$
+$$ \sin(x) = -\sin(-x) $$
+
+This lets us transform the input as follows:
+
+- Reduce range by round-dividing by $2\pi$
+- If input is negative, negate both input and output
+
+The complete implementation will look like:
+
+{{< callout context="note" icon="outline/photo" >}}
+
+(The full implementation)
+
+{{< /callout >}}
+
+The error range for this approximation can be as large as 2%. This can usually be ignored in most applications, but if your function demands more accuracy, accumulating via Taylor will work better.
+
+## B. Area Triggers as Math Functions
+
+{{< callout context="tip" title="TODO" icon="outline/edit" >}}
+
+!!!
+
+{{< /callout >}}
+
+## C. Remapping and Spawn Limits
+
+You may have noticed that we are not performing any ID remaps. Usually, for each of the functions listed I have specified `C:1`/`T:1` for the input and `C:2`/`T:2` for the output. This is convenient for two main reasons:
+
+- Since only two endpoints are relevant, remaps need not concern themselves with other IDs.
+- Naming is simplified since `1` always stands for "Input" and `2` always stands for "Output."
+
+There are two main approaches to calling these functions:
+
+1. **Item setting:** the input is directly set, and the function is called without remaps. This is used when nesting functions inside a bigger function (e.g. $\tan(x)$). The inner function can only be called once per tick by the outer function, but the outer function can be used infinitely many times for a tick.
+2. **Remaps:** The inputs are directly remapped onto IDs `1` and `2`. Use this approach for external calls (player motion, coin conditions, enemy AI, etc.). The remapping would make the function only usable once per tick.
+
+{{< callout context="note" icon="outline/photo" >}}
+
+_(example remap)_
+
+{{< /callout >}}
+
+{{< callout context="tip" title="Further Reading: Variable Remaps" icon="outline/book" >}}
+
+More information about remaps can be found in the [Adding Remappable Local Variables](/triggers/intermediate/making-functions/#3-adding-remappable-local-variables) section of the Making Functions guide.
+
+{{< /callout >}}
+
+## D. Reference Implementations
+
+A list of useful functions presented in this guide.
+The code snippets provided can be copied and pasted directly into the game.
+
+{{< callout context="caution" title="Note" icon="outline/info-circle" >}}
+
+Some extra counters have a set value:
+
+> T8 (=ln 2=0.693)
+
+These are constants that you will have to set before the function is run. Their best approximations are detailed in the guide, or you can set the indicated value directly in exchange for less accuracy.
+
+{{< /callout >}}
+
+### Cosine, All Inputs
+
+- **Entry Point:** Group 76
+- **Input:** T1
+- **Output:** T2
+- **Extra Groups:** 79, 80
+- **Extra Counters:** T3, I4, T5, T157 (=π/2=1.571), T314 (=π=3.142), T628 (=2π=6.283)
+
+```txt
+1,914,2,5985.5,3,1062.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STQgPSBJNCArIDEuMDAw;1,914,2,5979,3,1116,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDIgPSBUMiArIFQz;1,914,2,5985.5,3,1242.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STQgPSBJNCArIDEuMDAw;1,914,2,5979,3,1176,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDMgPSBUMyAvIEk0;1,914,2,5979,3,1296,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDMgPSBUMyAvIEk0;1,914,2,5991.5,3,1368.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDMgPSBUMyAqIFQ1ICogVDU=;1,914,2,5990,3,1427,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDMgPSBUMyAqIC0xLjAwMA==;1,3619,2,5625,3,1125,20,3,57,80,155,1,62,1,87,1,36,1,80,5,476,2,478,2,51,2,479,1,481,1,482,3;1,3619,2,5685,3,1125,20,3,57,80,155,1,62,1,87,1,36,1,80,5,476,2,478,2,51,3,479,1,481,1,482,3;1,3619,2,5415,3,1185,20,3,57,76,155,1,62,1,87,1,36,1,478,1,51,4,479,2,481,1,482,3;1,914,2,5438,3,1245,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STQgPSAyLjAwMA==;1,914,2,5701,3,1178,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDMgPSBUNQ==;1,914,2,5641,3,1178,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDIgPSBUNQ==;1,3619,2,5235,3,1185,20,3,57,76,155,1,62,1,87,1,36,1,80,1,476,2,478,2,51,5,479,1,481,1,482,3;1,3619,2,5295,3,1185,20,3,57,76,155,1,62,1,87,1,36,1,80,1,95,628,476,2,477,2,478,1,51,6,479,1,481,4,482,3,485,1;1,3619,2,5355,3,1185,20,3,57,76,155,1,62,1,87,1,36,1,80,6,95,628,476,1,477,2,478,2,51,5,479,1,480,2,481,3,482,3;1,914,2,5251,3,1238,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDUgPSBUMQ==;1,914,2,5343,3,1270,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STYgPSBybmQoVDEgLyBUNjI4KQ==;1,914,2,5400.5,3,1267.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDUgPSBUNSAtIEk2ICogVDYyOA==;1,507,2,5580,3,1099,20,3,155,6,128,8;1,914,2,5580,3,1089,20,3,155,4,128,0.58,129,0.58,31,U2luZSBjb25kaXRpb25z;1,3620,2,5475,3,1185,20,3,57,76,155,1,62,1,87,1,36,1,80,5,51,79,71,80,476,2,479,1,480,3,481,3,482,2;1,3812,2,5520,3,1215,20,3,155,8,6,-45,21,7;1,3812,2,5520,3,1155,20,3,155,9,6,45,21,8;1,914,2,5501.5,3,1248.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDUgPj0gMC4wMDA=;1,3619,2,5625,3,1245,20,3,57,79,155,1,62,1,87,1,36,1,80,5,476,2,478,2,51,2,479,-1,481,1,482,3;1,3619,2,5685,3,1245,20,3,57,79,155,1,62,1,87,1,36,1,80,5,476,2,478,2,51,3,479,-1,481,1,482,3;1,914,2,5663.5,3,1320.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDIgPSBUNSAqIC0xLjAwMA==;1,914,2,5723.5,3,1320.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDMgPSBUNSAqIC0xLjAwMA==;1,3619,2,5901,3,1395,20,3,57,76,155,1,62,1,87,1,36,1,478,2,51,3,479,-1,480,3,481,1,482,3;1,3619,2,5905,3,1335,20,3,57,76,155,1,62,1,87,1,36,1,80,5,95,5,476,2,477,2,478,2,51,3,479,1,480,3,481,3,482,3;1,3619,2,5909,3,1275,20,3,57,76,155,1,62,1,87,1,36,1,80,4,476,1,478,2,51,3,479,1,480,4,481,1,482,3;1,3619,2,5913,3,1215,20,3,57,76,155,1,62,1,87,1,36,1,478,1,51,4,479,1,480,1,481,1,482,3;1,3619,2,5917,3,1155,20,3,57,76,155,1,62,1,87,1,36,1,80,4,476,1,478,2,51,3,479,1,480,4,481,1,482,3;1,3619,2,5921,3,1095,20,3,57,76,155,1,62,1,87,1,36,1,80,3,476,2,478,2,51,2,479,1,480,1,481,1,482,3;1,3619,2,5925,3,1035,20,3,57,76,155,1,62,1,87,1,36,1,478,1,51,4,479,1,480,1,481,1,482,3;1,3619,2,5871,3,1395,20,3,57,76,155,1,62,1,87,1,36,1,478,2,51,3,479,-1,480,3,481,1,482,3;1,3619,2,5875,3,1335,20,3,57,76,155,1,62,1,87,1,36,1,80,5,95,5,476,2,477,2,478,2,51,3,479,1,480,3,481,3,482,3;1,3619,2,5879,3,1275,20,3,57,76,155,1,62,1,87,1,36,1,80,4,476,1,478,2,51,3,479,1,480,4,481,1,482,3;1,3619,2,5883,3,1215,20,3,57,76,155,1,62,1,87,1,36,1,478,1,51,4,479,1,480,1,481,1,482,3;1,3619,2,5887,3,1155,20,3,57,76,155,1,62,1,87,1,36,1,80,4,476,1,478,2,51,3,479,1,480,4,481,1,482,3;1,3619,2,5891,3,1095,20,3,57,76,155,1,62,1,87,1,36,1,80,3,476,2,478,2,51,2,479,1,480,1,481,1,482,3;1,3619,2,5895,3,1035,20,3,57,76,155,1,62,1,87,1,36,1,478,1,51,4,479,1,480,1,481,1,482,3;1,3619,2,5841,3,1395,20,3,57,76,155,1,62,1,87,1,36,1,478,2,51,3,479,-1,480,3,481,1,482,3;1,3619,2,5845,3,1335,20,3,57,76,155,1,62,1,87,1,36,1,80,5,95,5,476,2,477,2,478,2,51,3,479,1,480,3,481,3,482,3;1,3619,2,5849,3,1275,20,3,57,76,155,1,62,1,87,1,36,1,80,4,476,1,478,2,51,3,479,1,480,4,481,1,482,3;1,3619,2,5853,3,1215,20,3,57,76,155,1,62,1,87,1,36,1,478,1,51,4,479,1,480,1,481,1,482,3;1,3619,2,5857,3,1155,20,3,57,76,155,1,62,1,87,1,36,1,80,4,476,1,478,2,51,3,479,1,480,4,481,1,482,3;1,3619,2,5861,3,1095,20,3,57,76,155,1,62,1,87,1,36,1,80,3,476,2,478,2,51,2,479,1,480,1,481,1,482,3;1,3619,2,5865,3,1035,20,3,57,76,155,1,62,1,87,1,36,1,478,1,51,4,479,1,480,1,481,1,482,3;1,3619,2,5811,3,1395,20,3,57,76,155,1,62,1,87,1,36,1,478,2,51,3,479,-1,480,3,481,1,482,3;1,3619,2,5815,3,1335,20,3,57,76,155,1,62,1,87,1,36,1,80,5,95,5,476,2,477,2,478,2,51,3,479,1,480,3,481,3,482,3;1,3619,2,5819,3,1275,20,3,57,76,155,1,62,1,87,1,36,1,80,4,476,1,478,2,51,3,479,1,480,4,481,1,482,3;1,3619,2,5823,3,1215,20,3,57,76,155,1,62,1,87,1,36,1,478,1,51,4,479,1,480,1,481,1,482,3;1,3619,2,5827,3,1155,20,3,57,76,155,1,62,1,87,1,36,1,80,4,476,1,478,2,51,3,479,1,480,4,481,1,482,3;1,3619,2,5831,3,1095,20,3,57,76,155,1,62,1,87,1,36,1,80,3,476,2,478,2,51,2,479,1,480,1,481,1,482,3;1,3619,2,5835,3,1035,20,3,57,76,155,1,62,1,87,1,36,1,478,1,51,4,479,1,480,1,481,1,482,3;1,3619,2,5781,3,1395,20,3,57,76,155,1,62,1,87,1,36,1,478,2,51,3,479,-1,480,3,481,1,482,3;1,3619,2,5785,3,1335,20,3,57,76,155,1,62,1,87,1,36,1,80,5,95,5,476,2,477,2,478,2,51,3,479,1,480,3,481,3,482,3;1,3619,2,5789,3,1275,20,3,57,76,155,1,62,1,87,1,36,1,80,4,476,1,478,2,51,3,479,1,480,4,481,1,482,3;1,3619,2,5793,3,1215,20,3,57,76,155,1,62,1,87,1,36,1,478,1,51,4,479,1,480,1,481,1,482,3;1,3619,2,5797,3,1155,20,3,57,76,155,1,62,1,87,1,36,1,80,4,476,1,478,2,51,3,479,1,480,4,481,1,482,3;1,3619,2,5801,3,1095,20,3,57,76,155,1,62,1,87,1,36,1,80,3,476,2,478,2,51,2,479,1,480,1,481,1,482,3;1,3619,2,5805,3,1035,20,3,57,76,155,1,62,1,87,1,36,1,478,1,51,4,479,1,480,1,481,1,482,3;1,914,2,5599,3,1190,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDUgPSBUNSArIFQxNTc=;1,3619,2,5565,3,1125,20,3,57,80,155,1,62,1,87,1,36,1,80,157,476,2,478,2,51,5,479,1,480,1,481,1,482,3;1,3619,2,5565,3,1245,20,3,57,79,155,1,62,1,87,1,36,1,80,157,476,2,478,2,51,5,479,1,480,2,481,1,482,3;1,914,2,5599,3,1316,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDUgPSBUNSAtIFQxNTc=;
+```
+
+### Sine, All Inputs
+
+- **Entry Point:** Group 75
+- **Input:** T1
+- **Output:** T2
+- **Extra Groups:** 77, 78
+- **Extra Counters:** T3, I4, T5, T157 (=π/2=1.571), T314 (=π=3.142), T628 (=2π=6.283)
+
+```txt
+1,3619,2,7041,3,1395,20,3,57,75,155,1,62,1,87,1,36,1,478,2,51,3,479,-1,480,3,481,1,482,3;1,3619,2,7045,3,1335,20,3,57,75,155,1,62,1,87,1,36,1,80,5,95,5,476,2,477,2,478,2,51,3,479,1,480,3,481,3,482,3;1,3619,2,7049,3,1275,20,3,57,75,155,1,62,1,87,1,36,1,80,4,476,1,478,2,51,3,479,1,480,4,481,1,482,3;1,3619,2,7053,3,1215,20,3,57,75,155,1,62,1,87,1,36,1,478,1,51,4,479,1,480,1,481,1,482,3;1,3619,2,7057,3,1155,20,3,57,75,155,1,62,1,87,1,36,1,80,4,476,1,478,2,51,3,479,1,480,4,481,1,482,3;1,3619,2,7061,3,1095,20,3,57,75,155,1,62,1,87,1,36,1,80,3,476,2,478,2,51,2,479,1,480,1,481,1,482,3;1,3619,2,7065,3,1035,20,3,57,75,155,1,62,1,87,1,36,1,478,1,51,4,479,1,480,1,481,1,482,3;1,914,2,7125.5,3,1062.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STQgPSBJNCArIDEuMDAw;1,914,2,7119,3,1116,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDIgPSBUMiArIFQz;1,914,2,7125.5,3,1242.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STQgPSBJNCArIDEuMDAw;1,914,2,7119,3,1176,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDMgPSBUMyAvIEk0;1,914,2,7119,3,1296,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDMgPSBUMyAvIEk0;1,914,2,7131.5,3,1368.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDMgPSBUMyAqIFQ1ICogVDU=;1,914,2,7130,3,1427,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDMgPSBUMyAqIC0xLjAwMA==;1,3619,2,6765,3,1245,20,3,57,77,155,1,62,1,87,1,36,1,80,5,478,2,51,2,479,1,481,1,482,3;1,3619,2,6825,3,1245,20,3,57,77,155,1,62,1,87,1,36,1,80,5,478,2,51,3,479,1,481,1,482,3;1,3619,2,6555,3,1185,20,3,57,75,155,1,62,1,87,1,36,1,478,1,51,4,479,1,481,1,482,3;1,3619,2,7011,3,1395,20,3,57,75,155,1,62,1,87,1,36,1,478,2,51,3,479,-1,480,3,481,1,482,3;1,3619,2,7015,3,1335,20,3,57,75,155,1,62,1,87,1,36,1,80,5,95,5,476,2,477,2,478,2,51,3,479,1,480,3,481,3,482,3;1,3619,2,7019,3,1275,20,3,57,75,155,1,62,1,87,1,36,1,80,4,476,1,478,2,51,3,479,1,480,4,481,1,482,3;1,3619,2,7023,3,1215,20,3,57,75,155,1,62,1,87,1,36,1,478,1,51,4,479,1,480,1,481,1,482,3;1,3619,2,7027,3,1155,20,3,57,75,155,1,62,1,87,1,36,1,80,4,476,1,478,2,51,3,479,1,480,4,481,1,482,3;1,3619,2,7031,3,1095,20,3,57,75,155,1,62,1,87,1,36,1,80,3,476,2,478,2,51,2,479,1,480,1,481,1,482,3;1,3619,2,7035,3,1035,20,3,57,75,155,1,62,1,87,1,36,1,478,1,51,4,479,1,480,1,481,1,482,3;1,3619,2,6981,3,1395,20,3,57,75,155,1,62,1,87,1,36,1,478,2,51,3,479,-1,480,3,481,1,482,3;1,3619,2,6985,3,1335,20,3,57,75,155,1,62,1,87,1,36,1,80,5,95,5,476,2,477,2,478,2,51,3,479,1,480,3,481,3,482,3;1,3619,2,6989,3,1275,20,3,57,75,155,1,62,1,87,1,36,1,80,4,476,1,478,2,51,3,479,1,480,4,481,1,482,3;1,3619,2,6993,3,1215,20,3,57,75,155,1,62,1,87,1,36,1,478,1,51,4,479,1,480,1,481,1,482,3;1,3619,2,6997,3,1155,20,3,57,75,155,1,62,1,87,1,36,1,80,4,476,1,478,2,51,3,479,1,480,4,481,1,482,3;1,3619,2,7001,3,1095,20,3,57,75,155,1,62,1,87,1,36,1,80,3,476,2,478,2,51,2,479,1,480,1,481,1,482,3;1,3619,2,7005,3,1035,20,3,57,75,155,1,62,1,87,1,36,1,478,1,51,4,479,1,480,1,481,1,482,3;1,3619,2,6951,3,1395,20,3,57,75,155,1,62,1,87,1,36,1,478,2,51,3,479,-1,480,3,481,1,482,3;1,3619,2,6955,3,1335,20,3,57,75,155,1,62,1,87,1,36,1,80,5,95,5,476,2,477,2,478,2,51,3,479,1,480,3,481,3,482,3;1,3619,2,6959,3,1275,20,3,57,75,155,1,62,1,87,1,36,1,80,4,476,1,478,2,51,3,479,1,480,4,481,1,482,3;1,3619,2,6963,3,1215,20,3,57,75,155,1,62,1,87,1,36,1,478,1,51,4,479,1,480,1,481,1,482,3;1,3619,2,6967,3,1155,20,3,57,75,155,1,62,1,87,1,36,1,80,4,476,1,478,2,51,3,479,1,480,4,481,1,482,3;1,3619,2,6971,3,1095,20,3,57,75,155,1,62,1,87,1,36,1,80,3,476,2,478,2,51,2,479,1,480,1,481,1,482,3;1,3619,2,6975,3,1035,20,3,57,75,155,1,62,1,87,1,36,1,478,1,51,4,479,1,480,1,481,1,482,3;1,3619,2,6921,3,1395,20,3,57,75,155,1,62,1,87,1,36,1,478,2,51,3,479,-1,480,3,481,1,482,3;1,3619,2,6925,3,1335,20,3,57,75,155,1,62,1,87,1,36,1,80,5,95,5,476,2,477,2,478,2,51,3,479,1,480,3,481,3,482,3;1,3619,2,6929,3,1275,20,3,57,75,155,1,62,1,87,1,36,1,80,4,476,1,478,2,51,3,479,1,480,4,481,1,482,3;1,3619,2,6933,3,1215,20,3,57,75,155,1,62,1,87,1,36,1,478,1,51,4,479,1,480,1,481,1,482,3;1,3619,2,6937,3,1155,20,3,57,75,155,1,62,1,87,1,36,1,80,4,476,1,478,2,51,3,479,1,480,4,481,1,482,3;1,3619,2,6941,3,1095,20,3,57,75,155,1,62,1,87,1,36,1,80,3,476,2,478,2,51,2,479,1,480,1,481,1,482,3;1,3619,2,6945,3,1035,20,3,57,75,155,1,62,1,87,1,36,1,478,1,51,4,479,1,480,1,481,1,482,3;1,914,2,6788.5,3,1305.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDIgPSAxLjAwMA==;1,914,2,6848.5,3,1305.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDMgPSAxLjAwMA==;1,914,2,6578,3,1245,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STQgPSAxLjAwMA==;1,3619,2,6375,3,1185,20,3,57,75,155,1,62,1,87,1,36,1,80,1,476,2,478,2,51,5,479,1,481,1,482,3;1,3619,2,6435,3,1185,20,3,57,75,155,1,62,1,87,1,36,1,80,1,95,628,476,2,477,2,478,1,51,6,479,1,481,4,482,3,485,1;1,3619,2,6495,3,1185,20,3,57,75,155,1,62,1,87,1,36,1,80,6,95,628,476,1,477,2,478,2,51,5,479,1,480,2,481,3,482,3;1,914,2,6391,3,1238,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDUgPSBUMQ==;1,914,2,6483,3,1270,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STYgPSBybmQoVDEgLyBUNjI4KQ==;1,914,2,6540.5,3,1267.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDUgPSBUNSAtIEk2ICogVDYyOA==;1,507,2,6720,3,1099,20,3,155,6,128,8;1,914,2,6720,3,1089,20,3,155,4,128,0.58,129,0.58,31,Q29zaW5lIGNvbmRpdGlvbnM=;1,3620,2,6615,3,1185,20,3,57,75,155,1,62,1,87,1,36,1,80,5,51,77,71,78,476,2,479,1,480,3,481,3,482,2;1,3812,2,6660,3,1215,20,3,155,8,6,-45,21,7;1,3619,2,6705,3,1245,20,3,57,77,155,1,62,1,87,1,36,1,80,157,476,2,478,2,51,5,479,1,480,2,481,1,482,3;1,3619,2,6705,3,1125,20,3,57,78,155,1,62,1,87,1,36,1,80,157,476,2,478,2,51,5,479,1,480,1,481,1,482,3;1,3812,2,6660,3,1155,20,3,155,9,6,45,21,8;1,3619,2,6765,3,1125,20,3,57,78,155,1,62,1,87,1,36,1,478,2,51,2,479,-1,481,1,482,3;1,3619,2,6825,3,1125,20,3,57,78,155,1,62,1,87,1,36,1,478,2,51,3,479,-1,481,1,482,3;1,914,2,6739,3,1316,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDUgPSBUNSAtIFQxNTc=;1,914,2,6739,3,1196,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDUgPSBUNSArIFQxNTc=;1,914,2,6791.5,3,1188.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDIgPSAtMS4wMDA=;1,914,2,6851.5,3,1188.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDMgPSAtMS4wMDA=;1,914,2,6641.5,3,1248.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDUgPj0gMC4wMDA=;
+```
+
+### Exponential, Range Reduced
+
+- **Entry Point:** Group 71
+- **Input:** T1
+- **Output:** T2
+- **Extra Groups:** 82-91
+- **Extra Counters:** T3, I4, I5, T6, T8 (=ln 2=0.693)
+
+```txt
+1,3619,2,3255,3,1335,20,3,57,71,155,1,62,1,87,1,36,1,478,1,51,5,479,1,480,1,481,1,482,3;1,3619,2,3263,3,1215,20,3,57,71,155,1,62,1,87,1,36,1,80,5,476,1,478,2,51,3,479,1,480,4,481,3,482,3;1,3619,2,3259,3,1275,20,3,57,71,155,1,62,1,87,1,36,1,80,6,476,2,478,2,51,3,479,1,480,3,481,1,482,3;1,3619,2,3267,3,1155,20,3,57,71,155,1,62,1,87,1,36,1,80,3,476,2,478,2,51,2,479,1,480,1,481,4,482,3;1,914,2,3321,3,1176,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDIgPSBUMiArIFQz;1,914,2,3321.5,3,1296.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDMgPSBUMyAqIFQ2;1,914,2,3321,3,1236,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDMgPSBUMyAqIEk1;1,914,2,3327.5,3,1362.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STUgPSBJNSArIDEuMDAw;1,3619,2,2835,3,1245,20,3,57,71,155,1,62,1,87,1,36,1,478,2,51,2,479,1,481,1,482,3;1,3619,2,2895,3,1245,20,3,57,71,155,1,62,1,87,1,36,1,478,2,51,3,479,1,481,1,482,3;1,3619,2,2955,3,1245,20,3,57,71,155,1,62,1,87,1,36,1,478,1,51,5,481,1,482,3;1,3619,2,3225,3,1335,20,3,57,71,155,1,62,1,87,1,36,1,478,1,51,5,479,1,480,1,481,1,482,3;1,3619,2,3233,3,1215,20,3,57,71,155,1,62,1,87,1,36,1,80,5,476,1,478,2,51,3,479,1,480,4,481,3,482,3;1,3619,2,3229,3,1275,20,3,57,71,155,1,62,1,87,1,36,1,80,6,476,2,478,2,51,3,479,1,480,3,481,1,482,3;1,3619,2,3237,3,1155,20,3,57,71,155,1,62,1,87,1,36,1,80,3,476,2,478,2,51,2,479,1,480,1,481,4,482,3;1,3619,2,3195,3,1335,20,3,57,71,155,1,62,1,87,1,36,1,478,1,51,5,479,1,480,1,481,1,482,3;1,3619,2,3203,3,1215,20,3,57,71,155,1,62,1,87,1,36,1,80,5,476,1,478,2,51,3,479,1,480,4,481,3,482,3;1,3619,2,3199,3,1275,20,3,57,71,155,1,62,1,87,1,36,1,80,6,476,2,478,2,51,3,479,1,480,3,481,1,482,3;1,3619,2,3207,3,1155,20,3,57,71,155,1,62,1,87,1,36,1,80,3,476,2,478,2,51,2,479,1,480,1,481,4,482,3;1,3619,2,3165,3,1335,20,3,57,71,155,1,62,1,87,1,36,1,478,1,51,5,479,1,480,1,481,1,482,3;1,3619,2,3173,3,1215,20,3,57,71,155,1,62,1,87,1,36,1,80,5,476,1,478,2,51,3,479,1,480,4,481,3,482,3;1,3619,2,3169,3,1275,20,3,57,71,155,1,62,1,87,1,36,1,80,6,476,2,478,2,51,3,479,1,480,3,481,1,482,3;1,3619,2,3177,3,1155,20,3,57,71,155,1,62,1,87,1,36,1,80,3,476,2,478,2,51,2,479,1,480,1,481,4,482,3;1,3619,2,3135,3,1335,20,3,57,71,155,1,62,1,87,1,36,1,478,1,51,5,479,1,480,1,481,1,482,3;1,3619,2,3143,3,1215,20,3,57,71,155,1,62,1,87,1,36,1,80,5,476,1,478,2,51,3,479,1,480,4,481,3,482,3;1,3619,2,3139,3,1275,20,3,57,71,155,1,62,1,87,1,36,1,80,6,476,2,478,2,51,3,479,1,480,3,481,1,482,3;1,3619,2,3147,3,1155,20,3,57,71,155,1,62,1,87,1,36,1,80,3,476,2,478,2,51,2,479,1,480,1,481,4,482,3;1,3619,2,3105,3,1335,20,3,57,71,155,1,62,1,87,1,36,1,478,1,51,5,479,1,480,1,481,1,482,3;1,3619,2,3113,3,1215,20,3,57,71,155,1,62,1,87,1,36,1,80,5,476,1,478,2,51,3,479,1,480,4,481,3,482,3;1,3619,2,3109,3,1275,20,3,57,71,155,1,62,1,87,1,36,1,80,6,476,2,478,2,51,3,479,1,480,3,481,1,482,3;1,3619,2,3117,3,1155,20,3,57,71,155,1,62,1,87,1,36,1,80,3,476,2,478,2,51,2,479,1,480,1,481,4,482,3;1,3619,2,3075,3,1335,20,3,57,71,155,1,62,1,87,1,36,1,478,1,51,5,479,1,480,1,481,1,482,3;1,3619,2,3083,3,1215,20,3,57,71,155,1,62,1,87,1,36,1,80,5,476,1,478,2,51,3,479,1,480,4,481,3,482,3;1,3619,2,3079,3,1275,20,3,57,71,155,1,62,1,87,1,36,1,80,6,476,2,478,2,51,3,479,1,480,3,481,1,482,3;1,3619,2,3087,3,1155,20,3,57,71,155,1,62,1,87,1,36,1,80,3,476,2,478,2,51,2,479,1,480,1,481,4,482,3;1,3619,2,3045,3,1335,20,3,57,71,155,1,62,1,87,1,36,1,478,1,51,5,479,1,480,1,481,1,482,3;1,3619,2,3053,3,1215,20,3,57,71,155,1,62,1,87,1,36,1,80,5,476,1,478,2,51,3,479,1,480,4,481,3,482,3;1,3619,2,3049,3,1275,20,3,57,71,155,1,62,1,87,1,36,1,80,6,476,2,478,2,51,3,479,1,480,3,481,1,482,3;1,3619,2,3057,3,1155,20,3,57,71,155,1,62,1,87,1,36,1,80,3,476,2,478,2,51,2,479,1,480,1,481,4,482,3;1,3619,2,3015,3,1335,20,3,57,71,155,1,62,1,87,1,36,1,478,1,51,5,479,1,480,1,481,1,482,3;1,3619,2,3023,3,1215,20,3,57,71,155,1,62,1,87,1,36,1,80,5,476,1,478,2,51,3,479,1,480,4,481,3,482,3;1,3619,2,3019,3,1275,20,3,57,71,155,1,62,1,87,1,36,1,80,6,476,2,478,2,51,3,479,1,480,3,481,1,482,3;1,3619,2,3027,3,1155,20,3,57,71,155,1,62,1,87,1,36,1,80,3,476,2,478,2,51,2,479,1,480,1,481,4,482,3;1,914,2,2858.5,3,1305.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDIgPSAxLjAwMA==;1,914,2,2918.5,3,1305.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDMgPSAxLjAwMA==;1,914,2,2978,3,1305,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STUgPSAwLjAwMA==;1,3619,2,2655,3,1245,20,3,57,71,155,1,62,1,87,1,36,1,80,1,476,2,478,2,51,6,479,1,481,1,482,3;1,3619,2,2715,3,1245,20,3,57,71,155,1,62,1,87,1,36,1,80,6,95,8,476,2,477,2,478,1,51,4,479,1,481,4,482,3;1,3619,2,2775,3,1245,20,3,57,71,155,1,62,1,87,1,36,1,80,4,95,8,476,1,477,2,478,2,51,6,479,1,480,2,481,3,482,3;1,914,2,2670.5,3,1297.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDYgPSBUMQ==;1,914,2,2742.5,3,1309.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STQgPSBUNiAvIFQ4;1,914,2,2814,3,1321,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDYgPSBUNiAtIEk0ICogVDg=;1,3620,2,3387,3,1305,20,3,57,71,155,1,62,1,87,1,36,1,80,4,51,82,476,1,479,1,483,16,480,3,481,3,482,2;1,3619,2,3387,3,1215,20,3,57,82,155,1,62,1,87,1,36,1,478,1,51,4,479,16,480,2,481,1,482,3;1,3619,2,3387,3,1155,20,3,57,82,155,1,62,1,87,1,36,1,478,2,51,2,479,65536,480,3,481,1,482,3;1,3620,2,3417,3,1305,20,3,57,71,155,1,62,1,87,1,36,1,80,4,51,83,476,1,479,1,483,8,480,3,481,3,482,2;1,3619,2,3417,3,1215,20,3,57,83,155,1,62,1,87,1,36,1,478,1,51,4,479,8,480,2,481,1,482,3;1,3619,2,3417,3,1155,20,3,57,83,155,1,62,1,87,1,36,1,478,2,51,2,479,256,480,3,481,1,482,3;1,3620,2,3447,3,1305,20,3,57,71,155,1,62,1,87,1,36,1,80,4,51,84,476,1,479,1,483,4,480,3,481,3,482,2;1,3619,2,3447,3,1215,20,3,57,84,155,1,62,1,87,1,36,1,478,1,51,4,479,4,480,2,481,1,482,3;1,3619,2,3447,3,1155,20,3,57,84,155,1,62,1,87,1,36,1,478,2,51,2,479,16,480,3,481,1,482,3;1,3620,2,3477,3,1305,20,3,57,71,155,1,62,1,87,1,36,1,80,4,51,85,476,1,479,1,483,2,480,3,481,3,482,2;1,3619,2,3477,3,1215,20,3,57,85,155,1,62,1,87,1,36,1,478,1,51,4,479,2,480,2,481,1,482,3;1,3619,2,3477,3,1155,20,3,57,85,155,1,62,1,87,1,36,1,478,2,51,2,479,4,480,3,481,1,482,3;1,3620,2,3507,3,1305,20,3,57,71,155,1,62,1,87,1,36,1,80,4,51,86,476,1,479,1,483,1,480,3,481,3,482,2;1,3619,2,3507,3,1215,20,3,57,86,155,1,62,1,87,1,36,1,478,1,51,4,479,1,480,2,481,1,482,3;1,3619,2,3507,3,1155,20,3,57,86,155,1,62,1,87,1,36,1,478,2,51,2,479,2,480,3,481,1,482,3;1,914,2,3432,3,1079,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,VDIgPSBUMiAqIDY1NTM2LjAwMA==;1,914,2,3455.5,3,1085.5,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,VDIgPSBUMiAqIDI1Ni4wMDA=;1,914,2,3482.5,3,1088.5,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,VDIgPSBUMiAqIDE2LjAwMA==;1,914,2,3509,3,1092,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,VDIgPSBUMiAqIDQuMDAw;1,914,2,3539,3,1092,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,VDIgPSBUMiAqIDIuMDAw;1,914,2,3415.5,3,1370.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STQgPj0gMTYuMDAw;1,914,2,3442.5,3,1367.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STQgPj0gOC4wMDA=;1,914,2,3472.5,3,1367.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STQgPj0gNC4wMDA=;1,914,2,3502.5,3,1367.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STQgPj0gMi4wMDA=;1,914,2,3532.5,3,1367.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STQgPj0gMS4wMDA=;1,3812,2,3387,3,1275,20,3,155,8,6,90,21,7;1,3812,2,3417,3,1275,20,3,155,8,6,90,21,7;1,3812,2,3447,3,1275,20,3,155,8,6,90,21,7;1,3812,2,3477,3,1275,20,3,155,8,6,90,21,7;1,3812,2,3507,3,1275,20,3,155,8,6,90,21,7;1,3620,2,3565,3,1305,20,3,57,71,155,1,62,1,87,1,36,1,80,4,51,87,476,1,479,1,483,-16,480,3,481,3,482,4;1,3619,2,3565,3,1215,20,3,57,87,155,1,62,1,87,1,36,1,478,1,51,4,479,16,480,1,481,1,482,3;1,3619,2,3565,3,1155,20,3,57,87,155,1,62,1,87,1,36,1,478,2,51,2,479,65536,480,4,481,1,482,3;1,3620,2,3595,3,1305,20,3,57,71,155,1,62,1,87,1,36,1,80,4,51,88,476,1,479,1,483,-8,480,3,481,3,482,4;1,3619,2,3595,3,1215,20,3,57,88,155,1,62,1,87,1,36,1,478,1,51,4,479,8,480,1,481,1,482,3;1,3619,2,3595,3,1155,20,3,57,88,155,1,62,1,87,1,36,1,478,2,51,2,479,256,480,4,481,1,482,3;1,3620,2,3625,3,1305,20,3,57,71,155,1,62,1,87,1,36,1,80,4,51,89,476,1,479,1,483,-4,480,3,481,3,482,4;1,3619,2,3625,3,1215,20,3,57,89,155,1,62,1,87,1,36,1,478,1,51,4,479,4,480,1,481,1,482,3;1,3619,2,3625,3,1155,20,3,57,89,155,1,62,1,87,1,36,1,478,2,51,2,479,16,480,4,481,1,482,3;1,3620,2,3655,3,1305,20,3,57,71,155,1,62,1,87,1,36,1,80,4,51,90,476,1,479,1,483,-2,480,3,481,3,482,4;1,3619,2,3655,3,1215,20,3,57,90,155,1,62,1,87,1,36,1,478,1,51,4,479,2,480,1,481,1,482,3;1,3619,2,3655,3,1155,20,3,57,90,155,1,62,1,87,1,36,1,478,2,51,2,479,4,480,4,481,1,482,3;1,3620,2,3685,3,1305,20,3,57,71,155,1,62,1,87,1,36,1,80,4,51,91,476,1,479,1,483,-1,480,3,481,3,482,4;1,3619,2,3685,3,1215,20,3,57,91,155,1,62,1,87,1,36,1,478,1,51,4,479,1,480,1,481,1,482,3;1,3619,2,3685,3,1155,20,3,57,91,155,1,62,1,87,1,36,1,478,2,51,2,479,2,480,4,481,1,482,3;1,914,2,3611.5,3,1079.5,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,VDIgPSBUMiAvIDY1NTM2LjAwMA==;1,914,2,3635,3,1086,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,VDIgPSBUMiAvIDI1Ni4wMDA=;1,914,2,3662,3,1089,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,VDIgPSBUMiAvIDE2LjAwMA==;1,914,2,3688.5,3,1092.5,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,VDIgPSBUMiAvIDQuMDAw;1,914,2,3718.5,3,1092.5,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,VDIgPSBUMiAvIDIuMDAw;1,914,2,3598,3,1373,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STQgPD0gLTE2LjAwMA==;1,914,2,3625,3,1370,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STQgPD0gLTguMDAw;1,914,2,3655,3,1370,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STQgPD0gLTQuMDAw;1,914,2,3685,3,1370,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STQgPD0gLTIuMDAw;1,914,2,3715,3,1370,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STQgPD0gLTEuMDAw;1,3812,2,3565,3,1275,20,3,155,8,6,90,21,7;1,3812,2,3595,3,1275,20,3,155,8,6,90,21,7;1,3812,2,3625,3,1275,20,3,155,8,6,90,21,7;1,3812,2,3655,3,1275,20,3,155,8,6,90,21,7;1,3812,2,3685,3,1275,20,3,155,8,6,90,21,7;
+```
+
+### Logarithm, Range Reduced
+
+- **Entry Point:** Group 92
+- **Input:** T1
+- **Output:** T2
+- **Extra Groups:** 93-99, 111-113
+- **Extra Counters:** T3, T4, T5, I6, I7, T8 (=ln 2=0.693), T9
+
+```txt
+1,3619,2,9015,3,1275,20,3,57,92,155,1,62,1,87,1,36,1,80,9,476,2,478,2,51,4,479,1,481,1,482,3;1,3619,2,9045,3,1275,20,3,57,92,155,1,62,1,87,1,36,1,478,2,51,4,479,1,480,2,481,1,482,3;1,3619,2,8955,3,1275,20,3,57,92,155,1,62,1,87,1,36,1,80,9,476,2,478,2,51,3,479,1,481,1,482,3;1,3619,2,8985,3,1275,20,3,57,92,155,1,62,1,87,1,36,1,478,2,51,3,479,1,480,1,481,1,482,3;1,3619,2,9075,3,1275,20,3,57,92,155,1,62,1,87,1,36,1,80,3,476,2,478,2,51,4,479,1,480,4,481,1,482,3;1,3619,2,9105,3,1275,20,3,57,92,155,1,62,1,87,1,36,1,80,4,476,2,478,2,51,5,479,2,481,1,482,3;1,3619,2,9135,3,1275,20,3,57,92,155,1,62,1,87,1,36,1,80,5,476,2,478,2,51,2,479,1,481,1,482,3;1,3619,2,9165,3,1275,20,3,57,92,155,1,62,1,87,1,36,1,478,1,51,6,479,1,481,1,482,3;1,3619,2,9247,3,1335,20,3,57,92,155,1,62,1,87,1,36,1,80,4,95,4,476,2,477,2,478,2,51,5,479,1,480,3,481,3,482,3;1,3619,2,9251,3,1275,20,3,57,92,155,1,62,1,87,1,36,1,478,1,51,6,479,2,480,1,481,3,482,3;1,3619,2,9255,3,1215,20,3,57,92,155,1,62,1,87,1,36,1,80,5,95,6,476,2,477,1,478,2,51,2,479,1,480,1,481,4,482,3;1,3619,2,9277,3,1335,20,3,57,92,155,1,62,1,87,1,36,1,80,4,95,4,476,2,477,2,478,2,51,5,479,1,480,3,481,3,482,3;1,3619,2,9281,3,1275,20,3,57,92,155,1,62,1,87,1,36,1,478,1,51,6,479,2,480,1,481,3,482,3;1,3619,2,9285,3,1215,20,3,57,92,155,1,62,1,87,1,36,1,80,5,95,6,476,2,477,1,478,2,51,2,479,1,480,1,481,4,482,3;1,3619,2,9307,3,1335,20,3,57,92,155,1,62,1,87,1,36,1,80,4,95,4,476,2,477,2,478,2,51,5,479,1,480,3,481,3,482,3;1,3619,2,9311,3,1275,20,3,57,92,155,1,62,1,87,1,36,1,478,1,51,6,479,2,480,1,481,3,482,3;1,3619,2,9315,3,1215,20,3,57,92,155,1,62,1,87,1,36,1,80,5,95,6,476,2,477,1,478,2,51,2,479,1,480,1,481,4,482,3;1,3619,2,9337,3,1335,20,3,57,92,155,1,62,1,87,1,36,1,80,4,95,4,476,2,477,2,478,2,51,5,479,1,480,3,481,3,482,3;1,3619,2,9341,3,1275,20,3,57,92,155,1,62,1,87,1,36,1,478,1,51,6,479,2,480,1,481,3,482,3;1,3619,2,9345,3,1215,20,3,57,92,155,1,62,1,87,1,36,1,80,5,95,6,476,2,477,1,478,2,51,2,479,1,480,1,481,4,482,3;1,3619,2,9367,3,1335,20,3,57,92,155,1,62,1,87,1,36,1,80,4,95,4,476,2,477,2,478,2,51,5,479,1,480,3,481,3,482,3;1,3619,2,9371,3,1275,20,3,57,92,155,1,62,1,87,1,36,1,478,1,51,6,479,2,480,1,481,3,482,3;1,3619,2,9375,3,1215,20,3,57,92,155,1,62,1,87,1,36,1,80,5,95,6,476,2,477,1,478,2,51,2,479,1,480,1,481,4,482,3;1,914,2,9151,3,1328,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDIgPSBUNQ==;1,914,2,9188,3,1335,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STYgPSAxLjAwMA==;1,914,2,9140.5,3,1347.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDUgPSBUNCAqIDIuMDAw;1,914,2,9103,3,1340,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDQgPSBUNCAvIFQz;1,914,2,9080,3,1347,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDQgPSBUNCAtIDEuMDAw;1,914,2,9030.5,3,1327.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDQgPSBUOQ==;1,914,2,9020,3,1347,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDMgPSBUMyArIDEuMDAw;1,914,2,8970.5,3,1327.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDMgPSBUOQ==;1,914,2,9440.5,3,1247.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDIgPSBUMiArIFQ1IC8gSTY=;1,914,2,9435.5,3,1302.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,STYgPSBJNiArIDIuMDAw;1,914,2,9441.5,3,1368.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDUgPSBUNSAqIFQ0ICogVDQ=;1,3620,2,8595,3,1335,20,3,57,92,155,1,62,1,87,1,36,1,80,9,51,93,476,2,479,1,483,65536,480,3,481,3,482,2;1,3619,2,8595,3,1245,20,3,57,93,155,1,62,1,87,1,36,1,478,1,51,7,479,16,480,1,481,1,482,3;1,3619,2,8595,3,1185,20,3,57,93,155,1,62,1,87,1,36,1,478,2,51,9,479,65536,480,4,481,1,482,3;1,3620,2,8625,3,1335,20,3,57,92,155,1,62,1,87,1,36,1,80,9,51,94,476,2,479,1,483,256,480,3,481,3,482,2;1,3619,2,8625,3,1245,20,3,57,94,155,1,62,1,87,1,36,1,478,1,51,7,479,8,480,1,481,1,482,3;1,3619,2,8625,3,1185,20,3,57,94,155,1,62,1,87,1,36,1,478,2,51,9,479,256,480,4,481,1,482,3;1,3620,2,8655,3,1335,20,3,57,92,155,1,62,1,87,1,36,1,80,9,51,95,476,2,479,1,483,16,480,3,481,3,482,2;1,3619,2,8655,3,1245,20,3,57,95,155,1,62,1,87,1,36,1,478,1,51,7,479,4,480,1,481,1,482,3;1,3619,2,8655,3,1185,20,3,57,95,155,1,62,1,87,1,36,1,478,2,51,9,479,16,480,4,481,1,482,3;1,3620,2,8685,3,1335,20,3,57,92,155,1,62,1,87,1,36,1,80,9,51,96,476,2,479,1,483,4,480,3,481,3,482,2;1,3619,2,8685,3,1245,20,3,57,96,155,1,62,1,87,1,36,1,478,1,51,7,479,2,480,1,481,1,482,3;1,3619,2,8685,3,1185,20,3,57,96,155,1,62,1,87,1,36,1,478,2,51,9,479,4,480,4,481,1,482,3;1,3620,2,8715,3,1335,20,3,57,92,155,1,62,1,87,1,36,1,80,9,51,97,476,2,479,1,483,2,480,3,481,3,482,2;1,3619,2,8715,3,1245,20,3,57,97,155,1,62,1,87,1,36,1,478,1,51,7,479,1,480,1,481,1,482,3;1,3619,2,8715,3,1185,20,3,57,97,155,1,62,1,87,1,36,1,478,2,51,9,479,2,480,4,481,1,482,3;1,914,2,8640,3,1109,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,VDkgPSBUOSAvIDY1NTM2LjAwMA==;1,914,2,8663.5,3,1115.5,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,VDkgPSBUOSAvIDI1Ni4wMDA=;1,914,2,8690.5,3,1118.5,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,VDkgPSBUOSAvIDE2LjAwMA==;1,914,2,8717,3,1122,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,VDkgPSBUOSAvIDQuMDAw;1,914,2,8747,3,1122,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,VDkgPSBUOSAvIDIuMDAw;1,914,2,8634,3,1411,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDkgPj0gNjU1MzYuMDAw;1,914,2,8657.5,3,1404.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDkgPj0gMjU2LjAwMA==;1,914,2,8684.5,3,1401.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDkgPj0gMTYuMDAw;1,914,2,8711,3,1398,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDkgPj0gNC4wMDA=;1,914,2,8741,3,1398,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDkgPj0gMi4wMDA=;1,3812,2,8595,3,1305,20,3,155,8,6,90,21,7;1,3812,2,8625,3,1305,20,3,155,8,6,90,21,7;1,3812,2,8655,3,1305,20,3,155,8,6,90,21,7;1,3812,2,8685,3,1305,20,3,155,8,6,90,21,7;1,3812,2,8715,3,1305,20,3,155,8,6,90,21,7;1,3619,2,8535,3,1245,20,3,57,92,155,1,62,1,87,1,36,1,80,1,476,2,478,2,51,9,479,1,481,1,482,3;1,914,2,8550.5,3,1297.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDkgPSBUMQ==;1,3620,2,8775,3,1335,20,3,57,92,155,1,62,1,87,1,36,1,80,9,51,98,476,2,479,65536,483,2,480,3,481,3,482,4;1,3619,2,8775,3,1245,20,3,57,98,155,1,62,1,87,1,36,1,478,1,51,7,479,16,480,2,481,1,482,3;1,3619,2,8775,3,1185,20,3,57,98,155,1,62,1,87,1,36,1,478,2,51,9,479,65536,480,3,481,1,482,3;1,3620,2,8805,3,1335,20,3,57,92,155,1,62,1,87,1,36,1,80,9,51,99,476,2,479,256,483,2,480,3,481,3,482,4;1,3619,2,8805,3,1245,20,3,57,99,155,1,62,1,87,1,36,1,478,1,51,7,479,8,480,2,481,1,482,3;1,3619,2,8805,3,1185,20,3,57,99,155,1,62,1,87,1,36,1,478,2,51,9,479,256,480,3,481,1,482,3;1,3620,2,8835,3,1335,20,3,57,92,155,1,62,1,87,1,36,1,80,9,51,111,476,2,479,16,483,2,480,3,481,3,482,4;1,3619,2,8835,3,1245,20,3,57,111,155,1,62,1,87,1,36,1,478,1,51,7,479,4,480,2,481,1,482,3;1,3619,2,8835,3,1185,20,3,57,111,155,1,62,1,87,1,36,1,478,2,51,9,479,16,480,3,481,1,482,3;1,3620,2,8865,3,1335,20,3,57,92,155,1,62,1,87,1,36,1,80,9,51,112,476,2,479,4,483,2,480,3,481,3,482,4;1,3619,2,8865,3,1245,20,3,57,112,155,1,62,1,87,1,36,1,478,1,51,7,479,2,480,2,481,1,482,3;1,3619,2,8865,3,1185,20,3,57,112,155,1,62,1,87,1,36,1,478,2,51,9,479,4,480,3,481,1,482,3;1,3620,2,8895,3,1335,20,3,57,92,155,1,62,1,87,1,36,1,80,9,51,113,476,2,479,2,483,2,480,3,481,3,482,4;1,3619,2,8895,3,1245,20,3,57,113,155,1,62,1,87,1,36,1,478,1,51,7,479,1,480,2,481,1,482,3;1,3619,2,8895,3,1185,20,3,57,113,155,1,62,1,87,1,36,1,478,2,51,9,479,2,480,3,481,1,482,3;1,914,2,8820,3,1109,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,VDkgPSBUOSAqIDY1NTM2LjAwMA==;1,914,2,8843.5,3,1115.5,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,VDkgPSBUOSAqIDI1Ni4wMDA=;1,914,2,8870.5,3,1118.5,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,VDkgPSBUOSAqIDE2LjAwMA==;1,914,2,8897,3,1122,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,VDkgPSBUOSAqIDQuMDAw;1,914,2,8927,3,1122,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,VDkgPSBUOSAqIDIuMDAw;1,914,2,8824.5,3,1421.5,108,10,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDkgKiA2NTUzNi4wMDAgPD0gMi4=;1,914,2,8854.5,3,1421.5,108,11,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDkgKiAyNTYuMDAwIDw9IDIuMDA=;1,914,2,8884.5,3,1421.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDkgKiAxNi4wMDAgPD0gMi4wMDA=;1,914,2,8911,3,1418,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDkgKiA0LjAwMCA8PSAyLjAwMA==;1,914,2,8941,3,1418,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDkgKiAyLjAwMCA8PSAyLjAwMA==;1,3812,2,8775,3,1305,20,3,155,8,6,90,21,7;1,3812,2,8805,3,1305,20,3,155,8,6,90,21,7;1,3812,2,8835,3,1305,20,3,155,8,6,90,21,7;1,3812,2,8865,3,1305,20,3,155,8,6,90,21,7;1,3812,2,8895,3,1305,20,3,155,8,6,90,21,7;1,914,2,8885,3,1482,108,10,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,MDAw;1,914,2,8908.5,3,1475.5,108,11,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,MA==;1,3619,2,9525,3,1275,20,3,57,92,155,1,62,1,87,1,36,1,80,7,95,8,476,1,477,2,478,2,51,2,479,1,480,1,481,3,482,3;1,914,2,9564,3,1351,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDIgPSBUMiArIEk3ICogVDg=;
+```
+
+### Inverse Tangent, Chebyshev
+
+- **Entry Point:** Group 114
+- **Input:** T1
+- **Output:** T2
+- **Extra Groups:** 115-118
+- **Extra Counters:** T3, T4, T157 (=π/2=1.571)
+
+```txt
+1,3619,2,9675,3,1275,20,3,57,114,155,1,62,1,87,1,36,1,478,2,51,2,481,1,482,3;1,3619,2,9885,3,1275,20,3,57,114,155,1,62,1,87,1,36,1,478,2,51,3,479,62280,481,1,482,3;1,3619,2,9915,3,1275,20,3,57,114,155,1,62,1,87,1,36,1,478,2,51,3,479,440219,480,4,481,1,482,3;1,3619,2,9945,3,1275,20,3,57,114,155,1,62,1,87,1,36,1,80,3,476,2,478,2,51,2,479,1,480,1,481,1,482,3;1,3619,2,9975,3,1275,20,3,57,114,155,1,62,1,87,1,36,1,80,4,476,2,478,2,51,2,479,1,480,3,481,1,482,3;1,3619,2,10365,3,1275,20,3,57,114,155,1,62,1,87,1,36,1,478,2,51,3,479,369893,480,4,481,1,482,3;1,3619,2,10095,3,1275,20,3,57,114,155,1,62,1,87,1,36,1,80,3,476,2,478,2,51,2,479,1,480,1,481,1,482,3;1,3619,2,10125,3,1275,20,3,57,114,155,1,62,1,87,1,36,1,80,4,476,2,478,2,51,2,479,1,480,3,481,1,482,3;1,3619,2,10335,3,1275,20,3,57,114,155,1,62,1,87,1,36,1,478,2,51,3,479,371310,481,1,482,3;1,3619,2,10245,3,1275,20,3,57,114,155,1,62,1,87,1,36,1,80,3,476,2,478,2,51,2,479,1,480,1,481,1,482,3;1,3619,2,10275,3,1275,20,3,57,114,155,1,62,1,87,1,36,1,80,4,476,2,478,2,51,2,479,1,480,3,481,1,482,3;1,3619,2,10185,3,1275,20,3,57,114,155,1,62,1,87,1,36,1,478,2,51,3,479,-6233,481,1,482,3;1,3619,2,10215,3,1275,20,3,57,114,155,1,62,1,87,1,36,1,478,2,51,3,479,384314,480,4,481,1,482,3;1,3619,2,10395,3,1275,20,3,57,114,155,1,62,1,87,1,36,1,80,3,476,2,478,2,51,2,479,1,480,1,481,1,482,3;1,3619,2,10425,3,1275,20,3,57,114,155,1,62,1,87,1,36,1,80,4,476,2,478,2,51,2,479,1,480,3,481,1,482,3;1,3619,2,10035,3,1275,20,3,57,114,155,1,62,1,87,1,36,1,478,2,51,3,479,-184798,481,1,482,3;1,3619,2,10065,3,1275,20,3,57,114,155,1,62,1,87,1,36,1,478,2,51,3,479,538311,480,4,481,1,482,3;1,3619,2,10485,3,1275,20,3,57,114,155,1,62,1,87,1,36,1,478,2,51,3,479,-32,481,1,482,3;1,3619,2,10515,3,1275,20,3,57,114,155,1,62,1,87,1,36,1,478,2,51,3,479,204263,480,4,481,1,482,3;1,3619,2,10545,3,1275,20,3,57,114,155,1,62,1,87,1,36,1,80,3,476,2,478,2,51,2,479,1,480,1,481,1,482,3;1,914,2,10003,3,1340,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDIgPSBUMiAqIFQ0;1,914,2,9972.5,3,1339.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDIgPSBUMiArIFQz;1,914,2,10153,3,1340,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDIgPSBUMiAqIFQ0;1,914,2,10122.5,3,1339.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDIgPSBUMiArIFQz;1,914,2,10303,3,1340,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDIgPSBUMiAqIFQ0;1,914,2,10272.5,3,1339.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDIgPSBUMiArIFQz;1,914,2,10453,3,1340,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDIgPSBUMiAqIFQ0;1,914,2,10422.5,3,1339.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDIgPSBUMiArIFQz;1,914,2,10572.5,3,1339.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDIgPSBUMiArIFQz;1,914,2,9698.5,3,1335.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDIgPSAwLjAwMA==;1,914,2,9921,3,1348,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDMgPSA2MjI4MC4wMDA=;1,914,2,9966.5,3,1363.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDMgPSBUMyAvIDQ0MDIxOS4wMDA=;1,914,2,10116.5,3,1363.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDMgPSBUMyAvIDUzODMxMS4wMDA=;1,914,2,10077,3,1354,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDMgPSAtMTg0Nzk4LjAwMA==;1,914,2,10266.5,3,1363.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDMgPSBUMyAvIDM4NDMxNC4wMDA=;1,914,2,10220.5,3,1347.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDMgPSAtNjIzMy4wMDA=;1,914,2,10416.5,3,1363.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDMgPSBUMyAvIDM2OTg5My4wMDA=;1,914,2,10374.5,3,1351.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDMgPSAzNzEzMTAuMDAw;1,914,2,10566.5,3,1363.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDMgPSBUMyAvIDIwNDI2My4wMDA=;1,914,2,10514.5,3,1341.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDMgPSAtMzIuMDAw;1,3620,2,10605,3,1275,20,3,57,114,155,1,62,1,87,1,36,1,80,1,51,117,476,2,479,1,483,1,480,3,481,3,482,1,578,1;1,3812,2,10605,3,1245,20,3,155,8,6,90,21,7;1,3619,2,9705,3,1275,20,3,57,114,155,1,62,1,87,1,36,1,80,1,476,2,478,2,51,4,479,1,481,1,482,3;1,914,2,9720.5,3,1327.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDQgPSBUMQ==;1,3620,2,10699,3,1275,20,3,57,114,155,1,62,1,87,1,36,1,80,1,51,116,476,2,479,1,480,3,481,3,482,3;1,3812,2,10699,3,1245,20,3,155,8,6,90,21,7;1,3619,2,9829,3,1185,20,3,57,116,155,1,62,1,87,1,36,1,478,2,51,4,479,-1,480,3,481,4,482,3;1,3619,2,10699,3,1185,20,3,57,118,155,1,62,1,87,1,36,1,478,2,51,2,479,-1,480,3,481,1,482,3;1,3619,2,10635,3,1185,20,3,57,117,155,1,62,1,87,1,36,1,80,157,476,2,478,2,51,2,479,1,480,1,481,1,482,3;1,3620,2,9735,3,1275,20,3,57,114,155,1,62,1,87,1,36,1,80,1,51,115,476,2,479,1,483,1,480,3,481,3,482,1,578,1;1,3812,2,9735,3,1245,20,3,155,8,6,90,21,7;1,3620,2,9829,3,1275,20,3,57,114,155,1,62,1,87,1,36,1,80,1,51,116,476,2,479,1,480,3,481,3,482,3;1,3812,2,9829,3,1245,20,3,155,8,6,90,21,7;1,3619,2,9765,3,1185,20,3,57,115,155,1,62,1,87,1,36,1,80,1,476,2,478,2,51,4,479,1,480,4,481,4,482,3;1,3619,2,9735,3,1185,20,3,57,115,155,1,62,1,87,1,36,1,478,2,51,4,479,1,481,4,482,3;1,3619,2,10605,3,1185,20,3,57,117,155,1,62,1,87,1,36,1,478,2,51,2,479,-1,480,3,481,1,482,3;1,914,2,10722.5,3,1335.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDEgPCAwLjAwMA==;1,914,2,10729.5,3,1119,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,VDIgPSBUMiAqIC0xLjAwMA==;1,914,2,10642,3,1349,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,QUJTKFQxKSA-IDEuMDAw;1,914,2,9852.5,3,1335.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDEgPCAwLjAwMA==;1,914,2,9772,3,1349,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,QUJTKFQxKSA-IDEuMDAw;1,914,2,9859.5,3,1119,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,VDQgPSBUNCAqIC0xLjAwMA==;1,914,2,9755,3,1134,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,VDQgPSAxLjAwMA==;1,914,2,9789,3,1130,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,VDQgPSBUNCAvIFQx;1,914,2,10639.5,3,1119.5,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,VDIgPSBUMiAqIC0xLjAwMA==;1,914,2,10665,3,1124,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,VDIgPSBUMiArIFQxNTc=;
+```
+
+### Square Root, Newton
+
+- **Entry Point:** Group 119
+- **Input:** T1
+- **Output:** T2
+- **Extra Groups:** 120-129
+- **Extra Counters:** T3, T4, T5, T6, T141 (=√2=1.414)
+
+```txt
+1,3619,2,11587,3,1395,20,3,57,119,155,1,62,1,87,1,36,1,80,5,95,3,476,2,477,2,478,2,51,4,479,1,481,4,482,3;1,3619,2,11591,3,1335,20,3,57,119,155,1,62,1,87,1,36,1,80,3,95,4,476,2,477,2,478,2,51,2,479,0.5,481,1,482,3;1,3619,2,11595,3,1275,20,3,57,119,155,1,62,1,87,1,36,1,80,2,476,2,478,2,51,3,479,1,481,1,482,3;1,3619,2,11617,3,1395,20,3,57,119,155,1,62,1,87,1,36,1,80,5,95,3,476,2,477,2,478,2,51,4,479,1,481,4,482,3;1,3619,2,11621,3,1335,20,3,57,119,155,1,62,1,87,1,36,1,80,3,95,4,476,2,477,2,478,2,51,2,479,0.5,481,1,482,3;1,3619,2,11625,3,1275,20,3,57,119,155,1,62,1,87,1,36,1,80,2,476,2,478,2,51,3,479,1,481,1,482,3;1,3619,2,11647,3,1395,20,3,57,119,155,1,62,1,87,1,36,1,80,5,95,3,476,2,477,2,478,2,51,4,479,1,481,4,482,3;1,3619,2,11651,3,1335,20,3,57,119,155,1,62,1,87,1,36,1,80,3,95,4,476,2,477,2,478,2,51,2,479,0.5,481,1,482,3;1,3619,2,11655,3,1275,20,3,57,119,155,1,62,1,87,1,36,1,80,2,476,2,478,2,51,3,479,1,481,1,482,3;1,3619,2,11677,3,1395,20,3,57,119,155,1,62,1,87,1,36,1,80,5,95,3,476,2,477,2,478,2,51,4,479,1,481,4,482,3;1,3619,2,11681,3,1335,20,3,57,119,155,1,62,1,87,1,36,1,80,3,95,4,476,2,477,2,478,2,51,2,479,0.5,481,1,482,3;1,3619,2,11685,3,1275,20,3,57,119,155,1,62,1,87,1,36,1,80,2,476,2,478,2,51,3,479,1,481,1,482,3;1,3619,2,11707,3,1395,20,3,57,119,155,1,62,1,87,1,36,1,80,5,95,3,476,2,477,2,478,2,51,4,479,1,481,4,482,3;1,3619,2,11711,3,1335,20,3,57,119,155,1,62,1,87,1,36,1,80,3,95,4,476,2,477,2,478,2,51,2,479,0.5,481,1,482,3;1,3619,2,11715,3,1275,20,3,57,119,155,1,62,1,87,1,36,1,80,2,476,2,478,2,51,3,479,1,481,1,482,3;1,3619,2,11737,3,1395,20,3,57,119,155,1,62,1,87,1,36,1,80,5,95,3,476,2,477,2,478,2,51,4,479,1,481,4,482,3;1,3619,2,11741,3,1335,20,3,57,119,155,1,62,1,87,1,36,1,80,3,95,4,476,2,477,2,478,2,51,2,479,0.5,481,1,482,3;1,3619,2,11745,3,1275,20,3,57,119,155,1,62,1,87,1,36,1,80,2,476,2,478,2,51,3,479,1,481,1,482,3;1,914,2,11787.5,3,1284.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDMgPSBUMg==;1,914,2,11816,3,1373,108,12,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDIgPSAoVDMgKyBUNCkgKiAwLjU=;1,914,2,11869,3,1426,108,12,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,MDA=;1,914,2,11799.5,3,1416.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDQgPSBUNSAvIFQz;1,3619,2,11505,3,1335,20,3,57,119,155,1,62,1,87,1,36,1,478,2,51,3,479,2,481,4,482,3;1,914,2,11528.5,3,1395.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDMgPSAyLjAwMA==;1,3620,2,11325,3,1365,20,3,57,119,155,1,62,1,87,1,36,1,80,5,51,125,476,2,479,1,483,65536,480,3,481,3,482,2;1,3619,2,11145,3,1155,20,3,57,120,155,1,62,1,87,1,36,1,478,2,51,5,479,65536,480,3,481,1,482,3;1,3620,2,11355,3,1365,20,3,57,119,155,1,62,1,87,1,36,1,80,5,51,126,476,2,479,1,483,256,480,3,481,3,482,2;1,3619,2,11175,3,1155,20,3,57,121,155,1,24,5,62,1,87,1,36,1,478,2,51,5,479,256,480,3,481,1,482,3;1,3620,2,11385,3,1365,20,3,57,119,155,1,62,1,87,1,36,1,80,5,51,127,476,2,479,1,483,16,480,3,481,3,482,2;1,3619,2,11205,3,1155,20,3,57,122,155,1,62,1,87,1,36,1,478,2,51,5,479,16,480,3,481,1,482,3;1,3620,2,11415,3,1365,20,3,57,119,155,1,62,1,87,1,36,1,80,5,51,128,476,2,479,1,483,4,480,3,481,3,482,2;1,3619,2,11235,3,1155,20,3,57,123,155,1,62,1,87,1,36,1,478,2,51,5,479,4,480,3,481,1,482,3;1,3620,2,11445,3,1365,20,3,57,119,155,1,62,1,87,1,36,1,80,5,51,129,476,2,479,1,483,2,480,3,481,3,482,2;1,3619,2,11265,3,1155,20,3,57,124,155,1,62,1,87,1,36,1,478,2,51,5,479,2,480,3,481,1,482,3;1,914,2,11370,3,1079,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,VDUgPSBUNSAvIDY1NTM2LjAwMA==;1,914,2,11393.5,3,1085.5,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,VDUgPSBUNSAvIDI1Ni4wMDA=;1,914,2,11420.5,3,1088.5,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,VDUgPSBUNSAvIDE2LjAwMA==;1,914,2,11447,3,1092,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,VDUgPSBUNSAvIDQuMDAw;1,914,2,11477,3,1092,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,VDUgPSBUNSAvIDIuMDAw;1,914,2,11364,3,1441,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDUgPj0gNjU1MzYuMDAw;1,914,2,11387.5,3,1434.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDUgPj0gMjU2LjAwMA==;1,914,2,11414.5,3,1431.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDUgPj0gMTYuMDAw;1,914,2,11441,3,1428,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDUgPj0gNC4wMDA=;1,914,2,11471,3,1428,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDUgPj0gMi4wMDA=;1,3812,2,11145,3,1341,20,3,155,8,6,90,21,7;1,3812,2,11175,3,1341,20,3,155,8,6,90,21,7;1,3812,2,11205,3,1341,20,3,155,8,6,90,21,7;1,3812,2,11235,3,1341,20,3,155,8,6,90,21,7;1,3812,2,11265,3,1341,20,3,155,8,6,90,21,7;1,3620,2,11145,3,1365,20,3,57,119,155,1,62,1,87,1,36,1,80,5,51,120,476,2,479,65536,483,2,480,3,481,3,482,4;1,3619,2,11325,3,1155,20,3,57,125,155,1,62,1,87,1,36,1,478,2,51,5,479,65536,480,4,481,1,482,3;1,3620,2,11175,3,1365,20,3,57,119,155,1,62,1,87,1,36,1,80,5,51,121,476,2,479,256,483,2,480,3,481,3,482,4;1,3619,2,11355,3,1155,20,3,57,126,155,1,62,1,87,1,36,1,478,2,51,5,479,256,480,4,481,1,482,3;1,3620,2,11205,3,1365,20,3,57,119,155,1,62,1,87,1,36,1,80,5,51,122,476,2,479,16,483,2,480,3,481,3,482,4;1,3619,2,11385,3,1155,20,3,57,127,155,1,62,1,87,1,36,1,478,2,51,5,479,16,480,4,481,1,482,3;1,3620,2,11235,3,1365,20,3,57,119,155,1,62,1,87,1,36,1,80,5,51,123,476,2,479,4,483,2,480,3,481,3,482,4;1,3619,2,11415,3,1155,20,3,57,128,155,1,62,1,87,1,36,1,478,2,51,5,479,4,480,4,481,1,482,3;1,3620,2,11265,3,1365,20,3,57,119,155,1,62,1,87,1,36,1,80,5,51,124,476,2,479,2,483,2,480,3,481,3,482,4;1,3619,2,11445,3,1155,20,3,57,129,155,1,62,1,87,1,36,1,478,2,51,5,479,2,480,4,481,1,482,3;1,914,2,11190,3,1079,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,VDUgPSBUNSAqIDY1NTM2LjAwMA==;1,914,2,11213.5,3,1085.5,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,VDUgPSBUNSAqIDI1Ni4wMDA=;1,914,2,11240.5,3,1088.5,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,VDUgPSBUNSAqIDE2LjAwMA==;1,914,2,11267,3,1092,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,VDUgPSBUNSAqIDQuMDAw;1,914,2,11297,3,1092,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,VDUgPSBUNSAqIDIuMDAw;1,914,2,11194.5,3,1451.5,108,13,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDUgKiA2NTUzNi4wMDAgPD0gMi4=;1,914,2,11224.5,3,1451.5,108,14,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDUgKiAyNTYuMDAwIDw9IDIuMDA=;1,914,2,11254.5,3,1451.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDUgKiAxNi4wMDAgPD0gMi4wMDA=;1,914,2,11281,3,1448,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDUgKiA0LjAwMCA8PSAyLjAwMA==;1,914,2,11311,3,1448,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDUgKiAyLjAwMCA8PSAyLjAwMA==;1,3812,2,11325,3,1341,20,3,155,8,6,90,21,7;1,3812,2,11355,3,1341,20,3,155,8,6,90,21,7;1,3812,2,11385,3,1341,20,3,155,8,6,90,21,7;1,3812,2,11415,3,1341,20,3,155,8,6,90,21,7;1,3812,2,11445,3,1341,20,3,155,8,6,90,21,7;1,914,2,11255,3,1512,108,13,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,MDAw;1,914,2,11278.5,3,1505.5,108,14,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,MA==;1,914,2,11183.5,3,1235.5,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,VDYgPSBUNiAvIDI1Ni4wMDA=;1,914,2,11210.5,3,1238.5,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,VDYgPSBUNiAvIDE2LjAwMA==;1,914,2,11237,3,1242,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,VDYgPSBUNiAvIDQuMDAw;1,914,2,11267,3,1242,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,VDYgPSBUNiAvIDIuMDAw;1,914,2,11363.5,3,1235.5,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,VDYgPSBUNiAqIDI1Ni4wMDA=;1,914,2,11390.5,3,1238.5,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,VDYgPSBUNiAqIDE2LjAwMA==;1,914,2,11417,3,1242,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,VDYgPSBUNiAqIDQuMDAw;1,914,2,11447,3,1242,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,VDYgPSBUNiAqIDIuMDAw;1,914,2,11475.5,3,1243.5,20,3,155,13,6,45,21,9,128,0.5,129,0.5,31,VDYgPSBUNiAqIFQxNDE=;1,914,2,11298.6,3,1240.4,108,15,20,3,155,13,6,45,21,9,128,0.4,129,0.4,31,VDYgPSBUNiAqIFQxNDEgKiAwLjU=;1,914,2,11343.4,3,1195.6,108,15,20,3,155,13,6,45,21,9,128,0.4,129,0.4,31,MDA=;1,3619,2,11055,3,1335,20,3,57,119,155,1,62,1,87,1,36,1,80,1,476,2,478,2,51,5,479,1,481,1,482,3;1,914,2,11070.5,3,1387.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDUgPSBUMQ==;1,3619,2,11085,3,1335,20,3,57,119,155,1,62,1,87,1,36,1,478,2,51,6,479,1,481,1,482,3;1,914,2,11108.5,3,1395.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDYgPSAxLjAwMA==;1,3619,2,11325,3,1305,20,3,57,125,155,1,62,1,87,1,36,1,478,2,51,6,479,256,480,3,481,1,482,3;1,3619,2,11355,3,1305,20,3,57,126,155,1,62,1,87,1,36,1,478,2,51,6,479,16,480,3,481,1,482,3;1,3619,2,11145,3,1305,20,3,57,120,155,1,62,1,87,1,36,1,478,2,51,6,479,256,480,4,481,1,482,3;1,3619,2,11265,3,1305,20,3,57,124,155,1,62,1,87,1,36,1,80,141,476,2,478,2,51,6,479,0.5,480,3,481,1,482,3;1,3619,2,11175,3,1305,20,3,57,121,155,1,62,1,87,1,36,1,478,2,51,6,479,16,480,4,481,1,482,3;1,3619,2,11205,3,1305,20,3,57,122,155,1,62,1,87,1,36,1,478,2,51,6,479,4,480,4,481,1,482,3;1,3619,2,11235,3,1305,20,3,57,123,155,1,62,1,87,1,36,1,478,2,51,6,479,2,480,4,481,1,482,3;1,3619,2,11385,3,1305,20,3,57,127,155,1,62,1,87,1,36,1,478,2,51,6,479,4,480,3,481,1,482,3;1,3619,2,11415,3,1305,20,3,57,128,155,1,62,1,87,1,36,1,478,2,51,6,479,2,480,3,481,1,482,3;1,3619,2,11445,3,1305,20,3,57,129,155,1,62,1,87,1,36,1,80,141,476,2,478,2,51,6,479,1,480,3,481,1,482,3;1,3619,2,11865,3,1335,20,3,57,119,155,1,62,1,87,1,36,1,80,6,476,2,478,2,51,2,479,1,480,3,481,4,482,3;1,914,2,11893,3,1400,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDIgPSBUMiAqIFQ2;
+```
+
+### Tangent, Composed
+
+- **Entry Point:** Group 130
+- **Input:** T12
+- **Output:** T13
+- **Extra Groups:** 75 (=Sine), 76 (=Cosine)
+- **Extra Counters:** T1, T2, T3, I4, T5, T157 (=π/2=1.571), T314 (=π=3.142), T628 (=2π=6.283)
+
+```txt
+1,3619,2,645,3,1875,20,3,57,130,155,1,62,1,87,1,36,1,80,12,476,2,478,2,51,1,479,1,481,1,482,3;1,3619,2,765,3,1875,20,3,57,130,155,1,62,1,87,1,36,1,80,2,476,2,478,2,51,13,479,1,481,1,482,3;1,3619,2,885,3,1875,20,3,57,130,155,1,62,1,87,1,36,1,80,2,476,2,478,2,51,13,479,1,480,4,481,1,482,3;1,1268,2,705,3,1875,20,3,57,130,155,1,62,1,87,1,36,1,51,75;1,1268,2,825,3,1875,20,3,57,130,155,1,62,1,87,1,36,1,51,76;1,914,2,916.5,3,1947,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDEzID0gVDEzIC8gVDI=;1,914,2,661,3,1931.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDEgPSBUMTI=;1,914,2,781,3,1931.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDEzID0gVDI=;
+```
+
+### Square Root, Composed
+
+- **Entry Point:** Group 130
+- **Input:** T12
+- **Output:** T13
+- **Extra Groups:** 71 (=Exponential), 92 (=Logarithm)
+- **Extra Counters:** T1, T2, T3, T4, T5, I6, T6, T7, T8 (=ln 2=0.693), T9
+
+```txt
+1,3619,2,1815,3,1875,20,3,57,131,155,1,62,1,87,1,36,1,80,12,476,2,478,2,51,1,479,1,481,1,482,3;1,3619,2,1935,3,1875,20,3,57,131,155,1,62,1,87,1,36,1,80,2,476,2,478,2,51,1,479,0.5,481,1,482,3;1,3619,2,2055,3,1875,20,3,57,131,155,1,62,1,87,1,36,1,80,2,476,2,478,2,51,13,479,1,481,1,482,3;1,1268,2,1875,3,1875,20,3,57,131,155,1,62,1,87,1,36,1,51,92;1,1268,2,1995,3,1875,20,3,57,131,155,1,62,1,87,1,36,1,51,71;1,914,2,1831,3,1931.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDEgPSBUMTI=;1,914,2,1967.5,3,1948,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDEgPSBUMiAqIDAuNTAw;1,914,2,2071,3,1931.5,20,3,155,13,6,-45,21,9,128,0.5,129,0.5,31,VDEzID0gVDI=;
+```

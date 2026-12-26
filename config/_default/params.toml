@@ -4,7 +4,7 @@ description = "Guides, documentation, and advice for creators in Geometry Dash."
 images = ["Banner2_Small.png"]
 
 # mainSections
-mainSections = ["docs", "contributing", "hub"]
+mainSections = ["contributing", "hub", "fundamentals", "triggers", "gameplay", "deco"]
 
 # Add-ons
 [add_ons]
@@ -45,7 +45,7 @@ mainSections = ["docs", "contributing", "hub"]
   bootstrapJavascript = true # false (default) or true
 
   # Nav
-  sectionNav = ["docs", "contributing"] # ["docs"] (default) or list of sections (e.g. ["docs", "guides"])
+  sectionNav = ["contributing", "fundamentals", "triggers", "gameplay", "deco"] # ["docs"] (default) or list of sections (e.g. ["docs", "guides"])
   toTopButton = true # false (default) or true
   breadcrumbTrail = false # false (default) or true
   headlineHash = true # true (default) or false
